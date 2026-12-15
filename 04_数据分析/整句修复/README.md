@@ -1,0 +1,5 @@
+- 主基线 TailectV5.1 位于 /root/autodl-tmp/Tailect_v5.1，核对 model.safetensors、config.json、分词器及预处理配置，确认能从该目录加载。
+- 正式数据目录为 /root/autodl-tmp/tiantai_ready_1214，已完成整句替换、语保补齐、音频读取和跨集合内容查重。直接读取 train.jsonl（129,270 条）和 validation.jsonl（6,234 条），封存 test.jsonl（6,247 条）。每行含 audio 绝对路径与 text，无需重建清单、上传或解压。启动前仅核对版本、行数与少量训练样本的加载情况。
+- 另有 long_train.jsonl（158 条）和 long_validation.jsonl（1 条），仅在支持完整音频与完整标签时按原划分使用。禁止截断或切片后沿用整段标注。不要将验证或测试数据混入训练。
+- active_manifest.jsonl 为上述五份清单的元数据，合计 141,910 条。manifest.jsonl 为全量审计清单，含已隔离的 125 条同音频异标注记录，禁止用它直接训练。详见 excluded.jsonl、audit_flags.jsonl 和 summary.json。
+- 旧目录 /root/autodl-tmp/天台方言 含 6,640 条问题切片，仅供回溯。勿扫描目录自动合包，勿使用上一级清单。音频采用硬链接，禁止原地修改；任何衍生文件另存。若新目录不可用，先排查挂载和版本，不自动回退旧包。

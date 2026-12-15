@@ -1,0 +1,79 @@
+autodl-container-d9d74196c3-fc583f1c
+2026-12-14T20:12:27+08:00
+drwx------ 6 root root 113 Dec 14 20:09 tt_asr_R01
+total 12
+drwx------  6 root   root    113 Dec 14 20:09 .
+drwxr-xr-x 10 root   root   4096 Dec 14 20:09 ..
+-rw-r--r--  1 197108 197108  295 Dec 14 20:09 env.sh
+drwx------  2 root   root     51 Dec 14 20:09 logs
+drwx------  2 root   root     10 Dec 14 20:09 runs
+-rw-r--r--  1 197108 197108  476 Dec 14 20:09 setup.sh
+drwx------  2 root   root     53 Dec 14 20:09 state
+drwx------  5 root   root     98 Dec 14 20:09 venv
+logs:
+total 4
+-rw------- 1 root root    0 Dec 14 20:09 hash.err
+-rw-r--r-- 1 root root 1036 Dec 14 20:12 setup.log
+
+runs:
+total 0
+
+state:
+total 8
+-rw------- 1 root root 713 Dec 14 20:10 hashes.txt
+-rw-r--r-- 1 root root   5 Dec 14 20:09 setup.pid
+13689e0fdc342ea86c2641b6e72db5f9a1f6a92d83b7269d511341c5fbed78c7  ../Tailect_v5.1/model.safetensors
+2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f  ../Tailect_v5.1/config.json
+765730b866a766806c9e61183cf3844357bec96a3b559eb466046316ed0029a4  ../Tailect_v5.1/tokenizer.json
+45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d  ../Tailect_v5.1/preprocessor_config.json
+f7f17b8dbd9d6bde56fce9294465f64a1a40738e2ba361c5a174c7566771b66b  ../tiantai_ready_1214/train.jsonl
+0969e71bf800946bea6154ad16edd5dfc49d3907d5bc2d6864c12ece53771bb1  ../tiantai_ready_1214/validation.jsonl
+c4014a403fb647273887a0fcefbb10c49089659b88088e1d4d457ae40125aa92  ../tiantai_ready_1214/active_manifest.jsonl
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/md0        100G   50G   51G  50% /root/autodl-tmp
+overlay          30G  244M   30G   1% /
+shm              45G     0   45G   0% /dev/shm
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 0 MiB, 0 %
+pid, process_name, used_gpu_memory [MiB]
+   PID COMMAND             ELAPSED %CPU
+  1210 autopanel          02:46:42 74.5
+  6870 sshd                  00:01  8.0
+  6800 python                02:33  3.0
+  1187 supervisord        02:46:42  2.0
+  1212 proxy              02:46:42  0.2
+  1206 jupyter-lab        02:46:42  0.1
+     1 bash               02:46:45  0.0
+  1205 sshd               02:46:42  0.0
+  1209 tensorboard        02:46:42  0.0
+  1211 proxy              02:46:42  0.0
+  1253 server             02:46:42  0.0
+  2059 bash               02:27:29  0.0
+  6653 sshd                  03:47  0.0
+  6790 bash                  02:37  0.0
+  6881 bash                  00:00  0.0
+  6894 ps                    00:00  0.0
+  6895 head                  00:00  0.0
+6006 free
+   129270 ../tiantai_ready_1214/train.jsonl
+     6234 ../tiantai_ready_1214/validation.jsonl
+     6247 ../tiantai_ready_1214/test.jsonl
+      158 ../tiantai_ready_1214/long_train.jsonl
+        1 ../tiantai_ready_1214/long_validation.jsonl
+   141910 ../tiantai_ready_1214/active_manifest.jsonl
+   142035 ../tiantai_ready_1214/manifest.jsonl
+      125 ../tiantai_ready_1214/excluded.jsonl
+   425980 total
+{
+  "_from_model_config": true,
+  "eos_token_id": [151643,151645],
+  "pad_token_id": 151643,
+  "do_sample": false,
+  "temperature": 0.000001
+}-rwxr-xr-x 1 root root       6194 Dec 14 19:08 ../Tailect_v5.1/config.json
+-rwxr-xr-x 1 root root 4076191640 Dec 14 19:27 ../Tailect_v5.1/model.safetensors
+-rwxr-xr-x 1 root root        330 Dec 14 19:27 ../Tailect_v5.1/preprocessor_config.json
+-rwxr-xr-x 1 root root   11429666 Dec 14 19:27 ../Tailect_v5.1/tokenizer.json
+/root/autodl-tmp/tt_asr_R01/venv/bin/python
+torch                          2.8.0+cu128
+torchvision                    0.23.0+cu128

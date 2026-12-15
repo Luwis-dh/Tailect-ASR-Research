@@ -1,0 +1,129 @@
+{
+ "overlap": {
+  "rows": 74,
+  "scripts": 79,
+  "words": 26
+ },
+ "panels": {
+  "lex": {
+   "bothRare": 0,
+   "lexAB": 328,
+   "n": 328,
+   "rareAB": 25,
+   "recordings": 1172,
+   "samePY": 15,
+   "scripts": 1158,
+   "seg": 119,
+   "speakers": 56,
+   "stems": 125,
+   "veryNear": 83,
+   "words": 436
+  },
+  "lex2_0": {
+   "bothRare": 0,
+   "lexAB": 145,
+   "n": 145,
+   "rareAB": 13,
+   "recordings": 546,
+   "samePY": 8,
+   "scripts": 542,
+   "seg": 59,
+   "speakers": 47,
+   "stems": 64,
+   "veryNear": 39,
+   "words": 229
+  },
+  "lex2_1": {
+   "bothRare": 0,
+   "lexAB": 183,
+   "n": 183,
+   "rareAB": 12,
+   "recordings": 673,
+   "samePY": 7,
+   "scripts": 669,
+   "seg": 60,
+   "speakers": 49,
+   "stems": 81,
+   "veryNear": 44,
+   "words": 257
+  },
+  "triplet": {
+   "bothRare": 0,
+   "lexAB": 0,
+   "n": 543,
+   "rareAB": 55,
+   "recordings": 3258,
+   "samePY": 27,
+   "scripts": 3258,
+   "seg": 8,
+   "speakers": 59,
+   "stems": 195,
+   "veryNear": 127,
+   "words": 1629
+  },
+  "triplet2_0": {
+   "bothRare": 0,
+   "lexAB": 0,
+   "n": 240,
+   "rareAB": 24,
+   "recordings": 1440,
+   "samePY": 9,
+   "scripts": 1440,
+   "seg": 6,
+   "speakers": 52,
+   "stems": 118,
+   "veryNear": 52,
+   "words": 720
+  },
+  "triplet2_1": {
+   "bothRare": 0,
+   "lexAB": 0,
+   "n": 198,
+   "rareAB": 25,
+   "recordings": 1188,
+   "samePY": 13,
+   "scripts": 1188,
+   "seg": 2,
+   "speakers": 49,
+   "stems": 95,
+   "veryNear": 45,
+   "words": 594
+  },
+  "triplet3_0": {
+   "bothRare": 0,
+   "lexAB": 0,
+   "n": 63,
+   "rareAB": 2,
+   "recordings": 378,
+   "samePY": 4,
+   "scripts": 378,
+   "seg": 0,
+   "speakers": 40,
+   "stems": 43,
+   "veryNear": 15,
+   "words": 189
+  },
+  "triplet3_2": {
+   "bothRare": 0,
+   "lexAB": 0,
+   "n": 42,
+   "rareAB": 4,
+   "recordings": 252,
+   "samePY": 1,
+   "scripts": 252,
+   "seg": 0,
+   "speakers": 31,
+   "stems": 25,
+   "veryNear": 15,
+   "words": 126
+  }
+ },
+ "sha": "9239418235c58d87819197d19621e62de5dc94f8263392bf2a0dab4414067b9f",
+ "sources": {
+  "pcbase8.py": "d0507284cea599a3762283c2b54f16d0de05edc9d6e23010f5a60a1cfbfa5136",
+  "pcscope8.py": "104b6d37bf81236836c087c99b8824a127e2e21d4c4a14aa21345dd3c0a9a546",
+  "pcselect8.py": "ee68b18ce05dc4a7046fcf43425072efeb1d18301e4f5241ec74cec578605af8",
+  "protocol8.md": "64fde2b44d40a7e00e4d4ba15160cf690df722c02145f400568f0eefc2b676c3",
+  "prototype8.json": "bd7a803ba1364ccbbe671acabfe1ac95a5dff8c8e5c5e87315bbd401ead3bcf8"
+ }
+}

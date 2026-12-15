@@ -1,0 +1,9 @@
+clip	match	sound
+N01	near	开头 ki-ning 接着说聊一聊，听起来是谈话时间
+N02	part	像 bi ki-nien，稍后又出现类似 sha-ni 的音，时间词可能相互对比
+N03	near	嗯后有清晰的 ki-ning，向下像说要聊一聊
+N04	near	前半句 ki-ni 后像 xu-guo，后面还有两次近似时间的音，不能单凭这个片段断定是水果
+N05	near	开头像 sha-ni，后面好像提到下雨，没听稳
+N06	near	因为后像 ki-ni，随后似乎在说雪落得怎样
+N07	near	中间听到 bing-gu 一类音，没把握是苹果还是另一种食物
+N08	near	两次 bing-gu 后都连着手机一类发音，像是说某个品牌

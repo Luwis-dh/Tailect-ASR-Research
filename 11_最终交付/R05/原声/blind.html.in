@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天台话 · 十组声音辨听</title>
+<style>
+:root{font:17px/1.7 "Microsoft YaHei",sans-serif;color:#183735;background:#F4F3EA}body{max-width:800px;margin:auto;padding:4vh 5vw}h1{font-size:clamp(27px,4.4vw,42px);line-height:1.3;margin:10px 0}small{color:#57716e}button,textarea{font:inherit;border-radius:10px;border:1px solid #b3c8bf;padding:10px 16px;color:inherit;background:white}button{cursor:pointer}button:disabled{opacity:.47;cursor:default}button:hover:not(:disabled){background:#e3efe7}button.strong{background:#145b4d;color:white;border:0}button.strong:hover:not(:disabled){background:#19463b}button.active{border-color:#176556;background:#d6efe5}main{margin-top:24px;padding:clamp(18px,4vw,34px);border-radius:20px;background:#fff;box-shadow:0 10px 50px #142e3010}progress{width:100%;height:7px;accent-color:#c8813d}section{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}section button{flex:1;min-width:max-content}textarea{width:100%;box-sizing:border-box;resize:vertical;margin:6px 0 10px}#show{background:#eff5ef;border-radius:12px;padding:16px}#show p{margin:8px 0}#status{min-height:2em;color:#95542e}footer{margin-top:1em;display:flex;gap:10px;flex-wrap:wrap}b{font-weight:600}
+</style>
+<small>R05　/　原声对照　/　本机离线</small>
+<h1>听到的是同一个说法吗？</h1>
+<p>每组先听语保例音，再听句子里的声音。可以跳过。两段可能读音相近、意思不同，也可能用完全不同的声音说同一件事。</p>
+<main>
+<b id="num"></b> <small id="count"></small>
+<progress max="10" value="0" id="bar"></progress>
+<audio id="audio" preload="auto" src="audition.wav"></audio>
+<section><button class="strong" id="qa">▶　例音</button><button class="strong" id="qb">▶　句中片段</button><button id="stop">暂停</button></section>
+<section id="choices"><button>同音同义</button><button>近音异义</button><button>异音同义</button><button>都不同</button><button>听不清</button></section>
+<label>你听到什么？哪里人常这样说？
+<textarea rows="2" id="memo" placeholder="可写近音，也可写普通话意思"></textarea></label>
+<button id="reveal">查看候选解释</button>
+<p id="status"></p>
+<div id="show" hidden><b id="word"></b><p id="reason"></p><p id="hint"></p><small>仅供核听。例音的题目来自原文件名，句中解释参考语料稿和模型听记，未获独立母语者确认。</small>
+<p id="score"></p><button id="hit">▶　只听模型定位段</button>
+<textarea rows="2" id="after" placeholder="核听后更新，第一次听记另行保留"></textarea></div>
+<section><button id="prev">←　上一组</button><button id="next">下一组　→</button></section>
+</main>
+<footer><button id="save">下载我的听记</button><small>记录只在当前页停留，请在关闭前保存。录音限本人本机核听，请勿外发。</small></footer>
+<script>
+const data=@@PAYLOAD@@, $=s=>document.getElementById(s),player=$('audio'),rows=data.cases.map(t=>({example:t.a,input:t.b,heard:[],choice:'',memo:'',revealed:false,after:''}));
+let i=0, stopAt=0, run=0, playing='';
+function stop(){run++;player.pause();stopAt=0;playing=''}
+function sync(){const r=rows[i];$('reveal').disabled=r.revealed||r.heard.length<2;$('status').textContent=r.revealed?'已保留第一次听记。':r.heard.length<2?'两段播放完后可看解释。':'可先记下判断，再看提示。';$('count').textContent='　已揭示 '+rows.filter(b=>b.revealed).length+' 组'}
+function display(){
+ stop();const r=rows[i],t=data.cases[i];$('num').textContent='第 '+(i+1)+' / 10 组';$('bar').value=i+1;
+ $('prev').disabled=i===0;$('next').disabled=i===9;
+ for(const c of $('choices').children){c.disabled=r.revealed;c.classList.toggle('active',r.choice===c.textContent)}
+ $('memo').value=r.memo;$('memo').readOnly=r.revealed;$('show').hidden=!r.revealed;$('after').value=r.after;
+ $('word').textContent=r.revealed?'例音题目　'+t.title:'';$('reason').textContent=r.revealed?t.note:'';$('hint').textContent=r.revealed?t.hint:'';$('score').textContent=r.revealed?t.report:'';sync()
+}
+function play(k){
+ stop();const token=run,m=data.cases[i][k],[a,b]=data.windows[m];playing=m;stopAt=b;
+ player.currentTime=a;player.play().then(()=>{function tick(){
+ if(run!==token)return;
+ if(player.currentTime>=stopAt||player.ended){if(!rows[i].heard.includes(m))rows[i].heard.push(m);stop();sync()}else requestAnimationFrame(tick)}
+ requestAnimationFrame(tick)}).catch(()=>{if(token===run)$('status').textContent='播放失败，请确认 audition.wav 与本页在同一目录。'})
+}
+$('qa').onclick=()=>play('a');$('qb').onclick=()=>play('b');$('stop').onclick=stop;
+$('hit').onclick=()=>play('c');
+$('memo').oninput=e=>rows[i].memo=e.target.value;$('after').oninput=e=>rows[i].after=e.target.value;
+for(const b of $('choices').children)b.onclick=()=>{rows[i].choice=b.textContent;display()};
+$('reveal').onclick=()=>{rows[i].revealed=true;display()};$('next').onclick=()=>{i++;display()};$('prev').onclick=()=>{i--;display()};
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({recording:data.hash,items:rows},null,2)],{type:'application/json'}));a.download='R05原声听记.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});display();
+</script></html>

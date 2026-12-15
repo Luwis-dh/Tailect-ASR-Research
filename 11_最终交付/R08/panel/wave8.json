@@ -1,0 +1,39 @@
+{
+ "external": {
+  "earlier": 1,
+  "linked": 1,
+  "queries": 1
+ },
+ "internal": {
+  "earlier": 0,
+  "linked": 0,
+  "queries": 0
+ },
+ "signal": {
+  "anchors": 84651,
+  "compares": 370,
+  "elapsed_sec": 149.1,
+  "external": {
+   "events": 1,
+   "methods": {
+    "gain": 1
+   },
+   "multi": 0,
+   "pairs": 1,
+   "unique_targets": 1
+  },
+  "internal": {
+   "events": 0,
+   "methods": {},
+   "multi": 0,
+   "pairs": 0,
+   "unique_targets": 0
+  },
+  "matched": 1,
+  "max_corr": 0.996841,
+  "targets": 2231,
+  "tested": 101052,
+  "threshold": 0.995,
+  "window_sec": 0.24
+ }
+}

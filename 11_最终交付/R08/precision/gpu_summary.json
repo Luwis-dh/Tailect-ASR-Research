@@ -1,0 +1,3437 @@
+{
+ "calls": 154,
+ "env": {
+  "cuda": "12.8",
+  "dtype": "torch.bfloat16",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "torch": "2.8.0+cu128"
+ },
+ "hash": "bb71a987d6dcfe1bafd6627b51f87d700c1fd9d5ab621fd1a1be35d557dcf6f3",
+ "summary": {
+  "C_batch": {
+   "audio_same": 0,
+   "decoder_input_same": 0,
+   "first_difference": {
+    "audio": 2,
+    "mel": 6
+   },
+   "hidden_same": 0,
+   "kind": {
+    "same": 8
+   },
+   "logits_same": 0,
+   "mel_same": 2,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 0,
+   "term_flip": 0,
+   "text": {
+    "=": 8
+   }
+  },
+  "C_copies": {
+   "audio_same": 0,
+   "decoder_input_same": 0,
+   "first_difference": {
+    "audio": 8
+   },
+   "hidden_same": 0,
+   "kind": {
+    "same": 8
+   },
+   "logits_same": 0,
+   "mel_same": 8,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 0,
+   "term_flip": 0,
+   "text": {
+    "=": 8
+   }
+  },
+  "C_copies_fixed": {
+   "audio_same": 8,
+   "decoder_input_same": 8,
+   "first_difference": {
+    "decoder_1": 7,
+    "later_hidden": 1
+   },
+   "hidden_same": 0,
+   "kind": {
+    "base": 1,
+    "same": 7
+   },
+   "logits_same": 0,
+   "mel_same": 8,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 1,
+   "term_flip": 0,
+   "text": {
+    "=": 7,
+    "X": 1
+   }
+  },
+  "C_repeat": {
+   "audio_same": 8,
+   "decoder_input_same": 8,
+   "first_difference": {
+    "none": 8
+   },
+   "hidden_same": 8,
+   "kind": {
+    "same": 8
+   },
+   "logits_same": 8,
+   "mel_same": 8,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 8,
+   "term_flip": 0,
+   "text": {
+    "=": 8
+   }
+  },
+  "D_batch": {
+   "audio_same": 0,
+   "decoder_input_same": 0,
+   "first_difference": {
+    "audio": 4,
+    "mel": 4
+   },
+   "hidden_same": 0,
+   "kind": {
+    "base": 5,
+    "switch_gate": 3
+   },
+   "logits_same": 0,
+   "mel_same": 4,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 0,
+   "term_flip": 8,
+   "text": {
+    "B": 8
+   }
+  },
+  "D_batch_fixed_both": {
+   "audio_same": 3,
+   "decoder_input_same": 3,
+   "first_difference": {
+    "decoder_1": 2,
+    "mel": 1
+   },
+   "hidden_same": 0,
+   "kind": {
+    "same": 2,
+    "switch_gate": 1
+   },
+   "logits_same": 0,
+   "mel_same": 2,
+   "n": 3,
+   "position_same": 3,
+   "prefill_1_same": 0,
+   "term_flip": 1,
+   "text": {
+    "B": 1,
+    "S": 2
+   }
+  },
+  "D_batch_fixed_encoder": {
+   "audio_same": 8,
+   "decoder_input_same": 8,
+   "first_difference": {
+    "decoder_1": 3,
+    "decoder_8": 1,
+    "mel": 4
+   },
+   "hidden_same": 0,
+   "kind": {
+    "base": 3,
+    "same": 4,
+    "switch_gate": 1
+   },
+   "logits_same": 0,
+   "mel_same": 4,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 2,
+   "term_flip": 4,
+   "text": {
+    "B": 4,
+    "S": 4
+   }
+  },
+  "D_batch_fixed_mel": {
+   "audio_same": 0,
+   "decoder_input_same": 0,
+   "first_difference": {
+    "audio": 8
+   },
+   "hidden_same": 0,
+   "kind": {
+    "base": 3,
+    "same": 2,
+    "switch_gate": 3
+   },
+   "logits_same": 0,
+   "mel_same": 8,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 0,
+   "term_flip": 6,
+   "text": {
+    "B": 6,
+    "S": 2
+   }
+  },
+  "D_copies": {
+   "audio_same": 0,
+   "decoder_input_same": 0,
+   "first_difference": {
+    "audio": 8
+   },
+   "hidden_same": 0,
+   "kind": {
+    "base": 2,
+    "same": 4,
+    "switch_gate": 2
+   },
+   "logits_same": 0,
+   "mel_same": 8,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 0,
+   "term_flip": 4,
+   "text": {
+    "B": 4,
+    "S": 4
+   }
+  },
+  "D_copies_fixed": {
+   "audio_same": 8,
+   "decoder_input_same": 8,
+   "first_difference": {
+    "decoder_1": 6,
+    "later_hidden": 2
+   },
+   "hidden_same": 0,
+   "kind": {
+    "base": 4,
+    "same": 4
+   },
+   "logits_same": 0,
+   "mel_same": 8,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 2,
+   "term_flip": 4,
+   "text": {
+    "B": 4,
+    "S": 4
+   }
+  },
+  "D_prefix_only": {
+   "audio_same": 4,
+   "decoder_input_same": 4,
+   "first_difference": {
+    "decoder_1": 2,
+    "decoder_8": 2
+   },
+   "hidden_same": 0,
+   "kind": {
+    "base": 3,
+    "switch_gate": 1
+   },
+   "logits_same": 0,
+   "mel_same": 4,
+   "n": 4,
+   "position_same": 4,
+   "prefill_1_same": 2,
+   "term_flip": 4,
+   "text": {
+    "B": 3,
+    "X": 1
+   }
+  },
+  "D_repeat": {
+   "audio_same": 8,
+   "decoder_input_same": 8,
+   "first_difference": {
+    "none": 8
+   },
+   "hidden_same": 8,
+   "kind": {
+    "same": 8
+   },
+   "logits_same": 8,
+   "mel_same": 8,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 8,
+   "term_flip": 0,
+   "text": {
+    "S": 8
+   }
+  },
+  "D_same_shapes_new_peers": {
+   "audio_same": 0,
+   "decoder_input_same": 0,
+   "first_difference": {
+    "audio": 4,
+    "mel": 4
+   },
+   "hidden_same": 0,
+   "kind": {
+    "base": 5,
+    "switch_gate": 3
+   },
+   "logits_same": 0,
+   "mel_same": 4,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 0,
+   "term_flip": 8,
+   "text": {
+    "B": 8
+   }
+  },
+  "D_single_batch_both": {
+   "audio_same": 0,
+   "decoder_input_same": 0,
+   "first_difference": {
+    "audio": 3
+   },
+   "hidden_same": 0,
+   "kind": {
+    "same": 2,
+    "switch_gate": 1
+   },
+   "logits_same": 0,
+   "mel_same": 3,
+   "n": 3,
+   "position_same": 3,
+   "prefill_1_same": 0,
+   "term_flip": 1,
+   "text": {
+    "B": 1,
+    "S": 2
+   }
+  },
+  "D_single_batch_encoder": {
+   "audio_same": 0,
+   "decoder_input_same": 0,
+   "first_difference": {
+    "audio": 8
+   },
+   "hidden_same": 0,
+   "kind": {
+    "base": 4,
+    "same": 3,
+    "switch_gate": 1
+   },
+   "logits_same": 0,
+   "mel_same": 8,
+   "n": 8,
+   "position_same": 8,
+   "prefill_1_same": 0,
+   "term_flip": 5,
+   "text": {
+    "B": 5,
+    "S": 3
+   }
+  }
+ },
+ "trace": {
+  "C1": {
+   "R07": {
+    "first_observed_difference": "audio",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "V51": {
+    "first_observed_difference": "audio",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "batch": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "later_hidden",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "primary": "V51",
+   "repeat": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "result": "kept",
+   "word": "忘记"
+  },
+  "C2": {
+   "R07": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "V51": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "batch": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "primary": "V51",
+   "repeat": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "result": "kept",
+   "word": "天气"
+  },
+  "C3": {
+   "R07": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "V51": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "batch": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "primary": "V51",
+   "repeat": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "result": "kept",
+   "word": "去年"
+  },
+  "C4": {
+   "R07": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "V51": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "batch": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "primary": "V51",
+   "repeat": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "result": "kept",
+   "word": "水果"
+  },
+  "C5": {
+   "R07": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "V51": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "batch": {
+    "audio_same": false,
+    "ct_delta": 0.449497223,
+    "decoder_input_same": false,
+    "earlier_delta": 0.024291307,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.026929408,
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [
+     0
+    ],
+    "target_steps": [
+     0
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies": {
+    "audio_same": false,
+    "ct_delta": 0.236232758,
+    "decoder_input_same": false,
+    "earlier_delta": 0.024929881,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.024929881,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [
+     0
+    ],
+    "target_steps": [
+     0
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [
+     0
+    ],
+    "target_steps": [
+     0
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "primary": "R07",
+   "repeat": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [
+     0
+    ],
+    "target_steps": [
+     0
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "result": "kept",
+   "word": "苹果"
+  },
+  "C6": {
+   "R07": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "V51": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "batch": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "primary": "V51",
+   "repeat": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "="
+   },
+   "result": "kept",
+   "word": "学校"
+  },
+  "C7": {
+   "R07": {
+    "first_observed_difference": "audio",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "V51": {
+    "first_observed_difference": "audio",
+    "first_token": 2,
+    "kind": "base",
+    "same_text": false
+   },
+   "batch": {
+    "audio_same": false,
+    "ct_delta": 1.274373055,
+    "decoder_input_same": false,
+    "earlier_delta": 0.191944838,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.191944838,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies": {
+    "audio_same": false,
+    "ct_delta": 1.274373055,
+    "decoder_input_same": false,
+    "earlier_delta": 0.191944838,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.191944838,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "primary": "R07",
+   "repeat": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "result": "kept",
+   "word": "小孩"
+  },
+  "C8": {
+   "R07": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "V51": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "batch": {
+    "audio_same": false,
+    "ct_delta": 0.174970627,
+    "decoder_input_same": false,
+    "earlier_delta": 0.027126551,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.336334288,
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies": {
+    "audio_same": false,
+    "ct_delta": 0.132686615,
+    "decoder_input_same": false,
+    "earlier_delta": 0.028687477,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.028687477,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "base",
+    "local_delta": 0.0,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.125
+    ],
+    "pair_linear64": [
+     -0.037761,
+     -0.0918716
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.125
+    ],
+    "speech_same": true,
+    "step": 2,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "X"
+   },
+   "primary": "R07",
+   "repeat": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": false,
+    "text": "="
+   },
+   "result": "kept",
+   "word": "父母"
+  },
+  "D1": {
+   "R07": {
+    "first_observed_difference": "audio",
+    "first_token": 1,
+    "kind": "base",
+    "same_text": false
+   },
+   "V51": {
+    "first_observed_difference": "audio",
+    "first_token": 1,
+    "kind": "base",
+    "same_text": false
+   },
+   "batch": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.125
+    ],
+    "pair_linear64": [
+     -0.0134292,
+     -0.0658516
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.125
+    ],
+    "step": 1,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_encoder": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_8",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.125
+    ],
+    "pair_linear64": [
+     -0.0134292,
+     -0.0817581
+    ],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [
+     0.0,
+     0.125
+    ],
+    "step": 1,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_mel": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.125
+    ],
+    "pair_linear64": [
+     -0.0134292,
+     -0.0658516
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.125
+    ],
+    "step": 1,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "copies": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "later_hidden",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "primary": "V51",
+   "repeat": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "result": "both",
+   "same_shapes_new_peers": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.125
+    ],
+    "pair_linear64": [
+     -0.0134292,
+     -0.0658516
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.125
+    ],
+    "step": 1,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "single_batch_encoder": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "word": "下午"
+  },
+  "D2": {
+   "R07": {
+    "first_observed_difference": "mel",
+    "first_token": 2,
+    "kind": "base",
+    "same_text": false
+   },
+   "V51": {
+    "first_observed_difference": "mel",
+    "first_token": 2,
+    "kind": "base",
+    "same_text": false
+   },
+   "batch": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0313513,
+     0.0199586
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 2,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_encoder": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "batch_fixed_mel": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "copies": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0313513,
+     0.0019713
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 2,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "prefix_only": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0313513,
+     0.0434256
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 2,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "X"
+   },
+   "primary": "V51",
+   "repeat": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "result": "both",
+   "same_shapes_new_peers": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0313513,
+     0.0199586
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 2,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "single_batch_encoder": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0313513,
+     0.003845
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 2,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "word": "苹果"
+  },
+  "D3": {
+   "R07": {
+    "first_observed_difference": "mel",
+    "first_token": 15,
+    "kind": "base",
+    "same_text": false
+   },
+   "V51": {
+    "first_observed_difference": "mel",
+    "first_token": 15,
+    "kind": "base",
+    "same_text": false
+   },
+   "batch": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0495475,
+     -0.045585
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 15,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_encoder": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0495475,
+     0.0187532
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 15,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_mel": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0495475,
+     -0.0196645
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 15,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "copies": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0495475,
+     -0.0064105
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 15,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0495475,
+     0.0307284
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 15,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "prefix_only": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0495475,
+     -0.0871429
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 15,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "primary": "V51",
+   "repeat": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "result": "both",
+   "same_shapes_new_peers": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0495475,
+     -0.045585
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 15,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "single_batch_encoder": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     -0.125
+    ],
+    "pair_linear64": [
+     0.0495475,
+     -0.044618
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.125
+    ],
+    "step": 15,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "word": "父亲"
+  },
+  "D4": {
+   "R07": {
+    "first_observed_difference": "audio",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "V51": {
+    "first_observed_difference": "audio",
+    "first_token": 33,
+    "kind": "base",
+    "same_text": false
+   },
+   "batch": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.125
+    ],
+    "pair_linear64": [
+     -0.0807633,
+     -0.1318326
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.125
+    ],
+    "step": 33,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_encoder": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.25
+    ],
+    "pair_linear64": [
+     -0.0807633,
+     -0.2135523
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.25
+    ],
+    "step": 33,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_mel": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.125
+    ],
+    "pair_linear64": [
+     -0.0807633,
+     -0.1318326
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.125
+    ],
+    "step": 33,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "copies": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.125
+    ],
+    "pair_linear64": [
+     -0.0807633,
+     -0.1630897
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.125
+    ],
+    "step": 33,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.25
+    ],
+    "pair_linear64": [
+     -0.0807633,
+     -0.2118508
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.25
+    ],
+    "step": 33,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "primary": "V51",
+   "repeat": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "result": "both",
+   "same_shapes_new_peers": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.125
+    ],
+    "pair_linear64": [
+     -0.0807633,
+     -0.1318326
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.125
+    ],
+    "step": 33,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "single_batch_encoder": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.0,
+     -0.125
+    ],
+    "pair_linear64": [
+     -0.0807633,
+     -0.1659084
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.0,
+     0.125
+    ],
+    "step": 33,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "word": "对面"
+  },
+  "D5": {
+   "R07": {
+    "first_observed_difference": "mel",
+    "first_token": 1,
+    "kind": "switch_gate",
+    "same_text": false
+   },
+   "V51": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "batch": {
+    "audio_same": false,
+    "ct_delta": 0.141973495,
+    "decoder_input_same": false,
+    "earlier_delta": 0.022994757,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.325554043,
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.375,
+     0.125
+    ],
+    "pair_linear64": [
+     0.2937125,
+     0.1744936
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.375,
+     0.125
+    ],
+    "speech_same": false,
+    "step": 1,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_both": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.0,
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.375,
+     0.25
+    ],
+    "pair_linear64": [
+     0.2937125,
+     0.2611124
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.375,
+     0.25
+    ],
+    "speech_same": true,
+    "step": 1,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_encoder": {
+    "audio_same": true,
+    "ct_delta": 0.01374054,
+    "decoder_input_same": true,
+    "earlier_delta": 0.00474745,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.32967034,
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.375,
+     0.25
+    ],
+    "pair_linear64": [
+     0.2937125,
+     0.2611124
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.375,
+     0.25
+    ],
+    "speech_same": true,
+    "step": 1,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_mel": {
+    "audio_same": false,
+    "ct_delta": 0.165706635,
+    "decoder_input_same": false,
+    "earlier_delta": 0.029940546,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.328026861,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.375,
+     0.25
+    ],
+    "pair_linear64": [
+     0.2937125,
+     0.2514574
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.375,
+     0.25
+    ],
+    "speech_same": false,
+    "step": 1,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "copies": {
+    "audio_same": false,
+    "ct_delta": 0.165706635,
+    "decoder_input_same": false,
+    "earlier_delta": 0.029940546,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.029940546,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "prefix_only": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "decoder_8",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.0,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.375,
+     0.125
+    ],
+    "pair_linear64": [
+     0.2937125,
+     0.20768
+    ],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [
+     0.375,
+     0.125
+    ],
+    "speech_same": true,
+    "step": 1,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "primary": "R07",
+   "repeat": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "result": "neither",
+   "same_shapes_new_peers": {
+    "audio_same": false,
+    "ct_delta": 0.141973495,
+    "decoder_input_same": false,
+    "earlier_delta": 0.022994757,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.325554043,
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.375,
+     0.125
+    ],
+    "pair_linear64": [
+     0.2937125,
+     0.1744936
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.375,
+     0.125
+    ],
+    "speech_same": false,
+    "step": 1,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "single_batch_both": {
+    "audio_same": false,
+    "ct_delta": 0.141973495,
+    "decoder_input_same": false,
+    "earlier_delta": 0.022994757,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.325554043,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.375,
+     0.25
+    ],
+    "pair_linear64": [
+     0.2937125,
+     0.1868642
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.375,
+     0.25
+    ],
+    "speech_same": false,
+    "step": 1,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "single_batch_encoder": {
+    "audio_same": false,
+    "ct_delta": 0.148311615,
+    "decoder_input_same": false,
+    "earlier_delta": 0.020933151,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.020933151,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.375,
+     0.25
+    ],
+    "pair_linear64": [
+     0.2937125,
+     0.1868642
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.375,
+     0.25
+    ],
+    "speech_same": false,
+    "step": 1,
+    "take_steps": [
+     1
+    ],
+    "target_steps": [
+     1
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "word": "朋友"
+  },
+  "D6": {
+   "R07": {
+    "first_observed_difference": "mel",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "V51": {
+    "first_observed_difference": "mel",
+    "first_token": 9,
+    "kind": "base",
+    "same_text": false
+   },
+   "batch": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0239299,
+     0.0466905
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 9,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_encoder": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "batch_fixed_mel": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "copies": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "later_hidden",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0239299,
+     -0.000754
+    ],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 9,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "prefix_only": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "decoder_8",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0239299,
+     0.0124283
+    ],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 9,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "primary": "V51",
+   "repeat": {
+    "audio_same": true,
+    "decoder_input_same": true,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": true,
+    "term_flip": false,
+    "text": "S"
+   },
+   "result": "both",
+   "same_shapes_new_peers": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "mel",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": false,
+    "pair_bf16": [
+     0.125,
+     0.0
+    ],
+    "pair_linear64": [
+     0.0239299,
+     0.0466905
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.0
+    ],
+    "step": 9,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "single_batch_encoder": {
+    "audio_same": false,
+    "decoder_input_same": false,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "base",
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.125,
+     -0.125
+    ],
+    "pair_linear64": [
+     0.0239299,
+     -0.0104235
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.125,
+     0.125
+    ],
+    "step": 9,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": true,
+    "text": "B"
+   },
+   "word": "裤子"
+  },
+  "D7": {
+   "R07": {
+    "first_observed_difference": "audio",
+    "first_token": 2,
+    "kind": "switch_gate",
+    "same_text": false
+   },
+   "V51": {
+    "first_observed_difference": "audio",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "batch": {
+    "audio_same": false,
+    "ct_delta": 0.107409,
+    "decoder_input_same": false,
+    "earlier_delta": 0.020665646,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.039614849,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     2.625,
+     2.5
+    ],
+    "pair_linear64": [
+     2.6460818,
+     2.481669
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.75,
+     0.625
+    ],
+    "speech_same": false,
+    "step": 2,
+    "take_steps": [
+     2
+    ],
+    "target_steps": [
+     2
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_both": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "batch_fixed_encoder": {
+    "audio_same": true,
+    "ct_delta": 0.024860382,
+    "decoder_input_same": true,
+    "earlier_delta": 0.004556596,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.004767597,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "batch_fixed_mel": {
+    "audio_same": false,
+    "ct_delta": 0.107409,
+    "decoder_input_same": false,
+    "earlier_delta": 0.020665646,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.039614849,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     2.625,
+     2.5
+    ],
+    "pair_linear64": [
+     2.6460818,
+     2.481669
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.75,
+     0.625
+    ],
+    "speech_same": false,
+    "step": 2,
+    "take_steps": [
+     2
+    ],
+    "target_steps": [
+     2
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "copies": {
+    "audio_same": false,
+    "ct_delta": 0.107409,
+    "decoder_input_same": false,
+    "earlier_delta": 0.020665646,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.039614849,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     2.625,
+     2.5
+    ],
+    "pair_linear64": [
+     2.6460818,
+     2.4926938
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.75,
+     0.625
+    ],
+    "speech_same": false,
+    "step": 2,
+    "take_steps": [
+     2
+    ],
+    "target_steps": [
+     2
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "primary": "R07",
+   "repeat": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "result": "neither",
+   "same_shapes_new_peers": {
+    "audio_same": false,
+    "ct_delta": 0.107409,
+    "decoder_input_same": false,
+    "earlier_delta": 0.020665646,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.039614849,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     2.625,
+     2.5
+    ],
+    "pair_linear64": [
+     2.6460818,
+     2.481669
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.75,
+     0.625
+    ],
+    "speech_same": false,
+    "step": 2,
+    "take_steps": [
+     2
+    ],
+    "target_steps": [
+     2
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "single_batch_both": {
+    "audio_same": false,
+    "ct_delta": 0.107409,
+    "decoder_input_same": false,
+    "earlier_delta": 0.020665646,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.039614849,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "single_batch_encoder": {
+    "audio_same": false,
+    "ct_delta": 0.103954315,
+    "decoder_input_same": false,
+    "earlier_delta": 0.021495998,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.038869813,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "word": "女儿"
+  },
+  "D8": {
+   "R07": {
+    "first_observed_difference": "audio",
+    "first_token": 21,
+    "kind": "switch_gate",
+    "same_text": false
+   },
+   "V51": {
+    "first_observed_difference": "audio",
+    "first_token": null,
+    "kind": "same",
+    "same_text": true
+   },
+   "batch": {
+    "audio_same": false,
+    "ct_delta": 0.187660217,
+    "decoder_input_same": false,
+    "earlier_delta": 0.034893394,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.034893394,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.625,
+     0.5
+    ],
+    "pair_linear64": [
+     0.5647913,
+     0.5134413
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.625,
+     0.5
+    ],
+    "speech_same": false,
+    "step": 21,
+    "take_steps": [
+     21
+    ],
+    "target_steps": [
+     21
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "batch_fixed_both": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "batch_fixed_encoder": {
+    "audio_same": true,
+    "ct_delta": 0.021740913,
+    "decoder_input_same": true,
+    "earlier_delta": 0.004413635,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.004413635,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "batch_fixed_mel": {
+    "audio_same": false,
+    "ct_delta": 0.187660217,
+    "decoder_input_same": false,
+    "earlier_delta": 0.034893394,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.034893394,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.625,
+     0.5
+    ],
+    "pair_linear64": [
+     0.5647913,
+     0.5134413
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.625,
+     0.5
+    ],
+    "speech_same": false,
+    "step": 21,
+    "take_steps": [
+     21
+    ],
+    "target_steps": [
+     21
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "copies": {
+    "audio_same": false,
+    "ct_delta": 0.187660217,
+    "decoder_input_same": false,
+    "earlier_delta": 0.034893394,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.034893394,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.625,
+     0.5
+    ],
+    "pair_linear64": [
+     0.5647913,
+     0.5430305
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.625,
+     0.5
+    ],
+    "speech_same": false,
+    "step": 21,
+    "take_steps": [
+     21
+    ],
+    "target_steps": [
+     21
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "copies_fixed": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "decoder_1",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "primary": "R07",
+   "repeat": {
+    "audio_same": true,
+    "ct_delta": 0.0,
+    "decoder_input_same": true,
+    "earlier_delta": 0.0,
+    "first_difference": "none",
+    "hidden_same": true,
+    "kind": "same",
+    "local_delta": 0.0,
+    "logits_same": true,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": true,
+    "raw_top_gap": [],
+    "speech_same": true,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "result": "neither",
+   "same_shapes_new_peers": {
+    "audio_same": false,
+    "ct_delta": 0.187660217,
+    "decoder_input_same": false,
+    "earlier_delta": 0.034893394,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "switch_gate",
+    "local_delta": 0.034893394,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [
+     0.625,
+     0.5
+    ],
+    "pair_linear64": [
+     0.5647913,
+     0.5134413
+    ],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [
+     0.625,
+     0.5
+    ],
+    "speech_same": false,
+    "step": 21,
+    "take_steps": [
+     21
+    ],
+    "target_steps": [
+     21
+    ],
+    "term": true,
+    "term_flip": true,
+    "text": "B"
+   },
+   "single_batch_both": {
+    "audio_same": false,
+    "ct_delta": 0.187660217,
+    "decoder_input_same": false,
+    "earlier_delta": 0.034893394,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.034893394,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "single_batch_encoder": {
+    "audio_same": false,
+    "ct_delta": 0.203281403,
+    "decoder_input_same": false,
+    "earlier_delta": 0.034169793,
+    "first_difference": "audio",
+    "hidden_same": false,
+    "kind": "same",
+    "local_delta": 0.034169793,
+    "logits_same": false,
+    "mel_same": true,
+    "pair_bf16": [],
+    "pair_linear64": [],
+    "position_same": true,
+    "prefill_1_same": false,
+    "raw_top_gap": [],
+    "speech_same": false,
+    "step": null,
+    "take_steps": [],
+    "target_steps": [],
+    "term": false,
+    "term_flip": false,
+    "text": "S"
+   },
+   "word": "对面"
+  }
+ }
+}

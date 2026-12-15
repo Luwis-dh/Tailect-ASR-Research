@@ -1,0 +1,45 @@
+{
+ "blocks": 118,
+ "chars": 9416,
+ "cohorts": {
+  "longest": 40,
+  "negation": 64,
+  "number": 64,
+  "random": 156,
+  "source": 192
+ },
+ "cross_panel": {
+  "cut": 4,
+  "reserve": 1
+ },
+ "events": 0,
+ "factory_events": 0,
+ "files": {
+  "general.gold.jsonl": "399d06085cdc7eed50f1c226fdd0bd080191f7e82cff7cef7af5d15a12a1be72",
+  "general.inputs.jsonl": "4225ba184a682a32685044698afca572c500a2298f91c40365810f5f37216e09"
+ },
+ "groups": 30,
+ "max_seconds": 22.8,
+ "minutes": 45.2786,
+ "n": 516,
+ "novel": 284,
+ "part": "general",
+ "positive_row_count": 0,
+ "refbank": "core",
+ "relations": {},
+ "seen": 0,
+ "signals": {
+  "block": 232,
+  "known": 284
+ },
+ "sources": {
+  "douyin": 52,
+  "luyin": 61,
+  "magic": 284,
+  "scene": 62,
+  "ttrjs": 57
+ },
+ "targetN": 0,
+ "types": 0,
+ "words": 53
+}

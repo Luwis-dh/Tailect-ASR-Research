@@ -1,0 +1,5138 @@
+{
+ "part": "general",
+ "files": {
+  "general.gold.jsonl": "57dcb8bcc47ba82427779a1b46997cf3201f945367ac3f9ec70324d182a0579d",
+  "general.inputs.jsonl": "6c24be5817f19d3d3750ef7f04a81d790a7a175914194820d47977ef93928628"
+ },
+ "models": {
+  "V51": {
+   "file": "34ecb9541ae604d4b5a760bdcbb44559790f613c7970d3ffef6b2ba3ddd0af46",
+   "groups": {
+    "all": {
+     "rows": 600,
+     "chars": 10582,
+     "errors": 2977,
+     "cer": 0.2813268,
+     "exact": 78,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 76,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 60,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "natural_sources": {
+     "rows": 105,
+     "chars": 1269,
+     "errors": 314,
+     "cer": 0.2474389,
+     "exact": 25,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 13,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 7,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "number": {
+     "rows": 178,
+     "chars": 4031,
+     "errors": 1106,
+     "cer": 0.2743736,
+     "exact": 16,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 54,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 14,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "negation": {
+     "rows": 206,
+     "chars": 4642,
+     "errors": 1262,
+     "cer": 0.2718656,
+     "exact": 21,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 28,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 45,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "long": {
+     "rows": 49,
+     "chars": 2034,
+     "errors": 561,
+     "cer": 0.2758112,
+     "exact": 2,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 11,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 8,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "phone": {
+     "rows": 252,
+     "chars": 4046,
+     "errors": 1671,
+     "cer": 0.4130005,
+     "exact": 16,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 44,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 26,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "hard": {
+     "rows": 8,
+     "chars": 221,
+     "errors": 94,
+     "cer": 0.4253394,
+     "exact": 0,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 2,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 2,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "negative": {
+     "rows": 331,
+     "chars": 5090,
+     "errors": 1317,
+     "cer": 0.2587426,
+     "exact": 50,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 36,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 30,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "foil": {
+     "rows": 19,
+     "chars": 448,
+     "errors": 127,
+     "cer": 0.2834821,
+     "exact": 1,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 4,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 2,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "other": {
+     "rows": 242,
+     "chars": 4823,
+     "errors": 1439,
+     "cer": 0.298362,
+     "exact": 27,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 34,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 26,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "luyin": {
+     "rows": 9,
+     "chars": 135,
+     "errors": 45,
+     "cer": 0.3333333,
+     "exact": 2,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 1,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 0,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "scene": {
+     "rows": 48,
+     "chars": 570,
+     "errors": 114,
+     "cer": 0.2,
+     "exact": 14,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 5,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 5,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "douyin": {
+     "rows": 5,
+     "chars": 50,
+     "errors": 21,
+     "cer": 0.42,
+     "exact": 0,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 1,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 2,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "ttrjs": {
+     "rows": 43,
+     "chars": 514,
+     "errors": 134,
+     "cer": 0.2607004,
+     "exact": 9,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 6,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 0,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "magic": {
+     "rows": 243,
+     "chars": 5267,
+     "errors": 992,
+     "cer": 0.1883425,
+     "exact": 37,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 19,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 27,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    }
+   },
+   "keyword": {
+    "hard": {
+     "hit": 6,
+     "n": 8,
+     "r": 0.75,
+     "excluded": 0,
+     "macro": 0.8055556,
+     "words": 3,
+     "perword": {
+      "钞票": [
+       3,
+       4
+      ],
+      "老公": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       1,
+       1
+      ],
+      "nonmagic": [
+       5,
+       7
+      ]
+     }
+    },
+    "hard_literal": {
+     "hit": 5,
+     "n": 8,
+     "r": 0.625,
+     "excluded": 0,
+     "macro": 0.7222222,
+     "words": 3,
+     "perword": {
+      "钞票": [
+       2,
+       4
+      ],
+      "老公": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       1,
+       1
+      ],
+      "nonmagic": [
+       4,
+       7
+      ]
+     }
+    },
+    "solo": {
+     "hit": 49,
+     "n": 62,
+     "r": 0.7903226,
+     "excluded": 2,
+     "macro": 0.8069597,
+     "words": 26,
+     "perword": {
+      "朋友": [
+       5,
+       5
+      ],
+      "名字": [
+       5,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       2,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       3,
+       5
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "去年": [
+       0,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "小孩": [
+       2,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       4,
+       4
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       20,
+       26
+      ],
+      "nonmagic": [
+       29,
+       36
+      ]
+     }
+    },
+    "solo_literal": {
+     "hit": 49,
+     "n": 64,
+     "r": 0.765625,
+     "excluded": 0,
+     "macro": 0.7684982,
+     "words": 26,
+     "perword": {
+      "朋友": [
+       7,
+       7
+      ],
+      "名字": [
+       5,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       0,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       3,
+       5
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "去年": [
+       0,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "小孩": [
+       2,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       4,
+       4
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       20,
+       27
+      ],
+      "nonmagic": [
+       29,
+       37
+      ]
+     }
+    },
+    "r05": {
+     "hit": 79,
+     "n": 97,
+     "r": 0.814433,
+     "excluded": 2,
+     "macro": 0.773356,
+     "words": 42,
+     "perword": {
+      "朋友": [
+       5,
+       5
+      ],
+      "家里": [
+       8,
+       8
+      ],
+      "名字": [
+       5,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "打架": [
+       1,
+       2
+      ],
+      "儿子": [
+       6,
+       6
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       2,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       3,
+       5
+      ],
+      "高兴": [
+       1,
+       1
+      ],
+      "起床": [
+       0,
+       1
+      ],
+      "舒服": [
+       1,
+       1
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "桌子": [
+       0,
+       1
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "农民": [
+       1,
+       1
+      ],
+      "去年": [
+       0,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "记得": [
+       6,
+       6
+      ],
+      "出去": [
+       1,
+       1
+      ],
+      "小孩": [
+       2,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "妈妈": [
+       2,
+       2
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       4,
+       4
+      ],
+      "中午": [
+       1,
+       1
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "妹妹": [
+       0,
+       1
+      ],
+      "自行车": [
+       1,
+       1
+      ],
+      "漂亮": [
+       1,
+       1
+      ],
+      "吵架": [
+       0,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       35,
+       42
+      ],
+      "nonmagic": [
+       44,
+       55
+      ]
+     }
+    },
+    "r05_literal": {
+     "hit": 78,
+     "n": 99,
+     "r": 0.7878788,
+     "excluded": 0,
+     "macro": 0.725737,
+     "words": 42,
+     "perword": {
+      "朋友": [
+       7,
+       7
+      ],
+      "家里": [
+       8,
+       8
+      ],
+      "名字": [
+       5,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "打架": [
+       1,
+       2
+      ],
+      "儿子": [
+       6,
+       6
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       0,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       3,
+       5
+      ],
+      "高兴": [
+       1,
+       1
+      ],
+      "起床": [
+       0,
+       1
+      ],
+      "舒服": [
+       1,
+       1
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "桌子": [
+       0,
+       1
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "农民": [
+       1,
+       1
+      ],
+      "去年": [
+       0,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "记得": [
+       6,
+       6
+      ],
+      "出去": [
+       1,
+       1
+      ],
+      "小孩": [
+       2,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "妈妈": [
+       2,
+       2
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       4,
+       4
+      ],
+      "中午": [
+       1,
+       1
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "妹妹": [
+       0,
+       1
+      ],
+      "自行车": [
+       1,
+       1
+      ],
+      "漂亮": [
+       0,
+       1
+      ],
+      "吵架": [
+       0,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       35,
+       43
+      ],
+      "nonmagic": [
+       43,
+       56
+      ]
+     }
+    }
+   },
+   "extra_hard": {
+    "events": 3,
+    "rows": 3,
+    "negative_rows": 0,
+    "negative_n": 331,
+    "other_rows": 2,
+    "other_n": 242,
+    "hard_rows": 1,
+    "hard_n": 8,
+    "foil_rows": 0,
+    "foil_n": 19
+   },
+   "extra121": {
+    "events": 23,
+    "rows": 22,
+    "negative_rows": 6,
+    "negative_n": 331,
+    "other_rows": 15,
+    "other_n": 242,
+    "hard_rows": 0,
+    "hard_n": 8,
+    "foil_rows": 1,
+    "foil_n": 19
+   }
+  },
+  "R06": {
+   "file": "9dbd315a38964ea60062eef688ea0ac644746ee3c111e2cf4d896b4200392ef3",
+   "groups": {
+    "all": {
+     "rows": 600,
+     "chars": 10582,
+     "errors": 2850,
+     "cer": 0.2693253,
+     "exact": 90,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 334,
+     "better": 153,
+     "worse": 111,
+     "digits": {
+      "diff": 62,
+      "diff_vs_old": 43,
+      "lost": 9,
+      "won": 23
+     },
+     "neg": {
+      "diff": 58,
+      "diff_vs_old": 27,
+      "lost": 9,
+      "won": 11
+     },
+     "paired": {
+      "groups": 160,
+      "delta": -0.0120015,
+      "ci": [
+       -0.0196803,
+       -0.0065912
+      ],
+      "estimand": "CER"
+     }
+    },
+    "natural_sources": {
+     "rows": 105,
+     "chars": 1269,
+     "errors": 288,
+     "cer": 0.2269504,
+     "exact": 28,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 51,
+     "better": 27,
+     "worse": 16,
+     "digits": {
+      "diff": 11,
+      "diff_vs_old": 9,
+      "lost": 2,
+      "won": 4
+     },
+     "neg": {
+      "diff": 9,
+      "diff_vs_old": 4,
+      "lost": 3,
+      "won": 1
+     },
+     "paired": {
+      "groups": 5,
+      "delta": -0.0204886,
+      "ci": [
+       -0.0644258,
+       -0.0090866
+      ],
+      "estimand": "CER"
+     }
+    },
+    "number": {
+     "rows": 178,
+     "chars": 4031,
+     "errors": 1082,
+     "cer": 0.2684197,
+     "exact": 17,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 115,
+     "better": 51,
+     "worse": 43,
+     "digits": {
+      "diff": 49,
+      "diff_vs_old": 32,
+      "lost": 8,
+      "won": 13
+     },
+     "neg": {
+      "diff": 12,
+      "diff_vs_old": 9,
+      "lost": 2,
+      "won": 4
+     }
+    },
+    "negation": {
+     "rows": 206,
+     "chars": 4642,
+     "errors": 1189,
+     "cer": 0.2561396,
+     "exact": 28,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 119,
+     "better": 56,
+     "worse": 42,
+     "digits": {
+      "diff": 17,
+      "diff_vs_old": 11,
+      "lost": 0,
+      "won": 11
+     },
+     "neg": {
+      "diff": 43,
+      "diff_vs_old": 20,
+      "lost": 6,
+      "won": 8
+     }
+    },
+    "long": {
+     "rows": 49,
+     "chars": 2034,
+     "errors": 547,
+     "cer": 0.2689282,
+     "exact": 2,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 40,
+     "better": 20,
+     "worse": 17,
+     "digits": {
+      "diff": 8,
+      "diff_vs_old": 11,
+      "lost": 3,
+      "won": 6
+     },
+     "neg": {
+      "diff": 7,
+      "diff_vs_old": 4,
+      "lost": 0,
+      "won": 1
+     }
+    },
+    "phone": {
+     "rows": 252,
+     "chars": 4046,
+     "errors": 1624,
+     "cer": 0.4013841,
+     "exact": 19,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 168,
+     "better": 72,
+     "worse": 58,
+     "digits": {
+      "diff": 40,
+      "diff_vs_old": 23,
+      "lost": 6,
+      "won": 10
+     },
+     "neg": {
+      "diff": 26,
+      "diff_vs_old": 11,
+      "lost": 3,
+      "won": 3
+     },
+     "paired": {
+      "groups": 2,
+      "delta": -0.0116164,
+      "ci": [
+       -0.1176471,
+       -0.0093411
+      ],
+      "estimand": "CER"
+     }
+    },
+    "hard": {
+     "rows": 8,
+     "chars": 221,
+     "errors": 98,
+     "cer": 0.4434389,
+     "exact": 0,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 8,
+     "better": 2,
+     "worse": 4,
+     "digits": {
+      "diff": 2,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 0,
+      "diff_vs_old": 2,
+      "lost": 0,
+      "won": 2
+     },
+     "paired": {
+      "groups": 2,
+      "delta": 0.0180995,
+      "ci": [
+       -0.1666667,
+       0.0471204
+      ],
+      "estimand": "CER"
+     }
+    },
+    "negative": {
+     "rows": 331,
+     "chars": 5090,
+     "errors": 1235,
+     "cer": 0.2426326,
+     "exact": 61,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 168,
+     "better": 82,
+     "worse": 51,
+     "digits": {
+      "diff": 27,
+      "diff_vs_old": 22,
+      "lost": 3,
+      "won": 12
+     },
+     "neg": {
+      "diff": 32,
+      "diff_vs_old": 14,
+      "lost": 6,
+      "won": 4
+     },
+     "paired": {
+      "groups": 116,
+      "delta": -0.01611,
+      "ci": [
+       -0.0237131,
+       -0.0036907
+      ],
+      "estimand": "CER"
+     }
+    },
+    "foil": {
+     "rows": 19,
+     "chars": 448,
+     "errors": 113,
+     "cer": 0.2522321,
+     "exact": 2,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 12,
+     "better": 6,
+     "worse": 3,
+     "digits": {
+      "diff": 3,
+      "diff_vs_old": 4,
+      "lost": 1,
+      "won": 2
+     },
+     "neg": {
+      "diff": 0,
+      "diff_vs_old": 2,
+      "lost": 0,
+      "won": 2
+     }
+    },
+    "other": {
+     "rows": 242,
+     "chars": 4823,
+     "errors": 1404,
+     "cer": 0.2911051,
+     "exact": 27,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 146,
+     "better": 63,
+     "worse": 53,
+     "digits": {
+      "diff": 30,
+      "diff_vs_old": 17,
+      "lost": 5,
+      "won": 9
+     },
+     "neg": {
+      "diff": 26,
+      "diff_vs_old": 9,
+      "lost": 3,
+      "won": 3
+     }
+    },
+    "luyin": {
+     "rows": 9,
+     "chars": 135,
+     "errors": 40,
+     "cer": 0.2962963,
+     "exact": 3,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 3,
+     "better": 2,
+     "worse": 1,
+     "digits": {
+      "diff": 0,
+      "diff_vs_old": 1,
+      "lost": 0,
+      "won": 1
+     },
+     "neg": {
+      "diff": 0,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "scene": {
+     "rows": 48,
+     "chars": 570,
+     "errors": 106,
+     "cer": 0.1859649,
+     "exact": 17,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 22,
+     "better": 13,
+     "worse": 7,
+     "digits": {
+      "diff": 6,
+      "diff_vs_old": 3,
+      "lost": 1,
+      "won": 0
+     },
+     "neg": {
+      "diff": 6,
+      "diff_vs_old": 1,
+      "lost": 1,
+      "won": 0
+     }
+    },
+    "douyin": {
+     "rows": 5,
+     "chars": 50,
+     "errors": 18,
+     "cer": 0.36,
+     "exact": 0,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 4,
+     "better": 2,
+     "worse": 0,
+     "digits": {
+      "diff": 1,
+      "diff_vs_old": 1,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 2,
+      "diff_vs_old": 2,
+      "lost": 1,
+      "won": 1
+     }
+    },
+    "ttrjs": {
+     "rows": 43,
+     "chars": 514,
+     "errors": 124,
+     "cer": 0.2412451,
+     "exact": 8,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 22,
+     "better": 10,
+     "worse": 8,
+     "digits": {
+      "diff": 4,
+      "diff_vs_old": 4,
+      "lost": 1,
+      "won": 3
+     },
+     "neg": {
+      "diff": 1,
+      "diff_vs_old": 1,
+      "lost": 1,
+      "won": 0
+     }
+    },
+    "magic": {
+     "rows": 243,
+     "chars": 5267,
+     "errors": 938,
+     "cer": 0.17809,
+     "exact": 43,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 115,
+     "better": 54,
+     "worse": 37,
+     "digits": {
+      "diff": 11,
+      "diff_vs_old": 11,
+      "lost": 1,
+      "won": 9
+     },
+     "neg": {
+      "diff": 23,
+      "diff_vs_old": 12,
+      "lost": 3,
+      "won": 7
+     },
+     "paired": {
+      "groups": 155,
+      "delta": -0.0102525,
+      "ci": [
+       -0.0186364,
+       -0.0019879
+      ],
+      "estimand": "CER"
+     }
+    }
+   },
+   "keyword": {
+    "hard": {
+     "hit": 7,
+     "n": 8,
+     "r": 0.875,
+     "excluded": 0,
+     "macro": 0.8888889,
+     "words": 3,
+     "perword": {
+      "钞票": [
+       4,
+       4
+      ],
+      "老公": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       1,
+       1
+      ],
+      "nonmagic": [
+       6,
+       7
+      ]
+     },
+     "gain": [
+      [
+       "validation-859",
+       "钞票"
+      ]
+     ],
+     "loss": [],
+     "paired_word": {
+      "groups": 3,
+      "delta": 0.125,
+      "ci": [
+       0.0,
+       0.25
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 2,
+      "delta": 0.125,
+      "ci": [
+       0.0,
+       0.1428571
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "hard_literal": {
+     "hit": 5,
+     "n": 8,
+     "r": 0.625,
+     "excluded": 0,
+     "macro": 0.7222222,
+     "words": 3,
+     "perword": {
+      "钞票": [
+       2,
+       4
+      ],
+      "老公": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       1,
+       1
+      ],
+      "nonmagic": [
+       4,
+       7
+      ]
+     },
+     "gain": [],
+     "loss": [],
+     "paired_word": {
+      "groups": 3,
+      "delta": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 2,
+      "delta": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "solo": {
+     "hit": 51,
+     "n": 62,
+     "r": 0.8225806,
+     "excluded": 2,
+     "macro": 0.8233516,
+     "words": 26,
+     "perword": {
+      "朋友": [
+       5,
+       5
+      ],
+      "名字": [
+       6,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       2,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       4,
+       5
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "去年": [
+       0,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "小孩": [
+       3,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       3,
+       4
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       21,
+       26
+      ],
+      "nonmagic": [
+       30,
+       36
+      ]
+     },
+     "gain": [
+      [
+       "validation-871",
+       "名字"
+      ],
+      [
+       "validation-2199",
+       "小孩"
+      ],
+      [
+       "validation-5356",
+       "学校"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-4369",
+       "今天"
+      ]
+     ],
+     "paired_word": {
+      "groups": 26,
+      "delta": 0.0322581,
+      "ci": [
+       -0.0317588,
+       0.0869701
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 26,
+      "delta": 0.0322581,
+      "ci": [
+       0.0,
+       0.125
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "solo_literal": {
+     "hit": 51,
+     "n": 64,
+     "r": 0.796875,
+     "excluded": 0,
+     "macro": 0.7848901,
+     "words": 26,
+     "perword": {
+      "朋友": [
+       7,
+       7
+      ],
+      "名字": [
+       6,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       0,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       4,
+       5
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "去年": [
+       0,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "小孩": [
+       3,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       3,
+       4
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       21,
+       27
+      ],
+      "nonmagic": [
+       30,
+       37
+      ]
+     },
+     "gain": [
+      [
+       "validation-871",
+       "名字"
+      ],
+      [
+       "validation-2199",
+       "小孩"
+      ],
+      [
+       "validation-5356",
+       "学校"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-4369",
+       "今天"
+      ]
+     ],
+     "paired_word": {
+      "groups": 26,
+      "delta": 0.03125,
+      "ci": [
+       -0.030303,
+       0.0853659
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 27,
+      "delta": 0.03125,
+      "ci": [
+       0.0,
+       0.1212121
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "r05": {
+     "hit": 78,
+     "n": 97,
+     "r": 0.8041237,
+     "excluded": 2,
+     "macro": 0.7537415,
+     "words": 42,
+     "perword": {
+      "朋友": [
+       5,
+       5
+      ],
+      "家里": [
+       6,
+       8
+      ],
+      "名字": [
+       6,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "打架": [
+       1,
+       2
+      ],
+      "儿子": [
+       6,
+       6
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       2,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       4,
+       5
+      ],
+      "高兴": [
+       1,
+       1
+      ],
+      "起床": [
+       0,
+       1
+      ],
+      "舒服": [
+       1,
+       1
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "桌子": [
+       0,
+       1
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "农民": [
+       1,
+       1
+      ],
+      "去年": [
+       0,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "记得": [
+       6,
+       6
+      ],
+      "出去": [
+       1,
+       1
+      ],
+      "小孩": [
+       3,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "妈妈": [
+       2,
+       2
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       3,
+       4
+      ],
+      "中午": [
+       1,
+       1
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "妹妹": [
+       0,
+       1
+      ],
+      "自行车": [
+       0,
+       1
+      ],
+      "漂亮": [
+       1,
+       1
+      ],
+      "吵架": [
+       0,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       36,
+       42
+      ],
+      "nonmagic": [
+       42,
+       55
+      ]
+     },
+     "gain": [
+      [
+       "validation-871",
+       "名字"
+      ],
+      [
+       "validation-2199",
+       "小孩"
+      ],
+      [
+       "validation-5356",
+       "学校"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-5420",
+       "家里"
+      ],
+      [
+       "validation-807",
+       "家里"
+      ],
+      [
+       "validation-4369",
+       "今天"
+      ],
+      [
+       "validation-787",
+       "自行车"
+      ]
+     ],
+     "paired_word": {
+      "groups": 42,
+      "delta": -0.0103093,
+      "ci": [
+       -0.0686359,
+       0.0490196
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 40,
+      "delta": -0.0103093,
+      "ci": [
+       -0.0451977,
+       0.08
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "r05_literal": {
+     "hit": 77,
+     "n": 99,
+     "r": 0.7777778,
+     "excluded": 0,
+     "macro": 0.7061224,
+     "words": 42,
+     "perword": {
+      "朋友": [
+       7,
+       7
+      ],
+      "家里": [
+       6,
+       8
+      ],
+      "名字": [
+       6,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "打架": [
+       1,
+       2
+      ],
+      "儿子": [
+       6,
+       6
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       0,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       4,
+       5
+      ],
+      "高兴": [
+       1,
+       1
+      ],
+      "起床": [
+       0,
+       1
+      ],
+      "舒服": [
+       1,
+       1
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "桌子": [
+       0,
+       1
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "农民": [
+       1,
+       1
+      ],
+      "去年": [
+       0,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "记得": [
+       6,
+       6
+      ],
+      "出去": [
+       1,
+       1
+      ],
+      "小孩": [
+       3,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "妈妈": [
+       2,
+       2
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       3,
+       4
+      ],
+      "中午": [
+       1,
+       1
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "妹妹": [
+       0,
+       1
+      ],
+      "自行车": [
+       0,
+       1
+      ],
+      "漂亮": [
+       0,
+       1
+      ],
+      "吵架": [
+       0,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       36,
+       43
+      ],
+      "nonmagic": [
+       41,
+       56
+      ]
+     },
+     "gain": [
+      [
+       "validation-871",
+       "名字"
+      ],
+      [
+       "validation-2199",
+       "小孩"
+      ],
+      [
+       "validation-5356",
+       "学校"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-5420",
+       "家里"
+      ],
+      [
+       "validation-807",
+       "家里"
+      ],
+      [
+       "validation-4369",
+       "今天"
+      ],
+      [
+       "validation-787",
+       "自行车"
+      ]
+     ],
+     "paired_word": {
+      "groups": 42,
+      "delta": -0.010101,
+      "ci": [
+       -0.0681818,
+       0.0476305
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 41,
+      "delta": -0.010101,
+      "ci": [
+       -0.0434842,
+       0.0806452
+      ],
+      "estimand": "micro recall"
+     }
+    }
+   },
+   "extra_hard": {
+    "events": 1,
+    "rows": 1,
+    "negative_rows": 0,
+    "negative_n": 331,
+    "other_rows": 1,
+    "other_n": 242,
+    "hard_rows": 0,
+    "hard_n": 8,
+    "foil_rows": 0,
+    "foil_n": 19
+   },
+   "extra121": {
+    "events": 24,
+    "rows": 22,
+    "negative_rows": 7,
+    "negative_n": 331,
+    "other_rows": 13,
+    "other_n": 242,
+    "hard_rows": 0,
+    "hard_n": 8,
+    "foil_rows": 2,
+    "foil_n": 19
+   }
+  },
+  "tutor": {
+   "file": "ad37e2088bbc0d840aa0f20e2567f0185e4fd3f79d3e8d0e1a30bbb46d3045d8",
+   "groups": {
+    "all": {
+     "rows": 600,
+     "chars": 10582,
+     "errors": 2975,
+     "cer": 0.2811378,
+     "exact": 77,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 140,
+     "better": 51,
+     "worse": 46,
+     "digits": {
+      "diff": 74,
+      "diff_vs_old": 14,
+      "lost": 5,
+      "won": 7
+     },
+     "neg": {
+      "diff": 62,
+      "diff_vs_old": 11,
+      "lost": 5,
+      "won": 3
+     },
+     "paired": {
+      "groups": 160,
+      "delta": -0.000189,
+      "ci": [
+       -0.0042174,
+       0.0036146
+      ],
+      "estimand": "CER"
+     }
+    },
+    "natural_sources": {
+     "rows": 105,
+     "chars": 1269,
+     "errors": 315,
+     "cer": 0.248227,
+     "exact": 24,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 11,
+     "better": 5,
+     "worse": 4,
+     "digits": {
+      "diff": 12,
+      "diff_vs_old": 1,
+      "lost": 0,
+      "won": 1
+     },
+     "neg": {
+      "diff": 7,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "paired": {
+      "groups": 5,
+      "delta": 0.000788,
+      "ci": [
+       -0.0082576,
+       0.0139211
+      ],
+      "estimand": "CER"
+     }
+    },
+    "number": {
+     "rows": 178,
+     "chars": 4031,
+     "errors": 1122,
+     "cer": 0.2783428,
+     "exact": 16,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 48,
+     "better": 14,
+     "worse": 17,
+     "digits": {
+      "diff": 57,
+      "diff_vs_old": 7,
+      "lost": 4,
+      "won": 1
+     },
+     "neg": {
+      "diff": 12,
+      "diff_vs_old": 5,
+      "lost": 1,
+      "won": 3
+     }
+    },
+    "negation": {
+     "rows": 206,
+     "chars": 4642,
+     "errors": 1249,
+     "cer": 0.2690651,
+     "exact": 21,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 64,
+     "better": 23,
+     "worse": 23,
+     "digits": {
+      "diff": 27,
+      "diff_vs_old": 6,
+      "lost": 2,
+      "won": 3
+     },
+     "neg": {
+      "diff": 47,
+      "diff_vs_old": 9,
+      "lost": 4,
+      "won": 2
+     }
+    },
+    "long": {
+     "rows": 49,
+     "chars": 2034,
+     "errors": 548,
+     "cer": 0.2694199,
+     "exact": 2,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 22,
+     "better": 10,
+     "worse": 5,
+     "digits": {
+      "diff": 11,
+      "diff_vs_old": 3,
+      "lost": 1,
+      "won": 1
+     },
+     "neg": {
+      "diff": 8,
+      "diff_vs_old": 2,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "phone": {
+     "rows": 252,
+     "chars": 4046,
+     "errors": 1678,
+     "cer": 0.4147306,
+     "exact": 15,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 76,
+     "better": 25,
+     "worse": 27,
+     "digits": {
+      "diff": 42,
+      "diff_vs_old": 5,
+      "lost": 1,
+      "won": 3
+     },
+     "neg": {
+      "diff": 27,
+      "diff_vs_old": 4,
+      "lost": 1,
+      "won": 0
+     },
+     "paired": {
+      "groups": 2,
+      "delta": 0.0017301,
+      "ci": [
+       0.0002525,
+       0.0705882
+      ],
+      "estimand": "CER"
+     }
+    },
+    "hard": {
+     "rows": 8,
+     "chars": 221,
+     "errors": 107,
+     "cer": 0.4841629,
+     "exact": 0,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 6,
+     "better": 0,
+     "worse": 4,
+     "digits": {
+      "diff": 1,
+      "diff_vs_old": 1,
+      "lost": 0,
+      "won": 1
+     },
+     "neg": {
+      "diff": 2,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "paired": {
+      "groups": 2,
+      "delta": 0.0588235,
+      "ci": [
+       0.0,
+       0.0680628
+      ],
+      "estimand": "CER"
+     }
+    },
+    "negative": {
+     "rows": 331,
+     "chars": 5090,
+     "errors": 1295,
+     "cer": 0.2544204,
+     "exact": 49,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 65,
+     "better": 27,
+     "worse": 25,
+     "digits": {
+      "diff": 37,
+      "diff_vs_old": 6,
+      "lost": 3,
+      "won": 2
+     },
+     "neg": {
+      "diff": 30,
+      "diff_vs_old": 6,
+      "lost": 2,
+      "won": 2
+     },
+     "paired": {
+      "groups": 116,
+      "delta": -0.0043222,
+      "ci": [
+       -0.0097978,
+       0.003705
+      ],
+      "estimand": "CER"
+     }
+    },
+    "foil": {
+     "rows": 19,
+     "chars": 448,
+     "errors": 123,
+     "cer": 0.2745536,
+     "exact": 1,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 7,
+     "better": 3,
+     "worse": 1,
+     "digits": {
+      "diff": 3,
+      "diff_vs_old": 1,
+      "lost": 0,
+      "won": 1
+     },
+     "neg": {
+      "diff": 1,
+      "diff_vs_old": 1,
+      "lost": 0,
+      "won": 1
+     }
+    },
+    "other": {
+     "rows": 242,
+     "chars": 4823,
+     "errors": 1450,
+     "cer": 0.3006428,
+     "exact": 27,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 62,
+     "better": 21,
+     "worse": 16,
+     "digits": {
+      "diff": 33,
+      "diff_vs_old": 6,
+      "lost": 2,
+      "won": 3
+     },
+     "neg": {
+      "diff": 29,
+      "diff_vs_old": 4,
+      "lost": 3,
+      "won": 0
+     }
+    },
+    "luyin": {
+     "rows": 9,
+     "chars": 135,
+     "errors": 49,
+     "cer": 0.362963,
+     "exact": 1,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 1,
+     "better": 0,
+     "worse": 1,
+     "digits": {
+      "diff": 1,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 0,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "scene": {
+     "rows": 48,
+     "chars": 570,
+     "errors": 113,
+     "cer": 0.1982456,
+     "exact": 14,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 4,
+     "better": 1,
+     "worse": 1,
+     "digits": {
+      "diff": 5,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 5,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "douyin": {
+     "rows": 5,
+     "chars": 50,
+     "errors": 21,
+     "cer": 0.42,
+     "exact": 0,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 0,
+     "better": 0,
+     "worse": 0,
+     "digits": {
+      "diff": 1,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 2,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "ttrjs": {
+     "rows": 43,
+     "chars": 514,
+     "errors": 132,
+     "cer": 0.2568093,
+     "exact": 9,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 6,
+     "better": 4,
+     "worse": 2,
+     "digits": {
+      "diff": 5,
+      "diff_vs_old": 1,
+      "lost": 0,
+      "won": 1
+     },
+     "neg": {
+      "diff": 0,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "magic": {
+     "rows": 243,
+     "chars": 5267,
+     "errors": 982,
+     "cer": 0.1864439,
+     "exact": 38,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 53,
+     "better": 21,
+     "worse": 15,
+     "digits": {
+      "diff": 20,
+      "diff_vs_old": 8,
+      "lost": 4,
+      "won": 3
+     },
+     "neg": {
+      "diff": 28,
+      "diff_vs_old": 7,
+      "lost": 4,
+      "won": 3
+     },
+     "paired": {
+      "groups": 155,
+      "delta": -0.0018986,
+      "ci": [
+       -0.0079544,
+       0.003972
+      ],
+      "estimand": "CER"
+     }
+    }
+   },
+   "keyword": {
+    "hard": {
+     "hit": 6,
+     "n": 8,
+     "r": 0.75,
+     "excluded": 0,
+     "macro": 0.8055556,
+     "words": 3,
+     "perword": {
+      "钞票": [
+       3,
+       4
+      ],
+      "老公": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       1,
+       1
+      ],
+      "nonmagic": [
+       5,
+       7
+      ]
+     },
+     "gain": [],
+     "loss": [],
+     "paired_word": {
+      "groups": 3,
+      "delta": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 2,
+      "delta": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "hard_literal": {
+     "hit": 5,
+     "n": 8,
+     "r": 0.625,
+     "excluded": 0,
+     "macro": 0.7222222,
+     "words": 3,
+     "perword": {
+      "钞票": [
+       2,
+       4
+      ],
+      "老公": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       1,
+       1
+      ],
+      "nonmagic": [
+       4,
+       7
+      ]
+     },
+     "gain": [],
+     "loss": [],
+     "paired_word": {
+      "groups": 3,
+      "delta": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 2,
+      "delta": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "solo": {
+     "hit": 51,
+     "n": 62,
+     "r": 0.8225806,
+     "excluded": 2,
+     "macro": 0.8774725,
+     "words": 26,
+     "perword": {
+      "朋友": [
+       5,
+       5
+      ],
+      "名字": [
+       5,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "哥哥": [
+       1,
+       2
+      ],
+      "对面": [
+       5,
+       6
+      ],
+      "干什么": [
+       2,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       3,
+       5
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       1,
+       2
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "去年": [
+       1,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "小孩": [
+       2,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       4,
+       4
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       22,
+       26
+      ],
+      "nonmagic": [
+       29,
+       36
+      ]
+     },
+     "gain": [
+      [
+       "validation-3106",
+       "哥哥"
+      ],
+      [
+       "validation-352",
+       "去年"
+      ],
+      [
+       "validation-4369",
+       "明天"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-868",
+       "对面"
+      ]
+     ],
+     "paired_word": {
+      "groups": 26,
+      "delta": 0.0322581,
+      "ci": [
+       -0.0263158,
+       0.1071817
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 26,
+      "delta": 0.0322581,
+      "ci": [
+       0.0,
+       0.1578947
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "solo_literal": {
+     "hit": 51,
+     "n": 64,
+     "r": 0.796875,
+     "excluded": 0,
+     "macro": 0.839011,
+     "words": 26,
+     "perword": {
+      "朋友": [
+       7,
+       7
+      ],
+      "名字": [
+       5,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "哥哥": [
+       1,
+       2
+      ],
+      "对面": [
+       5,
+       6
+      ],
+      "干什么": [
+       0,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       3,
+       5
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       1,
+       2
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "去年": [
+       1,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "小孩": [
+       2,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       4,
+       4
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       22,
+       27
+      ],
+      "nonmagic": [
+       29,
+       37
+      ]
+     },
+     "gain": [
+      [
+       "validation-3106",
+       "哥哥"
+      ],
+      [
+       "validation-352",
+       "去年"
+      ],
+      [
+       "validation-4369",
+       "明天"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-868",
+       "对面"
+      ]
+     ],
+     "paired_word": {
+      "groups": 26,
+      "delta": 0.03125,
+      "ci": [
+       -0.0253165,
+       0.1034662
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 27,
+      "delta": 0.03125,
+      "ci": [
+       0.0,
+       0.1463415
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "r05": {
+     "hit": 81,
+     "n": 97,
+     "r": 0.8350515,
+     "excluded": 2,
+     "macro": 0.8170068,
+     "words": 42,
+     "perword": {
+      "朋友": [
+       5,
+       5
+      ],
+      "家里": [
+       8,
+       8
+      ],
+      "名字": [
+       5,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "打架": [
+       1,
+       2
+      ],
+      "儿子": [
+       6,
+       6
+      ],
+      "哥哥": [
+       1,
+       2
+      ],
+      "对面": [
+       5,
+       6
+      ],
+      "干什么": [
+       2,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       3,
+       5
+      ],
+      "高兴": [
+       1,
+       1
+      ],
+      "起床": [
+       0,
+       1
+      ],
+      "舒服": [
+       1,
+       1
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       1,
+       2
+      ],
+      "桌子": [
+       0,
+       1
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "农民": [
+       1,
+       1
+      ],
+      "去年": [
+       1,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "记得": [
+       6,
+       6
+      ],
+      "出去": [
+       1,
+       1
+      ],
+      "小孩": [
+       2,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "妈妈": [
+       2,
+       2
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       4,
+       4
+      ],
+      "中午": [
+       1,
+       1
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "妹妹": [
+       0,
+       1
+      ],
+      "自行车": [
+       1,
+       1
+      ],
+      "漂亮": [
+       1,
+       1
+      ],
+      "吵架": [
+       0,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       37,
+       42
+      ],
+      "nonmagic": [
+       44,
+       55
+      ]
+     },
+     "gain": [
+      [
+       "validation-3106",
+       "哥哥"
+      ],
+      [
+       "validation-352",
+       "去年"
+      ],
+      [
+       "validation-4369",
+       "明天"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-868",
+       "对面"
+      ]
+     ],
+     "paired_word": {
+      "groups": 42,
+      "delta": 0.0206186,
+      "ci": [
+       -0.0176991,
+       0.0675829
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 40,
+      "delta": 0.0206186,
+      "ci": [
+       0.0,
+       0.1071429
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "r05_literal": {
+     "hit": 80,
+     "n": 99,
+     "r": 0.8080808,
+     "excluded": 0,
+     "macro": 0.7693878,
+     "words": 42,
+     "perword": {
+      "朋友": [
+       7,
+       7
+      ],
+      "家里": [
+       8,
+       8
+      ],
+      "名字": [
+       5,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "打架": [
+       1,
+       2
+      ],
+      "儿子": [
+       6,
+       6
+      ],
+      "哥哥": [
+       1,
+       2
+      ],
+      "对面": [
+       5,
+       6
+      ],
+      "干什么": [
+       0,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       3,
+       5
+      ],
+      "高兴": [
+       1,
+       1
+      ],
+      "起床": [
+       0,
+       1
+      ],
+      "舒服": [
+       1,
+       1
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       1,
+       2
+      ],
+      "桌子": [
+       0,
+       1
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "农民": [
+       1,
+       1
+      ],
+      "去年": [
+       1,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "记得": [
+       6,
+       6
+      ],
+      "出去": [
+       1,
+       1
+      ],
+      "小孩": [
+       2,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "妈妈": [
+       2,
+       2
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       4,
+       4
+      ],
+      "中午": [
+       1,
+       1
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "妹妹": [
+       0,
+       1
+      ],
+      "自行车": [
+       1,
+       1
+      ],
+      "漂亮": [
+       0,
+       1
+      ],
+      "吵架": [
+       0,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       37,
+       43
+      ],
+      "nonmagic": [
+       43,
+       56
+      ]
+     },
+     "gain": [
+      [
+       "validation-3106",
+       "哥哥"
+      ],
+      [
+       "validation-352",
+       "去年"
+      ],
+      [
+       "validation-4369",
+       "明天"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-868",
+       "对面"
+      ]
+     ],
+     "paired_word": {
+      "groups": 42,
+      "delta": 0.020202,
+      "ci": [
+       -0.0172451,
+       0.0666667
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 41,
+      "delta": 0.020202,
+      "ci": [
+       0.0,
+       0.1034483
+      ],
+      "estimand": "micro recall"
+     }
+    }
+   },
+   "extra_hard": {
+    "events": 3,
+    "rows": 3,
+    "negative_rows": 0,
+    "negative_n": 331,
+    "other_rows": 2,
+    "other_n": 242,
+    "hard_rows": 1,
+    "hard_n": 8,
+    "foil_rows": 0,
+    "foil_n": 19
+   },
+   "extra121": {
+    "events": 22,
+    "rows": 20,
+    "negative_rows": 7,
+    "negative_n": 331,
+    "other_rows": 12,
+    "other_n": 242,
+    "hard_rows": 0,
+    "hard_n": 8,
+    "foil_rows": 1,
+    "foil_n": 19
+   }
+  },
+  "R06T": {
+   "file": "75870707b37ccfbd8e95f4cd6dc79bd7860e470ececd1d860012d21036219e8b",
+   "groups": {
+    "all": {
+     "rows": 600,
+     "chars": 10582,
+     "errors": 2845,
+     "cer": 0.2688528,
+     "exact": 89,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 338,
+     "better": 156,
+     "worse": 111,
+     "digits": {
+      "diff": 61,
+      "diff_vs_old": 42,
+      "lost": 9,
+      "won": 24
+     },
+     "neg": {
+      "diff": 56,
+      "diff_vs_old": 31,
+      "lost": 10,
+      "won": 14
+     },
+     "paired": {
+      "groups": 160,
+      "delta": -0.012474,
+      "ci": [
+       -0.020615,
+       -0.0057707
+      ],
+      "estimand": "CER"
+     }
+    },
+    "natural_sources": {
+     "rows": 105,
+     "chars": 1269,
+     "errors": 287,
+     "cer": 0.2261623,
+     "exact": 26,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 49,
+     "better": 26,
+     "worse": 14,
+     "digits": {
+      "diff": 11,
+      "diff_vs_old": 8,
+      "lost": 2,
+      "won": 4
+     },
+     "neg": {
+      "diff": 8,
+      "diff_vs_old": 5,
+      "lost": 3,
+      "won": 2
+     },
+     "paired": {
+      "groups": 5,
+      "delta": -0.0212766,
+      "ci": [
+       -0.0364146,
+       -0.008547
+      ],
+      "estimand": "CER"
+     }
+    },
+    "number": {
+     "rows": 178,
+     "chars": 4031,
+     "errors": 1070,
+     "cer": 0.2654428,
+     "exact": 15,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 117,
+     "better": 51,
+     "worse": 42,
+     "digits": {
+      "diff": 48,
+      "diff_vs_old": 29,
+      "lost": 7,
+      "won": 13
+     },
+     "neg": {
+      "diff": 10,
+      "diff_vs_old": 10,
+      "lost": 2,
+      "won": 6
+     }
+    },
+    "negation": {
+     "rows": 206,
+     "chars": 4642,
+     "errors": 1196,
+     "cer": 0.2576476,
+     "exact": 30,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 121,
+     "better": 58,
+     "worse": 45,
+     "digits": {
+      "diff": 18,
+      "diff_vs_old": 12,
+      "lost": 1,
+      "won": 11
+     },
+     "neg": {
+      "diff": 42,
+      "diff_vs_old": 21,
+      "lost": 6,
+      "won": 9
+     }
+    },
+    "long": {
+     "rows": 49,
+     "chars": 2034,
+     "errors": 549,
+     "cer": 0.2699115,
+     "exact": 1,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 42,
+     "better": 19,
+     "worse": 18,
+     "digits": {
+      "diff": 8,
+      "diff_vs_old": 11,
+      "lost": 3,
+      "won": 6
+     },
+     "neg": {
+      "diff": 6,
+      "diff_vs_old": 5,
+      "lost": 0,
+      "won": 2
+     }
+    },
+    "phone": {
+     "rows": 252,
+     "chars": 4046,
+     "errors": 1613,
+     "cer": 0.3986653,
+     "exact": 20,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 171,
+     "better": 75,
+     "worse": 58,
+     "digits": {
+      "diff": 38,
+      "diff_vs_old": 22,
+      "lost": 5,
+      "won": 11
+     },
+     "neg": {
+      "diff": 26,
+      "diff_vs_old": 13,
+      "lost": 4,
+      "won": 4
+     },
+     "paired": {
+      "groups": 2,
+      "delta": -0.0143351,
+      "ci": [
+       -0.1764706,
+       -0.0108558
+      ],
+      "estimand": "CER"
+     }
+    },
+    "hard": {
+     "rows": 8,
+     "chars": 221,
+     "errors": 98,
+     "cer": 0.4434389,
+     "exact": 0,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 8,
+     "better": 3,
+     "worse": 4,
+     "digits": {
+      "diff": 2,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 0,
+      "diff_vs_old": 2,
+      "lost": 0,
+      "won": 2
+     },
+     "paired": {
+      "groups": 2,
+      "delta": 0.0180995,
+      "ci": [
+       -0.1666667,
+       0.0471204
+      ],
+      "estimand": "CER"
+     }
+    },
+    "negative": {
+     "rows": 331,
+     "chars": 5090,
+     "errors": 1240,
+     "cer": 0.2436149,
+     "exact": 61,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 168,
+     "better": 81,
+     "worse": 52,
+     "digits": {
+      "diff": 27,
+      "diff_vs_old": 20,
+      "lost": 3,
+      "won": 12
+     },
+     "neg": {
+      "diff": 32,
+      "diff_vs_old": 17,
+      "lost": 7,
+      "won": 5
+     },
+     "paired": {
+      "groups": 116,
+      "delta": -0.0151277,
+      "ci": [
+       -0.0238273,
+       -0.0009931
+      ],
+      "estimand": "CER"
+     }
+    },
+    "foil": {
+     "rows": 19,
+     "chars": 448,
+     "errors": 115,
+     "cer": 0.2566964,
+     "exact": 1,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 12,
+     "better": 7,
+     "worse": 3,
+     "digits": {
+      "diff": 3,
+      "diff_vs_old": 4,
+      "lost": 1,
+      "won": 2
+     },
+     "neg": {
+      "diff": 0,
+      "diff_vs_old": 2,
+      "lost": 0,
+      "won": 2
+     }
+    },
+    "other": {
+     "rows": 242,
+     "chars": 4823,
+     "errors": 1392,
+     "cer": 0.288617,
+     "exact": 27,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 150,
+     "better": 65,
+     "worse": 52,
+     "digits": {
+      "diff": 29,
+      "diff_vs_old": 18,
+      "lost": 5,
+      "won": 10
+     },
+     "neg": {
+      "diff": 24,
+      "diff_vs_old": 10,
+      "lost": 3,
+      "won": 5
+     }
+    },
+    "luyin": {
+     "rows": 9,
+     "chars": 135,
+     "errors": 42,
+     "cer": 0.3111111,
+     "exact": 2,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 4,
+     "better": 2,
+     "worse": 1,
+     "digits": {
+      "diff": 0,
+      "diff_vs_old": 1,
+      "lost": 0,
+      "won": 1
+     },
+     "neg": {
+      "diff": 0,
+      "diff_vs_old": 0,
+      "lost": 0,
+      "won": 0
+     }
+    },
+    "scene": {
+     "rows": 48,
+     "chars": 570,
+     "errors": 109,
+     "cer": 0.1912281,
+     "exact": 16,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 21,
+     "better": 12,
+     "worse": 7,
+     "digits": {
+      "diff": 6,
+      "diff_vs_old": 2,
+      "lost": 1,
+      "won": 0
+     },
+     "neg": {
+      "diff": 5,
+      "diff_vs_old": 2,
+      "lost": 1,
+      "won": 1
+     }
+    },
+    "douyin": {
+     "rows": 5,
+     "chars": 50,
+     "errors": 18,
+     "cer": 0.36,
+     "exact": 0,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 4,
+     "better": 2,
+     "worse": 0,
+     "digits": {
+      "diff": 1,
+      "diff_vs_old": 1,
+      "lost": 0,
+      "won": 0
+     },
+     "neg": {
+      "diff": 2,
+      "diff_vs_old": 2,
+      "lost": 1,
+      "won": 1
+     }
+    },
+    "ttrjs": {
+     "rows": 43,
+     "chars": 514,
+     "errors": 118,
+     "cer": 0.229572,
+     "exact": 8,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 20,
+     "better": 10,
+     "worse": 6,
+     "digits": {
+      "diff": 4,
+      "diff_vs_old": 4,
+      "lost": 1,
+      "won": 3
+     },
+     "neg": {
+      "diff": 1,
+      "diff_vs_old": 1,
+      "lost": 1,
+      "won": 0
+     }
+    },
+    "magic": {
+     "rows": 243,
+     "chars": 5267,
+     "errors": 945,
+     "cer": 0.179419,
+     "exact": 43,
+     "blank": 0,
+     "length_spike": 0,
+     "changed": 118,
+     "better": 55,
+     "worse": 39,
+     "digits": {
+      "diff": 12,
+      "diff_vs_old": 12,
+      "lost": 2,
+      "won": 9
+     },
+     "neg": {
+      "diff": 22,
+      "diff_vs_old": 13,
+      "lost": 3,
+      "won": 8
+     },
+     "paired": {
+      "groups": 155,
+      "delta": -0.0089235,
+      "ci": [
+       -0.0181483,
+       0.0003775
+      ],
+      "estimand": "CER"
+     }
+    }
+   },
+   "keyword": {
+    "hard": {
+     "hit": 7,
+     "n": 8,
+     "r": 0.875,
+     "excluded": 0,
+     "macro": 0.8888889,
+     "words": 3,
+     "perword": {
+      "钞票": [
+       4,
+       4
+      ],
+      "老公": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       1,
+       1
+      ],
+      "nonmagic": [
+       6,
+       7
+      ]
+     },
+     "gain": [
+      [
+       "validation-859",
+       "钞票"
+      ]
+     ],
+     "loss": [],
+     "paired_word": {
+      "groups": 3,
+      "delta": 0.125,
+      "ci": [
+       0.0,
+       0.25
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 2,
+      "delta": 0.125,
+      "ci": [
+       0.0,
+       0.1428571
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "hard_literal": {
+     "hit": 5,
+     "n": 8,
+     "r": 0.625,
+     "excluded": 0,
+     "macro": 0.7222222,
+     "words": 3,
+     "perword": {
+      "钞票": [
+       2,
+       4
+      ],
+      "老公": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       1,
+       1
+      ],
+      "nonmagic": [
+       4,
+       7
+      ]
+     },
+     "gain": [],
+     "loss": [],
+     "paired_word": {
+      "groups": 3,
+      "delta": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 2,
+      "delta": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "solo": {
+     "hit": 52,
+     "n": 62,
+     "r": 0.8387097,
+     "excluded": 2,
+     "macro": 0.8618132,
+     "words": 26,
+     "perword": {
+      "朋友": [
+       5,
+       5
+      ],
+      "名字": [
+       6,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       2,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       4,
+       5
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "去年": [
+       1,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "小孩": [
+       3,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       3,
+       4
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       22,
+       26
+      ],
+      "nonmagic": [
+       30,
+       36
+      ]
+     },
+     "gain": [
+      [
+       "validation-871",
+       "名字"
+      ],
+      [
+       "validation-352",
+       "去年"
+      ],
+      [
+       "validation-2199",
+       "小孩"
+      ],
+      [
+       "validation-5356",
+       "学校"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-4369",
+       "今天"
+      ]
+     ],
+     "paired_word": {
+      "groups": 26,
+      "delta": 0.0483871,
+      "ci": [
+       -0.0172414,
+       0.1159505
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 26,
+      "delta": 0.0483871,
+      "ci": [
+       0.0,
+       0.1666667
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "solo_literal": {
+     "hit": 52,
+     "n": 64,
+     "r": 0.8125,
+     "excluded": 0,
+     "macro": 0.8233516,
+     "words": 26,
+     "perword": {
+      "朋友": [
+       7,
+       7
+      ],
+      "名字": [
+       6,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       0,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       4,
+       5
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "去年": [
+       1,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "小孩": [
+       3,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       3,
+       4
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       22,
+       27
+      ],
+      "nonmagic": [
+       30,
+       37
+      ]
+     },
+     "gain": [
+      [
+       "validation-871",
+       "名字"
+      ],
+      [
+       "validation-352",
+       "去年"
+      ],
+      [
+       "validation-2199",
+       "小孩"
+      ],
+      [
+       "validation-5356",
+       "学校"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-4369",
+       "今天"
+      ]
+     ],
+     "paired_word": {
+      "groups": 26,
+      "delta": 0.046875,
+      "ci": [
+       -0.0166667,
+       0.1136526
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 27,
+      "delta": 0.046875,
+      "ci": [
+       0.0,
+       0.1612903
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "r05": {
+     "hit": 79,
+     "n": 97,
+     "r": 0.814433,
+     "excluded": 2,
+     "macro": 0.777551,
+     "words": 42,
+     "perword": {
+      "朋友": [
+       5,
+       5
+      ],
+      "家里": [
+       6,
+       8
+      ],
+      "名字": [
+       6,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "打架": [
+       1,
+       2
+      ],
+      "儿子": [
+       6,
+       6
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       2,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       4,
+       5
+      ],
+      "高兴": [
+       1,
+       1
+      ],
+      "起床": [
+       0,
+       1
+      ],
+      "舒服": [
+       1,
+       1
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "桌子": [
+       0,
+       1
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "农民": [
+       1,
+       1
+      ],
+      "去年": [
+       1,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "记得": [
+       6,
+       6
+      ],
+      "出去": [
+       1,
+       1
+      ],
+      "小孩": [
+       3,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "妈妈": [
+       2,
+       2
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       3,
+       4
+      ],
+      "中午": [
+       1,
+       1
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "妹妹": [
+       0,
+       1
+      ],
+      "自行车": [
+       0,
+       1
+      ],
+      "漂亮": [
+       1,
+       1
+      ],
+      "吵架": [
+       0,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       37,
+       42
+      ],
+      "nonmagic": [
+       42,
+       55
+      ]
+     },
+     "gain": [
+      [
+       "validation-871",
+       "名字"
+      ],
+      [
+       "validation-352",
+       "去年"
+      ],
+      [
+       "validation-2199",
+       "小孩"
+      ],
+      [
+       "validation-5356",
+       "学校"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-5420",
+       "家里"
+      ],
+      [
+       "validation-807",
+       "家里"
+      ],
+      [
+       "validation-4369",
+       "今天"
+      ],
+      [
+       "validation-787",
+       "自行车"
+      ]
+     ],
+     "paired_word": {
+      "groups": 42,
+      "delta": 0.0,
+      "ci": [
+       -0.0618557,
+       0.0632998
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 40,
+      "delta": 0.0,
+      "ci": [
+       -0.043956,
+       0.1090909
+      ],
+      "estimand": "micro recall"
+     }
+    },
+    "r05_literal": {
+     "hit": 78,
+     "n": 99,
+     "r": 0.7878788,
+     "excluded": 0,
+     "macro": 0.729932,
+     "words": 42,
+     "perword": {
+      "朋友": [
+       7,
+       7
+      ],
+      "家里": [
+       6,
+       8
+      ],
+      "名字": [
+       6,
+       7
+      ],
+      "认识": [
+       2,
+       2
+      ],
+      "父母": [
+       3,
+       3
+      ],
+      "打架": [
+       1,
+       2
+      ],
+      "儿子": [
+       6,
+       6
+      ],
+      "哥哥": [
+       0,
+       2
+      ],
+      "对面": [
+       6,
+       6
+      ],
+      "干什么": [
+       0,
+       2
+      ],
+      "背后": [
+       1,
+       1
+      ],
+      "半夜": [
+       1,
+       1
+      ],
+      "垃圾": [
+       1,
+       1
+      ],
+      "学校": [
+       4,
+       5
+      ],
+      "高兴": [
+       1,
+       1
+      ],
+      "起床": [
+       0,
+       1
+      ],
+      "舒服": [
+       1,
+       1
+      ],
+      "裤子": [
+       1,
+       1
+      ],
+      "明天": [
+       0,
+       2
+      ],
+      "桌子": [
+       0,
+       1
+      ],
+      "什么时候": [
+       2,
+       3
+      ],
+      "农民": [
+       1,
+       1
+      ],
+      "去年": [
+       1,
+       1
+      ],
+      "外面": [
+       1,
+       1
+      ],
+      "记得": [
+       6,
+       6
+      ],
+      "出去": [
+       1,
+       1
+      ],
+      "小孩": [
+       3,
+       3
+      ],
+      "回来": [
+       2,
+       3
+      ],
+      "妈妈": [
+       2,
+       2
+      ],
+      "女儿": [
+       1,
+       1
+      ],
+      "头发": [
+       1,
+       1
+      ],
+      "今天": [
+       3,
+       4
+      ],
+      "中午": [
+       1,
+       1
+      ],
+      "今年": [
+       1,
+       1
+      ],
+      "做饭": [
+       1,
+       1
+      ],
+      "进去": [
+       2,
+       3
+      ],
+      "容易": [
+       1,
+       1
+      ],
+      "妹妹": [
+       0,
+       1
+      ],
+      "自行车": [
+       0,
+       1
+      ],
+      "漂亮": [
+       0,
+       1
+      ],
+      "吵架": [
+       0,
+       1
+      ],
+      "老鼠": [
+       1,
+       1
+      ]
+     },
+     "sources": {
+      "magic": [
+       37,
+       43
+      ],
+      "nonmagic": [
+       41,
+       56
+      ]
+     },
+     "gain": [
+      [
+       "validation-871",
+       "名字"
+      ],
+      [
+       "validation-352",
+       "去年"
+      ],
+      [
+       "validation-2199",
+       "小孩"
+      ],
+      [
+       "validation-5356",
+       "学校"
+      ]
+     ],
+     "loss": [
+      [
+       "validation-5420",
+       "家里"
+      ],
+      [
+       "validation-807",
+       "家里"
+      ],
+      [
+       "validation-4369",
+       "今天"
+      ],
+      [
+       "validation-787",
+       "自行车"
+      ]
+     ],
+     "paired_word": {
+      "groups": 42,
+      "delta": 0.0,
+      "ci": [
+       -0.0606061,
+       0.0625
+      ],
+      "estimand": "micro recall"
+     },
+     "paired_speaker": {
+      "groups": 41,
+      "delta": 0.0,
+      "ci": [
+       -0.0418848,
+       0.1053102
+      ],
+      "estimand": "micro recall"
+     }
+    }
+   },
+   "extra_hard": {
+    "events": 1,
+    "rows": 1,
+    "negative_rows": 0,
+    "negative_n": 331,
+    "other_rows": 1,
+    "other_n": 242,
+    "hard_rows": 0,
+    "hard_n": 8,
+    "foil_rows": 0,
+    "foil_n": 19
+   },
+   "extra121": {
+    "events": 24,
+    "rows": 23,
+    "negative_rows": 7,
+    "negative_n": 331,
+    "other_rows": 12,
+    "other_n": 242,
+    "hard_rows": 0,
+    "hard_n": 8,
+    "foil_rows": 4,
+    "foil_n": 19
+   }
+  }
+ },
+ "base": "V51"
+}

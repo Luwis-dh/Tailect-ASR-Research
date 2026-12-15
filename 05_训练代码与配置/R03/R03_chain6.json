@@ -1,0 +1,118 @@
+{
+  "wait": [
+    "R03_Q05",
+    "R03_W01"
+  ],
+  "header": {
+    "team": [
+      "反证 · 只取消特定结尾的停止信号",
+      "听辨 · 标注可能少于实际口语，逐项核对",
+      "审查 · 保留所有稿件并按潜在偏差分层",
+      "本机听辨 · 127.0.0.1:6016/listen 可切换题组"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段。E0 开发集比 V5.1 少错 18 字，单列 12 条特定长度的稿件后反而多错 22 字。开发排序不稳定。"
+  },
+  "stages": [
+    {
+      "job": "R03_W2cal",
+      "run": "R03_W2",
+      "stage": 3,
+      "status": "评估",
+      "task": "R03 · 独立否定提示，训练内部锁定误报阈值",
+      "count": "仅 W1 训练内校准 2048 条",
+      "issue": "只是估计提醒风险，不改写文字",
+      "next": "锁定后再看开发漏否定",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_walert.py",
+        "lock"
+      ],
+      "scripts": [
+        "r3_walert.py",
+        "r3_witness.py",
+        "r3_witness_run.py",
+        "r3_witness_eval.py"
+      ],
+      "needs": [
+        "R03_W01"
+      ],
+      "require": [
+        "runs/R03_W2/locked.json"
+      ]
+    },
+    {
+      "job": "R03_W2dev",
+      "run": "R03_W2_dev",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 验证未标疑句中的否定提醒",
+      "count": "487 条开发录音",
+      "issue": "否定是否出现不代表知道否定对象",
+      "next": "分析有用提醒、误警与漏检",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_walert.py",
+        "dev"
+      ],
+      "scripts": [
+        "r3_walert.py",
+        "r3_witness.py",
+        "r3_witness_run.py",
+        "r3_witness_eval.py"
+      ],
+      "needs": [
+        "R03_W2cal"
+      ],
+      "require": [
+        "runs/R03_W2/summary.json"
+      ]
+    }
+  ],
+  "hashes": {
+    "r3_walert.py": "86993d10e62ed889ab04e4d618ce9cd722df518f7e7250f4291d9939ad8a808c",
+    "r3_witness.py": "033098c1449ed3e90be56ac5b4d27c64c7c1579941041205c0c2babbd944b666",
+    "r3_witness_run.py": "45116ad660d9fd9ee4eb5a6d277bfc3b8d9b41b88323bbe56bb99282d361251e",
+    "r3_witness_eval.py": "2531501b93a4184681c304dbb97b938a7103ec7ac442f7e7962c9f19534dcc48",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

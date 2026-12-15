@@ -1,0 +1,2044 @@
+{
+  "time": "2026-12-15 16:25:38 CST",
+  "version": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "host": "autodl-container-d9d74196c3-fc583f1c",
+  "gpu": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%]\nNVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 0 MiB, 0 %\n",
+  "io": 0,
+  "checks": {
+    "frozen.sha256": [],
+    "expand.sha256": [],
+    "counter.sha256": [],
+    "cashcheck.sha256": []
+  },
+  "jobs": {
+    "axis": {
+      "status": "0",
+      "last": [
+        "COMPARE freq speech axis 0.2837 0.101",
+        "COMPARE freq both R05 0.4784 0.2752",
+        "COMPARE freq both axis 0.4951 0.2842",
+        "COMPARE freq many2200 R05 0.1135 0.0229",
+        "COMPARE freq many2200 axis 0.1972 0.0562",
+        "COMPARE freq one2200 R05 0.1152 0.0269",
+        "COMPARE freq one2200 axis 0.1601 0.0505",
+        "[DONE]"
+      ],
+      "log": "f2eec927684a5e614a08a911e491533e97a65a93b5a068d5e0c4a05870ee7969"
+    },
+    "baseline": {
+      "status": "143",
+      "last": [],
+      "log": "b13861e3e80cee986e08ee06afe1ee6565361493f12141eb8a77344bd2eeb0de"
+    },
+    "blind": {
+      "status": "0",
+      "last": [
+        "[DONE] lock 4.5 886",
+        "[DONE] freq 5.2 1145",
+        "[DONE] mine 1.0 1145",
+        "[DONE] lock",
+        "[DONE] freq",
+        "[DONE] mine",
+        "[DONE] lock",
+        "[DONE]"
+      ],
+      "log": "70216df4a8665a94b9d1d5ddf1c2d7df880ff6a4fd1ba4cd4b13d2d1f99efb9e"
+    },
+    "bridge": {
+      "status": "0",
+      "last": [
+        "[START] dev 60 224 8",
+        "[PROGRESS] 32 7.74",
+        "[PROGRESS] 160 8.58",
+        "[PROGRESS] 288 9.28",
+        "[PROGRESS] 416 10.01",
+        "[DONE] dev 480 10.41"
+      ],
+      "log": "296df4fbccc46b782b4b886e4a5883c5f3bf6691227356bcd31cfe0a2a9ce49b"
+    },
+    "cashcheck": {
+      "status": "0",
+      "last": [
+        "[DONE]"
+      ],
+      "log": "d683faa13736e43f65dd467823c8938b5e9c1c2d7f5af2b52db98d3b763a5141"
+    },
+    "counter": {
+      "status": "0",
+      "last": [
+        "[LOCAL] 2000 1.2600395679473877 0.785714328289032 59.58",
+        "[LOCAL] 2200 0.8845149874687195 0.785714328289032 62.93",
+        "[DONE]",
+        "[DONE] mine 1.2 5327",
+        "[DONE] mine",
+        "[DONE] lock 4.1 5327",
+        "[DONE] lock",
+        "[DONE]"
+      ],
+      "log": "1d53059d9788789729d579367b8542579f87cb844727abfb3de9b163e99e9cf2"
+    },
+    "crop": {
+      "status": "0",
+      "last": [
+        "[CUT] 9600 1600 71.06",
+        "[CUT] 10400 1600 75.42",
+        "[CUT] 11200 1600 80.31",
+        "[CUT] 12000 1600 85.07",
+        "[CUT] 12800 1600 90.42",
+        "[CUT] 13600 1600 95.58",
+        "[CUT] 14400 1494 100.13",
+        "[DONE]"
+      ],
+      "log": "98a27a8269b617fc4f57a9deb628274ee7439c865e9b0f1bf63039248b4b4733"
+    },
+    "detect": {
+      "status": "0",
+      "last": [
+        "[DONE] dev 5.0 867",
+        "[DONE] freqdev 3.0 867"
+      ],
+      "log": "2aca2104ba6636ebb8d26981546400ae92c602181607a0b36e49dbe2aab6a75d"
+    },
+    "donor": {
+      "status": "0",
+      "last": [
+        "[DONE]"
+      ],
+      "log": "6fd0c210c3ff24762aa1b2ff61ebda4b91408da71c1b79ef7d1d97fcc1b1d89f"
+    },
+    "expand": {
+      "status": "0",
+      "last": [
+        "[PREDICTED]",
+        "POOL speech 22 100 32",
+        "POOL text 39 148 47",
+        "POOL both 45 171 54"
+      ],
+      "log": "b5527c47de7d64b52c206752249f68e2272192f94d6361f2bc7bacccf43a7801"
+    },
+    "extra": {
+      "status": "0",
+      "last": [
+        "[FEATURES] dev.alternate 60 0.77 4944",
+        "[FEATURES] freqdev.inputs 700 5.48 5841",
+        "[FEATURES] freq.inputs 1500 16.01 5917",
+        "[FEATURES] lock.alternate 61 16.28 5917",
+        "[DONE]"
+      ],
+      "log": "8bec20cff807c28095809aeae39ee729b96ff088c722aac17d03e88795bce5cc"
+    },
+    "fast": {
+      "status": "0",
+      "last": [
+        "[DONE]"
+      ],
+      "log": "d2fecbcb036feab4474f093f4c4b1593f07e6b09001c34e331ef6a6fcde92671"
+    },
+    "features": {
+      "status": "0",
+      "last": [
+        "[FEATURES] train21504 1024 107.28 6108",
+        "[FEATURES] train22528 1024 134.11 6271",
+        "[FEATURES] train23552 1024 155.71 6566",
+        "[FEATURES] train24576 1024 161.79 6568",
+        "[FEATURES] train25600 1024 168.27 7159",
+        "[FEATURES] train26624 1024 176.81 7455",
+        "[FEATURES] train27648 799 183.94 7609",
+        "[DONE]"
+      ],
+      "log": "c0e38963b41b8946866e4064e5a1900c3858a9fead114f2327821d024d12d91f"
+    },
+    "local": {
+      "status": "0",
+      "last": [
+        "[LOCAL] 800 1.0356450080871582 0.7500000596046448 47.27",
+        "[LOCAL] 1200 1.3568919897079468 0.6964285969734192 54.94",
+        "[LOCAL] 1600 1.0807676315307617 0.7500000596046448 62.31",
+        "[LOCAL] 2000 1.0719084739685059 0.7410714626312256 69.9",
+        "[LOCAL] 2200 0.9506726264953613 0.7589285969734192 73.72",
+        "[DONE]",
+        "[DONE] dev",
+        "[DONE] freqdev"
+      ],
+      "log": "7362f7c5562774342b5e67e34c54d821f4a99e6dc1d0836c4820dfedb82b3dd9"
+    },
+    "m1": {
+      "status": "0",
+      "last": [
+        "[METRIC] 1 400 1.2726356983184814 0.7093750238418579 36.2 5324",
+        "[METRIC] 1 600 0.9114977121353149 0.796875 37.8 5324",
+        "[METRIC] 1 800 0.7862532734870911 0.8031250238418579 39.6 5324",
+        "[METRIC] 1 1000 0.5154388546943665 0.890625 41.1 5324",
+        "[METRIC] 1 1200 0.8301682472229004 0.809374988079071 42.8 5324",
+        "[METRIC] 1 1400 0.6662992238998413 0.846875011920929 44.5 5324",
+        "[DONE]",
+        "[DONE]"
+      ],
+      "log": "46cb158b22b52b1e6d44a98b34fe755dbca8e113056ef6f338897db870d90d62"
+    },
+    "minebridge": {
+      "status": "0",
+      "last": [
+        "[START] mine 10 224 8",
+        "[PROGRESS] 32 9.22",
+        "[DONE] mine 80 9.53"
+      ],
+      "log": "d2a2951fc6cec665eb04e7dbbc7a177e30ba33cef44e39192637da3b3e2f5b8a"
+    },
+    "minefeat": {
+      "status": "0",
+      "last": [
+        "[FEATURES] mine.queries 10 0.61 4480",
+        "[FEATURES] mine.inputs 70 1.31 5372",
+        "[DONE]"
+      ],
+      "log": "4f62ecbe57f5393adb0b4473a25b83016bbe7c00eee8e5298deece7f3ba792ae"
+    },
+    "olddev": {
+      "status": "0",
+      "last": [
+        "[PROGRESS] dev 240 30.1 [ 7.08  6.26 16.52]",
+        "[PROGRESS] dev 360 50.4 [11.29 10.59 28.24]",
+        "[PROGRESS] dev 480 75.8 [16.75 15.82 42.72]",
+        "[PROGRESS] dev 600 105.2 [22.97 21.94 59.68]",
+        "[PROGRESS] dev 720 132.9 [30.76 29.82 71.49]",
+        "[PROGRESS] dev 840 168.2 [41.04 39.68 86.44]",
+        "[PROGRESS] dev 960 214.1 [ 54.68  53.28 104.88]",
+        "[DONE] dev 1017 [ 60.52  58.93 111.76]"
+      ],
+      "log": "1771582cbe33a1ee2e29fd20871be0e773da927996f4d4bef8a2415bf7ee0750"
+    },
+    "oldlock": {
+      "status": "0",
+      "last": [
+        "[PROGRESS] lock 240 27.9 [ 6.47  5.72 15.5 ]",
+        "[PROGRESS] lock 360 46.0 [ 9.94  9.13 26.58]",
+        "[PROGRESS] lock 480 71.7 [15.19 14.44 41.58]",
+        "[PROGRESS] lock 600 104.3 [22.3  21.72 59.61]",
+        "[PROGRESS] lock 720 132.2 [30.12 29.83 71.44]",
+        "[PROGRESS] lock 840 163.9 [38.69 38.86 85.3 ]",
+        "[PROGRESS] lock 960 205.1 [ 50.65  50.64 102.57]",
+        "[DONE] lock 1027 [ 56.84  56.87 110.27]"
+      ],
+      "log": "357f87b5522214f390db194653764e9b402e41e7e77be8415e8d27be73974dec"
+    },
+    "paired": {
+      "status": "0",
+      "last": [
+        "[PAIRED] 400 1.2034298181533813 34.85",
+        "[PAIRED] 800 0.6471278667449951 39.24",
+        "[PAIRED] 1200 0.6170648336410522 43.25",
+        "[PAIRED] 1600 0.4391624927520752 47.62",
+        "[PAIRED] 1700 0.3542363941669464 48.7",
+        "[DONE]",
+        "[DONE] dev",
+        "[DONE] freqdev"
+      ],
+      "log": "6f58124fa6d845d3e627bbc5fc4f755426b0bbb8ada5f436954b72bcdfd02f2e"
+    },
+    "passage": {
+      "status": "0",
+      "last": [
+        "service (1017, 60) mean,p99,max [1.45300e-04 2.00360e-03 6.16342e-01] corr 0.9999848",
+        "check OK dev",
+        "service (1027, 61) mean,p99,max [1.86000e-04 1.97940e-03 5.55166e-01] corr 0.9999895",
+        "check OK lock"
+      ],
+      "log": "7b83b4076d2bafce70102047a58a249d841a56d3bc56ab76a2bc5c74bb999fb6"
+    },
+    "prefix": {
+      "status": "0",
+      "last": [],
+      "log": "4261a32c2d48b9d473587ba39e928680b60f49687dc115ba3c7dfe23680919f0"
+    },
+    "prefixbuild": {
+      "status": "0",
+      "last": [],
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "rt": {
+      "status": "0",
+      "last": [
+        "service speech_loc match 0.989413",
+        "service label_loc match 0.999967",
+        "check OK dev",
+        "service speech (1027, 61) abs(mean,p99,max) [0.0383468 0.2275364 1.2427614] corr 0.9986001 top1_same 0.9931840311587147",
+        "service both (1027, 61) abs(mean,p99,max) [0.0059642 0.0366223 0.5246926] corr 0.9999433 top1_same 1.0",
+        "service speech_loc match 0.987693",
+        "service label_loc match 0.999952",
+        "check OK lock"
+      ],
+      "log": "3cf9853e0ef1fb883f2df8581938ba30f56c71b3e8cb2bc482fcd90429d18721"
+    },
+    "rt_cpu": {
+      "status": "0",
+      "last": [
+        "DONE"
+      ],
+      "log": "79d1cd983037762c94d6f76aa60ff369a7e3a964d76fb627986009449633a089"
+    },
+    "rt_diag": {
+      "status": "0",
+      "last": [
+        "DONE"
+      ],
+      "log": "54030564cc5601200f276eefa880c7867acfab56d59e480652139a670e159d63"
+    },
+    "rt_fixed": {
+      "status": "0",
+      "last": [
+        "service speech_loc match 0.987938",
+        "service label_loc match 0.999967",
+        "check OK dev",
+        "service speech (1027, 61) abs(mean,p99,max) [0.0595106 0.2370397 0.5937176] corr 0.9991075 top1_same 0.9844206426484907",
+        "service both (1027, 61) abs(mean,p99,max) [0.0094078 0.0496266 0.5642438] corr 0.9999123 top1_same 0.9951314508276533",
+        "service speech_loc match 0.98142",
+        "service label_loc match 0.999952",
+        "check OK lock"
+      ],
+      "log": "6d6c6abe19ce6d7f1327040d5e94f3435e0ed341cd97f508e56747d3e2c3773b"
+    },
+    "rt_subdiag": {
+      "status": "0",
+      "last": [
+        "DONE"
+      ],
+      "log": "c6e7dd737c8d6943f018885c5ecbf5ea3d68c8558228e656d9c30a8a4a0461ce"
+    },
+    "tolerance": {
+      "status": "0",
+      "last": [
+        "truepeak 0.3947 0.2569 34 20",
+        "truestable 0.4241 0.2832 41 25",
+        "lagpoint 0.2266 0.1236 15 18",
+        "lagpeak 0.3748 0.2448 39 24",
+        "lagstable 0.3381 0.2066 29 20",
+        "widepoint 0.3428 0.2194 25 18",
+        "widepeak 0.3828 0.2653 31 15",
+        "widestable 0.3864 0.2655 34 19"
+      ],
+      "log": "492210eb5be7abe8ccd3899565e64f156d752b8ef2fb7c080b23564eb3a1020c"
+    },
+    "train": {
+      "status": "0",
+      "last": [
+        "[METRIC] 1 3.718 [0.15132281184196472, 0.44529539346694946, 0.4033817946910858] 10.41 611",
+        "[METRIC] 2 2.054 [0.13485316932201385, 0.4080771207809448, 0.45706966519355774] 8.18 611",
+        "[METRIC] 3 1.744 [0.13132531940937042, 0.39679285883903503, 0.4718818664550781] 7.43 611",
+        "[METRIC] 4 1.536 [0.1326746642589569, 0.38406509160995483, 0.48326024413108826] 7.22 611",
+        "[METRIC] 5 1.369 [0.13385379314422607, 0.3794865310192108, 0.4866597056388855] 6.61 611",
+        "[METRIC] 6 1.254 [0.13338541984558105, 0.37521690130233765, 0.4913976490497589] 6.44 611",
+        "[METRIC] 7 1.172 [0.1337396651506424, 0.37392327189445496, 0.49233710765838623] 5.97 611",
+        "[DONE]"
+      ],
+      "log": "f6dcb2eb660062e38f1bfce00fafc8fe0656439a4e6e07aedda1a371d29b2635"
+    },
+    "vaultfeat": {
+      "status": "0",
+      "last": [
+        "[FEATURES] vault.inputs 4500 28.15 5980",
+        "[FEATURES] fresh.inputs 1238 35.94 5980",
+        "[DONE]"
+      ],
+      "log": "126c519eae83746ac88a65472ba162b9ed389f1f1d59d1d2456ea07e31921c70"
+    },
+    "warp": {
+      "status": "0",
+      "last": [
+        "[ALIGN] 21504 9.5",
+        "[ALIGN] 22528 10.0",
+        "[ALIGN] 23552 10.6",
+        "[ALIGN] 24576 11.3",
+        "[ALIGN] 25600 12.1",
+        "[ALIGN] 26624 13.0",
+        "[ALIGN] 27648 14.1",
+        "[DONE]"
+      ],
+      "log": "52e8d26bd54dcd35f89761624e4d16f00187d26d517b5157a00e68d74f6e0c39"
+    },
+    "where": {
+      "status": "0",
+      "last": [
+        "true 59 [np.float64(0.4365342270115206), np.float64(0.4292872316171805), 0.3008135922033713]",
+        "offset 59 [np.float64(0.22660449666168994), np.float64(0.2179048482521572), 0.12357096783038306]"
+      ],
+      "log": "781fee3aa055ba17978824b9b886b811f219250389d2a2018844de350446a4a3"
+    }
+  },
+  "files": {
+    "R05/ablate.py": {
+      "size": 1542,
+      "hash": "724a4d659b22f8534cb6626fd8a327766329b9cc598d94faa46fdf586f3081cb"
+    },
+    "R05/ablation.json": {
+      "size": 11995,
+      "hash": "3baba6c2da1c61bcec84d42133c196e30d2fff7e19dfb44fa47d78236a013542"
+    },
+    "R05/acoustic.py": {
+      "size": 4806,
+      "hash": "7b22bc73f6bb9e960e61e44e9a52c05fe5dad6fdfe7528bb28c17a0a64fdacbd"
+    },
+    "R05/alt/alignment.py": {
+      "size": 7139,
+      "hash": "ccb0e68f867b2a48211122bb473a6cb3a32d8d0f5c81ad2d0557d84dfcf84fb0"
+    },
+    "R05/alt/bridge.py": {
+      "size": 4596,
+      "hash": "24cee4c7a9bfe8f17d97781995342abec9a3b6a667a7aa80c0f1167235a3af79"
+    },
+    "R05/alt/bridge_match.py": {
+      "size": 1715,
+      "hash": "8599625bfdd7685e2dd4abd824a77b5cc693c88b8ac53ed424ca87714df6b402"
+    },
+    "R05/alt/calibrate.py": {
+      "size": 1731,
+      "hash": "f4370f60f2590fde0fbda83364b9430606196afb30f19d0ffa2f288ec8cbd960"
+    },
+    "R05/alt/deploy.py": {
+      "size": 2300,
+      "hash": "4f5439ea546a89d10a18bc2e5158293823e7d843470447576e04f4964b95e5d5"
+    },
+    "R05/alt/dev.py": {
+      "size": 2435,
+      "hash": "b7aad31cbe96b37f04c67eadbd327df58acf33edaa5ec189c23464552d04170b"
+    },
+    "R05/alt/diagnostic.py": {
+      "size": 2135,
+      "hash": "d7b13e58e9b20dbd179f43737d42b1ec0e0c70650b2174a75c678fdc2c36bd42"
+    },
+    "R05/alt/environment.pt": {
+      "size": 145262895,
+      "hash": "a3e2051584e85c0d209b2f251a976fcc20ad8c0a48bf782604c4b2c9c9e579c0"
+    },
+    "R05/alt/lock.bank_avg.npz": {
+      "size": 11622674,
+      "hash": "570277dff455330176a8e2d3c8cf373dc64605c3fa2f72642f9e5a43f99d5ab4"
+    },
+    "R05/alt/matcher.py": {
+      "size": 3177,
+      "hash": "281e3519a3d5c448d906ed5799832cd103d72c1f5975a219b75330d448f4746d"
+    },
+    "R05/alt/order_control.py": {
+      "size": 1493,
+      "hash": "003ae96bd69109b3bbbcb0f4823af7c359dcc8a1a7ed90fe4297c4dd6c82d843"
+    },
+    "R05/alt/pathways.py": {
+      "size": 3109,
+      "hash": "4cfeb93b7af3bcbf23fe71a7aa36856542853d574cd5f762dc6423e0aea4aa79"
+    },
+    "R05/alt/portable.py": {
+      "size": 6914,
+      "hash": "247ab66a14f1d7d9b2293e787f7b282be09a77c6d91011e7f10b6479bd13c7d0"
+    },
+    "R05/alt/sensitivity.py": {
+      "size": 3057,
+      "hash": "fa60ed3dec6d230b3ab0348358bc401b9f7aefbe01770ab6639c1c3a61d1b69c"
+    },
+    "R05/axis/local1200.pt": {
+      "size": 6736281,
+      "hash": "be1405bddc2edf4a25e85fe498bbc1b6237b16a05c51868014e8e23f24137a69"
+    },
+    "R05/axis/local1600.pt": {
+      "size": 6736281,
+      "hash": "b9e9296e8aaaa139d8279a9083cf23860d5dd27648495f76774fbfd59a7da996"
+    },
+    "R05/axis/local2000.pt": {
+      "size": 6736281,
+      "hash": "f5733318d42793829649a02b265eb5ef50166b20d224cb6a8bf41b0c211ead02"
+    },
+    "R05/axis/local2200.pt": {
+      "size": 6736281,
+      "hash": "8bec93e0dd5255423a9df4e4c214c096ad8c4a3c4eae9bfdfd659872aab43104"
+    },
+    "R05/axis/local400.pt": {
+      "size": 6736253,
+      "hash": "c31f091ee389ddd257ffb806586f6bfed3ee39a7bd3b2fc81f5ddb3f32076b1c"
+    },
+    "R05/axis/local800.pt": {
+      "size": 6736253,
+      "hash": "97e33f15a03b7ea8d8f57b3042aee4cafb5449ee2304946ca6ae346aed551c81"
+    },
+    "R05/axis.py": {
+      "size": 1180,
+      "hash": "b798a7eee2b5826c3b8d1c75412cf83119367ec0133fc83fd3c4205dcbeee1d0"
+    },
+    "R05/base.py": {
+      "size": 2789,
+      "hash": "318930b506c8930380dd1d08a4d03ac85d6fab8dcafef4e89d4c22ebc4392de3"
+    },
+    "R05/calibration.json": {
+      "size": 714,
+      "hash": "2628f3785928f72dcb93f7997317f81a8c5fd972587481967c252d4bb3bc9cda"
+    },
+    "R05/cashcheck.json": {
+      "size": 74220,
+      "hash": "61da0a6a725e6ba96f50cb07906152a133b59f7e21c3fc27be7c6246b3429a9d"
+    },
+    "R05/cashcheck.py": {
+      "size": 1850,
+      "hash": "a981253da59f10e14f8cb2e65c533deef7d12727396045a6cbaa0c8ce71e6249"
+    },
+    "R05/cashcheck.py.v1": {
+      "size": 1791,
+      "hash": "758b3528582c4599231a487492d898a72fc4d10e13e1ed43aeb608e72973a11a"
+    },
+    "R05/cashcheck.sha256": {
+      "size": 169,
+      "hash": "40a685c5f59d72712cb3c05e5f41cf207c579cb56712e780da0b686dcf5845a7"
+    },
+    "R05/combine.py": {
+      "size": 3194,
+      "hash": "f6391637bbb4355bc930b3e6e700effd090600f923c8b185803bb7404ae11404"
+    },
+    "R05/control.json": {
+      "size": 933,
+      "hash": "1823b51b3f13541a5009e830b6ea32614f1dfa6ac546614442aa7d5ee0a7e74f"
+    },
+    "R05/counter.py": {
+      "size": 2103,
+      "hash": "61586704717582185d684e7677185b408dae9d82d258713823b7a3231e42effd"
+    },
+    "R05/counter.sha256": {
+      "size": 81,
+      "hash": "2035ea67db846bf90d6ff5bbbc5d4b88f143d5b4581ea524005bcf06d3b71d5a"
+    },
+    "R05/crop.py": {
+      "size": 2447,
+      "hash": "27b3480fc7a66d2f3ab2b8a09741730ecf3e3ef2d88fba83c03d0cef5a35ec5e"
+    },
+    "R05/ctc1.pt": {
+      "size": 12548111,
+      "hash": "286dd48f71437444a61b55a76a21865e2859f9dfd99c94e719dc1517839e6430"
+    },
+    "R05/ctc2.pt": {
+      "size": 12548111,
+      "hash": "503c554d22e23cd06a16b402344fe6a1855cc24883f24632b7af267b5f2e363c"
+    },
+    "R05/ctc3.pt": {
+      "size": 12548111,
+      "hash": "43d6cf28edfc824750a12b7c12cd32e2eb2697a1cfea1547f120914d8ddf37d4"
+    },
+    "R05/ctc4.pt": {
+      "size": 12548111,
+      "hash": "371bbc3326ddebc67cc2b7031c5c3bb57b04779eaca3cb657f3eba30190a6078"
+    },
+    "R05/ctc5.pt": {
+      "size": 12548111,
+      "hash": "505b3ff20126e1aa7c3ee1aa2913655ccbc75eee4800c66ed726f728babbc3b1"
+    },
+    "R05/ctc6.pt": {
+      "size": 12548111,
+      "hash": "1cbb32b76fd76f2a5bc38cdac8561dfb669832b1b5bde5694eaffddbcdc962e0"
+    },
+    "R05/ctc7.pt": {
+      "size": 12548111,
+      "hash": "9b151e6461f231255e50c6ad89f20667aa3ac503b8510e187ed61a26b16bf74d"
+    },
+    "R05/detector.py": {
+      "size": 4852,
+      "hash": "f38e33c7b3ff63eedc59c8d63582f5a42ccb7bddb567aa41bf1a2a6d2568ba64"
+    },
+    "R05/dev.alignedmetric.npy": {
+      "size": 244208,
+      "hash": "fb6bc9144246983c2be6dfe317811ddb707442190d1064bebd7aeb68ba547a90"
+    },
+    "R05/dev.alignedtower.npy": {
+      "size": 244208,
+      "hash": "6fdfe6a1e77a9f3b20794938c407b87d6f17d3645a2c20e467c9f9e00cb73372"
+    },
+    "R05/dev.both.loc.npy": {
+      "size": 976448,
+      "hash": "02c14885c85cb55738dac744d01ae7fa61cb1f8a4105b5fb4b25ccb6a240300a"
+    },
+    "R05/dev.both.npy": {
+      "size": 244208,
+      "hash": "104ccf41942e39c6241595a4e3161b2444cd11c5538e8b297bb643d0152c1428"
+    },
+    "R05/dev.both_oof.npy": {
+      "size": 244208,
+      "hash": "0d0a0d0dea768c851127947df96ce1c99eddfda9950059900d596c1c2e768ca3"
+    },
+    "R05/dev.context1e1400.bg.npy": {
+      "size": 53888,
+      "hash": "dd4366d06c7bca107cbb876db875a3c6f4ba69856c035d02666b0116b0e1513d"
+    },
+    "R05/dev.context1e1400.loc.npy": {
+      "size": 976448,
+      "hash": "512a88aff3d92795cc4291e5bcca31e95a1f523d7b49fba631377ac55b78e45a"
+    },
+    "R05/dev.context1e1400.npy": {
+      "size": 244208,
+      "hash": "48c7f3264772a0d4d533bc3276e25b6467e27ba0a45dfbc818a1c2065c0625d2"
+    },
+    "R05/dev.context1e1400z.npy": {
+      "size": 244208,
+      "hash": "52d6c2d7eed55c05fe1b44f9ad2322d428173dbfaa6e5bfe47757a4fa11e54cf"
+    },
+    "R05/dev.ctcemb.npy": {
+      "size": 244208,
+      "hash": "1d42be763689e2883e5541a2d3fe6b0182de88468dc81486722eb3cb58351b94"
+    },
+    "R05/dev.ctcnorm.npy": {
+      "size": 244208,
+      "hash": "5aa6a10370e22d5db64630d0719b6f250470abaea51246e7a7b77ddacc89c9b7"
+    },
+    "R05/dev.cutmetric.npy": {
+      "size": 244208,
+      "hash": "dccea9245ec67765c1ff4f96c7fc86daf06ac2e5825f03313772226a26b9e268"
+    },
+    "R05/dev.cuttower.npy": {
+      "size": 244208,
+      "hash": "c679106cea62fe717efefd0149038ca6b398f8bcba241a5e2adb3dd120e4d44a"
+    },
+    "R05/dev.direct1e1400.bg.npy": {
+      "size": 53888,
+      "hash": "cfb013cf957d598861c1f0fa056f5a08d7e8abcb8d5f963bffdf8bd8c7ae7eeb"
+    },
+    "R05/dev.direct1e1400.loc.npy": {
+      "size": 976448,
+      "hash": "512a88aff3d92795cc4291e5bcca31e95a1f523d7b49fba631377ac55b78e45a"
+    },
+    "R05/dev.direct1e1400.npy": {
+      "size": 244208,
+      "hash": "e8fc413de845ea1f04fd8d5a04a9c9b5ff8fd0208d3d7cf51c063bc427454c1f"
+    },
+    "R05/dev.direct1e1400z.npy": {
+      "size": 244208,
+      "hash": "ccd7d5d07a815e089716f908a1cbf5df9185cb9f36ddeedecc9aaaba1e87708c"
+    },
+    "R05/dev.donor.spans.npy": {
+      "size": 1088,
+      "hash": "eb6ddc8118eafaef66a16c3cc190bc1dd72e82c1065a7b035f7517ed1a75ecfe"
+    },
+    "R05/dev.isolated1700.loc.npy": {
+      "size": 976448,
+      "hash": "884bd9dd83720069361d6a2ef44519816a7a697aa1121a1b8bcfef516d43f026"
+    },
+    "R05/dev.isolated1700.npy": {
+      "size": 244208,
+      "hash": "e278e880302f06619405d74328ea43bfb25428acfa575166e7f0d2c64edfb2b3"
+    },
+    "R05/dev.isolated1700z.npy": {
+      "size": 244208,
+      "hash": "f519991c4f9d7b7d3bcf2e26c97bdf2b7b1b1680917458e3cbd0552659955db1"
+    },
+    "R05/dev.isolated400.loc.npy": {
+      "size": 976448,
+      "hash": "03cf1a44010ce830176a5bfcfa0f26c8410fc7451b80f7edfcc2eba0218132e3"
+    },
+    "R05/dev.isolated400.npy": {
+      "size": 244208,
+      "hash": "46eaf9450be2acb2c8e86d13d3ae12484a06b04646a27ddb68c61487dfe61914"
+    },
+    "R05/dev.isolated400z.npy": {
+      "size": 244208,
+      "hash": "a7fbde7dc8adc525cf1676face5b42476e740f81cde1135512e752a51601e1cf"
+    },
+    "R05/dev.label1e1400.bg.npy": {
+      "size": 53888,
+      "hash": "6dcdb481b1a7bedeefdf5c7251334769bc93de66f0e68dfa8c753a1fe6ea07dc"
+    },
+    "R05/dev.label1e1400.loc.npy": {
+      "size": 976448,
+      "hash": "31fe9755c5d880a33b374aedc2221f1528e565e66e495c986ac866fbb9b07652"
+    },
+    "R05/dev.label1e1400.npy": {
+      "size": 244208,
+      "hash": "66167771447e0106f70f12aa4d176e93f9fc1a262d44b144689a66020d4dc7cd"
+    },
+    "R05/dev.label1e1400z.npy": {
+      "size": 244208,
+      "hash": "104ab71af0a44a1ce9a49f585c9e30b5ca19cd777ab8eb9036ef0b9510923e2d"
+    },
+    "R05/dev.lagpeak.npy": {
+      "size": 244208,
+      "hash": "67d630f27eb07396ced78b70f7e0046d48906cf03bda773d3bf9142f8ea7f047"
+    },
+    "R05/dev.lagpoint.npy": {
+      "size": 244208,
+      "hash": "579f19bb07756684ebad4f81d21c171abc469ee238e4f63fe6914ec58db8fb24"
+    },
+    "R05/dev.lagstable.npy": {
+      "size": 244208,
+      "hash": "c24dcb1fd4597aa00e4a2492d6e4a52ffdf2318a3d0d36cf6494a139f5145a77"
+    },
+    "R05/dev.layer0.npy": {
+      "size": 244208,
+      "hash": "a91f3dbdc207b2db1edc1a246bbf472469a22cc5adf9ab5c12526f6e049019a7"
+    },
+    "R05/dev.m1_1400.loc.npy": {
+      "size": 976448,
+      "hash": "c4d5137f17943e5c2aa608bbd36d02f294b7f9292c0168f07e857d15d4396341"
+    },
+    "R05/dev.m1_1400.npy": {
+      "size": 244208,
+      "hash": "ba2a02997e28fad6d80e9f4366def61af2c96eb5963174ac4561abeee3b08e9c"
+    },
+    "R05/dev.m1_1400z.npy": {
+      "size": 244208,
+      "hash": "5219e8a338cf14082e0a652cafbd07b8950150b66efcca2e78ed69953e742f96"
+    },
+    "R05/dev.m1_400.loc.npy": {
+      "size": 976448,
+      "hash": "4e95f5a2088e86a0eb6ddc716a91bda5068f7d9f3bb4d5449fe2566921725ca8"
+    },
+    "R05/dev.m1_400.npy": {
+      "size": 244208,
+      "hash": "5e4f943eaf74d3be9b1b13e7f5a1f3eab2a4a935b123606debd65d5052a73791"
+    },
+    "R05/dev.m1_400z.npy": {
+      "size": 244208,
+      "hash": "db4f241bdd0441934e088d733da1a5cea6e36d4cbddeff176f6e1cdfcc87c659"
+    },
+    "R05/dev.many2200.loc.npy": {
+      "size": 976448,
+      "hash": "02c14885c85cb55738dac744d01ae7fa61cb1f8a4105b5fb4b25ccb6a240300a"
+    },
+    "R05/dev.many2200.npy": {
+      "size": 244208,
+      "hash": "ab452860f36e388e177cbe42a0025e271d79309256c13e7e33b7059a40a17f0d"
+    },
+    "R05/dev.many2200z.npy": {
+      "size": 244208,
+      "hash": "48ecf8c38af9fe67a656436da263c1124ac3f4c5c5d1aaa03a9f0265905d7e30"
+    },
+    "R05/dev.many800.loc.npy": {
+      "size": 976448,
+      "hash": "ab0af3cfd933ffe2529d9f59d18ce272691aa2290c051d5bcc121c88e8c8cd25"
+    },
+    "R05/dev.many800.npy": {
+      "size": 244208,
+      "hash": "b656e1840c0559994f6bd686bf039b24bbe9704ac39753581c5a67f470adaa38"
+    },
+    "R05/dev.many800z.npy": {
+      "size": 244208,
+      "hash": "dc38427dd9be5e60edd4b5ca6cde0a185c7b0b4dba5e58bfccbcfbc79720ab7b"
+    },
+    "R05/dev.one2200.loc.npy": {
+      "size": 976448,
+      "hash": "02c14885c85cb55738dac744d01ae7fa61cb1f8a4105b5fb4b25ccb6a240300a"
+    },
+    "R05/dev.one2200.npy": {
+      "size": 244208,
+      "hash": "b57fc8a12d232a7973e16fe773135bf1fe60370d2c7028c5637f3274bb44f613"
+    },
+    "R05/dev.one2200z.npy": {
+      "size": 244208,
+      "hash": "039894cd0d9d2d0e948a41a3bed49d2da6a91fafbed877346d0d4c38650ebd51"
+    },
+    "R05/dev.one800.loc.npy": {
+      "size": 976448,
+      "hash": "ab0af3cfd933ffe2529d9f59d18ce272691aa2290c051d5bcc121c88e8c8cd25"
+    },
+    "R05/dev.one800.npy": {
+      "size": 244208,
+      "hash": "07057f3f415b23574e926dfb442c044c22bdcce60fb2ff445c6f3984777d2467"
+    },
+    "R05/dev.one800z.npy": {
+      "size": 244208,
+      "hash": "ade93df4e2af00f21f750a7dcb22e019997b61e14f07a7e9d0b1eca350c30b2c"
+    },
+    "R05/dev.paired1700.loc.npy": {
+      "size": 976448,
+      "hash": "884bd9dd83720069361d6a2ef44519816a7a697aa1121a1b8bcfef516d43f026"
+    },
+    "R05/dev.paired1700.npy": {
+      "size": 244208,
+      "hash": "054a90e6c22b47a7a7b03f6fabb1e4dae08ea70ece8c1338e92c52b0840c60fd"
+    },
+    "R05/dev.paired1700z.npy": {
+      "size": 244208,
+      "hash": "0a2433dd16f26f575e2dbd2008d5d8c172486d1e4b0e8165a249994641ea9852"
+    },
+    "R05/dev.paired400.loc.npy": {
+      "size": 976448,
+      "hash": "03cf1a44010ce830176a5bfcfa0f26c8410fc7451b80f7edfcc2eba0218132e3"
+    },
+    "R05/dev.paired400.npy": {
+      "size": 244208,
+      "hash": "79d310cee88accd900b8f41ce94ad449fda1a43994420e000f9b88846ed0cfed"
+    },
+    "R05/dev.paired400z.npy": {
+      "size": 244208,
+      "hash": "0a51f94ea8b845f8c88a13567c2967b21f91cea9f9b8ce098cb385a086a36d3d"
+    },
+    "R05/dev.raw0.npy": {
+      "size": 244208,
+      "hash": "38f36cbe895d3a0eed9b2c3feee22c9bffe604ddc03534707abf5863eb606792"
+    },
+    "R05/dev.raw1.npy": {
+      "size": 244208,
+      "hash": "5ef9429249f6467103fade9a7574448768460e5602a57544c71fda8649028d23"
+    },
+    "R05/dev.raw2.npy": {
+      "size": 244208,
+      "hash": "f7b01019e04b74cfae00dace1ee3e4c14ddc82bbc59f51b86fde4d0bec3af8ed"
+    },
+    "R05/dev.raw3.npy": {
+      "size": 244208,
+      "hash": "ff14f4bbefc473af0d490d8e14449501ce27a748eff824a130be4677b3acfa9a"
+    },
+    "R05/dev.raw4.npy": {
+      "size": 244208,
+      "hash": "9a33f102c098fce00127e7a30692d423cdf4d038d530d3866b667f51d096b7d7"
+    },
+    "R05/dev.rawnorm.npy": {
+      "size": 244208,
+      "hash": "321f79cac2028ea89ee6c3af2f37e5886e683e385b8de827c211cad660bc49b6"
+    },
+    "R05/dev.speech.loc.npy": {
+      "size": 976448,
+      "hash": "02c14885c85cb55738dac744d01ae7fa61cb1f8a4105b5fb4b25ccb6a240300a"
+    },
+    "R05/dev.speech.npy": {
+      "size": 244208,
+      "hash": "4fcf2a784cc6b756361c63d8342971cc8e28d032164227e7db5774ce974573c1"
+    },
+    "R05/dev.speech_oof.npy": {
+      "size": 244208,
+      "hash": "c2eaf15aa12b745a75aeaef73a9eb5a0f29f3b4246b6039a1d7e2e82df700f2b"
+    },
+    "R05/dev.text.npy": {
+      "size": 244208,
+      "hash": "f0e31d596203d68b7a25c2db9d8713c0a62f459b44c5eca08c8edeebefd69719"
+    },
+    "R05/dev.text_oof.npy": {
+      "size": 244208,
+      "hash": "71d62e5c26e5260be5147db2073f06c73f749c303b04a1c7c0558c8c582c5d94"
+    },
+    "R05/dev.truepeak.npy": {
+      "size": 244208,
+      "hash": "cebd9abf6d0aaa75aaf8c7ade046d0936b07aebf12c4b212c614db3f3d06a83c"
+    },
+    "R05/dev.truepoint.npy": {
+      "size": 244208,
+      "hash": "f72ac883975d84bf0258f4179d0e97b52291fdaa4d602e996e89226524e332ea"
+    },
+    "R05/dev.truestable.npy": {
+      "size": 244208,
+      "hash": "74534734fba589193d819c47d755f363f1cd00809ecc14b480fdf30b5d83d9e9"
+    },
+    "R05/dev.widepeak.npy": {
+      "size": 244208,
+      "hash": "d6a9b54f583532541cbbcea1f9862e5f1f74ea3cbe0df41d21fc01721ab608cc"
+    },
+    "R05/dev.widepoint.npy": {
+      "size": 244208,
+      "hash": "326dc53acb642819cabf143be74e3e46d1b9890a315bba4cfb90e01eff00d659"
+    },
+    "R05/dev.widestable.npy": {
+      "size": 244208,
+      "hash": "fb855a0ef9dcaebb7b744a940bd6b88cdcbef59d2595ff4bd84ecff98f961446"
+    },
+    "R05/donor.py": {
+      "size": 2229,
+      "hash": "4578cf8b71122fafd5e2403dbc1d2cc1ad6d1a07db5375ef220a6484a8812341"
+    },
+    "R05/expand.py": {
+      "size": 3093,
+      "hash": "8a1f0d7f20bffc93924d1e7bab911bbfcd2970332e39fa351dd938316d5f7bc5"
+    },
+    "R05/expand.sha256": {
+      "size": 544,
+      "hash": "a1f2d7b3499e69f00505a299fe5852c77992592a6e1f29b3b49c1efaf2822a4b"
+    },
+    "R05/expanded.json": {
+      "size": 16269,
+      "hash": "07c046b4cb7caea576d98c264ba06d67c4595f73e351ce3e5ab451f4838a2b19"
+    },
+    "R05/fast.py": {
+      "size": 2522,
+      "hash": "844341b0d9605bdacb7064d3f8fdae04fb09e94c12ac21df03fae2595fd0921b"
+    },
+    "R05/finish.py": {
+      "size": 1859,
+      "hash": "027d6e2c26dfe872f7228e5def6f9153c368f8745ba553aea2db7308b449b818"
+    },
+    "R05/freq.both.loc.npy": {
+      "size": 1464128,
+      "hash": "48fcb43ba09f43b28bda37cc5fd494c0fd5fcf24857488f67da31c23fe5590b1"
+    },
+    "R05/freq.both.npy": {
+      "size": 366128,
+      "hash": "083f7f37d3569f490d85e3f65c6d8d22a8bb2820487d2960038aad0f0138e51a"
+    },
+    "R05/freq.context1e1400.loc.npy": {
+      "size": 1464128,
+      "hash": "1adafe8c73594024ed1e1c2bddafd910993fef92e597a32b92f22a5005d7c1fa"
+    },
+    "R05/freq.context1e1400.npy": {
+      "size": 366128,
+      "hash": "c1fa9130df64dbc7a907cc2368a290a8e0e37eab356d3fdd4a39843c2a67f2e3"
+    },
+    "R05/freq.context1e1400z.npy": {
+      "size": 366128,
+      "hash": "91bcce332b6251806632c0e8dd3d6009b0f84b89cf0e0ff1038778671886944e"
+    },
+    "R05/freq.direct1e1400.loc.npy": {
+      "size": 1464128,
+      "hash": "1adafe8c73594024ed1e1c2bddafd910993fef92e597a32b92f22a5005d7c1fa"
+    },
+    "R05/freq.direct1e1400.npy": {
+      "size": 366128,
+      "hash": "22fed85170f77d7dc3124af56bbf74bd32132ff92d2e767f0687a8707a9793ab"
+    },
+    "R05/freq.direct1e1400z.npy": {
+      "size": 366128,
+      "hash": "7d772b9073e077e042b949a1d51a5c3de5e046fa61619a33b52e1e5a1f1f947b"
+    },
+    "R05/freq.label1e1400.loc.npy": {
+      "size": 1464128,
+      "hash": "e54136e675f04fbecbcc55deff13d8cc261e3d3b115d0854c3ee71fa07eafcbe"
+    },
+    "R05/freq.label1e1400.npy": {
+      "size": 366128,
+      "hash": "3c19412a3c64a41fa6d7ab182d549fda8f73d97491bf3802cd3ddf0503f9ec0c"
+    },
+    "R05/freq.label1e1400z.npy": {
+      "size": 366128,
+      "hash": "cf56f40ffe4ef5f0751f97078673966b9dcae762826a65e63e0ceb4c481e491d"
+    },
+    "R05/freq.many2200.loc.npy": {
+      "size": 1464128,
+      "hash": "48fcb43ba09f43b28bda37cc5fd494c0fd5fcf24857488f67da31c23fe5590b1"
+    },
+    "R05/freq.many2200.npy": {
+      "size": 366128,
+      "hash": "9a01a2cf246379686fc5b5e02b681c72e98f34786419c5b4d1772c6618977b9a"
+    },
+    "R05/freq.many2200z.npy": {
+      "size": 366128,
+      "hash": "f8b2997ae6f41707d36c479abb34263e55d6a0a7398f09439123a3ae630ef98b"
+    },
+    "R05/freq.one2200.loc.npy": {
+      "size": 1464128,
+      "hash": "48fcb43ba09f43b28bda37cc5fd494c0fd5fcf24857488f67da31c23fe5590b1"
+    },
+    "R05/freq.one2200.npy": {
+      "size": 366128,
+      "hash": "70b0e848182e27a0e72c0a2ada09d7a51b2c98432d869b5d394d576f5b3046d6"
+    },
+    "R05/freq.one2200z.npy": {
+      "size": 366128,
+      "hash": "a3d8f2a6e7367385d7de213dc520919784a8c3a35096d51cebc1af0bac212ad6"
+    },
+    "R05/freq.speech.loc.npy": {
+      "size": 1464128,
+      "hash": "48fcb43ba09f43b28bda37cc5fd494c0fd5fcf24857488f67da31c23fe5590b1"
+    },
+    "R05/freq.speech.npy": {
+      "size": 366128,
+      "hash": "2ed0a8736af69cf361338a7ac745d7a353ade3861df645bd8b89ac736ff605cd"
+    },
+    "R05/freq.text.npy": {
+      "size": 366128,
+      "hash": "35747819492dc553da4c7638006dcafad4a647f5d376bba4d42c934ef0da5f08"
+    },
+    "R05/freq.wrongboth.npy": {
+      "size": 366128,
+      "hash": "c2574c4dbd7f79d10813fa3671a6d046c8cc66fd854abf596ef14247de008751"
+    },
+    "R05/freq.wrongspeech.npy": {
+      "size": 366128,
+      "hash": "44b16351d739c43e8b41f5c178fd8505daacbc00b96baeb2c4662d525a620aa2"
+    },
+    "R05/freq_report.json": {
+      "size": 116667,
+      "hash": "fe49780e4f589cd988805c0714cd61248d0fb0fc7cf1770dcee1e5b9954ffe67"
+    },
+    "R05/freqdelta.json": {
+      "size": 907,
+      "hash": "5cf34654ae35dbfa1d8d845d9ceaa25dcec2f4b10b43e05b3b3d3f4f735c8827"
+    },
+    "R05/freqdev.both.loc.npy": {
+      "size": 672128,
+      "hash": "f3654eb39e35989600521b4b6757f75e2297f896fe4de303c284146f182129e0"
+    },
+    "R05/freqdev.both.npy": {
+      "size": 168128,
+      "hash": "be18dce1f6e129850664fa10f26d93b0a600a06abee0f82e65ec2ae85763b170"
+    },
+    "R05/freqdev.context1e1400.loc.npy": {
+      "size": 672128,
+      "hash": "b19661eb651002c8a3fc7ce8426976a78bfdcb326db9ef07aafdd241a32dad1a"
+    },
+    "R05/freqdev.context1e1400.npy": {
+      "size": 168128,
+      "hash": "bc330e49790dda57f7ad518109bfc4aee9d7bedf6af995e2afc4479b3cda384f"
+    },
+    "R05/freqdev.context1e1400z.npy": {
+      "size": 168128,
+      "hash": "6fbf08a288281133da53ea30562ebfdc2a4c20a60f0450d46290569907517c5a"
+    },
+    "R05/freqdev.direct1e1400.loc.npy": {
+      "size": 672128,
+      "hash": "b19661eb651002c8a3fc7ce8426976a78bfdcb326db9ef07aafdd241a32dad1a"
+    },
+    "R05/freqdev.direct1e1400.npy": {
+      "size": 168128,
+      "hash": "c07fa0ee206e68910af385f8decde0f828cbfab588a0d757d3441a3e4299117f"
+    },
+    "R05/freqdev.direct1e1400z.npy": {
+      "size": 168128,
+      "hash": "45e3aba32179f60afa15c1f7bc44cb062aca010ca66d3493e702dd4d9f4058b7"
+    },
+    "R05/freqdev.isolated1700.loc.npy": {
+      "size": 672128,
+      "hash": "290e6c832174f5715eeb3d102899fb0d392cc4068e1a6cbcceead9d1cde607e4"
+    },
+    "R05/freqdev.isolated1700.npy": {
+      "size": 168128,
+      "hash": "0a6dd86236b11cb7ac85c84340af83e77769f686c80f5e55f9bc4324a6b6b672"
+    },
+    "R05/freqdev.isolated1700z.npy": {
+      "size": 168128,
+      "hash": "96bc1f56b36e6bb07ab0891fba874c554dac2ec60d9d3e0d477c9b20b7197c60"
+    },
+    "R05/freqdev.label1e1400.loc.npy": {
+      "size": 672128,
+      "hash": "b54782154d583c3fa9f5ca01c1d6249dc749e3da24000f09dbb44e42cf8e2b73"
+    },
+    "R05/freqdev.label1e1400.npy": {
+      "size": 168128,
+      "hash": "26b6bc9a00ab08e8f5988cafe074dfc29bb98129afafd73dc1ed8acb0da71a9b"
+    },
+    "R05/freqdev.label1e1400z.npy": {
+      "size": 168128,
+      "hash": "4503ee7325c49fd98da453ffd8726a36df20732eceac139e5604461e0873ec18"
+    },
+    "R05/freqdev.many2200.loc.npy": {
+      "size": 672128,
+      "hash": "f3654eb39e35989600521b4b6757f75e2297f896fe4de303c284146f182129e0"
+    },
+    "R05/freqdev.many2200.npy": {
+      "size": 168128,
+      "hash": "846af9b3052c417ef9a0c5c91ac3d026a3c2bce940f6b735152858763e113f29"
+    },
+    "R05/freqdev.many2200z.npy": {
+      "size": 168128,
+      "hash": "4f23ddc6edff2f87a00b132836a03b61e0516ca3c0d0cadea95713b820c8f6b7"
+    },
+    "R05/freqdev.one2200.loc.npy": {
+      "size": 672128,
+      "hash": "f3654eb39e35989600521b4b6757f75e2297f896fe4de303c284146f182129e0"
+    },
+    "R05/freqdev.one2200.npy": {
+      "size": 168128,
+      "hash": "010180ccc6459f3721966a75e2fc399252f19147956aa54b4530bc2b6acb021f"
+    },
+    "R05/freqdev.one2200z.npy": {
+      "size": 168128,
+      "hash": "db58e7778b74cd37c0b9a83cc96dde0901fe32c290be62c64995439cf6f5fdaa"
+    },
+    "R05/freqdev.paired1700.loc.npy": {
+      "size": 672128,
+      "hash": "290e6c832174f5715eeb3d102899fb0d392cc4068e1a6cbcceead9d1cde607e4"
+    },
+    "R05/freqdev.paired1700.npy": {
+      "size": 168128,
+      "hash": "e25635b7c5e8dc6afc84665f8a3e5e3c0f276194b1994ef3996384b4c2f2027d"
+    },
+    "R05/freqdev.paired1700z.npy": {
+      "size": 168128,
+      "hash": "9a7dc71337bb2e9897bb4afa2ff2c74e74661ace86ba86846cde7973514cb816"
+    },
+    "R05/freqdev.speech.loc.npy": {
+      "size": 672128,
+      "hash": "f3654eb39e35989600521b4b6757f75e2297f896fe4de303c284146f182129e0"
+    },
+    "R05/freqdev.speech.npy": {
+      "size": 168128,
+      "hash": "b1ac5eb89b28fa195a16c9742010fb5ed11c33836ff40178f1bdae13aca9b5bb"
+    },
+    "R05/freqdev.text.npy": {
+      "size": 168128,
+      "hash": "1f472b1e9282d83f17968a20a82b2a9c1fc33adaaae417fb758c0e07aad493be"
+    },
+    "R05/fresh.both.npy": {
+      "size": 302200,
+      "hash": "4608cd55ac7ff69215562679c6e9946d9c0ed3b328345fc5506468da52b36e69"
+    },
+    "R05/fresh.bothEcho.npy": {
+      "size": 302200,
+      "hash": "ec4bc6654a916b4ae3acf63056862b78cbc7d555196bc609c7a0a0fe8c26ad46"
+    },
+    "R05/fresh.bothPlus.npy": {
+      "size": 302200,
+      "hash": "c23ad15dadaa19752bd984d50065afa3651b536ee47295f718b749a1367c62a3"
+    },
+    "R05/fresh.speech.npy": {
+      "size": 302200,
+      "hash": "aafa553fcfa5b34556818b507c22560d3b00802010b850a7addf38d977ad1b14"
+    },
+    "R05/fresh.speechEcho.npy": {
+      "size": 302200,
+      "hash": "c415999881bddf1c7bd8d5e47aaa51a6d4f2580520382d6de48b6596668bd418"
+    },
+    "R05/fresh.speechPlus.npy": {
+      "size": 302200,
+      "hash": "6bb3f49e40dfb6e3f8d056a703f3548c877714d630a38340b433879c2475a5fd"
+    },
+    "R05/fresh.text.npy": {
+      "size": 302200,
+      "hash": "8de426e773982b05b97e063ffdd27a3365d16aaa29e92a0e4c723be8c8ec110e"
+    },
+    "R05/fresh.textEcho.npy": {
+      "size": 302200,
+      "hash": "638443ee0bcdb191e268d81edfb7e531467f111d68941e632868828d8c95d9c4"
+    },
+    "R05/fresh.textPlus.npy": {
+      "size": 302200,
+      "hash": "753828156e209e6faa19ee0214ec76bd13cb3d26f07526a969fdc7d9ef6852e7"
+    },
+    "R05/frozen.sha256": {
+      "size": 6382,
+      "hash": "077262400d69091346cfe96b9ae482b78a8fc3dd20955a2c4d6f9b5b2a38d569"
+    },
+    "R05/inventory.py": {
+      "size": 3502,
+      "hash": "1add36639001fda7084e4cbf44b05ad14f152b8158e63b92501fa7108a113c8f"
+    },
+    "R05/listen.py": {
+      "size": 3835,
+      "hash": "e167181fee9af248ecd1a1608cae3b06fa0b0f8d953a3a86bfa180ff83eab073"
+    },
+    "R05/listen.py.r2": {
+      "size": 3760,
+      "hash": "cba0f6e4f2ff4edf373668b8457cec463c0e9e1d90ebea44972f860dcb0d67c8"
+    },
+    "R05/local1200.pt": {
+      "size": 6736281,
+      "hash": "4cd534f0a01c5978f78edff493ed1103791f0de30ac6cdf975f0d5ccc261c854"
+    },
+    "R05/local1600.pt": {
+      "size": 6736281,
+      "hash": "732777877ea6c6cdabd9c15dab6869904083a696d6174df40f993caf2d04e44e"
+    },
+    "R05/local2000.pt": {
+      "size": 6736281,
+      "hash": "6cd226876ec785fab01f531db51a5a6d69787b31f96844610a60deaa59727dc0"
+    },
+    "R05/local2200.pt": {
+      "size": 6736281,
+      "hash": "0261edcbba5006b0d7bb550a4e32dd1e185808014bbb9689eefaf271fdc7ae4b"
+    },
+    "R05/local400.pt": {
+      "size": 6736253,
+      "hash": "dd9460b782e04532030c547608bd710b6c20d84e3c93038ef3c51d2d12f71b61"
+    },
+    "R05/local800.pt": {
+      "size": 6736253,
+      "hash": "d1bd02ab4c4f7ed56a8ce3edeaab96fcfb44915d381c43cc996361805a482e55"
+    },
+    "R05/localize.py": {
+      "size": 4832,
+      "hash": "b80e2f62112e49b0815fcd91a9b41e5444b501a59d3ed03a15cadba278f3ce05"
+    },
+    "R05/lock.alignedmetric.npy": {
+      "size": 250716,
+      "hash": "e1cbd68a6a65d20776f6d54af7c02a1ba69333b699bcafa7802d5147d955a68d"
+    },
+    "R05/lock.alignedtower.npy": {
+      "size": 250716,
+      "hash": "6c9b8acef0d6033f6241138b1abeb1e318384a8a0968bcfcd164d9c39c9cc990"
+    },
+    "R05/lock.both.loc.npy": {
+      "size": 1002480,
+      "hash": "122533546c9cab815cac324a1467a708e7660a669d3b8c487ef4dc6d7209f970"
+    },
+    "R05/lock.both.npy": {
+      "size": 250716,
+      "hash": "59d58916a594fad8f9f73421d95868e20e15ab2bef7aae1bc36a35162684829e"
+    },
+    "R05/lock.context1e1400.bg.npy": {
+      "size": 54784,
+      "hash": "568cc9e0bd4eaddaf303ddf9fecf757740774a68086daffcb86645334ea33193"
+    },
+    "R05/lock.context1e1400.loc.npy": {
+      "size": 1002480,
+      "hash": "5e580746a620e1968fece56e75f75bb0dadc0590115a1adfa78874c60d626760"
+    },
+    "R05/lock.context1e1400.npy": {
+      "size": 250716,
+      "hash": "c408cc38763d9e87bc0138be4d545a7ba5996fa84adbc7126a9eacb33892fbb6"
+    },
+    "R05/lock.context1e1400z.npy": {
+      "size": 250716,
+      "hash": "0a7c3778e400a6d4c9d19efcb6242f8800ad8bdeeb2c32b67b35a5d06b886367"
+    },
+    "R05/lock.cutmetric.npy": {
+      "size": 250716,
+      "hash": "4fb3ed68eb4e22b25e80c28db04ef9153774bcc20dbb6c2b2d252e4d82666d55"
+    },
+    "R05/lock.cuttower.npy": {
+      "size": 250716,
+      "hash": "841f69cb8bd4f1da587dcc2d9c72728f6e1553976fdbeb9563d9c845cde0453f"
+    },
+    "R05/lock.direct1e1400.bg.npy": {
+      "size": 54784,
+      "hash": "0a0cef005b88485e534235d10fb1676ddb482663edaee79036f821ca159f34aa"
+    },
+    "R05/lock.direct1e1400.loc.npy": {
+      "size": 1002480,
+      "hash": "5e580746a620e1968fece56e75f75bb0dadc0590115a1adfa78874c60d626760"
+    },
+    "R05/lock.direct1e1400.npy": {
+      "size": 250716,
+      "hash": "2332e8511ab3b548f5141e0d0d5c16997111a1df9f71c589e892a825a77b41bb"
+    },
+    "R05/lock.direct1e1400z.npy": {
+      "size": 250716,
+      "hash": "5444326df02c6cc6bed87d6ddf4a221948dbdbbe212f8d714c1af7bfb93d29e1"
+    },
+    "R05/lock.donor.spans.npy": {
+      "size": 1104,
+      "hash": "ea3dc50ecfc1a6e53476f544da7eedfadb4886934355ed42c4d0447738aea391"
+    },
+    "R05/lock.isolated1700.loc.npy": {
+      "size": 1002480,
+      "hash": "a8b2b43005302c03c3adfc45b83fa256c3078573458e5d1fd59436abe4a23507"
+    },
+    "R05/lock.isolated1700.npy": {
+      "size": 250716,
+      "hash": "cb6a18bcc355fd5ee83b530d89de3f6527b9417ff1158d6465ca3442bafd0c65"
+    },
+    "R05/lock.isolated1700z.npy": {
+      "size": 250716,
+      "hash": "1184fd8bc6843d613797139ae6b0e937b6a20d34e13ca8b346682d9c521859c6"
+    },
+    "R05/lock.label1e1400.bg.npy": {
+      "size": 54784,
+      "hash": "5901547a852c56717f91bf6edab5e4f4989194eac050a494592c1600252f652c"
+    },
+    "R05/lock.label1e1400.loc.npy": {
+      "size": 1002480,
+      "hash": "906f966a6c15e12f0fe0495cd96358a6220f3c66f7d26e5b6d3285b489b47dcb"
+    },
+    "R05/lock.label1e1400.npy": {
+      "size": 250716,
+      "hash": "8585a0c861dd0fb32185e87bed2baeb904deadfbe6909928eb67fe8847354d60"
+    },
+    "R05/lock.label1e1400z.npy": {
+      "size": 250716,
+      "hash": "ce75bb68d75a1f8cb1393924543153a3ed59b89e5ec692ec6f557a4251eb883f"
+    },
+    "R05/lock.lagpeak.npy": {
+      "size": 250716,
+      "hash": "28a049da80c87118304daec6a72c60871304c5c89a7ead3c6c317836bd138e32"
+    },
+    "R05/lock.lagpoint.npy": {
+      "size": 250716,
+      "hash": "f9224a4c205978ef68bef8a7f73b479541592342df2e753fd1a901c377f0ad99"
+    },
+    "R05/lock.lagstable.npy": {
+      "size": 250716,
+      "hash": "f43f3589ca0c825e9cab3f550247f8a24fa488ed70675db51189a42077768a88"
+    },
+    "R05/lock.many2200.loc.npy": {
+      "size": 1002480,
+      "hash": "122533546c9cab815cac324a1467a708e7660a669d3b8c487ef4dc6d7209f970"
+    },
+    "R05/lock.many2200.npy": {
+      "size": 250716,
+      "hash": "4f7f375716a4992ba8aada26473a1fe3f5d54514d0dc873213f58a58b1ede1fd"
+    },
+    "R05/lock.many2200z.npy": {
+      "size": 250716,
+      "hash": "5d935555779da9af77e2d8262c9cf8600b836330afb6022f25da0c4357f7a7b2"
+    },
+    "R05/lock.one2200.loc.npy": {
+      "size": 1002480,
+      "hash": "122533546c9cab815cac324a1467a708e7660a669d3b8c487ef4dc6d7209f970"
+    },
+    "R05/lock.one2200.npy": {
+      "size": 250716,
+      "hash": "c777be08cccb1df3a3c40ad2c7a55765c4c508dea0af778e2798d4a6512051f3"
+    },
+    "R05/lock.one2200z.npy": {
+      "size": 250716,
+      "hash": "cffb1cda55556b3af10c049891324218dc3a37697923123a0b27a64f22e2ebb3"
+    },
+    "R05/lock.paired1700.loc.npy": {
+      "size": 1002480,
+      "hash": "a8b2b43005302c03c3adfc45b83fa256c3078573458e5d1fd59436abe4a23507"
+    },
+    "R05/lock.paired1700.npy": {
+      "size": 250716,
+      "hash": "59f16883178d1867b4c39d29f57738191d0e5413421011173fbf6ea4aa5d1fd8"
+    },
+    "R05/lock.paired1700z.npy": {
+      "size": 250716,
+      "hash": "26e98e4d9c33ea32fe2067fb9655dfe6d9e297c7780d9b559924e5b653191134"
+    },
+    "R05/lock.speech.loc.npy": {
+      "size": 1002480,
+      "hash": "122533546c9cab815cac324a1467a708e7660a669d3b8c487ef4dc6d7209f970"
+    },
+    "R05/lock.speech.npy": {
+      "size": 250716,
+      "hash": "31648f5517093f66d049060d45fa0f03bf33aea679aa847b2605919055d36d68"
+    },
+    "R05/lock.text.npy": {
+      "size": 250716,
+      "hash": "e89e63cb3a42b00e8f2228ad2be9936e8b02b9454b289fd6945cee3a4b5ceb9d"
+    },
+    "R05/lock.truepeak.npy": {
+      "size": 250716,
+      "hash": "8e6685cf93c017e8d5542c6b0bc44debe2337e2b729412b0bd73c3d0a921526b"
+    },
+    "R05/lock.truepoint.npy": {
+      "size": 250716,
+      "hash": "4794742bb52b45d652e99bc73252e9ae5262d4806c7229211e0d82a7ba432bea"
+    },
+    "R05/lock.truestable.npy": {
+      "size": 250716,
+      "hash": "3e5ae7f4472913ab9d30e432809bff0adf411bb9cdeb74b3501b7995c2326007"
+    },
+    "R05/lock.widepeak.npy": {
+      "size": 250716,
+      "hash": "36ec9de1b4b8cbd9fb19131516f36783c0e65eeb2ad661caea3bc823f0341874"
+    },
+    "R05/lock.widepoint.npy": {
+      "size": 250716,
+      "hash": "d939874582b955790fb93abe4666ecf182134dc447725a44227d3d7cf1676e36"
+    },
+    "R05/lock.widestable.npy": {
+      "size": 250716,
+      "hash": "b30373856cf044be10fadefcf902cb2e83708e0a9918616a2abad4d1643c1498"
+    },
+    "R05/lock.wrongboth.npy": {
+      "size": 250716,
+      "hash": "5cab17292b04f80f7e189e6331258f0a806fd13722a0ba4f2a7eb6b97b3a3ad2"
+    },
+    "R05/lock.wrongspeech.npy": {
+      "size": 250716,
+      "hash": "bad5cc7f1a021e12ee0999d6c3ffdebbd1ff940d587f7b59ab9b46db1a6d3bf1"
+    },
+    "R05/lock_legacy.json": {
+      "size": 59318,
+      "hash": "887e2a8399c89953de6352af0f2f19f3ef7bf1a34ea4a9711348f33cbaf31a51"
+    },
+    "R05/lock_report.json": {
+      "size": 156155,
+      "hash": "66d4b8e2ab48df7fa0b7cbdb61a265150173dede7e5acee40f2a64f6361282d5"
+    },
+    "R05/lockdelta.json": {
+      "size": 1086,
+      "hash": "a5fd0599e4ef9ed29a9ac5df5f40b0d7755aea04a1787c1e80f4a14546535d17"
+    },
+    "R05/metric.py": {
+      "size": 4095,
+      "hash": "ca72ea7b24238e22132f91107fdfb703b67f53bf739ab403e04e46f28fe7034f"
+    },
+    "R05/metric1_1000.pt": {
+      "size": 6187673,
+      "hash": "8562afd0f02addc13a1d0ffd17e5f38e4e2b181ebc80c8bb74a086973a452e8d"
+    },
+    "R05/metric1_1200.pt": {
+      "size": 6187673,
+      "hash": "df3ffd6b1be0278378ff705ed469f0b4fa8d289c9c426daf037b28d1e502ba70"
+    },
+    "R05/metric1_1400.pt": {
+      "size": 6187673,
+      "hash": "90d056d05eadc899242ef687fb19acb930ca38e2f7fc4ed2db5c8be51dfa0379"
+    },
+    "R05/metric1_200.pt": {
+      "size": 6187655,
+      "hash": "a124fc21e920c706677c092c856f648f11f5448dd89851efdba1fd71f6e65aa5"
+    },
+    "R05/metric1_400.pt": {
+      "size": 6187655,
+      "hash": "a4f4803fb9b015035cadbd8cf5962d8418a7bd8b872f235b8e1005bcdac6f143"
+    },
+    "R05/metric1_600.pt": {
+      "size": 6187655,
+      "hash": "9a4335d4b56bc9768c2abf8a8caccadcccffa57276826ae7b969c39586aa8e0f"
+    },
+    "R05/metric1_800.pt": {
+      "size": 6187655,
+      "hash": "44c12d39c55e3a1c6b5fa2cba54049dea238c6f6d085360c8f86be8a6b6e269f"
+    },
+    "R05/mine/alias.audit.jsonl": {
+      "size": 6884,
+      "hash": "4471a72fcc73941018bac84810439d69af5e732f6831745085d814efa4288a1e"
+    },
+    "R05/mine/alias.jsonl": {
+      "size": 16197,
+      "hash": "9e73a72cb90551264deea4ce0096b9da718f078ff6a6b878e8f1812f87dac1fd"
+    },
+    "R05/mine/alias_check.py": {
+      "size": 1501,
+      "hash": "21d345588ce0d52d23e2125176fe3b2351cbfba295477890e60123fb0fdd8e65"
+    },
+    "R05/mine/audit.py": {
+      "size": 1584,
+      "hash": "32a5157c1a0338439d6280e7aefc6de47ff75cf4e060eb5bee0ef59ece18b10c"
+    },
+    "R05/mine/blind.py": {
+      "size": 482,
+      "hash": "ecd8e97fd4d5009961f6223ce069722b293715043da4e9c6885399373994cc39"
+    },
+    "R05/mine/cash.jsonl": {
+      "size": 11066,
+      "hash": "29497d66012e542d8c55bc7ea4b014c4401ce61d50a2038f578a75d145834d14"
+    },
+    "R05/mine/cash.py": {
+      "size": 1329,
+      "hash": "888290652f81ba0210bd187d26b225400635bdd628440d116e7659bba6aa1aad"
+    },
+    "R05/mine/cash_align.py": {
+      "size": 846,
+      "hash": "93dd5d18090fad7c106eb9f755f3ef4ec2befbbc064a2ab404c4d79002ad1417"
+    },
+    "R05/mine/cash_filter.py": {
+      "size": 1874,
+      "hash": "81ee573f96a1c5c344536e3bb4105b26948d5778993eef816dce3e14b0eda75a"
+    },
+    "R05/mine/cash_score.py": {
+      "size": 1109,
+      "hash": "a792057e7bcf4b9a814f1521019ff7bc709441971cf273cdd64aec52e211d2d7"
+    },
+    "R05/mine/cashgold.jsonl": {
+      "size": 8862,
+      "hash": "1aeac9d6d9cdcf8ab3752078250f2249755ad18d69540f01ec58ca4697822c37"
+    },
+    "R05/mine/cashgold.v2.jsonl": {
+      "size": 9221,
+      "hash": "f29c2e5d84680e4e843bf7b50aaf920f6141ce2a347adc77e638c86e4e50df93"
+    },
+    "R05/mine/cashinputs.jsonl": {
+      "size": 4625,
+      "hash": "64f3b75f954cd51fab7e38e39b0f23d61a42949b5b2cd167867a9a1ce3df7376"
+    },
+    "R05/mine/cashscores.jsonl": {
+      "size": 43673,
+      "hash": "01c936195a8d83f1f15df1f162108f07cc8ac4ee488a9ff2871d1df27b8e25c7"
+    },
+    "R05/mine/draw.py": {
+      "size": 3141,
+      "hash": "7e9118a4c20b069bcd25cf8b63a07c4bb96f1653303e52e25440328269e5606a"
+    },
+    "R05/mine/evidence.py": {
+      "size": 1389,
+      "hash": "39e8c15a232f119b9ae7fa70b14e25fb975d009cd717ee4c7fe0ce1602ddccb5"
+    },
+    "R05/mine/extra.jsonl": {
+      "size": 11249,
+      "hash": "8842b0cd0927f16249753dfa353ecb7deac06efaf8f63f7e5e04c757a88459de"
+    },
+    "R05/mine/extra.py": {
+      "size": 1485,
+      "hash": "d8a7c44eed2c8b01fb9c80969fadb8a77f1396e9b652470190f4df8766f29976"
+    },
+    "R05/mine/filter.py": {
+      "size": 1770,
+      "hash": "1e0824e63d633dcf45a6141edf5738351e2f59efd31d3f05eea169c85fe18f0f"
+    },
+    "R05/mine/gold.jsonl": {
+      "size": 213494,
+      "hash": "34ece7a7e0d1afc42fc99fa24d9da42183d815fbb35080d773e6b5821a3764a8"
+    },
+    "R05/mine/inputs.jsonl": {
+      "size": 10452,
+      "hash": "4b58365570b1cb193500f6a0d342f36d5abffef98159df61f5d7390e3f3993ec"
+    },
+    "R05/mine/inspect_alias.py": {
+      "size": 3602,
+      "hash": "4e928f6a146ebfab7525f4020a5a0bba9865220f8de6081c25bf31cb280d0d1c"
+    },
+    "R05/mine/judge.py": {
+      "size": 4446,
+      "hash": "ac3edb503210f6eb2a2a7fc49d4f506cbb7ecce79552c2717a358cd3365ddd19"
+    },
+    "R05/mine/labels.py": {
+      "size": 4371,
+      "hash": "8e6d76e9f391e6bb43df24bed6a0e07c428ff594b46ec82086876c9ee870a4db"
+    },
+    "R05/mine/listen_pack.py": {
+      "size": 2393,
+      "hash": "aa7155b081114144865711b0ff3c6d0d70fe5a38666c7f487706bd9c887efdf5"
+    },
+    "R05/mine/m0.jsonl": {
+      "size": 34501,
+      "hash": "4e719698e40efe4b031eaf3101c157416ac84da3895017cc6af1ff9721662cd2"
+    },
+    "R05/mine/minisplit.jsonl": {
+      "size": 4678,
+      "hash": "31d15c60dfa97f055bf225aa6107c734a77ed5f100cb4968de9627bf68f75714"
+    },
+    "R05/mine/panel.phones.jsonl": {
+      "size": 4296,
+      "hash": "c98969ce1b426a7d61ed9d9ce58a46b17b1a4a782b420bb79b8c530d1178b361"
+    },
+    "R05/mine/panel.py": {
+      "size": 2175,
+      "hash": "ad3823bfec40c1455681f7f62b2a508fd6a4d3f2defe73bac4e577dec17e2128"
+    },
+    "R05/mine/play.py": {
+      "size": 521,
+      "hash": "4d4c1acf0568b35e03d1214046759b55627a3dd73f448c467cae7781e8d950dd"
+    },
+    "R05/mine/probe.bad.py": {
+      "size": 3642,
+      "hash": "2c0a071c6b4e9898d157e0909b4df89dc8413d835c372e23548da29f02375420"
+    },
+    "R05/mine/probe.py": {
+      "size": 3754,
+      "hash": "bf5bfb108c33fe7e5734841a6f1ce2eaee9445a2ad21ba53202412a9d6a9bc86"
+    },
+    "R05/mine/probe_cut.py": {
+      "size": 703,
+      "hash": "52f65c515eff326e2713eabf66b5a45972a8daf89d81b863b57460d3f174f21b"
+    },
+    "R05/mine/queries.jsonl": {
+      "size": 1530,
+      "hash": "38b2a3dcc0d989c07f5d4b9635998a319454f495a8a03403825f8bea187e5fae"
+    },
+    "R05/mine/speech.audit.jsonl": {
+      "size": 23247,
+      "hash": "f1cdb7401b6ed77eb31be233a157f645a1b449b93658dd270142f44b52f746c5"
+    },
+    "R05/mine/strata.jsonl": {
+      "size": 45315,
+      "hash": "67ea574bb3d3f3dce4d26f84a8d47ee0b4b630b1c296ef36404e4fef36bed1b3"
+    },
+    "R05/mine.both.loc.npy": {
+      "size": 11328,
+      "hash": "11045655a040a2689bfe17860ea2cffa3e2e2659f72d1523993c88621761d0ae"
+    },
+    "R05/mine.both.npy": {
+      "size": 2928,
+      "hash": "134aef341585445f8008a66e232b68d1e6dc36b9b93c7866564eddccd0c03e48"
+    },
+    "R05/mine.context1e1400.bg.npy": {
+      "size": 9088,
+      "hash": "6804c7e76ccb8b11c4cd048ff1faff3350286694139b12ea313c95e69ead3fd7"
+    },
+    "R05/mine.context1e1400.loc.npy": {
+      "size": 11328,
+      "hash": "658a29c5f3298427c176751755c6b56ba687de3bd406c147fec3984676b3603b"
+    },
+    "R05/mine.context1e1400.npy": {
+      "size": 2928,
+      "hash": "922acfcb33662be11b6f4d3f661e56d37c4fb77353932413edc89e4c85c952e4"
+    },
+    "R05/mine.context1e1400z.npy": {
+      "size": 2928,
+      "hash": "f7631d1af1f8553378ebcb03afdee86c0dfd31db85152aa339fd28dbe0dd8fdb"
+    },
+    "R05/mine.direct1e1400.bg.npy": {
+      "size": 9088,
+      "hash": "2e13b552c2198e57409c9fe3595b9d69b123777ed042b3675c43d85b329bed38"
+    },
+    "R05/mine.direct1e1400.loc.npy": {
+      "size": 11328,
+      "hash": "658a29c5f3298427c176751755c6b56ba687de3bd406c147fec3984676b3603b"
+    },
+    "R05/mine.direct1e1400.npy": {
+      "size": 2928,
+      "hash": "cdccdc38c3cf64667a57fdb58d2ad023a9cc4fa09ebfe05707f872ae81f37365"
+    },
+    "R05/mine.direct1e1400z.npy": {
+      "size": 2928,
+      "hash": "68e3f33026e1d719dbf29d3fc542c2e7448e4819bc8306e038e3483269a710c7"
+    },
+    "R05/mine.label1e1400.bg.npy": {
+      "size": 9088,
+      "hash": "efd99a5bda4515316d157b9e0253d3e19d4433f4a5225d35ae4f4059c6d15463"
+    },
+    "R05/mine.label1e1400.loc.npy": {
+      "size": 11328,
+      "hash": "af58b05a97476161293bf1d1aef1af0867cf5aedcec771d9260dbef2476f93c8"
+    },
+    "R05/mine.label1e1400.npy": {
+      "size": 2928,
+      "hash": "05e30bbf5c8481a772b9b68a3ad10ad0dc82c3d94e0da01f7a5e4755106a6e1e"
+    },
+    "R05/mine.label1e1400z.npy": {
+      "size": 2928,
+      "hash": "e94245b2fa391c0a339d02a0398dac685ae54a982a836eeaf5ac02b8b997c9af"
+    },
+    "R05/mine.many2200.loc.npy": {
+      "size": 11328,
+      "hash": "11045655a040a2689bfe17860ea2cffa3e2e2659f72d1523993c88621761d0ae"
+    },
+    "R05/mine.many2200.npy": {
+      "size": 2928,
+      "hash": "6c77861c9d10234fd7c4d6687a6acafab2a075f574904a556e584c6bfa5cba86"
+    },
+    "R05/mine.many2200z.npy": {
+      "size": 2928,
+      "hash": "7df22402473fd6eea3e4f046142d97ea7e897ac214480e08e8feaf020e588394"
+    },
+    "R05/mine.one2200.loc.npy": {
+      "size": 11328,
+      "hash": "11045655a040a2689bfe17860ea2cffa3e2e2659f72d1523993c88621761d0ae"
+    },
+    "R05/mine.one2200.npy": {
+      "size": 2928,
+      "hash": "fe904736f921e16e88ae7c9f3f5f9fec83f6f6aef265218cc36530251b4e5ac7"
+    },
+    "R05/mine.one2200z.npy": {
+      "size": 2928,
+      "hash": "6e1b74c2b8216cecbbe03b198727c48a0b43d53929d279fc00889d8fcebe39a4"
+    },
+    "R05/mine.speech.loc.npy": {
+      "size": 11328,
+      "hash": "11045655a040a2689bfe17860ea2cffa3e2e2659f72d1523993c88621761d0ae"
+    },
+    "R05/mine.speech.npy": {
+      "size": 2928,
+      "hash": "e572114b086cd8b5f4728e425739e6ee16024547e9c431201cd6b5ae0831aca1"
+    },
+    "R05/mine.text.npy": {
+      "size": 2928,
+      "hash": "527763ca048d8388876ff91e4f611c036b97edcba78fe836dafb62c9207d638c"
+    },
+    "R05/noalias/ctc1.pt": {
+      "size": 12535823,
+      "hash": "b271f84e67f79dd1bd914fb81f930ba66434f88d11e3f9aab035a4ce67857bc3"
+    },
+    "R05/noalias/ctc2.pt": {
+      "size": 12535823,
+      "hash": "596ce3e7f279937be2dcb5b509bb7ac54dc87600b4c3162f496bb6398bc64a2d"
+    },
+    "R05/noalias/ctc3.pt": {
+      "size": 12535823,
+      "hash": "19690a769d9cbc86c507dad57aa96b9ae0cfbe49a94d187223d383ba747a944f"
+    },
+    "R05/noalias/ctc4.pt": {
+      "size": 12535823,
+      "hash": "f70fed373687c9da072ea88b7f7be20e195b38561932d78d0d604f2e95bf1abb"
+    },
+    "R05/noalias/ctc5.pt": {
+      "size": 12535823,
+      "hash": "3f1f68270849c3d60346deec3babd23f7bdfa1c03922da929833e705e1ad05a4"
+    },
+    "R05/noalias/ctc6.pt": {
+      "size": 12535823,
+      "hash": "1498eba0e07bcf5e75477f9a7e7c80617a8c6ffe08259367afcd4125850e6fbb"
+    },
+    "R05/noalias/ctc7.pt": {
+      "size": 12535823,
+      "hash": "f9db45792c2fc4ab5ab1f64dc764b64d4bb6f06bbc259294d951c0e3302d2a6f"
+    },
+    "R05/noalias/local1200.pt": {
+      "size": 6736281,
+      "hash": "8b4a618618c75d9d85293c819e8e1ce91095f9e401d8d36eb4baef8c14b8a659"
+    },
+    "R05/noalias/local1600.pt": {
+      "size": 6736281,
+      "hash": "7be7d543c736723f35d15e67380abaa0ada59d836d59b6304b1915f487894f7e"
+    },
+    "R05/noalias/local2000.pt": {
+      "size": 6736281,
+      "hash": "c69775396d092800f7d3505d00e3949e39d6055eb75deb72184e6f137209bb40"
+    },
+    "R05/noalias/local2200.pt": {
+      "size": 6736281,
+      "hash": "c1709bcc63f140f42ae0740f8ba65dcaf0b904d8918480f1147ab25917b54120"
+    },
+    "R05/noalias/local400.pt": {
+      "size": 6736253,
+      "hash": "3c41ad5505eefb0174c7439ec5798ac909fa9f522d7804820108304649b53d13"
+    },
+    "R05/noalias/local800.pt": {
+      "size": 6736253,
+      "hash": "d8980ca3baec5a38bcae5a7351f889bb0023a608df2ed95f3aed2b8f4275df64"
+    },
+    "R05/noalias/metric1_1000.pt": {
+      "size": 6187673,
+      "hash": "254c234aab9d6de02f52f670001dfb5755f5e437f9a8a508657e46e5c86fd363"
+    },
+    "R05/noalias/metric1_1200.pt": {
+      "size": 6187673,
+      "hash": "7743a4feb07db2507077ed7958de28f21361de0b75e77b0f9d073fd617aca4b1"
+    },
+    "R05/noalias/metric1_1400.pt": {
+      "size": 6187673,
+      "hash": "cd61e74c3b67d64d266a6189f172d66b30e47bb1ad07c9a54bcefa4abd0b40c3"
+    },
+    "R05/noalias/metric1_200.pt": {
+      "size": 6187655,
+      "hash": "3a851ebb0b8b93af14116f2839664e166fda2c4bc97bd70dd635176693558b6d"
+    },
+    "R05/noalias/metric1_400.pt": {
+      "size": 6187655,
+      "hash": "9844bb147689f132b021be3d878a161344475b9489daf5731e3f126aa870de54"
+    },
+    "R05/noalias/metric1_600.pt": {
+      "size": 6187655,
+      "hash": "01eae6ef5456e4d3909a74aa207c167472c71e84e8b3d72134775f62719d85d7"
+    },
+    "R05/noalias/metric1_800.pt": {
+      "size": 6187655,
+      "hash": "69691dedc50032aff882482b4a7d48861a5f9731b44dae3327ebd72483a31010"
+    },
+    "R05/noalias/resume.pt": {
+      "size": 37586477,
+      "hash": "bf77902a05e522b2bb60361015c58408686dd3f01ab5b29c34da0efc3482bba4"
+    },
+    "R05/old.py": {
+      "size": 1157,
+      "hash": "ee08a3a18df33ad72c39ac65066a6050abaa96bf17b8fa8306d796ce68ee111e"
+    },
+    "R05/pair1200.pt": {
+      "size": 6187601,
+      "hash": "ff4ed00cf4ac98030ff1223fb134110e361663a26b6a419c6055d91005bc361f"
+    },
+    "R05/pair1600.pt": {
+      "size": 6187601,
+      "hash": "2a21ac490d8c1eb65072b85deaec2d95f88b819a3168f24be624bb70b7a23215"
+    },
+    "R05/pair1700.pt": {
+      "size": 6187601,
+      "hash": "e8d9bdadbadfa9226ef6164998096bd27185a37ab92abc9ef563a6b1795e32a5"
+    },
+    "R05/pair400.pt": {
+      "size": 6187007,
+      "hash": "57c74502d5d22de05fa4e1098f569a1f5241dffda8607041409527cca11d5f1d"
+    },
+    "R05/pair800.pt": {
+      "size": 6187007,
+      "hash": "f8b07dd5b57e8461edf350f9a97d19c507e85ca55219913816b58a4746aab704"
+    },
+    "R05/paired.py": {
+      "size": 3680,
+      "hash": "c0c37fb90ee27c6517f3bd297d14595a0f396a02daa3cd1cbbeb7146078d733c"
+    },
+    "R05/panel/alternate.py": {
+      "size": 1748,
+      "hash": "0b44274e24744b748808116ad3c7212302abbd44689c7b2ce4d9428b3f65e965"
+    },
+    "R05/panel/audit_panel.py": {
+      "size": 4483,
+      "hash": "bbbdfeef73a1abb3423190cc212ffda8ed22c6cd38d3e777345e6d60f913568c"
+    },
+    "R05/panel/create.py": {
+      "size": 9406,
+      "hash": "c8aaf1f7f837805f56b999d49ea7ec545b333fbaea889988273ec743862bcac6"
+    },
+    "R05/panel/delta.py": {
+      "size": 2173,
+      "hash": "18d8084e0e50320f92ae44f67c3c6f8c0467ce8a91a486a4eef287892984b8ce"
+    },
+    "R05/panel/dev.alternate.jsonl": {
+      "size": 16652,
+      "hash": "fb1893d814db4627ee92f2c79a529ad6bca6ba954a34ca0ed227df20f34e2b82"
+    },
+    "R05/panel/dev.gold.jsonl": {
+      "size": 270676,
+      "hash": "c4e1544ba4a4d3625eb437c449fe26319664440e28e3a9157dfd21f26b09f3b5"
+    },
+    "R05/panel/dev.inputs.jsonl": {
+      "size": 173487,
+      "hash": "50a3f7604f9e4b988af546f7348f8a98181bc375d822f44632b91ce93bca90fd"
+    },
+    "R05/panel/dev.queries.jsonl": {
+      "size": 10272,
+      "hash": "4225bc6217645fb09386f2255458be2ae4b5ed8c947bcddf10fa5ddd05b1d203"
+    },
+    "R05/panel/ear.py": {
+      "size": 1976,
+      "hash": "4506b5074494c6e4a394a40367a92f69f16daeb357fbcdb75a9046bea30b8db8"
+    },
+    "R05/panel/ear_false.py": {
+      "size": 869,
+      "hash": "c832733c0a5c4fc2ec5d1614e9d7f68638ca1c59146ea9227eaefaf2d274e93f"
+    },
+    "R05/panel/ear_labels.jsonl": {
+      "size": 10252,
+      "hash": "6abfcfc983a0943fcb31a90a1ab6cd6a434a3a57ffdb2622686a6913deed09f5"
+    },
+    "R05/panel/ear_page.py": {
+      "size": 4431,
+      "hash": "8d1fd1c9e4e199b31267c20a7fddd5ed86a3d49b4ce7400b810427dfd923f177"
+    },
+    "R05/panel/ear_score.py": {
+      "size": 3386,
+      "hash": "86a4a78d3fd3501b0ea530f84d6cdb57e16f9cecc4c13637e727f98f579bb7cf"
+    },
+    "R05/panel/freq.gold.jsonl": {
+      "size": 386477,
+      "hash": "8d0c05c096bb1c056eba5c7191bd6793c3fc8508913159da7cf0ef9dbf5fd64d"
+    },
+    "R05/panel/freq.inputs.jsonl": {
+      "size": 254728,
+      "hash": "c6ee24598c0ab42e240fb3b00411c1aaf3c775d31b5016f3572404d68137e5f5"
+    },
+    "R05/panel/freq.queries.jsonl": {
+      "size": 10434,
+      "hash": "a4ffa05cfdf6c7d980e1a7411e38f8e4b4a3e49343999c2cad961459dc6cc7fb"
+    },
+    "R05/panel/freqdev.gold.jsonl": {
+      "size": 178891,
+      "hash": "0cb7333546fc570a4961582d3c53acefd2f6ff3dc0b25af60caf1726f855c62a"
+    },
+    "R05/panel/freqdev.inputs.jsonl": {
+      "size": 118839,
+      "hash": "36c85fef3cc2b9c86be47feb0098ba57da5b1733f4e95d55fe54a3969823dc67"
+    },
+    "R05/panel/freqdev.queries.jsonl": {
+      "size": 10272,
+      "hash": "4225bc6217645fb09386f2255458be2ae4b5ed8c947bcddf10fa5ddd05b1d203"
+    },
+    "R05/panel/frequency.py": {
+      "size": 2913,
+      "hash": "d4ad8840339ff27396489668e2253bea9ef93f4e581f675331f838e49670d0ab"
+    },
+    "R05/panel/fresh.answers.jsonl": {
+      "size": 74870,
+      "hash": "e210d35841570bb51631cc859e7fbe45f3a4258a47dbe715aacc8e68ff7f28fb"
+    },
+    "R05/panel/fresh.inputs.jsonl": {
+      "size": 210651,
+      "hash": "4d172ae4087df53c3870090df54732ad21651589eba6c52cf90e3916e24df4b8"
+    },
+    "R05/panel/lock.alternate.jsonl": {
+      "size": 17034,
+      "hash": "c786adc7223011cf0e5247a658e1b6e667ed60d30c4daf027d5b72d1c98f0aba"
+    },
+    "R05/panel/lock.gold.jsonl": {
+      "size": 274356,
+      "hash": "e65425401d216e388152c0ea94aa8081d84f922ad62bc478a0a9c8f1daccede2"
+    },
+    "R05/panel/lock.inputs.jsonl": {
+      "size": 174353,
+      "hash": "5e0adb62a67a8f9c88bd246941b5089d896e2cd86577d80ad44a88059096229e"
+    },
+    "R05/panel/lock.queries.jsonl": {
+      "size": 10434,
+      "hash": "a4ffa05cfdf6c7d980e1a7411e38f8e4b4a3e49343999c2cad961459dc6cc7fb"
+    },
+    "R05/panel/score.py": {
+      "size": 6486,
+      "hash": "53c3f81e302abdce89f63e2d33aca5b9b4b60fa7b9a9070d4faac4471f7d96f6"
+    },
+    "R05/panel/scorefreq.py": {
+      "size": 6738,
+      "hash": "80107694f2509aad7b5463b269d023afb8d0f6dc8c505a8ceaf6676a8b83edee"
+    },
+    "R05/panel/senses.py": {
+      "size": 4628,
+      "hash": "4a361a230dd81afd7a9103ca523ae0332f565295fa183a40967b9d0c64c3ce0f"
+    },
+    "R05/panel/vault.answers.jsonl": {
+      "size": 272619,
+      "hash": "5465d13bd8f1ccddbe01b48e7a43392b7cbeda181a235a14e52e66f42eea565a"
+    },
+    "R05/panel/vault.inputs.jsonl": {
+      "size": 763122,
+      "hash": "aa31f30a59c873a215b1c2ed8209851b50e0dab7d07831fca798fd842c7a9a66"
+    },
+    "R05/passage.py": {
+      "size": 4779,
+      "hash": "59dacaf879db6015dfed80d3a6e36641cb7101f69ec39e190d82accb4bdc3d73"
+    },
+    "R05/placebo/ctc1.pt": {
+      "size": 12546063,
+      "hash": "5318f5e18b29458d87a5282f56412e4432a9bf2355690ade0f64509bc585f99e"
+    },
+    "R05/placebo/ctc2.pt": {
+      "size": 12546063,
+      "hash": "f51c0e9f502f227ffa1832242e47c234fe70537625c4ce09d7c9740858812171"
+    },
+    "R05/placebo/ctc3.pt": {
+      "size": 12546063,
+      "hash": "0d1e6d20ee16c70eda32887febbff10f654b710fd79c14444701c56eea81b409"
+    },
+    "R05/placebo/ctc4.pt": {
+      "size": 12546063,
+      "hash": "437f396d260ee19a246692687686d6e23542f6fd7c9551b38379589b60111069"
+    },
+    "R05/placebo/ctc5.pt": {
+      "size": 12546063,
+      "hash": "ea5da145ec67907283c19960e2adc50caabb2ce0066eaf21cd04a27a9fa974dd"
+    },
+    "R05/placebo/ctc6.pt": {
+      "size": 12546063,
+      "hash": "efbf8bb7d1b4285b413ea953cbcbf03e6a8a64e67fb8cf15e71fd89a1774a63e"
+    },
+    "R05/placebo/ctc7.pt": {
+      "size": 12546063,
+      "hash": "bc1cf57d71da515a957a07d2ea115f1ec79dd6b10dd11f76fdd5a386f1a08e00"
+    },
+    "R05/placebo/local1200.pt": {
+      "size": 6736281,
+      "hash": "2654535f3b44bc8a9d5e3614992a6ee387e02b54291878f15e89d0c6507ce9bb"
+    },
+    "R05/placebo/local1600.pt": {
+      "size": 6736281,
+      "hash": "18e06f640d267320a700539bbea9c75c9e80f4d2d4381e00ab7819ef5c9906a1"
+    },
+    "R05/placebo/local2000.pt": {
+      "size": 6736281,
+      "hash": "4175a47f34f928b521b291841b7673e6746ecf9a4d20c43d4f1d7a3898f79be3"
+    },
+    "R05/placebo/local2200.pt": {
+      "size": 6736281,
+      "hash": "b3fb8737f376aa61e9efec116042666b79383bb5c7cb0d0d87175441b76e18f6"
+    },
+    "R05/placebo/local400.pt": {
+      "size": 6736253,
+      "hash": "5e2975dd422788d62593a81ef8ed60c8090b764cd180d1ba23cdec221246bb45"
+    },
+    "R05/placebo/local800.pt": {
+      "size": 6736253,
+      "hash": "84d747928e8a977f2528a3d3522c98ba54ae2ca629ea62fd4a8ae05b054c88c0"
+    },
+    "R05/placebo/metric1_1000.pt": {
+      "size": 6187673,
+      "hash": "76aee650449d71ca0c7330fea90d1e607aa008bd4a3dc3e38a1c290a0dbd0d52"
+    },
+    "R05/placebo/metric1_1200.pt": {
+      "size": 6187673,
+      "hash": "15370100231c251dd6d75f822d36f72965ed5afdce0255ed4d991540829efebe"
+    },
+    "R05/placebo/metric1_1400.pt": {
+      "size": 6187673,
+      "hash": "797d42e0eabb4e5348684f478bcb9bab69528c51e03f2e4df526b6c2e9dbe83e"
+    },
+    "R05/placebo/metric1_200.pt": {
+      "size": 6187655,
+      "hash": "25bab5b7ae04da81b06c915df3367d24d4f775d13a8e08345875c71aaef2c71a"
+    },
+    "R05/placebo/metric1_400.pt": {
+      "size": 6187655,
+      "hash": "ec62ed9210954e1a467a09f465df9c630507f6ad7d8286f4c9f03c79b6cf6a30"
+    },
+    "R05/placebo/metric1_600.pt": {
+      "size": 6187655,
+      "hash": "53f5a3725765a3d245eb588d5490206b891730d71308a71de7a79781c240d31d"
+    },
+    "R05/placebo/metric1_800.pt": {
+      "size": 6187655,
+      "hash": "1c75d52d92f61d81bb3c032fc527a3b386b5438e87c6797690a7711f2880f744"
+    },
+    "R05/placebo/resume.pt": {
+      "size": 37617197,
+      "hash": "c55d5f45d34a51c91e2cc8908bfc50c491cff67f749f4f72eb4c467998c2ee79"
+    },
+    "R05/prefix.json": {
+      "size": 1898,
+      "hash": "887e63ef8f57ba60ee61ab640282a91fb5ef521efe24c2b2209a506edc7e56b9"
+    },
+    "R05/prefix.py": {
+      "size": 3111,
+      "hash": "19de9615704f36f5305ba201837385403e8afb9bda6bb3eff6de16b756aee39e"
+    },
+    "R05/prefix.stats.pt": {
+      "size": 42829,
+      "hash": "703114504d7058c43ec961be1bdf9ed158cb69bc6d7c87e09518917df8331106"
+    },
+    "R05/qbe.py": {
+      "size": 3188,
+      "hash": "66c4d62654c1884b4d0df7f65a527437f66ee65fd68a8999c3843d1ebd2477fc"
+    },
+    "R05/report.py": {
+      "size": 1865,
+      "hash": "e5405fa5521b547c08d324204dcf71f393dc131bb2a9f6f5ab4c3902b37119f7"
+    },
+    "R05/resample.py": {
+      "size": 1932,
+      "hash": "063a3b76bfd9ed6047209453d952c9fa864e43f2911f63e99478a4f567a9836e"
+    },
+    "R05/resume.pt": {
+      "size": 37623341,
+      "hash": "7e97da282ce976536acf6641d55d6cdb540dd9a2a13bca142c94c15f92473e4f"
+    },
+    "R05/runtime5.bg.pt": {
+      "size": 93690327,
+      "hash": "edfcab7781155bc53914ddf2fafe961b42712a081fb04edc656068963f603f4b"
+    },
+    "R05/runtime5.dev.pt": {
+      "size": 765646,
+      "hash": "175196bca92f63d1508e49a3b7be40090fd9ebfd158e8b6c304467fcf22ffa58"
+    },
+    "R05/runtime5.lock.pt": {
+      "size": 778391,
+      "hash": "3e07eedcf137f3669b07ea4f3d7d088f88643f7febd1a1b2aef98cfbd7871046"
+    },
+    "R05/runtime5.py": {
+      "size": 10654,
+      "hash": "ab4888a2949d968c170b879c6768b7a78cab38ab4b55f68cb712e9918ae7d984"
+    },
+    "R05/runtime5.py.v1": {
+      "size": 9570,
+      "hash": "2aa4e6bac44cbcd276eb440aa6789d71197e805fa7245ada0598cbd583b41c25"
+    },
+    "R05/safety.json": {
+      "size": 6192,
+      "hash": "58c6b1288b31deed7388ce38baf601264225b4445a5ba74b5014c591180bab08"
+    },
+    "R05/secondlook.py": {
+      "size": 1155,
+      "hash": "a0b503a8658e6fd157141195cd5406e5d28713bff759c6a53655122001ff420d"
+    },
+    "R05/segments.json": {
+      "size": 1068512,
+      "hash": "b1979de98fe779757d0fce9e33a0ab9c1a8c209d1d69a839f20537703a33ada5"
+    },
+    "R05/sensecheck.json": {
+      "size": 1278,
+      "hash": "b96dc14a4f37dbc3ca1f0bcc3f68c6e7d9ee756e7e499a9e73064150cbe87311"
+    },
+    "R05/temporary.json": {
+      "size": 6613,
+      "hash": "a2248588eef62df8bc5e6439d68e84563302e3495a8d3439fc53b4973ed67b6a"
+    },
+    "R05/tolerance.json": {
+      "size": 2332,
+      "hash": "135a13829c9ebc84de8efd6b87b5a53fc8e096c1b7f584a8fce2d9e6318d2d32"
+    },
+    "R05/tolerance.py": {
+      "size": 2034,
+      "hash": "a03c645b99c21c2f6ab1f8590555db76a829ac1465aa1284c684df07e1673e2f"
+    },
+    "R05/train.ids": {
+      "size": 175545,
+      "hash": "8ef39b0c788a9b2f5ad6facf78ca2afc6e9da9ce137b83d3c26921e1d15d15e9"
+    },
+    "R05/warp.py": {
+      "size": 2087,
+      "hash": "032b85f7a5dd4e7febce54c583be6e9e0861236ec21929db746e4faf38b21f89"
+    },
+    "R05/where.py": {
+      "size": 1285,
+      "hash": "9bcc222d981473dc5cc563d2a6003d24472261de10623a8045c509a403ba2713"
+    }
+  },
+  "older": {
+    "../Tiantai_ASR_R03/engine.py": {
+      "size": 11913,
+      "hash": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0"
+    },
+    "../Tiantai_ASR_R03/policy.json": {
+      "size": 147,
+      "hash": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b"
+    },
+    "R04/ep7.pt": {
+      "size": 13906615,
+      "hash": "08cd78b370fe259079c23c5c5b3973a28697bb086a255030bd30663094d65e21"
+    },
+    "R04/listen.py": {
+      "size": 5853,
+      "hash": "9c8d9c5a8da2acbe0b0fb0e2b0c5dd63f01e2091e0d228f07e5c800ef88aeab2"
+    },
+    "R04/reference.pt": {
+      "size": 24953457,
+      "hash": "eefd4a05c51389e3d8648f3920a76d4724761209bfd6bc6279cdcf4a88f9fd14"
+    },
+    "R04/safe.py": {
+      "size": 2620,
+      "hash": "18d371f348360bf1a0757e84d384872287d4228e806cc0008e0cdaa72e08cef7"
+    },
+    "R04/sounds.pt": {
+      "size": 25478181,
+      "hash": "be0e3a86e3e259030158419833dcdb896ad37c6474e78c7ba66b361227f836c0"
+    },
+    "R04/spot.pt": {
+      "size": 2651555,
+      "hash": "1f123b515dd5fe2d201cc4d84151f0712148bb53e0538475c51931ad228ffe6b"
+    }
+  }
+}

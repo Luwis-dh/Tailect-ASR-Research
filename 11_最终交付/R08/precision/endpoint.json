@@ -1,0 +1,96 @@
+{
+ "digest": "4049e1601b7d0d4f94bc3655f8f553d5875e4cc62f0e87ccd9b4bcde7b69a117",
+ "panels": {
+  "real": {
+   "after": {
+    "mel_bf16": 0,
+    "mel_count": 0,
+    "mel_fp32": 0,
+    "prompt_changed": 0
+   },
+   "before": {
+    "mel_bf16": 10,
+    "mel_count": 0,
+    "mel_fp32": 10,
+    "prompt_changed": 0
+   },
+   "n": 16
+  },
+  "synth_extra_0": {
+   "after": {
+    "mel_bf16": 0,
+    "mel_count": 0,
+    "mel_fp32": 0,
+    "prompt_changed": 0
+   },
+   "before": {
+    "mel_bf16": 11,
+    "mel_count": 0,
+    "mel_fp32": 11,
+    "prompt_changed": 0
+   },
+   "n": 11
+  },
+  "synth_extra_1": {
+   "after": {
+    "mel_bf16": 0,
+    "mel_count": 0,
+    "mel_fp32": 0,
+    "prompt_changed": 0
+   },
+   "before": {
+    "mel_bf16": 11,
+    "mel_count": 11,
+    "mel_fp32": 11,
+    "prompt_changed": 5
+   },
+   "n": 11
+  },
+  "synth_extra_159": {
+   "after": {
+    "mel_bf16": 0,
+    "mel_count": 0,
+    "mel_fp32": 0,
+    "prompt_changed": 0
+   },
+   "before": {
+    "mel_bf16": 11,
+    "mel_count": 11,
+    "mel_fp32": 11,
+    "prompt_changed": 5
+   },
+   "n": 11
+  },
+  "synth_extra_27": {
+   "after": {
+    "mel_bf16": 0,
+    "mel_count": 0,
+    "mel_fp32": 0,
+    "prompt_changed": 0
+   },
+   "before": {
+    "mel_bf16": 11,
+    "mel_count": 11,
+    "mel_fp32": 11,
+    "prompt_changed": 5
+   },
+   "n": 11
+  }
+ },
+ "processor": "a61f1fbfc06e3dfc63a2b8d15e3b29e98b032792c3fb7d0e01c04ca9c2181ffb",
+ "source": "bb5dfca681c28fb5cf2e57a6c6edf7ad1702efa333be851dfc718e9d8936a11f",
+ "synthetic_hops": [
+  11,
+  16,
+  20,
+  24,
+  96,
+  100,
+  101,
+  108,
+  199,
+  201,
+  204
+ ],
+ "torch": "2.8.0+cu128"
+}

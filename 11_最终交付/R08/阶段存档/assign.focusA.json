@@ -1,0 +1,344 @@
+{
+ "cold": {
+  "accidental_input": 1,
+  "accidental_output": 1,
+  "bank": 74,
+  "baseline": "aliaswrong.-0.5",
+  "models": {
+   "alias.-0.5": {
+    "alias_errors": 1100,
+    "alias_letters": 5848,
+    "all": {
+     "detected": 15,
+     "events": 57,
+     "fp": 10,
+     "fp_utterances": 10,
+     "macro": 0.28735632183908044,
+     "precision": 0.6,
+     "recall": 0.2631579,
+     "words": 15
+    },
+    "events_different_held": 0,
+    "exact": 42,
+    "factory": {
+     "detected": 2,
+     "events": 7,
+     "fp": 9,
+     "fp_utterances": 9,
+     "macro": 0.4,
+     "precision": 0.1818182,
+     "recall": 0.2857143,
+     "words": 5
+    },
+    "hits_different_held": 0,
+    "inserts_in_absent": 9,
+    "new": {
+     "detected": 13,
+     "events": 50,
+     "fp": 1,
+     "fp_utterances": 1,
+     "macro": 0.23103448275862068,
+     "precision": 0.9285714,
+     "recall": 0.26,
+     "words": 10
+    },
+    "orig_errors": 1061,
+    "orig_letters": 5872
+   },
+   "alias.-2.0": {
+    "alias_errors": 1125,
+    "alias_letters": 5848,
+    "all": {
+     "detected": 15,
+     "events": 57,
+     "fp": 23,
+     "fp_utterances": 23,
+     "macro": 0.28735632183908044,
+     "precision": 0.3947368,
+     "recall": 0.2631579,
+     "words": 15
+    },
+    "events_different_held": 0,
+    "exact": 42,
+    "factory": {
+     "detected": 2,
+     "events": 7,
+     "fp": 22,
+     "fp_utterances": 22,
+     "macro": 0.4,
+     "precision": 0.0833333,
+     "recall": 0.2857143,
+     "words": 5
+    },
+    "hits_different_held": 0,
+    "inserts_in_absent": 21,
+    "new": {
+     "detected": 13,
+     "events": 50,
+     "fp": 1,
+     "fp_utterances": 1,
+     "macro": 0.23103448275862068,
+     "precision": 0.9285714,
+     "recall": 0.26,
+     "words": 10
+    },
+    "orig_errors": 1082,
+    "orig_letters": 5872
+   },
+   "alias.0.75": {
+    "alias_errors": 1108,
+    "alias_letters": 5848,
+    "all": {
+     "detected": 4,
+     "events": 57,
+     "fp": 3,
+     "fp_utterances": 3,
+     "macro": 0.1578544061302682,
+     "precision": 0.5714286,
+     "recall": 0.0701754,
+     "words": 15
+    },
+    "events_different_held": 0,
+    "exact": 43,
+    "factory": {
+     "detected": 1,
+     "events": 7,
+     "fp": 3,
+     "fp_utterances": 3,
+     "macro": 0.2,
+     "precision": 0.25,
+     "recall": 0.1428571,
+     "words": 5
+    },
+    "hits_different_held": 0,
+    "inserts_in_absent": 3,
+    "new": {
+     "detected": 3,
+     "events": 50,
+     "fp": 0,
+     "fp_utterances": 0,
+     "macro": 0.1367816091954023,
+     "precision": 1.0,
+     "recall": 0.06,
+     "words": 10
+    },
+    "orig_errors": 1019,
+    "orig_letters": 5872
+   },
+   "aliaswrong.-0.5": {
+    "alias_errors": 1119,
+    "alias_letters": 5848,
+    "all": {
+     "detected": 0,
+     "events": 57,
+     "fp": 22,
+     "fp_utterances": 22,
+     "macro": 0.0,
+     "precision": 0.0,
+     "recall": 0.0,
+     "words": 15
+    },
+    "events_different_held": 0,
+    "exact": 41,
+    "factory": {
+     "detected": 0,
+     "events": 7,
+     "fp": 14,
+     "fp_utterances": 14,
+     "macro": 0.0,
+     "precision": 0.0,
+     "recall": 0.0,
+     "words": 5
+    },
+    "hits_different_held": 0,
+    "inserts_in_absent": 10,
+    "new": {
+     "detected": 0,
+     "events": 50,
+     "fp": 8,
+     "fp_utterances": 8,
+     "macro": 0.0,
+     "precision": 0.0,
+     "recall": 0.0,
+     "words": 10
+    },
+    "orig_errors": 1043,
+    "orig_letters": 5872
+   }
+  },
+  "overlap_removed": 27,
+  "sentences": 250,
+  "targets": 10
+ },
+ "proxy": {
+  "accidental_input": 0,
+  "accidental_output": 0,
+  "bank": 112,
+  "baseline": "aliaswrong.-0.5",
+  "models": {
+   "alias.-0.5": {
+    "alias_errors": 2877,
+    "alias_letters": 12802,
+    "all": {
+     "detected": 87,
+     "events": 199,
+     "fp": 78,
+     "fp_utterances": 78,
+     "macro": 0.4851558411826269,
+     "precision": 0.5272727,
+     "recall": 0.4371859,
+     "words": 112
+    },
+    "events_different_held": 0,
+    "exact": 106,
+    "factory": {
+     "detected": 0,
+     "events": 0,
+     "fp": 0,
+     "fp_utterances": 0,
+     "macro": null,
+     "precision": null,
+     "recall": null,
+     "words": 0
+    },
+    "hits_different_held": 0,
+    "inserts_in_absent": 47,
+    "new": {
+     "detected": 87,
+     "events": 199,
+     "fp": 78,
+     "fp_utterances": 78,
+     "macro": 0.4851558411826269,
+     "precision": 0.5272727,
+     "recall": 0.4371859,
+     "words": 112
+    },
+    "orig_errors": 2870,
+    "orig_letters": 13082
+   },
+   "alias.-2.0": {
+    "alias_errors": 2926,
+    "alias_letters": 12802,
+    "all": {
+     "detected": 93,
+     "events": 199,
+     "fp": 108,
+     "fp_utterances": 107,
+     "macro": 0.5357510792778649,
+     "precision": 0.4626866,
+     "recall": 0.4673367,
+     "words": 112
+    },
+    "events_different_held": 0,
+    "exact": 104,
+    "factory": {
+     "detected": 0,
+     "events": 0,
+     "fp": 0,
+     "fp_utterances": 0,
+     "macro": null,
+     "precision": null,
+     "recall": null,
+     "words": 0
+    },
+    "hits_different_held": 0,
+    "inserts_in_absent": 73,
+    "new": {
+     "detected": 93,
+     "events": 199,
+     "fp": 108,
+     "fp_utterances": 107,
+     "macro": 0.5357510792778649,
+     "precision": 0.4626866,
+     "recall": 0.4673367,
+     "words": 112
+    },
+    "orig_errors": 2942,
+    "orig_letters": 13082
+   },
+   "alias.0.75": {
+    "alias_errors": 2825,
+    "alias_letters": 12802,
+    "all": {
+     "detected": 53,
+     "events": 199,
+     "fp": 25,
+     "fp_utterances": 25,
+     "macro": 0.30127387493458924,
+     "precision": 0.6794872,
+     "recall": 0.2663317,
+     "words": 112
+    },
+    "events_different_held": 0,
+    "exact": 109,
+    "factory": {
+     "detected": 0,
+     "events": 0,
+     "fp": 0,
+     "fp_utterances": 0,
+     "macro": null,
+     "precision": null,
+     "recall": null,
+     "words": 0
+    },
+    "hits_different_held": 0,
+    "inserts_in_absent": 14,
+    "new": {
+     "detected": 53,
+     "events": 199,
+     "fp": 25,
+     "fp_utterances": 25,
+     "macro": 0.30127387493458924,
+     "precision": 0.6794872,
+     "recall": 0.2663317,
+     "words": 112
+    },
+    "orig_errors": 2605,
+    "orig_letters": 13082
+   },
+   "aliaswrong.-0.5": {
+    "alias_errors": 3016,
+    "alias_letters": 12802,
+    "all": {
+     "detected": 0,
+     "events": 199,
+     "fp": 164,
+     "fp_utterances": 158,
+     "macro": 0.0,
+     "precision": 0.0,
+     "recall": 0.0,
+     "words": 112
+    },
+    "events_different_held": 0,
+    "exact": 101,
+    "factory": {
+     "detected": 0,
+     "events": 0,
+     "fp": 0,
+     "fp_utterances": 0,
+     "macro": null,
+     "precision": null,
+     "recall": null,
+     "words": 0
+    },
+    "hits_different_held": 0,
+    "inserts_in_absent": 46,
+    "new": {
+     "detected": 0,
+     "events": 199,
+     "fp": 164,
+     "fp_utterances": 158,
+     "macro": 0.0,
+     "precision": 0.0,
+     "recall": 0.0,
+     "words": 112
+    },
+    "orig_errors": 2844,
+    "orig_letters": 13082
+   }
+  },
+  "overlap_removed": 2,
+  "sentences": 615,
+  "targets": 112
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "all": {
+  "lures": {
+   "大": 24,
+   "大家": 1,
+   "小女孩": 17,
+   "昨天": 25,
+   "暑假": 25,
+   "油": 25,
+   "猫": 25,
+   "老师": 25
+  },
+  "n": 167,
+  "sec": 1248.208,
+  "sources": {
+   "douyin": 6,
+   "luyin": 2,
+   "magic": 136,
+   "scene": 14,
+   "ttrjs": 9
+  },
+  "split": {
+   "train": 167
+  },
+  "unique_blocks": 29,
+  "unique_people": 87,
+  "unseen": 84
+ },
+ "files": {
+  "stress.gold.jsonl": "474307b71c8b71fdfd85b6190980b7ce5a89de0f9f83db857f7f587278c2cb0b",
+  "stress.inputs.jsonl": "4eccff0a249f93d9f21c8f0787b6bc31d5639b7aa5f9d406c7fb5a65b644ab40"
+ },
+ "per_term": {
+  "今年": {
+   "available": {},
+   "lures": {},
+   "n": 0,
+   "sec": 0,
+   "sources": {},
+   "split": {},
+   "unique_blocks": 0,
+   "unique_people": 0,
+   "unseen": 0
+  },
+  "去年": {
+   "available": {
+    "昨天": 34
+   },
+   "lures": {
+    "昨天": 25
+   },
+   "n": 25,
+   "sec": 153.744,
+   "sources": {
+    "douyin": 2,
+    "magic": 18,
+    "scene": 4,
+    "ttrjs": 1
+   },
+   "split": {
+    "train": 25
+   },
+   "unique_blocks": 5,
+   "unique_people": 14,
+   "unseen": 8
+  },
+  "姐姐": {
+   "available": {
+    "大": 2564,
+    "大家": 134
+   },
+   "lures": {
+    "大": 24,
+    "大家": 1
+   },
+   "n": 25,
+   "sec": 123.365,
+   "sources": {
+    "douyin": 2,
+    "luyin": 2,
+    "magic": 6,
+    "scene": 7,
+    "ttrjs": 8
+   },
+   "split": {
+    "train": 25
+   },
+   "unique_blocks": 19,
+   "unique_people": 6,
+   "unseen": 24
+  },
+  "小孩": {
+   "available": {
+    "小女孩": 20
+   },
+   "lures": {
+    "小女孩": 17
+   },
+   "n": 17,
+   "sec": 122.52,
+   "sources": {
+    "magic": 17
+   },
+   "split": {
+    "train": 17
+   },
+   "unique_blocks": 0,
+   "unique_people": 13,
+   "unseen": 4
+  },
+  "帽子": {
+   "available": {
+    "猫": 60
+   },
+   "lures": {
+    "猫": 25
+   },
+   "n": 25,
+   "sec": 198.24,
+   "sources": {
+    "magic": 25
+   },
+   "split": {
+    "train": 25
+   },
+   "unique_blocks": 0,
+   "unique_people": 22,
+   "unseen": 7
+  },
+  "柚子": {
+   "available": {
+    "油": 150
+   },
+   "lures": {
+    "油": 25
+   },
+   "n": 25,
+   "sec": 250.54,
+   "sources": {
+    "douyin": 1,
+    "magic": 21,
+    "scene": 3
+   },
+   "split": {
+    "train": 25
+   },
+   "unique_blocks": 4,
+   "unique_people": 21,
+   "unseen": 14
+  },
+  "水果": {
+   "available": {
+    "暑假": 47
+   },
+   "lures": {
+    "暑假": 25
+   },
+   "n": 25,
+   "sec": 197.118,
+   "sources": {
+    "magic": 25
+   },
+   "split": {
+    "train": 25
+   },
+   "unique_blocks": 0,
+   "unique_people": 25,
+   "unseen": 9
+  },
+  "老鼠": {
+   "available": {
+    "老师": 480
+   },
+   "lures": {
+    "老师": 25
+   },
+   "n": 25,
+   "sec": 202.68,
+   "sources": {
+    "douyin": 1,
+    "magic": 24
+   },
+   "split": {
+    "train": 25
+   },
+   "unique_blocks": 1,
+   "unique_people": 24,
+   "unseen": 18
+  },
+  "苹果": {
+   "available": {},
+   "lures": {},
+   "n": 0,
+   "sec": 0,
+   "sources": {},
+   "split": {},
+   "unique_blocks": 0,
+   "unique_people": 0,
+   "unseen": 0
+  }
+ },
+ "prior_gold": 3480,
+ "prior_ids": 54618,
+ "prior_pcm": 58170,
+ "prior_text": 53813
+}

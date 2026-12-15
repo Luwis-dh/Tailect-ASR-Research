@@ -1,0 +1,38 @@
+{
+ "pairs": "38c771c632fd483b8f4bc457de60b5f496cd58735a5ce465ce2ea9f7ecefb0ac",
+ "program": "153898281e9cc777f4de7c0792a7d335b20e7ef479d8e5c7b6dd309ccb6b0fd0",
+ "result": {
+  "cold": {
+   "query": {
+    "in_background": 9,
+    "total": 250,
+    "training": 44,
+    "verified": 229,
+    "within": 35
+   },
+   "teacher": {
+    "in_background": 0,
+    "total": 10,
+    "training": 0,
+    "verified": 0,
+    "within": 0
+   }
+  },
+  "proxy": {
+   "query": {
+    "in_background": 157,
+    "total": 615,
+    "training": 477,
+    "verified": 615,
+    "within": 320
+   },
+   "teacher": {
+    "in_background": 31,
+    "total": 112,
+    "training": 87,
+    "verified": 112,
+    "within": 56
+   }
+  }
+ }
+}

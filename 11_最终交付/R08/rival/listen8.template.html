@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src data:; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>天台话 · 八段近音听辨</title>
+<style>
+:root{color-scheme:light;--paper:#f6f5ed;--ink:#173b36;--dim:#546862;--line:#cfdcd0;--blue:#14594e;--gold:#f1bb64;--warn:#87451b}
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 "Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink);background:var(--paper)}
+main{max-width:1060px;margin:auto;padding:28px clamp(14px,4vw,48px) 46px}
+header,.spread,.actions,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding-bottom:16px;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:.08em}.brand b{background:var(--ink);padding:4px 9px;color:var(--paper);border-radius:5px;margin-right:8px}
+h1,h2,p{margin:0}h1{font:700 clamp(27px,4.5vw,44px)/1.32 "Songti SC",STSong,SimSun,serif;letter-spacing:.025em;margin:27px 0 9px}h2{font-size:18px;line-height:1.5}
+p{color:var(--dim)}small,footer,.small{font-size:13px;color:var(--dim)}.small{margin-top:6px}button,select,textarea{font:inherit;border-radius:9px}
+button,select{font-size:15px;font-weight:600;cursor:pointer;border:1px solid var(--line);background:white;color:var(--ink);padding:9px 15px;min-height:44px}button:hover,select:hover{border-color:var(--blue);background:#e5efe9}
+button:disabled{opacity:.47;cursor:auto}button:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #d49328;outline-offset:3px}
+#navigator{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin:24px 0 12px}
+#navigator button{position:relative;font-family:Consolas,monospace;font-size:17px;padding:9px 5px}
+#navigator button[aria-current=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+#navigator button.note:after{content:"";position:absolute;right:6px;top:6px;width:6px;height:6px;background:#d89e3a;border-radius:50%}
+.listen{background:#123e39;color:#fafff8;border-radius:17px;padding:clamp(16px,4vw,28px)}
+.listen small,#status{color:#c1dcd5}.listen select{background:#123e39;color:#fff;border-color:#6b9186}
+.listen button{color:#f4fbf7;background:#174e45;border-color:#668e85}
+.listen button:hover{background:#306458}.listen button.gold{background:var(--gold);border-color:var(--gold);color:#173b36}.listen button.gold:hover{background:#ffce81}
+#strip{position:relative;border-radius:8px;overflow:hidden;background:#0c312e;margin:14px 0 8px}
+#graph{display:block;width:100%;height:106px}#needle{position:absolute;top:0;bottom:0;width:2px;background:#fff;display:none}
+#status{font-size:14px;min-height:24px;margin-bottom:14px}.actions{justify-content:flex-start;gap:8px}
+#clock{font:14px/1.4 Consolas,monospace;letter-spacing:.03em}
+.box{background:#fffef9;border:1px solid var(--line);border-radius:14px;padding:clamp(14px,3vw,24px);margin-top:14px}
+#note{width:100%;border:1px solid #bdcfc2;padding:10px 12px;min-height:83px;resize:vertical;color:var(--ink);margin:10px 0 6px;background:white}
+.primary{background:var(--blue);color:#fff;border-color:var(--blue)}.primary:hover{background:#246e61;color:#fff}
+#result{border-left:5px solid #c28341}#result h2{font-size:21px;margin:6px 0}#result p+p{margin-top:7px}
+#source{font-size:13px;font-weight:700;letter-spacing:.05em;color:var(--warn)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.grid>div{background:#edf2eb;padding:11px 14px;border-radius:9px}.grid b{display:block;font-size:17px;overflow-wrap:anywhere}
+#peers{margin-top:14px}#peers button[data-bad]{color:var(--warn);background:#fff5e7;border-color:#e3bb8e}
+footer{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);justify-content:flex-start;line-height:1.65}
+#saved{font-size:13px;color:var(--dim)}[hidden]{display:none!important}
+#traceBox{margin-top:19px;padding-top:16px;border-top:1px solid var(--line)}
+#traceBox h3{font-size:17px;line-height:1.5;margin:0}
+#traceGraph{display:block;width:100%;height:125px;background:#f0f4ed;border-radius:8px;margin:14px 0 9px}
+#traceNote{font-size:14px}.keys{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--dim);font-size:13px}
+.keys span:before{display:inline-block;width:15px;margin-right:6px;vertical-align:middle;content:"";border-top:3px solid var(--blue)}
+.keys span:nth-child(2):before{border-top:9px solid #f6cc81}.keys span:nth-child(3):before{border-top:2px dashed #995529}
+#tracePlay{background:var(--ink);color:#fff;border-color:var(--ink)}#tracePlay:hover{background:#28594e}
+#peakStatus{font-size:13px;color:var(--dim)}#peakStatus.active{color:#845321}
+@media(max-width:580px){main{padding-top:16px}.brand{font-size:14px}header button{font-size:13px;padding:7px 10px}#navigator{gap:4px}#navigator button{font-size:15px}button,select{padding:8px 11px;font-size:14px}.grid{grid-template-columns:1fr}.spread.top{align-items:flex-start;flex-direction:column}.box h2{font-size:17px}.listen select{font-size:13px}#graph{height:84px}.actions{gap:7px}.listen .actions button{flex:1 1 110px}.listen .actions select{flex:1 1 90px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><b>R08</b>天台话 · 近音听辨</div><button id="save">导出听记</button></header>
+<h1>只听这一声，你会写什么？</h1>
+<p>先听短音，再听完整录音。记下发音和意思，最后对照题稿与旧版结果。八段都来自已看过的材料。</p>
+<nav id="navigator" aria-label="选择录音"></nav>
+<section class="listen" aria-label="回听播放器">
+<div class="spread"><h2 id="num"></h2><span id="clock"></span></div>
+<div id="strip"><canvas id="graph" aria-label="录音波形，金色区间为人工选定的短音"></canvas><div id="needle"></div></div>
+<div aria-live="polite" id="status"></div>
+<div class="actions">
+<button class="gold" id="part">▶ 听短音</button><button id="around">听前后文</button><button id="all">听完整录音</button>
+<button id="stop">停止</button>
+<select id="speed" aria-label="播放速度"><option value="1">原速</option><option value=".8">0.8 倍</option><option value=".65">0.65 倍</option></select>
+</div>
+</section>
+<section class="box">
+<div class="spread top"><h2><label for="note">你听见的发音和意思</label></h2><span id="saved" aria-live="polite"></span></div>
+<textarea id="note" maxlength="1800" placeholder="可记近音、意思、上下文或哪个音没听清。"></textarea>
+<div class="spread"><select id="confidence" aria-label="听辨把握"><option value="">把握如何</option><option>确定</option><option>大概</option><option>无法判断</option></select>
+<div class="actions"><button id="reveal" class="primary">揭晓对照</button><button id="next">下一段 →</button></div></div>
+<p id="warning" class="small"></p>
+</section>
+<section id="result" class="box" hidden>
+<div id="source"></div><h2 id="title"></h2><p id="ear"></p>
+<div class="grid"><div><small>V5.1 单遍 · 局部</small><b id="old"></b></div><div><small>R07 · 局部</small><b id="new"></b></div></div>
+<p id="guide"></p><div id="peers" class="actions"></div>
+<p class="small">点参照会提示相关题目。若想独立判断，可先记完八段，再回来看对照。</p>
+<section id="traceBox">
+<div class="spread"><h3 id="traceTitle"></h3><button id="tracePlay">听模型定位</button></div>
+<div id="peakStatus" role="status"></div>
+<canvas id="traceGraph" role="img" aria-label="逐音图模型在整句内的声音相似度，金色区域为研究助理回听范围"></canvas>
+<div class="keys"><span>相似度 · 越高越像</span><span>人工听辨范围</span><span>背景参照线</span></div>
+<p id="traceNote"></p>
+<p class="small">本图只展示 R08 研究模型 gridB 的纯声音检索。按约每秒 13 帧定位，峰值会有偏差。每图单独缩放。虚线根据 1,024 条训练背景录音中约 1% 会触发的整库分数绘制。跨线仍会听错，数值不代表正确率。</p>
+</section>
+</section>
+<footer>本页离线运行，只供授权自用。短音由研究助理事后定位，金色区域仅标出近似范围。慢放会降低音调，声调请听原速。题稿和研究助理听感都可能有偏差。听记留在本机浏览器，导出文件不含音频。</footer>
+</main>
+<script>
+'use strict';
+const G=__CASES__, $=id=>document.getElementById(id),KEY='r08.private.listen.v1';
+let notes={},idx=0,store=true,sound,ctx,serial=0,frame=0,show=false;
+try{notes=JSON.parse(localStorage.getItem(KEY)||'{}')}catch{store=false}
+const n2=i=>String(i+1).padStart(2,'0'), sec=x=>x.toFixed(2)+' 秒';
+function note(){return notes[G[idx].id]||={text:'',confidence:''}}
+function cache(){
+ const q=note();q.text=$('note').value;q.confidence=$('confidence').value;
+ try{localStorage.setItem(KEY,JSON.stringify(notes))}catch{store=false}
+ $('saved').textContent=store?'听记保存在此浏览器':'仅本次页面有效，请导出听记';
+ mark();
+}
+function mark(){
+ [...$('navigator').children].forEach((btn,j)=>{
+ btn.setAttribute('aria-current',String(idx===j));btn.classList.toggle('note',!!(notes[G[j].id]?.text||notes[G[j].id]?.confidence))
+ });
+ const q=note();
+ $('warning').textContent=q.reveal?'已看过对照。揭晓前的首次听记已另存。':q.cue?'已从其他录音听过参照，导出时会标明。':'小圆点表示已记录。可先记完八段，再逐一揭晓。';
+}
+function halt(){
+ ++serial;cancelAnimationFrame(frame);if(sound){try{sound.stop()}catch{}sound=null}
+ $('needle').style.display='none';
+ $('peakStatus').textContent='';$('peakStatus').classList.remove('active')
+}
+const buffers=new Map();
+async function play(j,a,b,title){
+ halt();const request=serial;
+ try{
+ ctx||=new AudioContext();if(ctx.state==='suspended')await ctx.resume();
+ if(!buffers.has(j)){
+   const data=Uint8Array.from(atob(G[j].audio),ch=>ch.charCodeAt(0));
+   buffers.set(j,await ctx.decodeAudioData(data.buffer));
+ }
+ if(request!==serial)return;
+ const speed=Number($('speed').value),src=ctx.createBufferSource();
+ src.buffer=buffers.get(j);src.connect(ctx.destination);src.playbackRate.value=speed;
+ const started=ctx.currentTime;sound=src;
+ $('status').textContent='正在播放 · '+title+'　'+sec(a)+' — '+sec(b);
+ if(show){$('peakStatus').textContent=$('status').textContent;$('peakStatus').classList.add('active')}
+ if(j===idx)$('needle').style.display='block';
+ function step(){
+  if(request!==serial)return;
+  const t=Math.min(b,a+(ctx.currentTime-started)*speed);
+  $('needle').style.left=100*t/G[j].sec+'%';frame=requestAnimationFrame(step)
+ }
+ src.onended=()=>{if(serial===request){halt();$('status').textContent='已播完 · '+title;if(show)$('peakStatus').textContent=$('status').textContent}};
+ src.start(started,a,b-a);step();
+ }catch(err){halt();$('status').textContent='播放失败，请重新加载或用本机 Edge 打开。'}
+}
+function draw(){
+ const c=$('graph'),d=G[idx],p=window.devicePixelRatio||1,w=c.width=Math.floor(c.clientWidth*p),h=c.height=Math.floor(c.clientHeight*p),g=c.getContext('2d');
+ const [a,b]=d.span;
+ g.fillStyle='#33564a';g.fillRect(w*a/d.sec,0,w*(b-a)/d.sec,h);
+ let n=Math.min(d.wave.length,Math.floor(c.clientWidth/3));
+ for(let k=0;k<n;k++){
+  const val=Math.max(...d.wave.slice(Math.floor(k*d.wave.length/n),Math.floor((k+1)*d.wave.length/n)));
+  let v=Math.max(1,val*.0044*h),t=d.sec*(k+.5)/n;
+  g.fillStyle=t>=a&&t<=b?'#f7c46c':'#81b7a9';
+  g.fillRect(w*(k+.15)/n,h/2-v,w*.7/n,2*v)
+ }
+}
+function drawTrace(){
+ if(!show)return;
+ const d=G[idx],v=d.trace,c=$('traceGraph'),g=c.getContext('2d'),scale=window.devicePixelRatio||1;
+ const w=c.clientWidth,h=c.clientHeight;if(!w||!h)return;
+ c.width=Math.round(w*scale);c.height=Math.round(h*scale);g.scale(scale,scale);
+ const low=Math.min(...v.series,v.cut)-.8,high=Math.max(...v.series,v.cut)+1;
+ const X=t=>8+Math.min(1,Math.max(0,t/d.sec))*(w-16),Y=x=>8+(h-35)*(high-x)/(high-low);
+ g.fillStyle='#f9ddab';g.fillRect(X(d.span[0]),0,Math.max(2,X(d.span[1])-X(d.span[0])),h-20);
+ g.lineWidth=1.5;g.strokeStyle='#995529';g.setLineDash([5,5]);g.beginPath();g.moveTo(0,Y(v.cut));g.lineTo(w,Y(v.cut));g.stroke();
+ g.setLineDash([]);g.lineWidth=2;g.lineJoin='round';g.strokeStyle='#14594e';g.beginPath();
+ v.series.forEach((s,j)=>j?g.lineTo(X(j/13),Y(s)):g.moveTo(X(0),Y(s)));g.stroke();
+ g.fillStyle='#14594e';g.beginPath();g.arc(X(v.at),Y(v.best),4,0,2*Math.PI);g.fill();
+ g.fillStyle='#465f56';g.font='12px Consolas, monospace';g.fillText('0 s',8,h-5);g.textAlign='right';g.fillText(d.sec.toFixed(2)+' s',w-8,h-5)
+}
+function setupTrace(){
+ const d=G[idx],v=d.trace,peak=sec(v.at),inside=v.at>=d.span[0]-.12&&v.at<=d.span[1]+.12;
+ $('traceTitle').textContent='寻找“'+v.target+'” · 第 '+v.rank+' 名 / '+v.width+' 词';
+ $('traceNote').textContent='最像的位置在 '+peak+'，分数 '+v.best.toFixed(2)+'，'+(v.best>v.cut?'超过':'低于')+'参照线 '+v.cut.toFixed(2)+'。'+(v.self_match?'这就是登记原声，只能看记忆。':inside?'这处在人工听辨范围附近。':'这处偏离人工听辨范围，请比较两段声音。');
+ $('tracePlay').onclick=()=>play(idx,Math.max(0,v.at-.30),Math.min(d.sec,v.at+.38),'逐音图峰值附近');
+ drawTrace()
+}
+function showItem(i){
+ halt();idx=(i+G.length)%G.length;const d=G[idx],q=note();show=false;
+ $('result').hidden=true;$('reveal').textContent='揭晓对照';
+ $('num').textContent='第 '+n2(idx)+' 段　/　08';$('clock').textContent=sec(d.sec);
+ $('status').textContent='短音位置　'+sec(d.span[0])+' — '+sec(d.span[1]);
+ $('note').value=q.text||'';$('confidence').value=q.confidence||'';
+ $('next').textContent=idx===G.length-1?'回到第一段':'下一段 →';
+ $('saved').textContent=store?'本机记录':'仅页面有效，请导出';
+ draw();mark();
+}
+function reveal(){
+ show=!show;$('result').hidden=!show;$('reveal').textContent=show?'收起对照':'揭晓对照';if(!show)return;
+ const d=G[idx],q=note();
+ if(!q.reveal){q.before={text:q.text||'',confidence:q.confidence||'',cued:!!q.cue};q.reveal=new Date().toISOString();cache()}
+ $('source').textContent=d.tag;$('title').textContent='题稿里的说法　'+d.ref;
+ $('ear').textContent='研究助理听感　'+d.ear;$('guide').textContent=d.guide;
+ $('old').textContent=d.v51;$('new').textContent=d.r07;
+ const zone=$('peers');zone.replaceChildren();
+ if(d.bad){
+  const bad=document.createElement('button');bad.dataset.bad='1';bad.textContent='听排第一却找错的位置';
+  bad.onclick=()=>play(idx,...d.bad,'检索错位');zone.append(bad)
+ }
+ for(const other of d.peer){
+  let j=G.findIndex(x=>x.id===other),btn=document.createElement('button');
+  btn.textContent='对听 · '+G[j].tag;btn.onclick=()=>{
+    const m=notes[other]||={text:'',confidence:''};m.cue||=new Date().toISOString();cache();play(j,...G[j].span,'参照第 '+n2(j)+' 段')
+  };zone.append(btn)
+ }
+ setupTrace();$('result').scrollIntoView({block:'nearest',behavior:'smooth'})
+}
+G.forEach((d,i)=>{const b=document.createElement('button');b.textContent=n2(i);b.setAttribute('aria-label','选择第 '+(i+1)+' 段');b.onclick=()=>showItem(i);$('navigator').append(b)});
+$('part').onclick=()=>play(idx,...G[idx].span,'短音');
+$('around').onclick=()=>{const d=G[idx];play(idx,Math.max(0,d.span[0]-.85),Math.min(d.sec,d.span[1]+.85),'前后文')};
+$('all').onclick=()=>play(idx,0,G[idx].sec,'完整录音');
+$('stop').onclick=()=>{halt();$('status').textContent='已停止'};
+$('speed').onchange=()=>{halt();$('status').textContent='已切换速度，点听音按钮重播'};
+$('note').oninput=cache;$('confidence').onchange=cache;$('reveal').onclick=reveal;
+$('next').onclick=()=>showItem(idx+1);
+$('save').onclick=()=>{
+ cache();const items=G.map((d,i)=>({id:d.id,number:n2(i),sha256:d.key,seconds:d.span,note:notes[d.id]||{}}));
+ const raw=JSON.stringify({format:'R08-local-hearing-v1',exported:new Date().toISOString(),items},null,2);
+ const url=URL.createObjectURL(new Blob([raw],{type:'application/json'}));
+ const link=document.createElement('a');link.download='R08-近音听记.json';link.href=url;link.click();setTimeout(()=>URL.revokeObjectURL(url),4000)
+};
+window.addEventListener('resize',()=>{draw();drawTrace()});window.addEventListener('pagehide',halt);
+showItem(/^#[1-8]$/.test(location.hash)?Number(location.hash.slice(1))-1:0);
+</script></body></html>

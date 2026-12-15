@@ -1,0 +1,29 @@
+{
+ "ctc": {
+  "n": 137,
+  "words": 38,
+  "top1": 17,
+  "top5": 40,
+  "med": 10.0,
+  "retrieve3": 16,
+  "MAP": 0.28287
+ },
+ "early": {
+  "n": 137,
+  "words": 38,
+  "top1": 54,
+  "top5": 90,
+  "med": 2.0,
+  "retrieve3": 19,
+  "MAP": 0.36242
+ },
+ "trained": {
+  "n": 137,
+  "words": 38,
+  "top1": 63,
+  "top5": 90,
+  "med": 2.0,
+  "retrieve3": 23,
+  "MAP": 0.43055
+ }
+}

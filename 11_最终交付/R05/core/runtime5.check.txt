@@ -1,0 +1,64 @@
+ab4888a2949d968c170b879c6768b7a78cab38ab4b55f68cb712e9918ae7d984  runtime5.py
+2aa4e6bac44cbcd276eb440aa6789d71197e805fa7245ada0598cbd583b41c25  runtime5.py.v1
+59dacaf879db6015dfed80d3a6e36641cb7101f69ec39e190d82accb4bdc3d73  passage.py
+edfcab7781155bc53914ddf2fafe961b42712a081fb04edc656068963f603f4b  runtime5.bg.pt
+175196bca92f63d1508e49a3b7be40090fd9ebfd158e8b6c304467fcf22ffa58  runtime5.dev.pt
+3e07eedcf137f3669b07ea4f3d7d088f88643f7febd1a1b2aef98cfbd7871046  runtime5.lock.pt
+a3e2051584e85c0d209b2f251a976fcc20ad8c0a48bf782604c4b2c9c9e579c0  alt/environment.pt
+570277dff455330176a8e2d3c8cf373dc64605c3fa2f72642f9e5a43f99d5ab4  alt/lock.bank_avg.npz
+9b151e6461f231255e50c6ad89f20667aa3ac503b8510e187ed61a26b16bf74d  ctc7.pt
+90d056d05eadc899242ef687fb19acb930ca38e2f7fc4ed2db5c8be51dfa0379  metric1_1400.pt
+0261edcbba5006b0d7bb550a4e32dd1e185808014bbb9689eefaf271fdc7ae4b  local2200.pt
+2628f3785928f72dcb93f7997317f81a8c5fd972587481967c252d4bb3bc9cda  calibration.json
+[runtime5 fixed online check]
+replay speech (1017, 60) abs(mean,p99,max) [0.0004946 0.0010676 0.0019922] corr 1.0 top1_same 1.0
+replay both (1017, 60) abs(mean,p99,max) [2.730e-05 5.910e-05 1.135e-04] corr 1.0 top1_same 1.0
+replay speech_loc match 1.0
+replay label_loc match 1.0
+service speech (1017, 60) abs(mean,p99,max) [0.0396798 0.1273689 0.7017088] corr 0.9996719 top1_same 0.9950835791543756
+service both (1017, 60) abs(mean,p99,max) [0.0062509 0.0178151 0.5567246] corr 0.9999513 top1_same 0.9960668633235005
+service speech_loc match 0.987938
+service label_loc match 0.999967
+PROMPTS dev speech offline n 29 tp 22 fp 7 precision 0.7586206896551724 recall 0.0658682634730539 negative_rows 7 700
+PROMPTS dev speech service n 27 tp 20 fp 7 precision 0.7407407407407407 recall 0.059880239520958084 negative_rows 7 700
+CHANGED dev speech lost 2 added 0
+PROMPTS dev both offline n 61 tp 50 fp 11 precision 0.819672131147541 recall 0.1497005988023952 negative_rows 7 700
+PROMPTS dev both service n 61 tp 50 fp 11 precision 0.819672131147541 recall 0.1497005988023952 negative_rows 7 700
+CHANGED dev both lost 0 added 0
+live speech (8, 60) abs(mean,p99,max) [0.0548749 0.0998215 0.3550096] corr 0.9997215 top1_same 1.0
+live both (8, 60) abs(mean,p99,max) [0.0270438 0.1667289 0.2998257] corr 0.9997363 top1_same 1.0
+live speech_loc match 0.970833
+live label_loc match 0.975
+enroll_sec 2.37
+search8_sec 0.22
+single_vs_batch speech (1, 61) abs(mean,p99,max) [0.0092573 0.0346954 0.0389419] corr 0.9999687 top1_same 1.0
+single_vs_batch both (1, 61) abs(mean,p99,max) [0.0316493 0.0939541 0.1048117] corr 0.9998316 top1_same 1.0
+single_vs_batch speech_loc match 1.0
+single_vs_batch label_loc match 0.967213
+check OK dev
+replay speech (1027, 61) abs(mean,p99,max) [3.0e-07 2.1e-06 6.7e-06] corr 1.0 top1_same 1.0
+replay both (1027, 61) abs(mean,p99,max) [0.e+00 5.e-07 1.e-06] corr 1.0 top1_same 1.0
+replay speech_loc match 1.0
+replay label_loc match 1.0
+service speech (1027, 61) abs(mean,p99,max) [0.0595106 0.2370397 0.5937176] corr 0.9991075 top1_same 0.9844206426484907
+service both (1027, 61) abs(mean,p99,max) [0.0094078 0.0496266 0.5642438] corr 0.9999123 top1_same 0.9951314508276533
+service speech_loc match 0.98142
+service label_loc match 0.999952
+PROMPTS lock speech offline n 18 tp 15 fp 3 precision 0.8333333333333334 recall 0.042492917847025496 negative_rows 2 700
+PROMPTS lock speech service n 14 tp 12 fp 2 precision 0.8571428571428571 recall 0.0339943342776204 negative_rows 1 700
+CHANGED lock speech lost 4 added 0
+PROMPTS lock both offline n 46 tp 35 fp 11 precision 0.7608695652173914 recall 0.09915014164305949 negative_rows 4 700
+PROMPTS lock both service n 45 tp 34 fp 11 precision 0.7555555555555555 recall 0.09631728045325778 negative_rows 4 700
+CHANGED lock both lost 1 added 0
+check OK lock
+[passage check]
+replay (1017, 60) mean,p99,max [0. 0. 0.] corr 1.0
+service (1017, 60) mean,p99,max [1.45300e-04 2.00360e-03 6.16342e-01] corr 0.9999848
+live (32,) mean,p99,max [0.0088414 0.0259665 0.0279985] corr 0.9999418
+single_vs_batch 0.006036520004272461 True
+live (32,) mean,p99,max [0.0089681 0.0248964 0.025937 ] corr 0.9999368
+single_vs_batch 0.006129026412963867 True
+check OK dev
+replay (1027, 61) mean,p99,max [0. 0. 0.] corr 1.0
+service (1027, 61) mean,p99,max [1.86000e-04 1.97940e-03 5.55166e-01] corr 0.9999895
+check OK lock

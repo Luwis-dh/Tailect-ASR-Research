@@ -1,0 +1,781 @@
+{
+ "train": {
+  "n": 129270,
+  "unique_pcm": 129270,
+  "hours": 172.03042041666666,
+  "sha256": "f7f17b8dbd9d6bde56fce9294465f64a1a40738e2ba361c5a174c7566771b66b",
+  "sr": {
+   "16000": 129270
+  },
+  "channels": {
+   "1": 129270
+  },
+  "bad_tag": 0,
+  "groups": {
+   "douyin": {
+    "n": 945,
+    "h": 0.547,
+    "seconds": [
+     0.2,
+     0.566,
+     1.4,
+     6.24,
+     23.4
+    ],
+    "chars": [
+     1.0,
+     3.0,
+     8.0,
+     22.8,
+     85.0
+    ],
+    "cps": [
+     0.5051,
+     3.0018,
+     5.4746,
+     8.8889,
+     15.0
+    ],
+    "train_text": 945,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "too_short": 2,
+     "filename_extracted": 847,
+     "vad_protected": 745,
+     "vad_trimmed": 100,
+     "short_utterance": 20,
+     "full_utterance_restored": 3
+    }
+   },
+   "magic": {
+    "n": 90397,
+    "h": 135.346,
+    "seconds": [
+     0.18,
+     1.08,
+     4.38,
+     13.2,
+     30.0
+    ],
+    "chars": [
+     1.0,
+     3.0,
+     16.0,
+     46.0,
+     96.0
+    ],
+    "cps": [
+     0.0911,
+     1.6971,
+     3.5613,
+     5.9524,
+     13.3333
+    ],
+    "train_text": 90397,
+    "known_speakers": 322,
+    "shared_speakers": 322,
+    "flags": {
+     "vad_protected": 28187,
+     "clean": 88855,
+     "short_utterance": 1308,
+     "vad_trimmed": 60653,
+     "filename_extracted": 24,
+     "too_short": 15,
+     "full_utterance_restored": 803,
+     "body_marker_cleaned": 456
+    }
+   },
+   "scene": {
+    "n": 2272,
+    "h": 1.806,
+    "seconds": [
+     0.54,
+     1.08,
+     2.1,
+     6.867,
+     26.94
+    ],
+    "chars": [
+     1.0,
+     2.0,
+     6.0,
+     21.0,
+     81.0
+    ],
+    "cps": [
+     0.641,
+     1.6129,
+     2.8369,
+     4.2008,
+     11.5385
+    ],
+    "train_text": 2272,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "vad_protected": 1594,
+     "filename_extracted": 2267,
+     "short_utterance": 22,
+     "vad_trimmed": 673,
+     "full_utterance_restored": 5
+    }
+   },
+   "ttrjs": {
+    "n": 1870,
+    "h": 1.664,
+    "seconds": [
+     0.259,
+     0.8,
+     2.9,
+     6.7,
+     13.5
+    ],
+    "chars": [
+     1.0,
+     4.0,
+     11.0,
+     20.0,
+     49.0
+    ],
+    "cps": [
+     0.963,
+     2.0,
+     3.75,
+     6.4286,
+     13.3333
+    ],
+    "train_text": 1870,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "vad_protected": 921,
+     "filename_extracted": 1801,
+     "vad_trimmed": 879,
+     "too_short": 1,
+     "short_utterance": 28
+    }
+   },
+   "luyin": {
+    "n": 862,
+    "h": 1.178,
+    "seconds": [
+     1.14,
+     2.04,
+     4.38,
+     10.14,
+     16.56
+    ],
+    "chars": [
+     3.0,
+     7.0,
+     15.0,
+     19.0,
+     20.0
+    ],
+    "cps": [
+     1.087,
+     1.7992,
+     3.209,
+     4.359,
+     5.6818
+    ],
+    "train_text": 862,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "vad_protected": 168,
+     "read_speech": 859,
+     "filename_extracted": 860,
+     "vad_trimmed": 691
+    }
+   },
+   "yubao_sentence": {
+    "n": 1930,
+    "h": 2.06,
+    "seconds": [
+     2.113,
+     3.0651,
+     3.7384,
+     5.4102,
+     11.3081
+    ],
+    "chars": [
+     1.0,
+     1.0,
+     1.0,
+     3.0,
+     24.0
+    ],
+    "cps": [
+     0.1248,
+     0.2267,
+     0.3022,
+     0.7555,
+     2.9573
+    ],
+    "train_text": 1930,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "short_utterance": 1921,
+     "vad_trimmed": 1852,
+     "filename_extracted": 1923,
+     "vad_protected": 69
+    }
+   },
+   "audio/110_audio": {
+    "n": 7926,
+    "h": 9.286,
+    "seconds": [
+     0.3,
+     1.024,
+     3.1859,
+     10.9,
+     30.0
+    ],
+    "chars": [
+     1.0,
+     4.0,
+     12.0,
+     36.0,
+     92.0
+    ],
+    "cps": [
+     0.217,
+     1.6977,
+     3.6295,
+     6.1905,
+     12.7273
+    ],
+    "train_text": 7926,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "vad_protected": 3388,
+     "filename_extracted": 6832,
+     "vad_trimmed": 3438,
+     "short_utterance": 108,
+     "full_utterance_restored": 46
+    }
+   },
+   "110_audio": {
+    "n": 23057,
+    "h": 20.123,
+    "seconds": [
+     0.3199,
+     0.9959,
+     2.3559,
+     8.076,
+     29.3019
+    ],
+    "chars": [
+     0.0,
+     3.0,
+     10.0,
+     30.0,
+     109.0
+    ],
+    "cps": [
+     0.0,
+     1.8605,
+     4.0544,
+     6.8184,
+     25.2023
+    ],
+    "train_text": 23057,
+    "known_speakers": 563,
+    "shared_speakers": 563,
+    "flags": {
+     "minor_correction": 2949,
+     "major_correction": 5298,
+     "clean": 14726,
+     "noise_segment": 17
+    }
+   },
+   "yubao_vocabulary": {
+    "n": 11,
+    "h": 0.02,
+    "seconds": [
+     3.9009,
+     4.2841,
+     6.0836,
+     9.9962,
+     10.1007
+    ],
+    "chars": [
+     8.0,
+     8.0,
+     10.0,
+     14.5,
+     15.0
+    ],
+    "cps": [
+     0.891,
+     0.951,
+     1.7417,
+     2.3661,
+     2.5635
+    ],
+    "train_text": 11,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "filename_extracted": 11
+    }
+   }
+  }
+ },
+ "long_train": {
+  "n": 158,
+  "unique_pcm": 158,
+  "hours": 1.7564101909722223,
+  "sha256": "1f80868503d76e470f0c716f34e7d649544610e279a7ba685543eb6e6865ac14",
+  "sr": {
+   "16000": 158
+  },
+  "channels": {
+   "1": 158
+  },
+  "bad_tag": 0,
+  "groups": {
+   "110_audio": {
+    "n": 34,
+    "h": 0.395,
+    "seconds": [
+     30.2049,
+     30.9925,
+     35.7555,
+     74.1426,
+     101.5629
+    ],
+    "chars": [
+     5.0,
+     8.65,
+     112.5,
+     162.0,
+     195.0
+    ],
+    "cps": [
+     0.0767,
+     0.1018,
+     3.1219,
+     4.3223,
+     4.8267
+    ],
+    "train_text": 0,
+    "known_speakers": 20,
+    "shared_speakers": 20,
+    "flags": {
+     "major_correction": 12,
+     "clean": 16,
+     "minor_correction": 5
+    }
+   },
+   "magic": {
+    "n": 103,
+    "h": 1.101,
+    "seconds": [
+     30.12,
+     30.54,
+     33.48,
+     54.426,
+     269.04
+    ],
+    "chars": [
+     6.0,
+     37.2,
+     70.0,
+     92.9,
+     94.0
+    ],
+    "cps": [
+     0.0972,
+     0.6864,
+     2.005,
+     2.8901,
+     3.0452
+    ],
+    "train_text": 10,
+    "known_speakers": 0,
+    "shared_speakers": 0,
+    "flags": {
+     "full_utterance_restored": 103,
+     "body_marker_cleaned": 55
+    }
+   },
+   "ttrjs": {
+    "n": 1,
+    "h": 0.01,
+    "seconds": [
+     36.4,
+     36.4,
+     36.4,
+     36.4,
+     36.4
+    ],
+    "chars": [
+     63.0,
+     63.0,
+     63.0,
+     63.0,
+     63.0
+    ],
+    "cps": [
+     1.7308,
+     1.7308,
+     1.7308,
+     1.7308,
+     1.7308
+    ],
+    "train_text": 0,
+    "known_speakers": 0,
+    "shared_speakers": 0,
+    "flags": {
+     "full_utterance_restored": 1
+    }
+   },
+   "audio/110_audio": {
+    "n": 20,
+    "h": 0.25,
+    "seconds": [
+     30.208,
+     32.1546,
+     41.03,
+     76.2395,
+     79.46
+    ],
+    "chars": [
+     51.0,
+     55.75,
+     83.5,
+     90.15,
+     93.0
+    ],
+    "cps": [
+     1.0429,
+     1.0564,
+     1.9267,
+     2.6979,
+     2.9131
+    ],
+    "train_text": 0,
+    "known_speakers": 0,
+    "shared_speakers": 0,
+    "flags": {
+     "full_utterance_restored": 20
+    }
+   }
+  }
+ },
+ "validation": {
+  "n": 6234,
+  "unique_pcm": 6234,
+  "hours": 8.653333715277778,
+  "sha256": "0969e71bf800946bea6154ad16edd5dfc49d3907d5bc2d6864c12ece53771bb1",
+  "sr": {
+   "16000": 6234
+  },
+  "channels": {
+   "1": 6234
+  },
+  "bad_tag": 0,
+  "groups": {
+   "magic": {
+    "n": 5333,
+    "h": 7.768,
+    "seconds": [
+     0.3,
+     1.14,
+     4.32,
+     12.384,
+     26.82
+    ],
+    "chars": [
+     1.0,
+     3.0,
+     16.0,
+     43.0,
+     85.0
+    ],
+    "cps": [
+     0.4505,
+     1.7544,
+     3.5294,
+     5.9524,
+     12.963
+    ],
+    "train_text": 1667,
+    "known_speakers": 321,
+    "shared_speakers": 321,
+    "flags": {
+     "vad_protected": 1685,
+     "clean": 5282,
+     "short_utterance": 68,
+     "vad_trimmed": 3597,
+     "filename_extracted": 6,
+     "full_utterance_restored": 7,
+     "body_marker_cleaned": 5
+    }
+   },
+   "douyin": {
+    "n": 57,
+    "h": 0.036,
+    "seconds": [
+     0.5441,
+     0.6,
+     1.399,
+     8.868,
+     12.12
+    ],
+    "chars": [
+     2.0,
+     4.0,
+     8.0,
+     25.4,
+     41.0
+    ],
+    "cps": [
+     2.2222,
+     2.7504,
+     5.6273,
+     9.0018,
+     11.6861
+    ],
+    "train_text": 0,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "vad_protected": 48,
+     "filename_extracted": 57,
+     "short_utterance": 1,
+     "vad_trimmed": 9
+    }
+   },
+   "scene": {
+    "n": 143,
+    "h": 0.115,
+    "seconds": [
+     0.78,
+     1.26,
+     2.34,
+     5.796,
+     12.78
+    ],
+    "chars": [
+     1.0,
+     3.0,
+     7.0,
+     20.9,
+     50.0
+    ],
+    "cps": [
+     0.4505,
+     1.6667,
+     2.9412,
+     4.1667,
+     5.1643
+    ],
+    "train_text": 9,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "vad_protected": 96,
+     "filename_extracted": 134,
+     "vad_trimmed": 38,
+     "short_utterance": 2
+    }
+   },
+   "ttrjs": {
+    "n": 106,
+    "h": 0.09,
+    "seconds": [
+     0.4,
+     0.725,
+     2.7358,
+     7.1,
+     8.0
+    ],
+    "chars": [
+     2.0,
+     3.0,
+     10.0,
+     18.0,
+     22.0
+    ],
+    "cps": [
+     0.8108,
+     2.1732,
+     3.4837,
+     6.625,
+     8.8889
+    ],
+    "train_text": 4,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "vad_protected": 58,
+     "filename_extracted": 106,
+     "vad_trimmed": 48,
+     "short_utterance": 3
+    }
+   },
+   "yubao_sentence": {
+    "n": 114,
+    "h": 0.12,
+    "seconds": [
+     2.3452,
+     3.0651,
+     3.6688,
+     4.7183,
+     10.1007
+    ],
+    "chars": [
+     1.0,
+     1.0,
+     1.0,
+     2.35,
+     10.0
+    ],
+    "cps": [
+     0.1994,
+     0.2294,
+     0.3054,
+     0.6935,
+     2.1641
+    ],
+    "train_text": 36,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "short_utterance": 114,
+     "vad_trimmed": 111,
+     "filename_extracted": 114,
+     "vad_protected": 3
+    }
+   },
+   "luyin": {
+    "n": 55,
+    "h": 0.071,
+    "seconds": [
+     1.32,
+     1.98,
+     3.9,
+     9.768,
+     14.7
+    ],
+    "chars": [
+     4.0,
+     8.0,
+     14.0,
+     19.0,
+     20.0
+    ],
+    "cps": [
+     1.3605,
+     1.8292,
+     3.2313,
+     4.8288,
+     5.0505
+    ],
+    "train_text": 0,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "read_speech": 48,
+     "vad_trimmed": 42,
+     "filename_extracted": 48,
+     "vad_protected": 6
+    }
+   },
+   "audio/110_audio": {
+    "n": 426,
+    "h": 0.453,
+    "seconds": [
+     0.512,
+     1.006,
+     2.816,
+     10.071,
+     19.3
+    ],
+    "chars": [
+     2.0,
+     3.0,
+     11.0,
+     32.0,
+     58.0
+    ],
+    "cps": [
+     0.3727,
+     1.6069,
+     3.6889,
+     6.3826,
+     10.0
+    ],
+    "train_text": 37,
+    "known_speakers": 1,
+    "shared_speakers": 1,
+    "flags": {
+     "vad_protected": 220,
+     "filename_extracted": 419,
+     "vad_trimmed": 197,
+     "short_utterance": 9
+    }
+   }
+  }
+ },
+ "long_validation": {
+  "n": 1,
+  "unique_pcm": 1,
+  "hours": 0.009216666666666666,
+  "sha256": "65c02e03b7eac583ec3b66c128f743eab458867518c1cb3a5239dff73f3cef7a",
+  "sr": {
+   "16000": 1
+  },
+  "channels": {
+   "1": 1
+  },
+  "bad_tag": 0,
+  "groups": {
+   "magic": {
+    "n": 1,
+    "h": 0.009,
+    "seconds": [
+     33.18,
+     33.18,
+     33.18,
+     33.18,
+     33.18
+    ],
+    "chars": [
+     68.0,
+     68.0,
+     68.0,
+     68.0,
+     68.0
+    ],
+    "cps": [
+     2.0494,
+     2.0494,
+     2.0494,
+     2.0494,
+     2.0494
+    ],
+    "train_text": 0,
+    "known_speakers": 0,
+    "shared_speakers": 0,
+    "flags": {
+     "full_utterance_restored": 1
+    }
+   }
+  }
+ },
+ "shared_pcm": {
+  "train|validation": 0,
+  "long_train|train": 0,
+  "long_train|validation": 0,
+  "long_train|long_validation": 0,
+  "long_validation|train": 0,
+  "long_validation|validation": 0
+ }
+}

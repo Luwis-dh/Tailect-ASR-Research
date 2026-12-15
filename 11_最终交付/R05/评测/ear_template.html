@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src data:;">
+<title>一条词音，换个人再说 · 天台话 R05</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3eb;color:#192e30;font:17px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:800px;margin:auto;padding:30px 18px}h1{font:700 clamp(26px,5vw,43px)/1.25 "STKaiti",serif;margin:12px 0}p{margin:10px 0}small,.fine{font-size:14px;color:#486368}
+section{background:#fff;border:1px solid #ced5d0;border-radius:17px;padding:clamp(15px,4vw,28px);margin:20px 0}
+nav,.line{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+button,select,textarea{font:inherit;color:inherit;background:#fff;border:1px solid #afc4bf;padding:8px 12px;border-radius:9px}button,select{cursor:pointer}
+button:disabled{opacity:.4;cursor:auto}button:hover:enabled{border-color:#187969}button.primary{background:#125c55;color:white;border-color:#125c55}
+audio{width:100%;height:46px;display:block;margin:6px 0 16px}textarea{width:100%;margin:10px 0;resize:vertical}
+#answer{border-top:1px dashed #9ba7a2;padding-top:14px;margin-top:14px}strong{color:#14635b}.record{border-left:4px solid #bf7134;padding-left:10px}
+#chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}#chips span{font-size:15px;background:#edf0ee;padding:7px 12px;border-radius:7px}#chips .hit{background:#dcece6;color:#134c48}
+#count{letter-spacing:.12em}summary{cursor:pointer}.badge{letter-spacing:.16em;color:#81532c;font-size:14px}
+</style>
+<main>
+<div class="badge">天台话　/　R05　声义试听</div>
+<h1>一条词音，换个人再说</h1>
+<p>先听短词，再听另一人读的一句话。你听到的是相同读法、相同意思，还是恰好相似？试着先写下判断，再看系统给了什么提示。</p>
+<section>
+<nav><button id="prev">← 上一组</button><strong id="count"></strong><button id="next">下一组 →</button></nav>
+<p>① 参考词音</p><audio id="a" controls preload="metadata"></audio>
+<p>② 另一人的整句</p><audio id="b" controls preload="metadata"></audio>
+<select id="judge" aria-label="你的判断"><option>暂未判断</option><option>同读同义</option><option>异读同义</option><option>音近但意思不同</option><option>没有这个词</option><option>不确定</option></select>
+<textarea id="memo" rows="2" placeholder="听成什么？近音、意思或异议都可记在这里。" aria-label="听记"></textarea>
+<div class="line"><button class="primary" id="show">揭晓这一组</button><button id="save">下载我的听记</button></div>
+<div id="answer" hidden>
+<strong id="word"></strong><p id="ref" class="record"></p><p id="type"></p>
+<div id="chips"></div>
+<p class="fine">“提示”只代表过了开发集确定的门槛。词义字串法根据普通话字串去找音频，听起来相似也可能指别的意思。未提示也可能漏听。此处展示研究阈值结果，实际产品可能需要手动查找。</p>
+<small id="idline"></small></div>
+</section>
+<p class="fine" id="progress"></p>
+<details><summary>选了哪些录音？</summary>
+<p>用一条语保录音作参考，以另一来源的组织朗读作核对，尚不能代表自然聊天。按联合方法的声义类别、过门槛与否选取少量对比，同时寻找两种方法判断不同的样本。另选 4 个表面误报和 2 个旧版没写出目标字串的样例复听，再打乱顺序。样例不能用来估算正确率。</p>
+<p>参考稿可能把不同说法写成同一词，也可能漏记方言。原抽样在看过局部文字、未见预测时听辨，表面误报和旧版遗漏在看到结果后核查。都未经母语者核实。短词首尾静音略裁，两条录音分别调整音量，未变速。</p></details>
+<p class="fine">仅供本机私下核听，请勿转发。听记随页面关闭丢失，请提前下载。下载内容只含编号与手填信息。没有网络上传或自动训练。</p>
+</main><script>
+const pack=__DATA__, data=pack.cases, $=s=>document.getElementById(s);
+let i=0;
+const notes=data.map(c=>({id:c.id,qid:c.qid,judge:'暂未判断',memo:'',seen:false}));
+const types={full:'主要音节与参考较接近',other:'语境义相近，读法听起来不同',part:'部分音节相近，可能有增音或省音',boundary:'词界或义项可疑，请结合上下文判断',unclear:'听不清楚',negative:'全句参考稿未出现词表目标，仍可能有同义说法'};
+const names={speech:'只用词音',both:'词音与字串联合',text:'只用词义字串'};
+Object.assign(types,{hat:'近 mao-deu。R04B 初稿为“毛头”，纯词音检索提示了“帽子”。结合挡住的语境看，有助于纠正原稿。',unwell:'近 nei-gu。R04B 初稿为“难受死了”，联合检索提示“难过”。这里是吃得太撑，旧稿可能已准确表达原意。'});
+Object.assign(types,{filler:'近 ma 的音像语气词，未听到指母亲。联合方法可能误报',exclamation:'近 ei 的音像叹词，未听到称呼哥哥。纯词音可能误报',synonym:'参考稿写老婆，实际读音近 nia-ka，意思也可对应妻子。按字串会误罚',short:'参考稿写我妈，词音及意思可能都对得上妈妈。单字简称按字串会误罚'});
+function update(){ $('progress').textContent='已揭晓 '+notes.filter(n=>n.seen).length+' 组　·　已记录 '+notes.filter(n=>n.memo||n.judge!=='暂未判断').length+' 组'; }
+function answer(){let z=notes[i];$('answer').hidden=!z.seen;$('show').textContent=z.seen?'收起答案':'揭晓这一组';update()}
+function display(){
+ const c=data[i];for(const k of ['a','b']){$(k).pause();$(k).src=c[k]}
+ $('count').textContent=(i+1)+' / '+data.length;$('prev').disabled=i===0;$('next').disabled=i===data.length-1;
+ $('judge').value=notes[i].judge;$('memo').value=notes[i].memo;
+ $('word').textContent='参考词义　'+c.word;$('ref').textContent='整句参考稿　'+c.ref;
+ $('type').textContent='初步核听　'+types[c.kind];$('chips').replaceChildren();
+ for(const k of Object.keys(names)){let span=document.createElement('span');span.textContent=names[k]+(c.hit[k]?'　提示':'　未提示');span.className=c.hit[k]?'hit':'';$('chips').append(span)}
+ $('idline').textContent='参考 #'+c.qid+'　整句 #'+c.id;answer()
+}
+$('prev').onclick=()=>{if(i>0){i--;display()}};$('next').onclick=()=>{if(i<data.length-1){i++;display()}};
+$('a').onplay=()=>$('b').pause();$('b').onplay=()=>$('a').pause();
+$('show').onclick=()=>{notes[i].seen=!notes[i].seen;answer()};
+$('judge').onchange=()=>{notes[i].judge=$('judge').value;update()};
+$('memo').oninput=()=>{notes[i].memo=$('memo').value;update()};
+$('save').onclick=()=>{const a=document.createElement('a');a.download='R05-声义核听-'+Date.now()+'.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({schema:'R05-ear-1',hash:pack.hash,notes},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+display();
+</script></html>

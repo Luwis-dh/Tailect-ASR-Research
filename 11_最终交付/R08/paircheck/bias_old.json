@@ -1,0 +1,73 @@
+{
+ "background": "38c771c632fd483b8f4bc457de60b5f496cd58735a5ce465ce2ea9f7ecefb0ac",
+ "code": "22cd9e7815db087f82a5089fe0c627708e5f476d766e661f9db75bd556a70534",
+ "mode": "old",
+ "result": {
+  "cold": {
+   "inputs": "ef5d5f66b73f7a26e54fa05635b89e052723cc7aa158aa0e5f0a666cde91ae99",
+   "scores": {
+    "median": {
+     "ap": 0.1460122,
+     "custom": 50,
+     "n": 84,
+     "top": 28,
+     "top_custom": 26
+    },
+    "p95": {
+     "ap": 0.1246903,
+     "custom": 50,
+     "n": 84,
+     "top": 27,
+     "top_custom": 25
+    },
+    "raw": {
+     "ap": 0.1768736,
+     "custom": 50,
+     "n": 84,
+     "top": 30,
+     "top_custom": 28
+    },
+    "scale": {
+     "ap": 0.0776364,
+     "custom": 50,
+     "n": 84,
+     "top": 22,
+     "top_custom": 20
+    }
+   }
+  },
+  "proxy": {
+   "inputs": "e2efbae59c1e0e238fe4584dc9d5060755559ad0664f5e570e6e4286ecd2192b",
+   "scores": {
+    "median": {
+     "ap": 0.4964082,
+     "custom": 201,
+     "n": 201,
+     "top": 112,
+     "top_custom": 112
+    },
+    "p95": {
+     "ap": 0.5154612,
+     "custom": 201,
+     "n": 201,
+     "top": 113,
+     "top_custom": 113
+    },
+    "raw": {
+     "ap": 0.5382459,
+     "custom": 201,
+     "n": 201,
+     "top": 121,
+     "top_custom": 121
+    },
+    "scale": {
+     "ap": 0.3405022,
+     "custom": 201,
+     "n": 201,
+     "top": 102,
+     "top_custom": 102
+    }
+   }
+  }
+ }
+}

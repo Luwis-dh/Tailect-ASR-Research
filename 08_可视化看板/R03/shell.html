@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>天台话 · 研究与听辨</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef4f6;font:15px/1.55 "Microsoft YaHei",system-ui,sans-serif;color:#153e46}
+header{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap;padding:20px 0 12px}
+main{max-width:1088px;margin:auto;padding:0 24px}b{font-size:20px}
+small{display:block;color:#42626b;margin-top:3px;font-size:13px}
+a{background:#00675d;color:white;text-decoration:none;border-radius:28px;padding:12px 22px;font-weight:600}
+a:hover,a:focus{background:#024a45}
+iframe{width:100%;height:calc(100dvh - 169px);min-height:660px;border:0;display:block}
+details{border:1px solid #d4e3e5;border-radius:12px;background:#fff}
+summary{padding:12px 16px;cursor:pointer;color:#164a54;font-weight:600}
+summary:hover{color:#00675d}
+#content{padding:0 16px 16px}
+article{overflow:auto}
+article+article{border-top:1px solid #d8e4e8;margin-top:8px}
+h2{font-size:16px;margin:13px 0 7px}
+table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:14px;text-align:right;white-space:nowrap}
+th,td{padding:7px 9px;border-bottom:1px solid #dfe9ed}
+th{color:#29575f;background:#f1f7f8;font-weight:500}
+td:first-child,th:first-child{text-align:left}
+span{font-size:12px;background:#d8eee8;color:#0d5c54;border-radius:6px;vertical-align:3px;padding:3px 8px;margin-left:10px}
+#connection{margin:6px 0}
+@media(max-width:680px){header{padding-top:15px;gap:10px}main{padding:0 14px}a{padding:9px 18px}iframe{min-height:800px}summary{padding:10px 12px}#content{padding:0 9px 12px}}
+</style></head>
+<body><main><header><div><b>天台话研究</b><span>第二阶段 · R03</span><small>有空时听一条，比较两份普通话译文。可以跳过。</small></div>
+<a href="/listen">试听原音并对比　→</a></header>
+<details id="study"><summary id="headline">{{title}}</summary>
+<div id="content">{{body}}</div></details>
+<small id="connection">听辨和反馈留在本机。下方是实例的实时进度，每 15 秒刷新。进度失联时仍可试听。</small></main>
+<iframe title="AutoDL 只读进度" src="http://127.0.0.1:6006/" referrerpolicy="no-referrer" sandbox="allow-same-origin allow-scripts"></iframe>
+<script>
+let inFlight=false;
+async function sync(){
+ if(inFlight)return;
+ inFlight=true;
+ try{
+   const response=await fetch('/',{cache:'no-store',mode:'same-origin',credentials:'omit',signal:AbortSignal.timeout(8000)});
+   if(!response.ok)throw new Error();
+   const doc=new DOMParser().parseFromString(await response.text(),'text/html');
+   if(!doc.getElementById('headline'))throw new Error();
+   for(const id of ['content','headline','connection']){
+    const src=doc.getElementById(id),dest=document.getElementById(id);
+    if(dest.textContent!==src.textContent)dest.replaceChildren(...src.childNodes);
+   }
+ }catch{document.getElementById('connection').textContent='本机听辨服务暂时失联，研究摘要可能已过期。';}
+ finally{inFlight=false;}
+}
+setInterval(sync,15000);
+</script>
+</body></html>

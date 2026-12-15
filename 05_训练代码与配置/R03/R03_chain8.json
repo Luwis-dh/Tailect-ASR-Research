@@ -1,0 +1,195 @@
+{
+  "header": {
+    "team": [
+      "稳定性 · 保留完整原声，训练时加入随机长短留白",
+      "反证 · 分离留白位置和组批变化",
+      "独立审查 · 按来源与训练同稿分层",
+      "本机听辨 · 127.0.0.1:6016/listen"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段。E0 开发集比 V5.1 少错 18 字，单列 12 条特定长度的稿件后反而多错 22 字。开发排序不稳定。"
+  },
+  "stages": [
+    {
+      "job": "R03_St0",
+      "run": "R03_St_r02",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 留白和批量稳定性 · r02",
+      "count": "全部合格的短句与 32 条单请求对照",
+      "issue": "组批长度、前置偏移、尾部静音分开比较",
+      "next": "复用同样的音频和留白位置",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_stability.py",
+        "--tag",
+        "r02",
+        "--out",
+        "runs/R03_St_r02",
+        "--scope",
+        "all"
+      ],
+      "scripts": [
+        "r3_stability.py",
+        "r3_after.py",
+        "r3_candidates.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [],
+      "require": [
+        "runs/R03_St_r02/summary.json"
+      ],
+      "progress": "runs/R03_St_r02/progress.json"
+    },
+    {
+      "job": "R03_St1",
+      "run": "R03_St_E2",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 留白和批量稳定性 · E2",
+      "count": "全部合格的短句与 32 条单请求对照",
+      "issue": "组批长度、前置偏移、尾部静音分开比较",
+      "next": "复用同样的音频和留白位置",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_stability.py",
+        "--tag",
+        "E2@1280",
+        "--out",
+        "runs/R03_St_E2",
+        "--scope",
+        "all"
+      ],
+      "scripts": [
+        "r3_stability.py",
+        "r3_after.py",
+        "r3_candidates.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_E2train"
+      ],
+      "require": [
+        "runs/R03_St_E2/summary.json"
+      ],
+      "progress": "runs/R03_St_E2/progress.json"
+    },
+    {
+      "job": "R03_St2",
+      "run": "R03_St_E3",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 留白和批量稳定性 · E3",
+      "count": "全部合格的短句与 32 条单请求对照",
+      "issue": "组批长度、前置偏移、尾部静音分开比较",
+      "next": "按位置和组批拆开复核",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_stability.py",
+        "--tag",
+        "E3@1280",
+        "--out",
+        "runs/R03_St_E3",
+        "--scope",
+        "all"
+      ],
+      "scripts": [
+        "r3_stability.py",
+        "r3_after.py",
+        "r3_candidates.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_E3train"
+      ],
+      "require": [
+        "runs/R03_St_E3/summary.json"
+      ],
+      "progress": "runs/R03_St_E3/progress.json"
+    }
+  ],
+  "wait": [
+    "R03_Q07",
+    "R03_E2train",
+    "R03_E3train"
+  ],
+  "hashes": {
+    "r3_stability.py": "fd2e6543611acad848f1a1f5caf7b031a5b4e83edc79a54a290286c0f3c6b9ef",
+    "r3_after.py": "3e243639220d0d6de29b6292b662536e669a87a201a60e0bbc4c0446b46cee79",
+    "r3_candidates.py": "a81bd92f84a38f9c9f9c63a6d0f59b16c3ac073018cded77e4fae7a7ae6a312a",
+    "r3_split.py": "14e07a5acd67c3cc85002c8ded2de7da514f8720a89796146f52bfcc13672e7f",
+    "r3_uncertainty.py": "71b9a5d16a18c4d6b39093cd34cd62c46565e6b6662ead5952505f8ae38f1039",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

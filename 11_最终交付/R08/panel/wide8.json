@@ -1,0 +1,70 @@
+{
+ "wideA": {
+  "digests": {
+   "wideA.evidence.private.jsonl": "8636a53b53e6a67753482f8de9ed3fe1f6bced32475bcbe8304c9ea362da228c",
+   "wideA.gold.private.jsonl": "02e1a59b4c67ea771a917447f10418c9a38b1bcd56231f40a6dc544893f7a413",
+   "wideA.inputs.jsonl": "e63ba30054c8cb760e777c96c1c7b1433c14bb3893ef63bae139912ff8295b1e",
+   "wideA.source.jsonl": "1165bcb93600cd35959cd930073cc4854e7da22682f5b86b1c0a3d5103ebe121"
+  },
+  "enrollment_groups": 15,
+  "lengths": {
+   "2": 37,
+   "3": 80,
+   "4": 48,
+   "5": 5,
+   "6": 8,
+   "7": 3
+  },
+  "measures": {
+   "broad": 12,
+   "matched_person_id": 156,
+   "no_shared_neighbour": 116,
+   "pairs": 181,
+   "source_oov": 1,
+   "target_oov": 0,
+   "terms": 181,
+   "whole": 2
+  },
+  "negative": 181,
+  "negative_seconds": 1421.6906,
+  "positive": 181,
+  "positive_seconds": 1449.8702,
+  "queries": 362,
+  "query_groups": 15,
+  "terms": 181
+ },
+ "wideB": {
+  "digests": {
+   "wideB.evidence.private.jsonl": "20152c2d5e818d5bec30dba3873fef8cb4dae505557aa24d9d41822d18ce7be9",
+   "wideB.gold.private.jsonl": "a86deaf1ed02ee815c54c6cf25a5dfdc590ea3301161ebb265e0ea1c16f3c481",
+   "wideB.inputs.jsonl": "880bf121c9d05d2171ca33a5da83006de5f7a6966a39236cfae8cdaeae1ade8f",
+   "wideB.source.jsonl": "12eb26a1a1d8d4243fbbc2e605c414de483cdc85247ed1a135999d6c393f103d"
+  },
+  "enrollment_groups": 15,
+  "lengths": {
+   "2": 39,
+   "3": 77,
+   "4": 49,
+   "5": 9,
+   "6": 4,
+   "8": 2
+  },
+  "measures": {
+   "broad": 12,
+   "matched_person_id": 160,
+   "no_shared_neighbour": 110,
+   "pairs": 181,
+   "source_oov": 4,
+   "target_oov": 0,
+   "terms": 180,
+   "whole": 1
+  },
+  "negative": 181,
+  "negative_seconds": 1459.5,
+  "positive": 181,
+  "positive_seconds": 1474.08,
+  "queries": 362,
+  "query_groups": 15,
+  "terms": 180
+ }
+}

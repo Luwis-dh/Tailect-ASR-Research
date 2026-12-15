@@ -1,0 +1,52 @@
+{
+  "dev": {
+    "distinct": 102,
+    "n": 585,
+    "nsp": 13,
+    "seconds": 2981.142,
+    "sources": {
+      "douyin": 42,
+      "luyin": 54,
+      "magic": 378,
+      "scene": 60,
+      "ttrjs": 51
+    },
+    "target": 352,
+    "types": {
+      "foil": 113,
+      "hard": 37,
+      "negative": 145,
+      "other": 290
+    }
+  },
+  "files": {
+    "dev.gold.jsonl": "2fc7146ef268f6511f3df0b1f4774adcaab434657e2a0d9b3391cdfd380cc503",
+    "dev.inputs.jsonl": "5ee525bc1e23b87e2fdc4cd2553ad2059957d33a2f280fe53275ea4c511f6641",
+    "hold.ids": "91d60ebce384eabfb579c8073797f6e6dc0a0e580c814b471ecea05f49070d53",
+    "lock.gold.jsonl": "bb20d67b088780ed7939e010f9e4c8f6ac7b3c5f9e5ea882bbed2b84d44ca3f8",
+    "lock.inputs.jsonl": "387863e3e053b0a1510d029030265b0a4a2a6293e293edb7cb8718863de5ab21",
+    "train.ids": "6f81be32895107dd0fce635a11e1f3992fa5b8518a8780aa3945ceaf74176bc9"
+  },
+  "held": 31793,
+  "lock": {
+    "distinct": 113,
+    "n": 628,
+    "nsp": 17,
+    "seconds": 3217.346,
+    "sources": {
+      "douyin": 63,
+      "luyin": 46,
+      "magic": 385,
+      "scene": 75,
+      "ttrjs": 59
+    },
+    "target": 434,
+    "types": {
+      "foil": 132,
+      "hard": 61,
+      "negative": 145,
+      "other": 290
+    }
+  },
+  "train": 93816
+}

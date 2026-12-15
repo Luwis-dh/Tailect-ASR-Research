@@ -1,0 +1,243 @@
+{
+ "cells": {
+  "acquaintance": [
+   1,
+   1,
+   1
+  ],
+  "action": [
+   2,
+   2,
+   2
+  ],
+  "address": [
+   5,
+   2,
+   4
+  ],
+  "age": [
+   3,
+   2,
+   3
+  ],
+  "ancestor": [
+   17,
+   18,
+   18
+  ],
+  "anger": [
+   3,
+   2,
+   3
+  ],
+  "apple": [
+   1,
+   2,
+   2
+  ],
+  "ask": [
+   1,
+   3,
+   2
+  ],
+  "card": [
+   9,
+   1,
+   5
+  ],
+  "change": [
+   1,
+   4,
+   3
+  ],
+  "day": [
+   7,
+   4,
+   6
+  ],
+  "edible": [
+   4,
+   2,
+   3
+  ],
+  "elder": [
+   12,
+   3,
+   8
+  ],
+  "family": [
+   40,
+   8,
+   24
+  ],
+  "feeling": [
+   2,
+   6,
+   4
+  ],
+  "hair": [
+   6,
+   2,
+   4
+  ],
+  "income": [
+   4,
+   4,
+   4
+  ],
+  "labor": [
+   2,
+   2,
+   2
+  ],
+  "location": [
+   2,
+   2,
+   2
+  ],
+  "motion": [
+   2,
+   1,
+   2
+  ],
+  "name": [
+   2,
+   4,
+   3
+  ],
+  "object": [
+   7,
+   1,
+   4
+  ],
+  "oil": [
+   4,
+   1,
+   3
+  ],
+  "organ": [
+   2,
+   2,
+   2
+  ],
+  "parent": [
+   8,
+   11,
+   10
+  ],
+  "payment": [
+   4,
+   2,
+   3
+  ],
+  "recall": [
+   2,
+   1,
+   2
+  ],
+  "rock": [
+   7,
+   1,
+   4
+  ],
+  "scale": [
+   4,
+   1,
+   3
+  ],
+  "season": [
+   2,
+   2,
+   2
+  ],
+  "sister": [
+   6,
+   1,
+   4
+  ],
+  "sky": [
+   5,
+   3,
+   4
+  ],
+  "sun": [
+   5,
+   2,
+   4
+  ],
+  "wallet": [
+   4,
+   15,
+   10
+  ],
+  "year": [
+   4,
+   1,
+   3
+  ]
+ },
+ "drop": {
+  "both": 11,
+  "contact": 1,
+  "duplicate": 9
+ },
+ "overall": {
+  "n": 472,
+  "new_voice_near": 27,
+  "old_speaker_absent": 155,
+  "positive": 309,
+  "positive_wave": 253,
+  "simple_near": 121,
+  "speaker_number": 59,
+  "speaker_unknown": 55,
+  "tier": {
+   "blank": 163,
+   "legacy": 23,
+   "post": 56,
+   "pre": 221,
+   "special": 9
+  },
+  "wave": 307,
+  "words": 48
+ },
+ "sha": "64bbc3a630fd3a42a22157846fd37ced92b85fef7e4dded3fdef23d3a4d3afea",
+ "suites": {
+  "context": {
+   "n": 151,
+   "new_voice_near": 6,
+   "old_speaker_absent": 47,
+   "positive": 98,
+   "positive_wave": 94,
+   "simple_near": 32,
+   "speaker_number": 32,
+   "speaker_unknown": 6,
+   "tier": {
+    "blank": 53,
+    "post": 19,
+    "pre": 74,
+    "special": 5
+   },
+   "wave": 131,
+   "words": 11
+  },
+  "pair": {
+   "n": 321,
+   "new_voice_near": 21,
+   "old_speaker_absent": 108,
+   "positive": 211,
+   "positive_wave": 211,
+   "simple_near": 89,
+   "speaker_number": 57,
+   "speaker_unknown": 49,
+   "tier": {
+    "blank": 110,
+    "legacy": 23,
+    "post": 37,
+    "pre": 147,
+    "special": 4
+   },
+   "wave": 258,
+   "words": 46
+  }
+ }
+}

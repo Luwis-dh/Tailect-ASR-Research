@@ -1,0 +1,1962 @@
+{
+ "empty": [
+  {
+   "word": "上学",
+   "text": "学校",
+   "ok": false
+  },
+  {
+   "word": "下午",
+   "text": "下午",
+   "ok": true
+  },
+  {
+   "word": "什么时候",
+   "text": "[不确定]什么时候",
+   "ok": true
+  },
+  {
+   "word": "今天",
+   "text": "今天",
+   "ok": true
+  },
+  {
+   "word": "今年",
+   "text": "几年",
+   "ok": false
+  },
+  {
+   "word": "休息",
+   "text": "[不确定]别去",
+   "ok": false
+  },
+  {
+   "word": "做梦",
+   "text": "做梦",
+   "ok": true
+  },
+  {
+   "word": "做饭",
+   "text": "做饭",
+   "ok": true
+  },
+  {
+   "word": "半夜",
+   "text": "[不确定]半夜",
+   "ok": true
+  },
+  {
+   "word": "厨师",
+   "text": "树冠",
+   "ok": false
+  },
+  {
+   "word": "去年",
+   "text": "上年",
+   "ok": false
+  },
+  {
+   "word": "名字",
+   "text": "名字",
+   "ok": true
+  },
+  {
+   "word": "味道",
+   "text": "味道",
+   "ok": true
+  },
+  {
+   "word": "哥哥",
+   "text": "矮",
+   "ok": false
+  },
+  {
+   "word": "回来",
+   "text": "[不确定]选择",
+   "ok": false
+  },
+  {
+   "word": "地震",
+   "text": "地震",
+   "ok": true
+  },
+  {
+   "word": "垃圾",
+   "text": "垃圾",
+   "ok": true
+  },
+  {
+   "word": "外面",
+   "text": "[不确定]外面",
+   "ok": true
+  },
+  {
+   "word": "天气",
+   "text": "天气",
+   "ok": true
+  },
+  {
+   "word": "太阳",
+   "text": "太阳",
+   "ok": true
+  },
+  {
+   "word": "头发",
+   "text": "头发",
+   "ok": true
+  },
+  {
+   "word": "女人",
+   "text": "妻子",
+   "ok": false
+  },
+  {
+   "word": "女儿",
+   "text": "女儿",
+   "ok": true
+  },
+  {
+   "word": "姐姐",
+   "text": "大",
+   "ok": false
+  },
+  {
+   "word": "学校",
+   "text": "学校",
+   "ok": true
+  },
+  {
+   "word": "容易",
+   "text": "[不确定]咳嗽",
+   "ok": false
+  },
+  {
+   "word": "对面",
+   "text": "对门",
+   "ok": false
+  },
+  {
+   "word": "小孩",
+   "text": "孩子",
+   "ok": false
+  },
+  {
+   "word": "师傅",
+   "text": "师傅",
+   "ok": true
+  },
+  {
+   "word": "帽子",
+   "text": "毛竹",
+   "ok": false
+  },
+  {
+   "word": "干什么",
+   "text": "干什么？",
+   "ok": true
+  },
+  {
+   "word": "开玩笑",
+   "text": "开玩笑",
+   "ok": true
+  },
+  {
+   "word": "徒弟",
+   "text": "小老鼠",
+   "ok": false
+  },
+  {
+   "word": "忘记",
+   "text": "忘记",
+   "ok": true
+  },
+  {
+   "word": "手指",
+   "text": "手指",
+   "ok": true
+  },
+  {
+   "word": "打工",
+   "text": "[不确定]做媒",
+   "ok": false
+  },
+  {
+   "word": "指甲",
+   "text": "指甲",
+   "ok": true
+  },
+  {
+   "word": "放学",
+   "text": "放羊",
+   "ok": false
+  },
+  {
+   "word": "明天",
+   "text": "明天",
+   "ok": true
+  },
+  {
+   "word": "朋友",
+   "text": "朋友",
+   "ok": true
+  },
+  {
+   "word": "母亲",
+   "text": "五",
+   "ok": false
+  },
+  {
+   "word": "水果",
+   "text": "水果",
+   "ok": true
+  },
+  {
+   "word": "水泥",
+   "text": "水门汀",
+   "ok": false
+  },
+  {
+   "word": "炒菜",
+   "text": "烧菜",
+   "ok": false
+  },
+  {
+   "word": "热水",
+   "text": "烫",
+   "ok": false
+  },
+  {
+   "word": "父亲",
+   "text": "父亲",
+   "ok": true
+  },
+  {
+   "word": "父母",
+   "text": "大人",
+   "ok": false
+  },
+  {
+   "word": "爸爸",
+   "text": "[不确定]把",
+   "ok": false
+  },
+  {
+   "word": "生日",
+   "text": "生日",
+   "ok": true
+  },
+  {
+   "word": "生气",
+   "text": "去",
+   "ok": false
+  },
+  {
+   "word": "相亲",
+   "text": "相亲",
+   "ok": true
+  },
+  {
+   "word": "眼睛",
+   "text": "眼睛",
+   "ok": true
+  },
+  {
+   "word": "筷子",
+   "text": "池",
+   "ok": false
+  },
+  {
+   "word": "老鼠",
+   "text": "老鼠",
+   "ok": true
+  },
+  {
+   "word": "肚子",
+   "text": "肚子",
+   "ok": true
+  },
+  {
+   "word": "背后",
+   "text": "背后",
+   "ok": true
+  },
+  {
+   "word": "苹果",
+   "text": "苹果",
+   "ok": true
+  },
+  {
+   "word": "裤子",
+   "text": "裤",
+   "ok": false
+  },
+  {
+   "word": "认识",
+   "text": "认识",
+   "ok": true
+  },
+  {
+   "word": "讨厌",
+   "text": "看见",
+   "ok": false
+  },
+  {
+   "word": "进去",
+   "text": "进去",
+   "ok": true
+  },
+  {
+   "word": "随便",
+   "text": "[不确定]水井",
+   "ok": false
+  },
+  {
+   "word": "难过",
+   "text": "难过",
+   "ok": true
+  },
+  {
+   "word": "面条",
+   "text": "[不确定]洗脸",
+   "ok": false
+  },
+  {
+   "word": "不认识",
+   "text": "[不确定]不认识",
+   "ok": true
+  },
+  {
+   "word": "乌鸦",
+   "text": "楼下",
+   "ok": false
+  },
+  {
+   "word": "亲嘴",
+   "text": "亲",
+   "ok": false
+  },
+  {
+   "word": "柚子",
+   "text": "乱",
+   "ok": false
+  },
+  {
+   "word": "柳树",
+   "text": "杨柳",
+   "ok": false
+  },
+  {
+   "word": "棚",
+   "text": "[不确定]蓬",
+   "ok": false
+  },
+  {
+   "word": "盖子",
+   "text": "背脊",
+   "ok": false
+  },
+  {
+   "word": "绿豆",
+   "text": "绿豆",
+   "ok": true
+  },
+  {
+   "word": "芋头",
+   "text": "芋头",
+   "ok": true
+  },
+  {
+   "word": "衬衫",
+   "text": "小[不确定]便",
+   "ok": false
+  },
+  {
+   "word": "公公",
+   "text": "老婆",
+   "ok": false
+  },
+  {
+   "word": "拉肚子",
+   "text": "拉肚子",
+   "ok": true
+  },
+  {
+   "word": "肚子疼",
+   "text": "肚子疼",
+   "ok": true
+  },
+  {
+   "word": "零钱",
+   "text": "挣钱",
+   "ok": false
+  }
+ ],
+ "default": [
+  {
+   "word": "上学",
+   "text": "学校",
+   "ok": false
+  },
+  {
+   "word": "下午",
+   "text": "下午",
+   "ok": true
+  },
+  {
+   "word": "什么时候",
+   "text": "[不确定]什么时候",
+   "ok": true
+  },
+  {
+   "word": "今天",
+   "text": "今天",
+   "ok": true
+  },
+  {
+   "word": "今年",
+   "text": "今年",
+   "ok": true
+  },
+  {
+   "word": "休息",
+   "text": "[不确定]休息",
+   "ok": true
+  },
+  {
+   "word": "做梦",
+   "text": "做梦",
+   "ok": true
+  },
+  {
+   "word": "做饭",
+   "text": "做饭",
+   "ok": true
+  },
+  {
+   "word": "半夜",
+   "text": "[不确定]半夜",
+   "ok": true
+  },
+  {
+   "word": "厨师",
+   "text": "树冠",
+   "ok": false
+  },
+  {
+   "word": "去年",
+   "text": "上年",
+   "ok": false
+  },
+  {
+   "word": "名字",
+   "text": "名字",
+   "ok": true
+  },
+  {
+   "word": "味道",
+   "text": "味道",
+   "ok": true
+  },
+  {
+   "word": "哥哥",
+   "text": "矮",
+   "ok": false
+  },
+  {
+   "word": "回来",
+   "text": "[不确定]回来",
+   "ok": true
+  },
+  {
+   "word": "地震",
+   "text": "地震",
+   "ok": true
+  },
+  {
+   "word": "垃圾",
+   "text": "垃圾",
+   "ok": true
+  },
+  {
+   "word": "外面",
+   "text": "[不确定]外面",
+   "ok": true
+  },
+  {
+   "word": "天气",
+   "text": "天气",
+   "ok": true
+  },
+  {
+   "word": "太阳",
+   "text": "太阳",
+   "ok": true
+  },
+  {
+   "word": "头发",
+   "text": "头发",
+   "ok": true
+  },
+  {
+   "word": "女人",
+   "text": "女人",
+   "ok": true
+  },
+  {
+   "word": "女儿",
+   "text": "女儿",
+   "ok": true
+  },
+  {
+   "word": "姐姐",
+   "text": "姐姐",
+   "ok": true
+  },
+  {
+   "word": "学校",
+   "text": "学校",
+   "ok": true
+  },
+  {
+   "word": "容易",
+   "text": "[不确定]咳嗽",
+   "ok": false
+  },
+  {
+   "word": "对面",
+   "text": "对面",
+   "ok": true
+  },
+  {
+   "word": "小孩",
+   "text": "孩子",
+   "ok": false
+  },
+  {
+   "word": "师傅",
+   "text": "师傅",
+   "ok": true
+  },
+  {
+   "word": "帽子",
+   "text": "帽子",
+   "ok": true
+  },
+  {
+   "word": "干什么",
+   "text": "干什么？",
+   "ok": true
+  },
+  {
+   "word": "开玩笑",
+   "text": "开玩笑",
+   "ok": true
+  },
+  {
+   "word": "徒弟",
+   "text": "老鼠",
+   "ok": false
+  },
+  {
+   "word": "忘记",
+   "text": "忘记",
+   "ok": true
+  },
+  {
+   "word": "手指",
+   "text": "手指",
+   "ok": true
+  },
+  {
+   "word": "打工",
+   "text": "[不确定]做媒",
+   "ok": false
+  },
+  {
+   "word": "指甲",
+   "text": "指甲",
+   "ok": true
+  },
+  {
+   "word": "放学",
+   "text": "放学",
+   "ok": true
+  },
+  {
+   "word": "明天",
+   "text": "明天",
+   "ok": true
+  },
+  {
+   "word": "朋友",
+   "text": "朋友",
+   "ok": true
+  },
+  {
+   "word": "母亲",
+   "text": "五",
+   "ok": false
+  },
+  {
+   "word": "水果",
+   "text": "水果",
+   "ok": true
+  },
+  {
+   "word": "水泥",
+   "text": "水门汀",
+   "ok": false
+  },
+  {
+   "word": "炒菜",
+   "text": "炒菜",
+   "ok": true
+  },
+  {
+   "word": "热水",
+   "text": "烫",
+   "ok": false
+  },
+  {
+   "word": "父亲",
+   "text": "父亲",
+   "ok": true
+  },
+  {
+   "word": "父母",
+   "text": "大人",
+   "ok": false
+  },
+  {
+   "word": "爸爸",
+   "text": "爸爸",
+   "ok": true
+  },
+  {
+   "word": "生日",
+   "text": "生日",
+   "ok": true
+  },
+  {
+   "word": "生气",
+   "text": "去",
+   "ok": false
+  },
+  {
+   "word": "相亲",
+   "text": "相亲",
+   "ok": true
+  },
+  {
+   "word": "眼睛",
+   "text": "眼睛",
+   "ok": true
+  },
+  {
+   "word": "筷子",
+   "text": "池",
+   "ok": false
+  },
+  {
+   "word": "老鼠",
+   "text": "老鼠",
+   "ok": true
+  },
+  {
+   "word": "肚子",
+   "text": "肚子",
+   "ok": true
+  },
+  {
+   "word": "背后",
+   "text": "背后",
+   "ok": true
+  },
+  {
+   "word": "苹果",
+   "text": "苹果",
+   "ok": true
+  },
+  {
+   "word": "裤子",
+   "text": "裤子",
+   "ok": true
+  },
+  {
+   "word": "认识",
+   "text": "认识",
+   "ok": true
+  },
+  {
+   "word": "讨厌",
+   "text": "难过",
+   "ok": false
+  },
+  {
+   "word": "进去",
+   "text": "进去",
+   "ok": true
+  },
+  {
+   "word": "随便",
+   "text": "[不确定]水井",
+   "ok": false
+  },
+  {
+   "word": "难过",
+   "text": "难过",
+   "ok": true
+  },
+  {
+   "word": "面条",
+   "text": "面条",
+   "ok": true
+  },
+  {
+   "word": "不认识",
+   "text": "[不确定]不认识",
+   "ok": true
+  },
+  {
+   "word": "乌鸦",
+   "text": "楼下",
+   "ok": false
+  },
+  {
+   "word": "亲嘴",
+   "text": "亲",
+   "ok": false
+  },
+  {
+   "word": "柚子",
+   "text": "乱",
+   "ok": false
+  },
+  {
+   "word": "柳树",
+   "text": "杨柳",
+   "ok": false
+  },
+  {
+   "word": "棚",
+   "text": "[不确定]蓬",
+   "ok": false
+  },
+  {
+   "word": "盖子",
+   "text": "背脊",
+   "ok": false
+  },
+  {
+   "word": "绿豆",
+   "text": "绿豆",
+   "ok": true
+  },
+  {
+   "word": "芋头",
+   "text": "芋头",
+   "ok": true
+  },
+  {
+   "word": "衬衫",
+   "text": "小[不确定]便",
+   "ok": false
+  },
+  {
+   "word": "公公",
+   "text": "老婆",
+   "ok": false
+  },
+  {
+   "word": "拉肚子",
+   "text": "拉肚子",
+   "ok": true
+  },
+  {
+   "word": "肚子疼",
+   "text": "肚子疼",
+   "ok": true
+  },
+  {
+   "word": "零钱",
+   "text": "挣钱",
+   "ok": false
+  }
+ ],
+ "taught": [
+  {
+   "word": "上学",
+   "text": "学校",
+   "ok": false
+  },
+  {
+   "word": "下午",
+   "text": "下午",
+   "ok": true
+  },
+  {
+   "word": "什么时候",
+   "text": "[不确定]什么时候",
+   "ok": true
+  },
+  {
+   "word": "今天",
+   "text": "今天",
+   "ok": true
+  },
+  {
+   "word": "今年",
+   "text": "今年",
+   "ok": true
+  },
+  {
+   "word": "休息",
+   "text": "[不确定]休息",
+   "ok": true
+  },
+  {
+   "word": "做梦",
+   "text": "做梦",
+   "ok": true
+  },
+  {
+   "word": "做饭",
+   "text": "做饭",
+   "ok": true
+  },
+  {
+   "word": "半夜",
+   "text": "[不确定]半夜",
+   "ok": true
+  },
+  {
+   "word": "厨师",
+   "text": "树冠",
+   "ok": false
+  },
+  {
+   "word": "去年",
+   "text": "上年",
+   "ok": false
+  },
+  {
+   "word": "名字",
+   "text": "名字",
+   "ok": true
+  },
+  {
+   "word": "味道",
+   "text": "味道",
+   "ok": true
+  },
+  {
+   "word": "哥哥",
+   "text": "矮",
+   "ok": false
+  },
+  {
+   "word": "回来",
+   "text": "[不确定]回来",
+   "ok": true
+  },
+  {
+   "word": "地震",
+   "text": "地震",
+   "ok": true
+  },
+  {
+   "word": "垃圾",
+   "text": "垃圾",
+   "ok": true
+  },
+  {
+   "word": "外面",
+   "text": "[不确定]外面",
+   "ok": true
+  },
+  {
+   "word": "天气",
+   "text": "天气",
+   "ok": true
+  },
+  {
+   "word": "太阳",
+   "text": "太阳",
+   "ok": true
+  },
+  {
+   "word": "头发",
+   "text": "头发",
+   "ok": true
+  },
+  {
+   "word": "女人",
+   "text": "女人",
+   "ok": true
+  },
+  {
+   "word": "女儿",
+   "text": "女儿",
+   "ok": true
+  },
+  {
+   "word": "姐姐",
+   "text": "姐姐",
+   "ok": true
+  },
+  {
+   "word": "学校",
+   "text": "学校",
+   "ok": true
+  },
+  {
+   "word": "容易",
+   "text": "[不确定]咳嗽",
+   "ok": false
+  },
+  {
+   "word": "对面",
+   "text": "对面",
+   "ok": true
+  },
+  {
+   "word": "小孩",
+   "text": "孩子",
+   "ok": false
+  },
+  {
+   "word": "师傅",
+   "text": "师傅",
+   "ok": true
+  },
+  {
+   "word": "帽子",
+   "text": "帽子",
+   "ok": true
+  },
+  {
+   "word": "干什么",
+   "text": "干什么？",
+   "ok": true
+  },
+  {
+   "word": "开玩笑",
+   "text": "开玩笑",
+   "ok": true
+  },
+  {
+   "word": "徒弟",
+   "text": "老鼠",
+   "ok": false
+  },
+  {
+   "word": "忘记",
+   "text": "忘记",
+   "ok": true
+  },
+  {
+   "word": "手指",
+   "text": "手指",
+   "ok": true
+  },
+  {
+   "word": "打工",
+   "text": "[不确定]做媒",
+   "ok": false
+  },
+  {
+   "word": "指甲",
+   "text": "指甲",
+   "ok": true
+  },
+  {
+   "word": "放学",
+   "text": "放学",
+   "ok": true
+  },
+  {
+   "word": "明天",
+   "text": "明天",
+   "ok": true
+  },
+  {
+   "word": "朋友",
+   "text": "朋友",
+   "ok": true
+  },
+  {
+   "word": "母亲",
+   "text": "五",
+   "ok": false
+  },
+  {
+   "word": "水果",
+   "text": "水果",
+   "ok": true
+  },
+  {
+   "word": "水泥",
+   "text": "水门汀",
+   "ok": false
+  },
+  {
+   "word": "炒菜",
+   "text": "炒菜",
+   "ok": true
+  },
+  {
+   "word": "热水",
+   "text": "烫",
+   "ok": false
+  },
+  {
+   "word": "父亲",
+   "text": "父亲",
+   "ok": true
+  },
+  {
+   "word": "父母",
+   "text": "大人",
+   "ok": false
+  },
+  {
+   "word": "爸爸",
+   "text": "爸爸",
+   "ok": true
+  },
+  {
+   "word": "生日",
+   "text": "生日",
+   "ok": true
+  },
+  {
+   "word": "生气",
+   "text": "去",
+   "ok": false
+  },
+  {
+   "word": "相亲",
+   "text": "相亲",
+   "ok": true
+  },
+  {
+   "word": "眼睛",
+   "text": "眼睛",
+   "ok": true
+  },
+  {
+   "word": "筷子",
+   "text": "池",
+   "ok": false
+  },
+  {
+   "word": "老鼠",
+   "text": "老鼠",
+   "ok": true
+  },
+  {
+   "word": "肚子",
+   "text": "肚子",
+   "ok": true
+  },
+  {
+   "word": "背后",
+   "text": "背后",
+   "ok": true
+  },
+  {
+   "word": "苹果",
+   "text": "苹果",
+   "ok": true
+  },
+  {
+   "word": "裤子",
+   "text": "裤子",
+   "ok": true
+  },
+  {
+   "word": "认识",
+   "text": "认识",
+   "ok": true
+  },
+  {
+   "word": "讨厌",
+   "text": "难过",
+   "ok": false
+  },
+  {
+   "word": "进去",
+   "text": "进去",
+   "ok": true
+  },
+  {
+   "word": "随便",
+   "text": "[不确定]水井",
+   "ok": false
+  },
+  {
+   "word": "难过",
+   "text": "难过",
+   "ok": true
+  },
+  {
+   "word": "面条",
+   "text": "面条",
+   "ok": true
+  },
+  {
+   "word": "不认识",
+   "text": "[不确定]不认识",
+   "ok": true
+  },
+  {
+   "word": "乌鸦",
+   "text": "楼下",
+   "ok": false
+  },
+  {
+   "word": "亲嘴",
+   "text": "亲",
+   "ok": false
+  },
+  {
+   "word": "柚子",
+   "text": "乱",
+   "ok": false
+  },
+  {
+   "word": "柳树",
+   "text": "柳树",
+   "ok": true
+  },
+  {
+   "word": "棚",
+   "text": "棚",
+   "ok": true
+  },
+  {
+   "word": "盖子",
+   "text": "背脊",
+   "ok": false
+  },
+  {
+   "word": "绿豆",
+   "text": "绿豆",
+   "ok": true
+  },
+  {
+   "word": "芋头",
+   "text": "芋头",
+   "ok": true
+  },
+  {
+   "word": "衬衫",
+   "text": "小[不确定]便",
+   "ok": false
+  },
+  {
+   "word": "公公",
+   "text": "公公",
+   "ok": true
+  },
+  {
+   "word": "拉肚子",
+   "text": "拉肚子",
+   "ok": true
+  },
+  {
+   "word": "肚子疼",
+   "text": "肚子疼",
+   "ok": true
+  },
+  {
+   "word": "零钱",
+   "text": "[不确定]零钱",
+   "ok": true
+  }
+ ],
+ "swap": [
+  {
+   "word": "上学",
+   "text": "学校",
+   "ok": false
+  },
+  {
+   "word": "下午",
+   "text": "下午",
+   "ok": true
+  },
+  {
+   "word": "什么时候",
+   "text": "[不确定]什么时候",
+   "ok": true
+  },
+  {
+   "word": "今天",
+   "text": "今天",
+   "ok": true
+  },
+  {
+   "word": "今年",
+   "text": "今年",
+   "ok": true
+  },
+  {
+   "word": "休息",
+   "text": "[不确定]别去",
+   "ok": false
+  },
+  {
+   "word": "做梦",
+   "text": "做梦",
+   "ok": true
+  },
+  {
+   "word": "做饭",
+   "text": "做饭",
+   "ok": true
+  },
+  {
+   "word": "半夜",
+   "text": "[不确定]半夜",
+   "ok": true
+  },
+  {
+   "word": "厨师",
+   "text": "树冠",
+   "ok": false
+  },
+  {
+   "word": "去年",
+   "text": "上年",
+   "ok": false
+  },
+  {
+   "word": "名字",
+   "text": "名字",
+   "ok": true
+  },
+  {
+   "word": "味道",
+   "text": "味道",
+   "ok": true
+  },
+  {
+   "word": "哥哥",
+   "text": "矮",
+   "ok": false
+  },
+  {
+   "word": "回来",
+   "text": "[不确定]选择",
+   "ok": false
+  },
+  {
+   "word": "地震",
+   "text": "地震",
+   "ok": true
+  },
+  {
+   "word": "垃圾",
+   "text": "垃圾",
+   "ok": true
+  },
+  {
+   "word": "外面",
+   "text": "[不确定]外面",
+   "ok": true
+  },
+  {
+   "word": "天气",
+   "text": "天气",
+   "ok": true
+  },
+  {
+   "word": "太阳",
+   "text": "太阳",
+   "ok": true
+  },
+  {
+   "word": "头发",
+   "text": "头发",
+   "ok": true
+  },
+  {
+   "word": "女人",
+   "text": "妻子",
+   "ok": false
+  },
+  {
+   "word": "女儿",
+   "text": "女儿",
+   "ok": true
+  },
+  {
+   "word": "姐姐",
+   "text": "大",
+   "ok": false
+  },
+  {
+   "word": "学校",
+   "text": "学校",
+   "ok": true
+  },
+  {
+   "word": "容易",
+   "text": "[不确定]咳嗽",
+   "ok": false
+  },
+  {
+   "word": "对面",
+   "text": "对门",
+   "ok": false
+  },
+  {
+   "word": "小孩",
+   "text": "孩子",
+   "ok": false
+  },
+  {
+   "word": "师傅",
+   "text": "师傅",
+   "ok": true
+  },
+  {
+   "word": "帽子",
+   "text": "毛竹",
+   "ok": false
+  },
+  {
+   "word": "干什么",
+   "text": "干什么？",
+   "ok": true
+  },
+  {
+   "word": "开玩笑",
+   "text": "开玩笑",
+   "ok": true
+  },
+  {
+   "word": "徒弟",
+   "text": "小老鼠",
+   "ok": false
+  },
+  {
+   "word": "忘记",
+   "text": "忘记",
+   "ok": true
+  },
+  {
+   "word": "手指",
+   "text": "手指",
+   "ok": true
+  },
+  {
+   "word": "打工",
+   "text": "[不确定]做媒",
+   "ok": false
+  },
+  {
+   "word": "指甲",
+   "text": "指甲",
+   "ok": true
+  },
+  {
+   "word": "放学",
+   "text": "放羊",
+   "ok": false
+  },
+  {
+   "word": "明天",
+   "text": "明天",
+   "ok": true
+  },
+  {
+   "word": "朋友",
+   "text": "朋友",
+   "ok": true
+  },
+  {
+   "word": "母亲",
+   "text": "五",
+   "ok": false
+  },
+  {
+   "word": "水果",
+   "text": "水果",
+   "ok": true
+  },
+  {
+   "word": "水泥",
+   "text": "水门汀",
+   "ok": false
+  },
+  {
+   "word": "炒菜",
+   "text": "烧菜",
+   "ok": false
+  },
+  {
+   "word": "热水",
+   "text": "烫",
+   "ok": false
+  },
+  {
+   "word": "父亲",
+   "text": "父亲",
+   "ok": true
+  },
+  {
+   "word": "父母",
+   "text": "大人",
+   "ok": false
+  },
+  {
+   "word": "爸爸",
+   "text": "[不确定]把",
+   "ok": false
+  },
+  {
+   "word": "生日",
+   "text": "生日",
+   "ok": true
+  },
+  {
+   "word": "生气",
+   "text": "去",
+   "ok": false
+  },
+  {
+   "word": "相亲",
+   "text": "相亲",
+   "ok": true
+  },
+  {
+   "word": "眼睛",
+   "text": "眼睛",
+   "ok": true
+  },
+  {
+   "word": "筷子",
+   "text": "池",
+   "ok": false
+  },
+  {
+   "word": "老鼠",
+   "text": "老鼠",
+   "ok": true
+  },
+  {
+   "word": "肚子",
+   "text": "肚子",
+   "ok": true
+  },
+  {
+   "word": "背后",
+   "text": "背后",
+   "ok": true
+  },
+  {
+   "word": "苹果",
+   "text": "苹果",
+   "ok": true
+  },
+  {
+   "word": "裤子",
+   "text": "裤",
+   "ok": false
+  },
+  {
+   "word": "认识",
+   "text": "认识",
+   "ok": true
+  },
+  {
+   "word": "讨厌",
+   "text": "看见",
+   "ok": false
+  },
+  {
+   "word": "进去",
+   "text": "进去",
+   "ok": true
+  },
+  {
+   "word": "随便",
+   "text": "[不确定]水井",
+   "ok": false
+  },
+  {
+   "word": "难过",
+   "text": "难过",
+   "ok": true
+  },
+  {
+   "word": "面条",
+   "text": "[不确定]洗脸",
+   "ok": false
+  },
+  {
+   "word": "不认识",
+   "text": "[不确定]不认识",
+   "ok": true
+  },
+  {
+   "word": "乌鸦",
+   "text": "楼下",
+   "ok": false
+  },
+  {
+   "word": "亲嘴",
+   "text": "亲",
+   "ok": false
+  },
+  {
+   "word": "柚子",
+   "text": "乱",
+   "ok": false
+  },
+  {
+   "word": "柳树",
+   "text": "杨柳",
+   "ok": false
+  },
+  {
+   "word": "棚",
+   "text": "[不确定]蓬",
+   "ok": false
+  },
+  {
+   "word": "盖子",
+   "text": "背脊",
+   "ok": false
+  },
+  {
+   "word": "绿豆",
+   "text": "绿豆",
+   "ok": true
+  },
+  {
+   "word": "芋头",
+   "text": "芋头",
+   "ok": true
+  },
+  {
+   "word": "衬衫",
+   "text": "小[不确定]便",
+   "ok": false
+  },
+  {
+   "word": "公公",
+   "text": "老婆",
+   "ok": false
+  },
+  {
+   "word": "拉肚子",
+   "text": "拉肚子",
+   "ok": true
+  },
+  {
+   "word": "肚子疼",
+   "text": "肚子疼",
+   "ok": true
+  },
+  {
+   "word": "零钱",
+   "text": "挣钱",
+   "ok": false
+  }
+ ],
+ "large": [
+  {
+   "word": "上学",
+   "text": "学校",
+   "ok": false
+  },
+  {
+   "word": "下午",
+   "text": "下午",
+   "ok": true
+  },
+  {
+   "word": "什么时候",
+   "text": "[不确定]什么时候",
+   "ok": true
+  },
+  {
+   "word": "今天",
+   "text": "今天",
+   "ok": true
+  },
+  {
+   "word": "今年",
+   "text": "今年",
+   "ok": true
+  },
+  {
+   "word": "休息",
+   "text": "[不确定]休息",
+   "ok": true
+  },
+  {
+   "word": "做梦",
+   "text": "做梦",
+   "ok": true
+  },
+  {
+   "word": "做饭",
+   "text": "做饭",
+   "ok": true
+  },
+  {
+   "word": "半夜",
+   "text": "[不确定]半夜",
+   "ok": true
+  },
+  {
+   "word": "厨师",
+   "text": "树冠",
+   "ok": false
+  },
+  {
+   "word": "去年",
+   "text": "上年",
+   "ok": false
+  },
+  {
+   "word": "名字",
+   "text": "名字",
+   "ok": true
+  },
+  {
+   "word": "味道",
+   "text": "味道",
+   "ok": true
+  },
+  {
+   "word": "哥哥",
+   "text": "矮",
+   "ok": false
+  },
+  {
+   "word": "回来",
+   "text": "[不确定]回来",
+   "ok": true
+  },
+  {
+   "word": "地震",
+   "text": "地震",
+   "ok": true
+  },
+  {
+   "word": "垃圾",
+   "text": "垃圾",
+   "ok": true
+  },
+  {
+   "word": "外面",
+   "text": "[不确定]外面",
+   "ok": true
+  },
+  {
+   "word": "天气",
+   "text": "天气",
+   "ok": true
+  },
+  {
+   "word": "太阳",
+   "text": "太阳",
+   "ok": true
+  },
+  {
+   "word": "头发",
+   "text": "头发",
+   "ok": true
+  },
+  {
+   "word": "女人",
+   "text": "女人",
+   "ok": true
+  },
+  {
+   "word": "女儿",
+   "text": "女儿",
+   "ok": true
+  },
+  {
+   "word": "姐姐",
+   "text": "姐姐",
+   "ok": true
+  },
+  {
+   "word": "学校",
+   "text": "学校",
+   "ok": true
+  },
+  {
+   "word": "容易",
+   "text": "[不确定]咳嗽",
+   "ok": false
+  },
+  {
+   "word": "对面",
+   "text": "对面",
+   "ok": true
+  },
+  {
+   "word": "小孩",
+   "text": "孩子",
+   "ok": false
+  },
+  {
+   "word": "师傅",
+   "text": "师傅",
+   "ok": true
+  },
+  {
+   "word": "帽子",
+   "text": "帽子",
+   "ok": true
+  },
+  {
+   "word": "干什么",
+   "text": "干什么？",
+   "ok": true
+  },
+  {
+   "word": "开玩笑",
+   "text": "开玩笑",
+   "ok": true
+  },
+  {
+   "word": "徒弟",
+   "text": "老鼠",
+   "ok": false
+  },
+  {
+   "word": "忘记",
+   "text": "忘记",
+   "ok": true
+  },
+  {
+   "word": "手指",
+   "text": "手指",
+   "ok": true
+  },
+  {
+   "word": "打工",
+   "text": "[不确定]做媒",
+   "ok": false
+  },
+  {
+   "word": "指甲",
+   "text": "指甲",
+   "ok": true
+  },
+  {
+   "word": "放学",
+   "text": "放学",
+   "ok": true
+  },
+  {
+   "word": "明天",
+   "text": "明天",
+   "ok": true
+  },
+  {
+   "word": "朋友",
+   "text": "朋友",
+   "ok": true
+  },
+  {
+   "word": "母亲",
+   "text": "五",
+   "ok": false
+  },
+  {
+   "word": "水果",
+   "text": "水果",
+   "ok": true
+  },
+  {
+   "word": "水泥",
+   "text": "水门汀",
+   "ok": false
+  },
+  {
+   "word": "炒菜",
+   "text": "炒菜",
+   "ok": true
+  },
+  {
+   "word": "热水",
+   "text": "烫",
+   "ok": false
+  },
+  {
+   "word": "父亲",
+   "text": "父亲",
+   "ok": true
+  },
+  {
+   "word": "父母",
+   "text": "大人",
+   "ok": false
+  },
+  {
+   "word": "爸爸",
+   "text": "爸爸",
+   "ok": true
+  },
+  {
+   "word": "生日",
+   "text": "生日",
+   "ok": true
+  },
+  {
+   "word": "生气",
+   "text": "去",
+   "ok": false
+  },
+  {
+   "word": "相亲",
+   "text": "相亲",
+   "ok": true
+  },
+  {
+   "word": "眼睛",
+   "text": "眼睛",
+   "ok": true
+  },
+  {
+   "word": "筷子",
+   "text": "池",
+   "ok": false
+  },
+  {
+   "word": "老鼠",
+   "text": "老鼠",
+   "ok": true
+  },
+  {
+   "word": "肚子",
+   "text": "肚子",
+   "ok": true
+  },
+  {
+   "word": "背后",
+   "text": "背后",
+   "ok": true
+  },
+  {
+   "word": "苹果",
+   "text": "苹果",
+   "ok": true
+  },
+  {
+   "word": "裤子",
+   "text": "裤",
+   "ok": false
+  },
+  {
+   "word": "认识",
+   "text": "认识",
+   "ok": true
+  },
+  {
+   "word": "讨厌",
+   "text": "难过",
+   "ok": false
+  },
+  {
+   "word": "进去",
+   "text": "进去",
+   "ok": true
+  },
+  {
+   "word": "随便",
+   "text": "[不确定]水井",
+   "ok": false
+  },
+  {
+   "word": "难过",
+   "text": "难过",
+   "ok": true
+  },
+  {
+   "word": "面条",
+   "text": "[不确定]洗脸",
+   "ok": false
+  },
+  {
+   "word": "不认识",
+   "text": "[不确定]不认识",
+   "ok": true
+  },
+  {
+   "word": "乌鸦",
+   "text": "楼下",
+   "ok": false
+  },
+  {
+   "word": "亲嘴",
+   "text": "亲",
+   "ok": false
+  },
+  {
+   "word": "柚子",
+   "text": "乱",
+   "ok": false
+  },
+  {
+   "word": "柳树",
+   "text": "柳树",
+   "ok": true
+  },
+  {
+   "word": "棚",
+   "text": "棚",
+   "ok": true
+  },
+  {
+   "word": "盖子",
+   "text": "背脊",
+   "ok": false
+  },
+  {
+   "word": "绿豆",
+   "text": "绿豆",
+   "ok": true
+  },
+  {
+   "word": "芋头",
+   "text": "芋头",
+   "ok": true
+  },
+  {
+   "word": "衬衫",
+   "text": "小[不确定]便",
+   "ok": false
+  },
+  {
+   "word": "公公",
+   "text": "爷爷",
+   "ok": false
+  },
+  {
+   "word": "拉肚子",
+   "text": "拉肚子",
+   "ok": true
+  },
+  {
+   "word": "肚子疼",
+   "text": "肚子疼",
+   "ok": true
+  },
+  {
+   "word": "零钱",
+   "text": "[不确定]零钱",
+   "ok": true
+  }
+ ]
+}

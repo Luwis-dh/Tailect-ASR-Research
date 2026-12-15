@@ -1,0 +1,105 @@
+{
+ "code": "efd7d7e5cb1c63857135fab103fdc6ada646b716c3dc6649cddaee679200f2b7",
+ "construction": "8b1449845c11c3b4a616a2652865c71875bbea52383a346002bdc607b51ce22a",
+ "seed": 820243,
+ "signals": {
+  "barely_short": {
+   "any_either_direction": 0,
+   "any_flag": 0,
+   "both_directions_planted": 0,
+   "planted_span": 0,
+   "rows": 320,
+   "same_both_directions": 0
+  },
+  "common": {
+   "any_either_direction": 320,
+   "any_flag": 320,
+   "both_directions_planted": 297,
+   "planted_span": 310,
+   "rows": 320,
+   "same_both_directions": 297
+  },
+  "interleaved": {
+   "any_either_direction": 320,
+   "any_flag": 320,
+   "both_directions_planted": 300,
+   "planted_span": 300,
+   "rows": 320,
+   "same_both_directions": 320
+  },
+  "invented": {
+   "any_either_direction": 320,
+   "any_flag": 320,
+   "both_directions_planted": 320,
+   "planted_span": 320,
+   "rows": 320,
+   "same_both_directions": 320
+  },
+  "mixed": {
+   "any_either_direction": 320,
+   "any_flag": 320,
+   "both_directions_planted": 320,
+   "planted_span": 320,
+   "rows": 320,
+   "same_both_directions": 320
+  },
+  "no_change": {
+   "any_either_direction": 0,
+   "any_flag": 0,
+   "both_directions_planted": 0,
+   "planted_span": 0,
+   "rows": 320,
+   "same_both_directions": 0
+  },
+  "one_character_alphabet": {
+   "any_either_direction": 320,
+   "any_flag": 320,
+   "both_directions_planted": 0,
+   "planted_span": 0,
+   "rows": 320,
+   "same_both_directions": 0
+  },
+  "replacement": {
+   "any_either_direction": 320,
+   "any_flag": 320,
+   "both_directions_planted": 320,
+   "planted_span": 320,
+   "rows": 320,
+   "same_both_directions": 320
+  },
+  "three_characters_between": {
+   "any_either_direction": 0,
+   "any_flag": 0,
+   "both_directions_planted": 0,
+   "planted_span": 0,
+   "rows": 320,
+   "same_both_directions": 0
+  },
+  "two_character_alphabet": {
+   "any_either_direction": 320,
+   "any_flag": 320,
+   "both_directions_planted": 92,
+   "planted_span": 181,
+   "rows": 320,
+   "same_both_directions": 92
+  },
+  "unique": {
+   "any_either_direction": 320,
+   "any_flag": 320,
+   "both_directions_planted": 320,
+   "planted_span": 320,
+   "rows": 320,
+   "same_both_directions": 320
+  },
+  "with_other_edits": {
+   "any_either_direction": 320,
+   "any_flag": 320,
+   "both_directions_planted": 0,
+   "planted_span": 0,
+   "rows": 320,
+   "same_both_directions": 0
+  }
+ },
+ "synthetic_only": true,
+ "trials": 3840
+}

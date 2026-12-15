@@ -1,0 +1,407 @@
+﻿原声编号,来源,秒,声标代号,训练声标接触,同PCM训练编号,同全文训练编号,内部同稿,听记编号,本机试听编号,原听记全句时窗秒,组卷号
+train-100099,magic,6.18,72158db13d6b475a,未匹配,,,,D47,,,mb2dd5be152146bdb1230
+train-100791,magic,6.3,3d8dcc8c95aba44a,未匹配,,,,Y12,,,ma495f66ac8c78029eef3
+train-100883,magic,6.3,d8368af379a7de6a,未匹配,,,,E41,,,m18b33c41d695d590f134
+train-101016,ttrjs,6.3,,不明,,,,H11,H11,,mdf280bb8b1156eed0c5a
+train-101640,magic,6.42,1dffaf4af90415c1,未匹配,,,,T37,,,mb9329cc46ab7187f84ec
+train-101951,magic,6.42,481f8466b49b44d8,未匹配,,,,T42,,,ma244d413862fac94449a
+train-102063,magic,6.48,3d8dcc8c95aba44a,未匹配,,,,L017,,"L017 [2.97, 3.44]",m46a44151034258ea3763
+train-102399,ttrjs,6.5,,不明,,,,D24,,,m76822cfd231ad2ddb8c3
+train-102610,magic,6.54,be9eb0d8f40e355a,已见,,,,M046,,,m6c01c73ecb0d0b7cc160
+train-102940,magic,6.6,5a3f66d3b3dfa14e,未匹配,,,,E11,,,m0f0ecde428f93a54e57c
+train-102972,magic,6.6,72158db13d6b475a,未匹配,,,,X04,,,mfb5ef4b1f078dc7e4980
+train-103107,magic,6.6,e5d56343c3b17974,已见,,,,C26,C26,,macaa6f3a5933c1857677
+train-103371,magic,6.66,e6f519e9453b1011,未匹配,,,,U611,,,m15a2fedbdcda58dc0653
+train-103885,magic,6.72,481f8466b49b44d8,未匹配,,,,F05,F05,,m5aa41f6b4e462920bc9b
+train-104240,magic,6.78,3de06a010491b555,已见,,,,A28,,,mff8f32dcf0dc5490be92
+train-104354,magic,6.78,b3ade95d9cba462f,已见,,,train-66800,A06,,,m21dd986aed454814e1d9
+train-104546,magic,6.84,6410ad916057d7ef,已见,,,train-91910,A11,,,m4843d7b9bb9780a09cbe
+train-105133,magic,6.9,3d8dcc8c95aba44a,未匹配,,,,L024.M010,,"L024.M010 [1.08, 1.62]",m00efb4bd278c1e5e56ef
+train-105814,magic,7.02,04c736d130fa30a8,已见,,,,M076.q02、M076.q05、M076.q10,M076.q02,,m25d717781bb180a4db5f
+train-105884,magic,7.02,76074b0dd5e8cf65,未匹配,,,,W02,,,maf93c9d9323448acce2f
+train-106091,magic,7.08,73eb55da32b1e6a0,未匹配,,,,H19,H19,,m15cc47e59e043172b361
+train-106462,magic,7.14,481f8466b49b44d8,未匹配,,,,L008,,"L008 [6.5, 7.12]",m0b68ab046fea2cb42874
+train-106560,magic,7.14,22d7ed248fa2d31a,未匹配,,,,D28,,,m5948226497691994e41a
+train-106624,magic,7.14,3de22db733248edd,未匹配,,,,T07,,,m0d7f027941b08148ee86
+train-106681,magic,7.14,e98263b723f095cd,已见,,,,A23,,,me51bfeb3516e3dcf6003
+train-106768,scene,7.2,,不明,,,,U467,,,me313b2e11ac0512c8926
+train-106780,magic,7.2,22d7ed248fa2d31a,未匹配,,,,D48,,,mf785209ee55750e877ee
+train-107642,magic,7.32,72158db13d6b475a,未匹配,,,,E25,,,mec28b119bd02433ef243
+train-107909,magic,7.38,3de22db733248edd,未匹配,,,,L002,L002,"L002 [5.2, 5.78]",m87da34f50fceeb3de26a
+train-107964,magic,7.38,84fae8f4d3be6457,未匹配,,,,T31,,,maf44ffd60edaa59dfc9f
+train-108089,magic,7.38,3f697378a367ef3e,未匹配,,,,E16,,,me94de32b040427466a23
+train-108326,magic,7.44,2dadfac05e1a04b3,已见,,,,H24,H24,,me33dca2cd140385abcf4
+train-108679,magic,7.5,3de06a010491b555,已见,,,,A39,,,m4cc133a87c47eeb0b6a8
+train-108855,magic,7.56,2dadfac05e1a04b3,已见,,,,A42,,,m0dcaafb138a3cad69213
+train-109675,magic,7.68,e5d56343c3b17974,已见,,,,C16,,,m0c3279d93c90d9b3a4c9
+train-110693,magic,7.92,a029ca7b67b78a70,未匹配,,,,E26,,,me1b872de8e7b3963f61e
+train-110774,luyin,7.92,,不明,,,,D16,,,m5165cdfd9da6176a0430
+train-111038,magic,7.98,0d5900c375186247,已见,,,,A26,,,mb5020e25aef04f68c25d
+train-111055,magic,7.98,5dd55ce736c48611,未匹配,,,,U472,,,m5e2434c957e7800cd638
+train-111117,magic,7.98,e5d56343c3b17974,已见,,,,N04,N04,,m3f9f928439375a8bf63b
+train-111170,magic,7.98,acff6b40b271e6c7,已见,,,,A02,,,ma2fdaa613b263faf80f1
+train-111199,magic,7.98,93409f75f55fae41,未匹配,,,,H22,H22,,md95fe0d1d0415e0a6e64
+train-111341,magic,8.04,3d8dcc8c95aba44a,未匹配,,,,H18,H18,,md565bb4d8fc21fa40690
+train-111414,magic,8.04,48ede70fc622a59e,未匹配,,,,E06、L016,,"L016 [4.52, 4.82]",mdd1dd1698ba6b4fbd3ef
+train-111506,magic,8.04,cc7e861bdcfaf04c,未匹配,,,,E02,,,mb097dce9cb4cb10b29b2
+train-111596,luyin,8.1,,不明,,,,H02,H02,,m0bb082f82ef9cd71c4db
+train-1117,ttrjs,2.0,,不明,,,,T22,,,m08656a9dee57863bf3b3
+train-111871,magic,8.16,a029ca7b67b78a70,未匹配,,,,L013,,"L013 [0.8, 1.26]",m05c929fa8e83f2d9f372
+train-112130,magic,8.22,bed96a236b793297,已见,,,train-82929,C06,C06,,m566c2da6afc406502088
+train-112145,magic,8.22,e77d5e05552e05df,已见,,,,H04,H04,,m8f885df67ea587006c1c
+train-112604,magic,8.28,72158db13d6b475a,未匹配,,,,D12,,,mef85d047a9e4881d5ac4
+train-112677,scene,8.34,,不明,,,,U021,,,m9e5c17793268f4d8fc59
+train-112700,magic,8.34,3de06a010491b555,已见,,,,A37,,,mb862150cf4ad57a1fe1b
+train-112864,magic,8.34,73eb55da32b1e6a0,未匹配,,,,E23,,,m3cbaa34150ef510d5770
+train-113337,magic,8.46,e5d56343c3b17974,已见,,,,C05,,,m87e1603e2412c22c5ea9
+train-113601,magic,8.52,3de06a010491b555,已见,,,,A25,,,m81daea4a0a3e19efbfe1
+train-113787,magic,8.58,3d8dcc8c95aba44a,未匹配,,,,E19,,,mb75f78c529117732b4a9
+train-114292,magic,8.7,72158db13d6b475a,未匹配,,,,E14,,,mc26f51189d1fd6277d31
+train-114955,magic,8.88,e6f519e9453b1011,未匹配,,,,E40,,,m36225c0a1ef3986f6303
+train-114964,magic,8.88,d7d4d08961fd8373,已见,,,,H15,H15,,m330958b8236e761a7566
+train-115052,magic,8.94,3de06a010491b555,已见,,,,A47,,,mc882fd46c978eaf4f296
+train-115073,magic,8.94,d8368af379a7de6a,未匹配,,,,E38,,,md254ab2cc1f214f721ad
+train-115340,magic,9.0,5dd55ce736c48611,未匹配,,,,T23,,,m7fe914db69973b2fac0c
+train-115628,magic,9.06,72158db13d6b475a,未匹配,,,,D13,,,ma86712ce011d594cdd75
+train-115840,magic,9.12,76074b0dd5e8cf65,未匹配,,,,T17,,,m1bda2b063ab0d03f7ea9
+train-116032,magic,9.18,613f7939d576f9c6,已见,,,,M018.q01、M018.q07,,"M018.q01 [4.2, 4.89]",mbdae3cf194bb065831c1
+train-116148,magic,9.24,cc7e861bdcfaf04c,未匹配,,,,E44,,,m85974a528674e94f7645
+train-116164,magic,9.24,48ede70fc622a59e,未匹配,,,,E31、Y09,E31,,m0eaeb919d3cd0026d9cb
+train-116225,magic,9.24,e6f519e9453b1011,未匹配,,,,Y06,,,m52501ec221036b6189fb
+train-116331,magic,9.24,3e48673f0bb6f8b5,已见,,,,M022.q01,,,m2aff15b9c39018bfe428
+train-116530,magic,9.3112,e6f519e9453b1011,未匹配,,,,E27,,,m5170fc3e06952aa25260
+train-116539,magic,9.36,3f6eb110a3b74d51,未匹配,,,,E39,,,m91f6e56ca796154805cb
+train-116590,magic,9.36,0c659724e46c16f0,未匹配,,,,L006,,"L006 [3.541, 3.991]",m81295ea140a902e9874e
+train-116708,magic,9.36,c7a09e429fcadda7,未匹配,,,,Y03,,,md4a6a79a5e590169c5f5
+train-116939,magic,9.48,3f6eb110a3b74d51,未匹配,,,,E15,,,m471706e3732979b62bce
+train-117322,magic,9.6,481f8466b49b44d8,未匹配,,,,E47,,,m6cb8fa843f2c1ffcd18d
+train-117455,magic,9.6,e5d56343c3b17974,已见,,,,C04,,,m65860a93f4828916ae8e
+train-117519,magic,9.66,3398faf3dfc1ddfc,未匹配,,,,E05,,,m1d702da5660c384433a1
+train-118046,magic,9.84,d8368af379a7de6a,未匹配,,,,D56,,,m19bb6867047adcc40b4f
+train-118387,magic,9.96,5a3f66d3b3dfa14e,未匹配,,,,E08,,,m6b0e6a710de5d1d555ff
+train-118654,magic,10.02,48ede70fc622a59e,未匹配,,,,E04,,,mddf96a8ea5e3685ccb3e
+train-118756,magic,10.08,e5d56343c3b17974,已见,,,,C02,,,m6a432a0c156d16a29533
+train-119042,magic,10.14,72158db13d6b475a,未匹配,,,,E35,,,mb319818b53c47a19c913
+train-119299,magic,10.26,3de06a010491b555,已见,,,,M056,,,mffbf37ba74d29de9c904
+train-119315,magic,10.26,c7a09e429fcadda7,未匹配,,,,E30,,,m633fd767e917d3772096
+train-119351,magic,10.26,d454fb16525374db,已见,,,,A15,,,me1529f0d22fe5de12f50
+train-119380,magic,10.32,5a3f66d3b3dfa14e,未匹配,,,,U273,U273,,ma48426497b3fa4d6f795
+train-119425,magic,10.32,481f8466b49b44d8,未匹配,,,,D55,,,m4cb3df0af6181a2865d6
+train-119631,magic,10.38,5a3f66d3b3dfa14e,未匹配,,,,E43,,,md5b20d82c1ec7ae98069
+train-119730,magic,10.44,c7a09e429fcadda7,未匹配,,,,T29,,,md2754d29bacd6a077e97
+train-119732,magic,10.44,72f236254c36f3e7,未匹配,,,,L004,,"L004 [4.78, 5.24]",mb976e5a028bc1748c2f2
+train-119794,magic,10.44,e5d56343c3b17974,已见,,,,C23,,,mca1179a7427d69afd585
+train-119925,magic,10.5,1dffaf4af90415c1,未匹配,,,,D04,,,m7c4433f2d5e27304fbbe
+train-120312,magic,10.68,e5d56343c3b17974,已见,,,,C15,,,m90d5acbd6d3d261b9186
+train-120366,magic,10.68,1dffaf4af90415c1,未匹配,,,,Y10,,,me9ad5cc7bf79d7a0ec5a
+train-120439,magic,10.74,22d7ed248fa2d31a,未匹配,,,,U171,,,m3c72adf27f3bf4b24621
+train-120760,magic,10.86,481f8466b49b44d8,未匹配,,,,E12,,,m730e28d0ed208f0e4d81
+train-120840,magic,10.92,cc7e861bdcfaf04c,未匹配,,,,D39,,,m3074b68c18326e8bd17a
+train-121013,magic,10.98,,不明,,,,C01,,,mf251fd14740e631b62ad
+train-121064,magic,10.98,c7a09e429fcadda7,未匹配,,,,E13,,,m5e38b32e8172aeabd08f
+train-121110,magic,11.04,b193eb4c99a753df,已见,,,,A38,,,m3e7a4ba77f43f89af206
+train-121330,magic,11.16,1dffaf4af90415c1,未匹配,,,,M030.q01、M030.q03,,,mf76c06d84133439ee68e
+train-121338,magic,11.16,6cab16ec440a9637,已见,,,,M026.q02,,,m7c4ea19baa1dc519941d
+train-121411,magic,11.16,bf4f716b14d23361,已见,,,,A12,,,m8f64ce5479ccf6cfc851
+train-121454,magic,11.22,481f8466b49b44d8,未匹配,,,,D35,,,m1c7d2794a64ef5d6c588
+train-121506,magic,11.22,d7d4d08961fd8373,已见,,,,X05,,,mc5df915510f7946b857c
+train-121842,magic,11.4,3f697378a367ef3e,未匹配,,,,E33,,,md513c6889d4016a39c74
+train-121887,magic,11.4,2af319ac07c3df7a,未匹配,,,,L020,,"L020 [5.539, 6.059]",meec7bd2b2acef3a0b38f
+train-122017,magic,11.46,3de22db733248edd,未匹配,,,,D21,,,mc9055a4865b0a9ae0262
+train-122214,magic,11.58,2dadfac05e1a04b3,已见,,,,A05,,,m3bcd2cdf4b3b32716d3e
+train-122538,magic,11.76,72158db13d6b475a,未匹配,,,,L014,,"L014 [5.12, 5.88]",mdd9712b87bc3e3ce4197
+train-123228,magic,12.18,84fae8f4d3be6457,未匹配,,,,U177,,,m22aaf2ba4a4d5e5121e7
+train-123337,magic,12.24,357e316c52a03cc8,已见,,,,C21,C21,"C21 [11.64, 12.24]",m32bfd70c5b02e6c024dc
+train-123383,magic,12.24,3d8dcc8c95aba44a,未匹配,,,,W05,,,m7a60560451092747e04a
+train-123813,magic,12.54,e5d56343c3b17974,已见,,,,C03,,,m65bb1315c5d15e30fbd6
+train-123830,magic,12.6,72158db13d6b475a,未匹配,,,,E18、E46,,,m8c3bb6dbc2b3fb807c3f
+train-123955,magic,12.66,613f7939d576f9c6,已见,,,,M021.q03,,,m9944ad6f018b8683c1d7
+train-124135,magic,12.78,ab79a8cd2476cfbf,已见,,,,A10,,,meabd179220219a5247c5
+train-124201,magic,12.84,1dffaf4af90415c1,未匹配,,,,L005,,"L005 [9.0, 9.7]",m5d5277c0dabfd2cc690a
+train-124288,magic,12.9,613f7939d576f9c6,已见,,,,A21,,,m4e3a31cd835b88ff913e
+train-124579,magic,13.14,e5d56343c3b17974,已见,,,,C24,,,m353fc1c92e55d174f4fb
+train-124879,magic,13.38,cc7e861bdcfaf04c,未匹配,,,,E10,,,m4bd3f5a207b2bfb59a6b
+train-125468,magic,13.98,8f6a0878b6f5948a,已见,,,train-66120,A45,,,m99c29cf64aa0d177c562
+train-125560,magic,14.1,e5d56343c3b17974,已见,,,,C10,,,m8453b73e64b34f55c1d9
+train-125890,magic,14.4,e5d56343c3b17974,已见,,,,C11,,,m4e82dcec3d001a251542
+train-126102,magic,14.64,90d18f6b54d1ac18,已见,,,,M067.q03、M067.q08,,"M067.q03 [3.51, 4.1]",mddf3b5a3abd954ab659d
+train-126303,magic,14.88,e5d56343c3b17974,已见,,,,C25,,,m4d0a463672fc516d69ee
+train-127215,magic,16.32,1b511fa89a4a8623,未匹配,,,,U241,,,maebb3df920f444639191
+train-128674,magic,22.2,0d73875e47d45c10,已见,,,,M008.q03、M008.q09,,"M008.q03 [7.25, 7.86]",m90e00a57ddd9ffee78c3
+train-128857,magic,22.2,357e316c52a03cc8,已见,,,,C27,,,m599ada0064cd6f8d1a40
+train-129053,magic,25.92,357e316c52a03cc8,已见,,,,C12,,,m19ee7539620bef5fceb1
+train-129188,magic,24.84,357e316c52a03cc8,已见,,,,C09,C09,,m73154ed303c33838067c
+train-2088,magic,2.82,72158db13d6b475a,未匹配,,,,D29,,,md0cd98048a9ded6db925
+train-2202,magic,2.94,d454fb16525374db,已见,,,,A13,,,m632d97f28f03a8b9a644
+train-2347,ttrjs,3.1,,不明,,,,M075.q04,,,md797c4f465956e9017f4
+train-2464,douyin,3.2,,不明,,,,M029.q01,,"M029.q01 [0, 0.42]",mb27240d72bb52c539ae9
+train-253,magic,1.08,3e48673f0bb6f8b5,已见,,,,M071.q01,,"M071.q01 [0.48, 0.92]",m640abe9edfce34fe3ded
+train-2712,magic,3.42,76074b0dd5e8cf65,未匹配,,,,W03,,,me9d539caabfdbd7a9d8e
+train-3191,luyin,3.96,,不明,,,,T30,,,m96857030f89dbaae72d2
+train-3549,magic,4.44,48ede70fc622a59e,未匹配,,,,F07,F07,,m10746b0c0808e5efcec1
+train-35862,douyin,1.0,,不明,,,,M070.q06,,,m3f235eafd1829184d8ea
+train-36122,magic,1.02,908cbf82a7d2eb42,已见,,,,M040.q04,M040.q04,,m06ad8fd551ff0df74ae8
+train-36579,douyin,1.0402,,不明,,,,M051.q06,,,mfbd3eb70b7de4ecf34b2
+train-36582,douyin,1.065,,不明,,,,M003.q01、M003.q07,,,m7ff3e4e619ced115de45
+train-36584,douyin,1.065,,不明,,,,M060.q06,,,mc1b8dd5191310a812c27
+train-37262,douyin,1.1,,不明,,,,T20,,,m921c25bb780653759ea1
+train-37320,douyin,1.1,,不明,,,,M005.q02、M005.q05,,,meef408968f1f6e6fc85f
+train-37345,ttrjs,1.1394,,不明,,,,T24,,,mea2174837fd320fd436b
+train-38051,douyin,1.199,,不明,,,,T36,,,meb9cee3be96e7b5231ca
+train-38700,douyin,1.2,,不明,,,,T12,,,m892369649d4450817daa
+train-38764,ttrjs,1.2,,不明,,,,M037.q04,,,m2ed27e36425dc50a6464
+train-38767,magic,1.2,72158db13d6b475a,未匹配,,,,H16,H16,,mf9e687dd3bc26ab29dc9
+train-38844,magic,1.26,d8368af379a7de6a,未匹配,,,,M073,,,m9c1f716cba12f584a45e
+train-39014,magic,1.26,854a41ef588e1e0c,未匹配,,,,M039.q02、M039.q05,,,me269629393a387aeec5d
+train-39589,douyin,1.299,,不明,,,,M041.q06,,,mb60c420c7bd92e519662
+train-39623,douyin,1.3,,不明,,,,D19,,,m1906a14ff3baf1e3a199
+train-39629,douyin,1.3,,不明,,,,T39,,,m9157c7d6a33fbdbab6db
+train-40104,magic,1.32,ab79a8cd2476cfbf,已见,,,,A34,,,m1f45b90df26632d96165
+train-40178,scene,1.32,,不明,,,,F10,F10,,m8c878a52e5405eaa7189
+train-40570,luyin,1.38,,不明,,,,T09,,,m02d7d301e6d7dde2df95
+train-40594,magic,1.38,3398faf3dfc1ddfc,未匹配,,,,M061.q04,,,mc4a6331ffe34b80a6c27
+train-4112,magic,5.28,854a41ef588e1e0c,未匹配,,,,L019,,"L019 [4.39, 4.81]",m9598edd3a9e38d8a760d
+train-41228,douyin,1.399,,不明,,,,M027.q06,,,mccf7b58f4dc7f39f4a49
+train-41241,douyin,1.4,,不明,,,,M080.q03、M080.q06、M080.q08,M080.q03,"M080.q03 [0.15, 0.67]",m43c01ae53b340d84187c
+train-41255,douyin,1.4,,不明,,,,M057.q06,,,mcaee86922c7b493834ce
+train-41271,douyin,1.4,,不明,,,,M062.q01、M062.q07,,"M062.q01 [0.63, 1.04]",mae274fee55fbe32602d0
+train-41281,douyin,1.4,,不明,,,,M023.q06,,,m0385d8088ada9e1057bf
+train-41498,magic,1.44,94596761fc7cad07,未匹配,,,,D50,,,mddb8e1e9b8c1d2425fcb
+train-41876,magic,1.44,72158db13d6b475a,未匹配,,,,M048.q05,,"M048.q05 [0.27, 0.61]",mec30545df0c51b149b70
+train-41881,magic,1.44,dd4988884d786935,已见,,,,M082.q02、M082.q05,,,m16da198c686832a8d263
+train-41921,magic,1.44,6b660d9a31549fc7,已见,,,,M074.q04,M074.q04,,me10f164f929775e03c33
+train-42177,douyin,1.466,,不明,,,,D25,,,mceac7bbc7b285436759d
+train-42191,douyin,1.4991,,不明,,,,M042.q09、M042.q10,,,mb9655ed6277cbb153865
+train-42192,douyin,1.499,,不明,,,,D08,,,mb54a45a6a15bea854668
+train-42564,magic,1.5,64fa19b1befeb280,已见,,,,M063.q09,,,mef2f8b22e7c801bcc1d3
+train-44146,douyin,1.6,,不明,,,,D37,,,ma65143772da57b7cfc81
+train-44198,douyin,1.6,,不明,,,,M024.q02、M024.q05、M024.q06,,,m184572ff824bc003c330
+train-44215,douyin,1.6,,不明,,,,D03,,,md1e021fc1956866b943e
+train-4454,magic,6.0,b37b361e3bb57bec,已见,,,,A03,,,me9af9ade36788c71efa8
+train-463,douyin,1.4,,不明,,,,M036.q01、M036.q07,,"M036.q01 [0.46, 0.98]",m1bea1b9a198596f23423
+train-46345,scene,1.74,,不明,,,,H23,H23,,m20cbef9fc08120bb48a3
+train-46553,magic,1.74,481f8466b49b44d8,未匹配,,,,E03,,,m1f751b20b71cff9d8c92
+train-46737,ttrjs,1.759,,不明,,,,U586,,,mf2667480f79e6ef7e3cb
+train-4698,magic,6.66,1dffaf4af90415c1,未匹配,,,,E17,,,m2b7e11a1d8170455f762
+train-47095,douyin,1.8,,不明,,,,H21,H21,,meeafce5e23ab0020b2d9
+train-47517,douyin,1.8,,不明,,,,M033.q01、M033.q07,,"M033.q01 [0.56, 0.98]",mf7c609a3de0a2f4adae5
+train-47611,douyin,1.8,,不明,,,,D53,,,m7c1b85ff530e4c923c43
+train-48650,magic,1.86,90d18f6b54d1ac18,已见,,,,A32,,,mb85075291fcabaf9915c
+train-48777,ttrjs,1.9,,不明,,,,D30,,,m4d52acee4fe966fafe47
+train-49351,magic,1.92,b14813dbf0a32619,已见,,,,A46,,,ma7925760df4048a59120
+train-49370,magic,1.92,b37b361e3bb57bec,已见,,,,F03,F03,,m0b00dd934b016b338678
+train-49508,magic,1.92,e5848976741da1f8,已见,,,,F09,F09,,m1dc8357b91e001021109
+train-50414,ttrjs,2.0,,不明,,,,M004.q04,,,m87b711b88ed26ce69229
+train-5104,magic,8.04,72158db13d6b475a,未匹配,,,,D11,,,m105e5b9f3d503fb5ffdd
+train-511,magic,1.44,324cec27c5f352ac,已见,,,,M068.q01、M068.q07,M068.q01,"M068.q01 [0.62, 1.05]",m3622b54a5069713e01ec
+train-51204,magic,2.04,72158db13d6b475a,未匹配,,,,D23,,,m8f2a38895e3374ff7891
+train-51368,douyin,2.065,,不明,,,,D42,,,m8222ed292fec23de8cbc
+train-51374,douyin,2.066,,不明,,,,A22,,,mc647a0e0a12cdda39409
+train-51450,magic,2.1,72f236254c36f3e7,未匹配,,,,L011,,"L011 [1.48, 1.88]",mb25d0994e5ae33aef7e7
+train-52225,douyin,2.1,,不明,,,,D51,,,mebbf4660aa35ccba94e8
+train-52252,magic,2.1,e5d56343c3b17974,已见,,,,M019.q02、M019.q05,M019.q02,"M019.q02 [1.15, 1.78]",m2e4f383257f07b80f220
+train-52286,scene,2.16,,不明,,,,D57,,,m4dc417dd606056ae9385
+train-5257,magic,8.88,f8ba7b7a264a5ecf,已见,,,train-5694,C13,,,m53e2287a574dad14bf63
+train-53059,douyin,2.165,,不明,,,,M025.q01,,,m3854d8d26d455987f134
+train-53073,ttrjs,2.199,,不明,,,,U474,,,ma7fc4865ba277e917c8f
+train-53180,douyin,2.2,,不明,,,,D14,,,m2428123bbed19ea02096
+train-53804,scene,2.22,,不明,,,,F02,F02,,m9612cf601c15c7d2019e
+train-54226,magic,2.28,72f236254c36f3e7,未匹配,,,,H14,H14,,mb0f001c4b0604eea0ce5
+train-54826,douyin,2.3,,不明,,,,D05,,,m1297daa77382b5064adb
+train-55226,magic,2.34,72f236254c36f3e7,未匹配,,,,T25,,,mbab431291d74c4fcaab6
+train-55895,douyin,2.4,,不明,,,,T41,,,m0cf4f9277f3512eab52b
+train-56252,magic,2.4,b14813dbf0a32619,已见,,,,A40,,,m04fa166a1d61cbeb590f
+train-56929,magic,2.46,cc7e861bdcfaf04c,未匹配,,,,E28,,,mdb2662ffcf77eadbdb8c
+train-5694,magic,19.68,f8ba7b7a264a5ecf,已见,,,train-5257,C20,,,m1edd9a55ef3d20eb2ee4
+train-57074,magic,2.46,0c659724e46c16f0,未匹配,,,,Y05,,,me5f18d5fe21d8097c143
+train-57208,magic,2.46,76074b0dd5e8cf65,未匹配,,,,H03,H03,,mcdb6ec50879e21341090
+train-57391,douyin,2.499,,不明,,,,T38,,,mac3455ae6601ff132b78
+train-57486,ttrjs,2.5,,不明,,,,T16,,,m725a1ee168fd1efcdd96
+train-57498,ttrjs,2.5,,不明,,,,D17,,,m8207848ce82b528f1b72
+train-57776,magic,2.52,ed5a35e710e5bf74,已见,,,,N02,N02,,me03fc0e424bfd3087168
+train-58054,magic,2.52,3de06a010491b555,已见,,,,A27,,,mef898a12458b5d9f5e13
+train-5808,douyin,4.0235,,不明,,,,U266,,,mfa177fde54a1f07e6314
+train-58451,magic,2.58,94596761fc7cad07,未匹配,,,,T11,,,me41415098f76ffa27120
+train-58559,magic,2.58,904903fb5f055001,已见,,,,A08,,,m8be442d0bf8aa4d6c61c
+train-58660,magic,2.58,0d5900c375186247,已见,,,,A09,,,m027ec78ba0181e1cbeea
+train-5881,magic,4.32,1dffaf4af90415c1,未匹配,,,,T33,,,m76497aba065ba090842b
+train-59004,scene,2.58,,不明,,,,N07,N07,,m513cf265e6c9995f85e7
+train-5908,douyin,1.4,,不明,,,,T34,,,m18484081419d7106eb1b
+train-59098,magic,2.58,72f236254c36f3e7,未匹配,,,,E20,,,mceed7905d06d7af65314
+train-59106,magic,2.58,854a41ef588e1e0c,未匹配,,,,Y15,,,m71acb1df6bc69a2ae86c
+train-59203,ttrjs,2.6,,不明,,,,M013.q03、M013.q06、M013.q08、M013.q09,M013.q03,"M013.q03 [1.86, 2.38]",mbbfbdf77b317706894f8
+train-59262,magic,2.64,22d7ed248fa2d31a,未匹配,,,,E32,,,m85dc01474e3aaad92ea9
+train-59335,magic,2.64,3de06a010491b555,已见,,,,M020.q01、M020.q07,M020.q01,"M020.q01 [1.24, 1.96]",m52fe7a5a6dad0de9f8fd
+train-5948,magic,3.6,c68280c7bf0aa12d,已见,,,train-80877,C22,C22,,mc9fcdcb14e0941eebfbf
+train-5986,douyin,2.0,,不明,,,,M014.q04,,,m4088f82277ab1ab45171
+train-60356,ttrjs,2.7,,不明,,,,T18,,,mec4b69a64029cd36b39a
+train-60459,magic,2.7,d7d4d08961fd8373,已见,,,,M043,,,mcc28ac84b628b6a9abb1
+train-60625,ttrjs,2.7,,不明,,,,T28,,,mb59972cd058fedb3e9c8
+train-6104,magic,1.32,72158db13d6b475a,未匹配,,,,D44,,,m5467735e9d56679d7ab8
+train-6130,magic,4.74,b14813dbf0a32619,已见,,,,A14,,,m9fdd05990c1595066290
+train-61529,douyin,2.799,,不明,,,,D34,,,mdaf5f216c5e5a945d915
+train-61633,douyin,2.8059,,不明,,,,D22,,,m410ed5399812789429a9
+train-62054,magic,2.82,904903fb5f055001,已见,,,validation-2716,A16,,,m6fd145de5c9d037d2603
+train-62944,magic,2.88,3f697378a367ef3e,未匹配,,,,M084.q02、M084.q05,,,m3a7552ff9915f2fa9eb8
+train-62984,magic,2.88,3de06a010491b555,已见,,,,M081.q01、M081.q07,,"M081.q01 [0.82, 1.55]",m6a53f8db361caaf7b6a2
+train-63036,magic,2.88,854a41ef588e1e0c,未匹配,,,,M055.q05,,,m1212758b7d4a85ffe48b
+train-63064,magic,2.88,3de06a010491b555,已见,,,,M017.q02、M017.q05,,"M017.q02 [1.48, 1.95]",m988270f1b3ceb34483c0
+train-63258,ttrjs,2.9,,不明,,,,T08,,,m892c4304ff05da84e605
+train-63284,ttrjs,2.9,,不明,,,,D58,,,m3137948621fbe1da85b8
+train-64010,magic,2.94,a029ca7b67b78a70,未匹配,,,,N06,N06,,mb00524cc768ff6691b56
+train-64129,magic,3.0,94596761fc7cad07,未匹配,,,,T13,,,m88fb2d92168da16ba03c
+train-6451,ttrjs,3.8,,不明,,,,D54,,,m85d9505b7003391f2f0f
+train-64511,magic,3.0,72158db13d6b475a,未匹配,,,,D02,,,mae02bd3dad5a756c8e75
+train-64615,scene,3.0,,不明,,,,U390,,,m1732ed3f4c9a83fab7d8
+train-64714,magic,3.0,6b660d9a31549fc7,已见,,,,W04,,,m06164467b4ac8e7295ff
+train-6475,douyin,1.6991,,不明,,,,D52,,,mc6ab5e6093d9ba20dc73
+train-64803,magic,3.0,849fc63377cbb6bd,已见,,,,F12,F12,,me2808cdd213fa21c9346
+train-6503,douyin,1.3991,,不明,,,,T05,,,me5f954aab099b32751bb
+train-65068,magic,3.06,b3ade95d9cba462f,已见,,,,X02,,,mfe2927d565a143fc31ab
+train-66120,magic,3.12,8f6a0878b6f5948a,已见,,,train-125468,A20,,,md0e8a2228f5c4a79a0cf
+train-66627,magic,3.18,cc7e861bdcfaf04c,未匹配,,,,D49,,,m6a7c1874efbf49d89a3c
+train-66639,magic,3.18,e6f519e9453b1011,未匹配,,,,H13,H13,,m2e9911f42c299c7034d3
+train-66800,magic,3.18,b3ade95d9cba462f,已见,,,train-104354,A29,,,ma0db041e4e2d59becc8f
+train-66840,magic,3.18,cc7e861bdcfaf04c,未匹配,,,,H09,H09,,mae8ab7fad5980aacc22c
+train-66923,magic,3.18,2dadfac05e1a04b3,已见,,,,M038.q04,M038.q04,,md009e861fc990c787373
+train-66965,magic,3.18,94596761fc7cad07,未匹配,,,,D36,,,m83a13a3f33fee84cee2b
+train-67063,magic,3.18,d8368af379a7de6a,未匹配,,,,E01,,,m7e7cebf5bee841cdc532
+train-67313,ttrjs,3.2,,不明,,,,T32,,,m24a6d3596bd1111aaee3
+train-67374,ttrjs,3.2,,不明,,,,D33,,,m48d9684514ffa8b2e22a
+train-68094,luyin,3.24,,不明,,,,D01,,,m00e79075d32ba2b2b704
+train-68140,magic,3.24,22d7ed248fa2d31a,未匹配,,,,T21,,,m94d9d831d2016d2080a8
+train-68209,ttrjs,3.259,,不明,,,,T14,,,m48e877939e8b06ca8bd1
+train-68695,douyin,3.3,,不明,,,,A18,,,m7f7ed8e20a654aa172a3
+train-68752,ttrjs,3.3,,不明,,,,D31,,,me354dee9864e92fbb7f3
+train-69163,ttrjs,3.359,,不明,,,,T06,,,m103c4d3cf7ba58b49640
+train-69401,magic,3.36,64fa19b1befeb280,已见,,,,C17,C17,,m061d48f7d7e53c38e0d8
+train-69514,magic,3.36,22d7ed248fa2d31a,未匹配,,,,L009,,"L009 [0.7, 1.1]",mdaa399c653e31b968088
+train-69534,magic,3.36,3d8dcc8c95aba44a,未匹配,,,,F01,F01,,m1ce2caf8837df78290a8
+train-69738,scene,3.36,,不明,,,,N05,N05,,m7f2e9337a5cff5c496b7
+train-70941,magic,3.48,72158db13d6b475a,未匹配,,,,D15,,,m7ea295dafb5fb4b364a7
+train-70998,magic,3.48,1dffaf4af90415c1,未匹配,,,,H12,H12,,mb202674cd1f64e11eff5
+train-71437,magic,3.48,90d18f6b54d1ac18,已见,,,,A07,,,m192ece2e154037e478ab
+train-71575,ttrjs,3.5,,不明,,,,T10,,,mb3809e7e1ccf1130944d
+train-71700,magic,3.54,904903fb5f055001,已见,,train-63567,,A44,,,m5da2289c32ad0b2ee666
+train-72081,magic,3.54,72158db13d6b475a,未匹配,,,,Y01,Y01,,mbdab2bbe9c0a9636d23e
+train-72112,magic,3.54,b14813dbf0a32619,已见,,,,A43,,,mcf54b823e3f9d12c66b9
+train-72657,magic,3.6,b3ade95d9cba462f,已见,,,,X03,,,maefbb785c569064743b4
+train-72838,magic,3.6,5dd55ce736c48611,未匹配,,,,T27,,,m01b516e4d9664c7ff42f
+train-72856,magic,3.6,72158db13d6b475a,未匹配,,,,E29,,,m7bc36c73fd072d85645c
+train-73016,magic,3.6,cc31390e1c9dc389,已见,,,,H05,H05,,me2817bd0b3bed917c51b
+train-73415,magic,3.66,d8368af379a7de6a,未匹配,,,,D27,,,mef472039100ef1bf4333
+train-73655,scene,3.66,,不明,,,,U246,,,me25606505ebe3b54a130
+train-73667,magic,3.66,b14813dbf0a32619,已见,,,,M007.q01,,"M007.q01 [1.64, 2.15]",mbcfa6f0aa71e10a934a2
+train-74140,douyin,3.7,,不明,,,,D41,,,m73cc36819bcf9f775cf0
+train-74174,ttrjs,3.7,,不明,,,,D45,,,m039cde7dbec9ebaf30a2
+train-74685,luyin,3.72,,不明,,,,T26,,,mb81bec31c68f040d798f
+train-74903,magic,3.72,1b511fa89a4a8623,未匹配,,,,L021,,"L021 [2.32, 2.98]",m88ab402afc4c1caf0e72
+train-75347,magic,3.78,3f697378a367ef3e,未匹配,,,,F06,F06,,ma51645771cfae87a33ff
+train-75403,magic,3.78,d454fb16525374db,已见,,,,A33,,,mf54a0062a5e3738eb238
+train-75526,magic,3.78,3e48673f0bb6f8b5,已见,,,,M086.q03、M086.q09,,,md67a3f87ebe30e84d50d
+train-75937,magic,3.84,94596761fc7cad07,未匹配,,,,X01,X01,,m79d8e7fb5819eeed2eb8
+train-75951,magic,3.84,908cbf82a7d2eb42,已见,,,,N01,N01,,m58cb335562878067b7fe
+train-76958,magic,3.9,cecc03e0751296b7,已见,,,,A35,,,m4afd25e082004279468b
+train-76984,magic,3.9,e6f519e9453b1011,未匹配,,,,F04,F04,,m17dd64a4eded42936d30
+train-771,douyin,1.7,,不明,,,,M077.q01、M077.q07,,"M077.q01 [0.43, 0.96]",m87f095c82cd5ff1f6b5f
+train-77247,ttrjs,3.9,,不明,,,,H07,H07,,m7153f11e4657d26a8308
+train-77390,magic,3.9,481f8466b49b44d8,未匹配,,,,D09,,,m65f1d2f79d76831a05bb
+train-77595,magic,3.959,e6f519e9453b1011,未匹配,,,,T40,,,m743fa954783b050c0b07
+train-78119,magic,3.96,3d8dcc8c95aba44a,未匹配,,,,E36,,,m5db3619b2d60c60aa625
+train-78191,magic,3.96,1b511fa89a4a8623,未匹配,,,,Y04,,,m53744372c8bd8489242e
+train-78290,douyin,4.0,,不明,,,,M065.q09,,,m57baf4021c0b64325d95
+train-78359,yubao_sentence,4.0171,,不明,train-78359,train-78359,,A36,,,m09de3088f23a07a43728
+train-78539,magic,4.02,22d7ed248fa2d31a,未匹配,,,,T35,,,m2725b01c9aa9769ff3a4
+train-79690,magic,4.08,5a3f66d3b3dfa14e,未匹配,,,,M078.q04,,,m08603deb5079533586d5
+train-80152,luyin,4.14,,不明,,,,M009.q01,,,m40be0402768ed895ba2a
+train-80169,magic,4.14,22d7ed248fa2d31a,未匹配,,,,E45,,,m7fb77ecc3d5e93b00a7f
+train-80335,magic,4.14,0c659724e46c16f0,未匹配,,,,U624,,,m29552cee7868a218d135
+train-80358,scene,4.14,,不明,,,,D07,,,m2325eaf095e7602a4169
+train-80504,luyin,4.14,,不明,,,,H08,H08,,m6a78e9bdad17a7242aed
+train-80877,magic,4.2,c68280c7bf0aa12d,已见,,,train-5948,C14,C14,"C14 [1.91, 2.7]",m874216b667b2ed92db4d
+train-80904,magic,4.2,5a3f66d3b3dfa14e,未匹配,,,,L023,,"L023 [3.04, 3.56]",m7e70a5714122c579ecd8
+train-80959,magic,4.2,3de06a010491b555,已见,,,,M015.q01、M015.q07,,"M015.q01 [2.68, 3.34]",m8866cccf5a7f0b7a6024
+train-81078,magic,4.2,203e936e6e46c301,已见,,,,A01,,,m2a0f7977234c1317a7a8
+train-81192,magic,4.2,5a3f66d3b3dfa14e,未匹配,,,,Y14,,,mca6fb3ba62d435c3fe41
+train-814,magic,1.74,48ede70fc622a59e,未匹配,,,,H06,H06,,mdece17a6d7babdb9893c
+train-82548,magic,4.32,22d7ed248fa2d31a,未匹配,,,,X06,X06,,ma7f4b320572629f31ed8
+train-82929,magic,4.38,bed96a236b793297,已见,,,train-112130,C07,C07,,ma04bf008ad326118a1e6
+train-83084,magic,4.38,e5d56343c3b17974,已见,,,,C18,,,m35867eeadd0f759d4cca
+train-83148,magic,4.38,22d7ed248fa2d31a,未匹配,,,,E22,,,m85ffc06dfbeff709b3a7
+train-83378,ttrjs,4.4,,不明,,,,M035.q01、M035.q03,,,mb5a2d115fe7e4b759c75
+train-83397,ttrjs,4.4,,不明,,,,U522,,,m4500382a179970c34eb4
+train-83408,yubao_sentence,4.4118,,不明,train-83408,train-83408,,A30,,,m1c3e559a7734620598cd
+train-83455,magic,4.44,72158db13d6b475a,未匹配,,,,D32,,,madf57a9b7709786976b3
+train-83537,magic,4.44,72158db13d6b475a,未匹配,,,,L015,,"L015 [3.44, 3.88]",m94bec2fb16f42ff9e53d
+train-83987,magic,4.44,3de06a010491b555,已见,,,,A24,,,md9849dd5313377a4d671
+train-84023,magic,4.5,13d71f7681048db8,已见,,,,N08,N08,,me9dda43f55290829db28
+train-85278,magic,4.56,cc7e861bdcfaf04c,未匹配,,,,T15,,,m2a6719e1d67efccadf08
+train-86467,magic,4.68,5a3f66d3b3dfa14e,未匹配,,,,L007,,"L007 [0.54, 1.02]",med3ea3bce2f622cb0abf
+train-87054,magic,4.74,76074b0dd5e8cf65,未匹配,,,,E24,,,m2307a83638a58b79aa4e
+train-87314,magic,4.8,72158db13d6b475a,未匹配,,,,D26,,,me84c48e3bce955553a99
+train-87342,magic,4.8,3d8dcc8c95aba44a,未匹配,,,,Y08,Y08,,macd56cec40d5adc9f796
+train-87442,magic,4.8,72f236254c36f3e7,未匹配,,,,Y11,,,m2964694fc7b311ec33af
+train-87879,magic,4.86,72f236254c36f3e7,未匹配,,,,T19,,,mab23d400caef715312b0
+train-88021,magic,4.86,d7d4d08961fd8373,已见,,,,A31,,,m3b43bc2dcbc8e2753188
+train-88253,magic,4.86,84fae8f4d3be6457,未匹配,,,,X07,,,m162c57b529eaa8d4b2db
+train-89738,magic,5.04,d7d4d08961fd8373,已见,,,,A19,,,m44a9a55a44ed2084fe1b
+train-89845,magic,5.04,72158db13d6b475a,未匹配,,,,U283,,,mb856181842e606da3924
+train-90187,magic,5.04,04c736d130fa30a8,已见,,,,H17,H17,,m934890baf16d63520383
+train-90189,luyin,5.04,,不明,,,,T01,,,m63a1eacc327182467498
+train-90311,scene,5.1,,不明,,,,H10,H10,,m24f57742459f955ca963
+train-90486,luyin,5.1,,不明,,,,T03,,,mc3dbdca4a2e38c358155
+train-90540,magic,5.1,76074b0dd5e8cf65,未匹配,,,,W01,,,mc8dc366eacb9edc99dd4
+train-90799,magic,5.1,d7d4d08961fd8373,已见,,,,A04,,,mc127724dbd6f3b3f119b
+train-91044,magic,5.16,908cbf82a7d2eb42,已见,,,,H20,H20,,mae9fbd1e6cc5ecea3718
+train-91316,magic,5.16,5a3f66d3b3dfa14e,未匹配,,,,Y02,,,m314d0a8665e538365556
+train-91400,magic,5.16,72158db13d6b475a,未匹配,,,,D20,,,m129aaef43fc319d17253
+train-91615,magic,5.22,94596761fc7cad07,未匹配,,,,D43,,,m50c203ce06110bcc519c
+train-91650,magic,5.22,72158db13d6b475a,未匹配,,,,E21,,,mdf7e2c09fc61f15e47c5
+train-91731,magic,5.22,5a3f66d3b3dfa14e,未匹配,,,,Y07,,,m7f3500f5b756b691a9b6
+train-91905,magic,5.22,94596761fc7cad07,未匹配,,,,D38,,,m3d8328cd4fb9d095ff7f
+train-91910,magic,5.22,6410ad916057d7ef,已见,,,train-104546,A41,,,me04e4ea0af767d307195
+train-92036,magic,5.28,c7a09e429fcadda7,未匹配,,,,T04,,,mb0d0076998028c86727c
+train-92089,magic,5.28,0a1df1a25528d07b,已见,,,,N03,N03,,m89658f6d433952c429f7
+train-92177,magic,5.28,76074b0dd5e8cf65,未匹配,,,,T02,,,m1bc389efac7708f5f643
+train-92663,magic,5.34,3e48673f0bb6f8b5,已见,,,,M083.q03、M083.q09,,,m98f51435e71e67ee11fc
+train-92987,magic,5.34,84fae8f4d3be6457,未匹配,,,,E42,,,m8d95b2b30b18c94205d7
+train-93187,magic,5.4,3d8dcc8c95aba44a,未匹配,,,,L003,,"L003 [2.4, 3.48]",m3c51859c8eecea5e6563
+train-93762,magic,5.46,1dffaf4af90415c1,未匹配,,,,E37,,,m45678194e5beb8176bef
+train-94075,magic,5.46,1dffaf4af90415c1,未匹配,,,,L012,,"L012 [2.282, 2.973]",mcba6c1f61fa5118797bd
+train-94572,magic,5.52,3e48673f0bb6f8b5,已见,,,,H01,H01,,mec05f078e9c81c690e72
+train-94766,magic,5.58,84fae8f4d3be6457,未匹配,,,,E09,,,m8c2d487a79ff99b0d769
+train-95004,magic,5.58,72158db13d6b475a,未匹配,,,,D46,,,m637640c9f6e0323a02a5
+train-95206,magic,5.58,e77d5e05552e05df,已见,,,,F11,F11,,m8adaada99ba820f50af2
+train-95216,ttrjs,5.6,,不明,,,,M058.q01、M058.q03,,,m100f78b0d264365db112
+train-95414,magic,5.64,e5d56343c3b17974,已见,,,,M045.q01、C19,M045.q01,,mbbc973013cddbec5cafe
+train-95704,magic,5.64,3de22db733248edd,未匹配,,,,L022,,"L022 [1.25, 1.91]",m10a7d10c9734ad34885e
+train-95776,scene,5.64,,不明,,,,D10,,,m56f3fb943588b869932e
+train-96039,magic,5.7,94596761fc7cad07,未匹配,,,,D40,,,m4a578f8e132b53740d8f
+train-96104,magic,5.7,72158db13d6b475a,未匹配,,,,L018,,"L018 [2.611, 2.991]",m84ca26835d7ef1bd1cc4
+train-96201,ttrjs,5.7,,不明,,,,D06,,,m384f9a2cbde5102f7444
+train-96375,magic,5.76,b14813dbf0a32619,已见,,,,A17,,,m04818a8700a875b02b57
+train-96906,magic,5.82,e5d56343c3b17974,已见,,,,M031.q02、M031.q03,,,m114768dda38a2674e171
+train-97900,magic,5.94,72158db13d6b475a,未匹配,,,,E07,,,m7ac49ef771e33239b664
+train-97950,magic,5.94,72158db13d6b475a,未匹配,,,,D18,,,m1dc7d20972b8f07bbe68
+train-98238,magic,5.94,3d8dcc8c95aba44a,未匹配,,,,E34,,,m7afe5d8cd149cb5813c2
+train-98251,magic,5.94,b14813dbf0a32619,已见,,,,A48,,,m5283464a07b0f178c157
+train-98520,magic,6.0,22d7ed248fa2d31a,未匹配,,,,M028.q03,,,m1476a020471d00676bfd
+train-98903,magic,6.06,3d8dcc8c95aba44a,未匹配,,,,L010、Y13,,"L010 [2.76, 3.5]",m87c0a3ecffacd48124e5
+train-99063,magic,6.06,e5d56343c3b17974,已见,,,,C08,,,m3def5decb903ffa79e57
+train-99110,magic,6.06,acff6b40b271e6c7,已见,,,,F08,F08,,mf77800c8b18dcb73a655
+train-99240,magic,6.06,1dffaf4af90415c1,未匹配,,,,L001,,"L001 [1.23, 1.68]",m4509dc3bcfe621c4ddeb
+train-99553,magic,6.12,cc7e861bdcfaf04c,未匹配,,,,E48,,,m77e0ad873a186a3581d7
+validation-1596,magic,1.62,0d73875e47d45c10,已见,,,,M085.q09,,,m388e04fd0c01c52b0ed7
+validation-1697,magic,1.74,3398faf3dfc1ddfc,未匹配,,,,M047.q04,,,m663be95d869c26e7295b
+validation-240,magic,2.82,d8368af379a7de6a,未匹配,,,,D69,,,mdcaba0b09120e87a6234
+validation-2608,magic,2.88,48ede70fc622a59e,未匹配,,,,M053,,,m118a4a2fa7a3fad347bc
+validation-2716,magic,3.06,904903fb5f055001,已见,,,train-62054,D67,,,mce568fddeaf468d23e69
+validation-383,magic,4.14,849fc63377cbb6bd,已见,,,,D60,,,m95e7d753622a24d8213c
+validation-3858,magic,4.62,a6f5d2bb2d87badd,已见,,,,D63,,,m48e14928cdd07f53a8de
+validation-4961,magic,7.02,2dadfac05e1a04b3,已见,,,,D64,,,m543f91c8d73ee82f1c49
+validation-5055,magic,7.32,ab79a8cd2476cfbf,已见,,,,D62,,,m1e9396dae2a5821d6fae
+validation-5175,magic,7.74,719043837c85d1fe,已见,,,,D59,,,m585116b84eabc6838a25
+validation-5575,magic,9.36,84fae8f4d3be6457,未匹配,,,,D66,,,mc851ec748e8cca036439
+validation-5919,magic,11.94,1fac5e3f7ec94589,已见,,,,D61,,,mc235a93434d7b97bab59
+validation-5990,magic,12.54,a6f5d2bb2d87badd,已见,,,,D65,,,mba2672f74cf939d7e7d7
+validation-6166,magic,16.44,479c77c3eb06c31c,已见,,,,D68,,,mc7efe52a312d07ef7a81

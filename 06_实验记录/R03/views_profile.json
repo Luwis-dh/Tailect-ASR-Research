@@ -1,0 +1,86 @@
+{
+ "magic": {
+  "n": 204,
+  "short": 9,
+  "ok": 45,
+  "medians": {
+   "original": 4.8,
+   "window": 4.43,
+   "kept": 0.9658,
+   "start": 0.08,
+   "peak": 0.6867
+  }
+ },
+ "scene": {
+  "n": 41,
+  "short": 4,
+  "ok": 5,
+  "medians": {
+   "original": 2.16,
+   "window": 1.84,
+   "kept": 0.902,
+   "start": 0.24,
+   "peak": 0.493
+  }
+ },
+ "ttrjs": {
+  "n": 42,
+  "short": 0,
+  "ok": 0,
+  "medians": {
+   "original": 2.8295,
+   "window": 2.78,
+   "kept": 1.0,
+   "start": 0.0,
+   "peak": 0.3101
+  }
+ },
+ "yubao_sentence": {
+  "n": 43,
+  "short": 13,
+  "ok": 15,
+  "medians": {
+   "original": 3.692,
+   "window": 3.34,
+   "kept": 0.9788,
+   "start": 0.0,
+   "peak": 0.3535
+  }
+ },
+ "luyin": {
+  "n": 37,
+  "short": 0,
+  "ok": 6,
+  "medians": {
+   "original": 3.78,
+   "window": 3.76,
+   "kept": 0.9643,
+   "start": 0.12,
+   "peak": 0.5703
+  }
+ },
+ "audio/110_audio": {
+  "n": 82,
+  "short": 0,
+  "ok": 5,
+  "medians": {
+   "original": 2.53,
+   "window": 2.42,
+   "kept": 1.0,
+   "start": 0.0,
+   "peak": 0.8225
+  }
+ },
+ "douyin": {
+  "n": 38,
+  "short": 0,
+  "ok": 0,
+  "medians": {
+   "original": 1.432,
+   "window": 1.432,
+   "kept": 1.0,
+   "start": 0.0,
+   "peak": 0.5431
+  }
+ }
+}

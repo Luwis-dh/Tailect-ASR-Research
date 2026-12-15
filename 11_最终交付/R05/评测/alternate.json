@@ -1,0 +1,18 @@
+{
+  "dev": {
+    "actual": 60,
+    "median_characters": 8.0,
+    "median_duration": 2.58,
+    "nsp": 28,
+    "sha": "fb1893d814db4627ee92f2c79a529ad6bca6ba954a34ca0ed227df20f34e2b82",
+    "total": 60
+  },
+  "lock": {
+    "actual": 61,
+    "median_characters": 7.0,
+    "median_duration": 2.64,
+    "nsp": 29,
+    "sha": "c786adc7223011cf0e5247a658e1b6e667ed60d30c4daf027d5b72d1c98f0aba",
+    "total": 61
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "ambiguous": {
+    "公公": 3,
+    "妻子": 4,
+    "婆婆": 6,
+    "爷爷": 1
+  },
+  "any_positive": 84,
+  "candidate_status": {
+    "eligible": 444,
+    "over45": 9,
+    "reference_or_script": 7,
+    "restricted": 14,
+    "same_reference_session": 9,
+    "train_overlap": 3
+  },
+  "contexts": {
+    "audio_uncertain": 5,
+    "card_not_wife": 1,
+    "cash": 7,
+    "elder_not_wife": 4,
+    "grandma_extended": 1,
+    "grandpa_near_inlaw": 2,
+    "grandpa_nonfamily": 4,
+    "money_related": 9,
+    "pocket": 1,
+    "return_change": 4,
+    "title_not_father_in_law": 1,
+    "wallet": 11
+  },
+  "distinct_known_sessions": 69,
+  "distinct_scripts": 168,
+  "exact_anchor_in_inventory": 0,
+  "exact_train_pcm": 2,
+  "extra_anchor_overlap": 0,
+  "forms": {
+    "妻子": 34,
+    "零钱": 2
+  },
+  "long": 7,
+  "long_positive": 4,
+  "max_sec": 37.92,
+  "near_R06": 0,
+  "old_origin_overlap": 6,
+  "origin_counts": {
+    "A": 39,
+    "C": 23,
+    "L": 9,
+    "M": 63,
+    "N": 50
+  },
+  "references": [
+    {
+      "full_utterance": true,
+      "id": "FR01",
+      "origin": "q04",
+      "r06_contains_title": 0,
+      "r06_isolated_title": 0,
+      "same_magic_session_as_R06": false,
+      "seconds": 4.4814,
+      "sha256": "13d5a64712ef72e273b7592013215605cad58f0077d1d3ec162ec9f396a72ab4",
+      "source": "yubao_sentence",
+      "span": [
+        0,
+        4.4814375
+      ],
+      "word": "零钱"
+    },
+    {
+      "full_utterance": false,
+      "id": "FR02",
+      "origin": "M048",
+      "r06_contains_title": 15,
+      "r06_isolated_title": 1,
+      "same_magic_session_as_R06": false,
+      "seconds": 0.34,
+      "sha256": "55840b8f68fb466563fbfbb5277be814510238b118352566b5473838c8a697f9",
+      "source": "magic",
+      "span": [
+        0.27,
+        0.61
+      ],
+      "word": "爷爷"
+    },
+    {
+      "full_utterance": true,
+      "id": "FR03",
+      "origin": "q06",
+      "r06_contains_title": 8,
+      "r06_isolated_title": 0,
+      "same_magic_session_as_R06": false,
+      "seconds": 3.6223,
+      "sha256": "109ddb914edab5df1af815456bb147736e205daa9855e5eb7332158f894cbf45",
+      "source": "yubao_sentence",
+      "span": [
+        0,
+        3.6223125
+      ],
+      "word": "奶奶"
+    },
+    {
+      "full_utterance": false,
+      "id": "FR04",
+      "origin": "M020",
+      "r06_contains_title": 7,
+      "r06_isolated_title": 1,
+      "same_magic_session_as_R06": true,
+      "seconds": 0.72,
+      "sha256": "90382a86be116fc858f0a0ef8d634f3736979bfd714479ae251b0fb0aedb6ce4",
+      "source": "magic",
+      "span": [
+        1.24,
+        1.96
+      ],
+      "word": "妻子"
+    },
+    {
+      "full_utterance": false,
+      "id": "FR05",
+      "origin": "M067",
+      "r06_contains_title": 1,
+      "r06_isolated_title": 1,
+      "same_magic_session_as_R06": true,
+      "seconds": 0.59,
+      "sha256": "33d803f688bd142813ce0ea643b1f50596530b92312bf7c55bdd8cd5aae07cd0",
+      "source": "magic",
+      "span": [
+        3.51,
+        4.1
+      ],
+      "word": "婆婆"
+    },
+    {
+      "full_utterance": true,
+      "id": "FR06",
+      "origin": "q02",
+      "r06_contains_title": 0,
+      "r06_isolated_title": 0,
+      "same_magic_session_as_R06": false,
+      "seconds": 3.483,
+      "sha256": "2d50c7fd85bb812ab2621ae65dd32c2396d24e715453e883523e6d4dc261ce4d",
+      "source": "yubao_sentence",
+      "span": [
+        0,
+        3.483
+      ],
+      "word": "公公"
+    },
+    {
+      "full_utterance": true,
+      "id": "FR07",
+      "origin": "Nvalidation-1922",
+      "r06_contains_title": 0,
+      "r06_isolated_title": 0,
+      "same_magic_session_as_R06": true,
+      "seconds": 1.98,
+      "sha256": "b6981aa46d108f573a8f06350c99fd801a01b27548169f7940218634377b4ff3",
+      "source": "magic",
+      "span": [
+        0,
+        1.98
+      ],
+      "word": "糍粑"
+    }
+  ],
+  "same_session_R06": 95,
+  "sec": 1209.26,
+  "selection": {
+    "confusable": 15,
+    "full_long_control": 3,
+    "other_natural": 43,
+    "target_related": 117
+  },
+  "sources": {
+    "douyin": 29,
+    "luyin": 6,
+    "magic": 117,
+    "scene": 10,
+    "ttrjs": 16
+  },
+  "total": 178,
+  "unknown_session": 62,
+  "words": {
+    "奶奶": 13,
+    "妻子": 54,
+    "爷爷": 12,
+    "糍粑": 2,
+    "零钱": 7
+  }
+}

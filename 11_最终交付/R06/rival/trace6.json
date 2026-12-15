@@ -1,0 +1,6699 @@
+{
+  "metrics": {
+    "audio_tower.conv2d1": {
+      "n": 2,
+      "v": 0.0017341167758796335,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 681,
+      "changed_f": 0
+    },
+    "audio_tower.conv2d2": {
+      "n": 2,
+      "v": 0.01702199940941916,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 1096337,
+      "changed_f": 0
+    },
+    "audio_tower.conv2d3": {
+      "n": 2,
+      "v": 0.023695704149031913,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 1141917,
+      "changed_f": 0
+    },
+    "audio_tower.conv_out": {
+      "n": 1,
+      "v": 0.028234297944822004,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 3022798,
+      "changed_f": 0
+    },
+    "audio_tower.fc1": {
+      "n": 48,
+      "v": 0.026612763181280377,
+      "f": 0.003777367856016886,
+      "cos": 0.03861348927262478,
+      "opposite": 0.4594831003632246,
+      "changed_v": 35087156,
+      "changed_f": 25216623
+    },
+    "audio_tower.fc2": {
+      "n": 48,
+      "v": 0.030960845626658576,
+      "f": 0.003608415528848484,
+      "cos": 0.037767010315423,
+      "opposite": 0.45768086849990464,
+      "changed_v": 35616480,
+      "changed_f": 24180200
+    },
+    "audio_tower.final_layer_norm": {
+      "n": 28,
+      "v": 0.0003856711709506189,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 1838,
+      "changed_f": 0
+    },
+    "audio_tower.k_proj": {
+      "n": 48,
+      "v": 0.013388166120784903,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 7432525,
+      "changed_f": 0
+    },
+    "audio_tower.ln_post": {
+      "n": 1,
+      "v": 0.005684560926347558,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 207,
+      "changed_f": 0
+    },
+    "audio_tower.out_proj": {
+      "n": 48,
+      "v": 0.02842171283101921,
+      "f": 0.053839464966847446,
+      "cos": 0.023917474787916445,
+      "opposite": 0.4789023112033474,
+      "changed_v": 8272579,
+      "changed_f": 8204767
+    },
+    "audio_tower.proj1": {
+      "n": 2,
+      "v": 0.06214007359895182,
+      "f": 0.1161256773998387,
+      "cos": 0.04679666662957464,
+      "opposite": 0.4778175757492767,
+      "changed_v": 515061,
+      "changed_f": 1031774
+    },
+    "audio_tower.proj2": {
+      "n": 2,
+      "v": 0.17426580381397558,
+      "f": 0.15076779693987222,
+      "cos": 0.0537652730880013,
+      "opposite": 0.48119415292677703,
+      "changed_v": 1635202,
+      "changed_f": 2071308
+    },
+    "audio_tower.q_proj": {
+      "n": 48,
+      "v": 0.017101181635293627,
+      "f": 0.04220266696690225,
+      "cos": 0.013238229035258082,
+      "opposite": 0.486388086113474,
+      "changed_v": 7447853,
+      "changed_f": 8132929
+    },
+    "audio_tower.self_attn_layer_norm": {
+      "n": 27,
+      "v": 0.0011213077767935338,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 2620,
+      "changed_f": 0
+    },
+    "audio_tower.v_proj": {
+      "n": 48,
+      "v": 0.02824016618986548,
+      "f": 0.051128981369028055,
+      "cos": 0.022745532527922947,
+      "opposite": 0.4798225508205195,
+      "changed_v": 8237415,
+      "changed_f": 8194311
+    },
+    "model.down_proj": {
+      "n": 28,
+      "v": 0.06545701032275932,
+      "f": 0.0014849218951327725,
+      "cos": 0.0007218617213705307,
+      "opposite": 0.4972080599735952,
+      "changed_v": 85411334,
+      "changed_f": 70832832
+    },
+    "model.embed_tokens": {
+      "n": 1,
+      "v": 0.012488556434779103,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 38655554,
+      "changed_f": 0
+    },
+    "model.gate_proj": {
+      "n": 28,
+      "v": 0.014204706281756605,
+      "f": 0.002821126002621959,
+      "cos": 0.004776643758258668,
+      "opposite": 0.49560083520354975,
+      "changed_v": 67012394,
+      "changed_f": 106361212
+    },
+    "model.input_layernorm": {
+      "n": 17,
+      "v": 4.513705774593527e-06,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 21,
+      "changed_f": 0
+    },
+    "model.k_norm": {
+      "n": 27,
+      "v": 8.857186849193476e-05,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 155,
+      "changed_f": 0
+    },
+    "model.k_proj": {
+      "n": 28,
+      "v": 0.023381451055341767,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 14186116,
+      "changed_f": 0
+    },
+    "model.o_proj": {
+      "n": 28,
+      "v": 0.02098554244305263,
+      "f": 0.046191385592961,
+      "cos": 0.02651852957435111,
+      "opposite": 0.48380003098387137,
+      "changed_v": 27224672,
+      "changed_f": 111939219
+    },
+    "model.post_attention_layernorm": {
+      "n": 28,
+      "v": 3.216097591637678e-05,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 77,
+      "changed_f": 0
+    },
+    "model.q_norm": {
+      "n": 21,
+      "v": 7.290203574900708e-05,
+      "f": 0.0,
+      "cos": 0.0,
+      "opposite": 0.0,
+      "changed_v": 48,
+      "changed_f": 0
+    },
+    "model.q_proj": {
+      "n": 28,
+      "v": 0.0173638739354552,
+      "f": 0.03421584369608689,
+      "cos": 0.013955320014525702,
+      "opposite": 0.489949814370446,
+      "changed_v": 25881620,
+      "changed_f": 110288240
+    },
+    "model.up_proj": {
+      "n": 28,
+      "v": 0.01574293359408694,
+      "f": 0.0028044274069246077,
+      "cos": 0.003535468788962181,
+      "opposite": 0.49599085880264887,
+      "changed_v": 68639682,
+      "changed_f": 99162131
+    },
+    "model.v_proj": {
+      "n": 28,
+      "v": 0.026662963083970415,
+      "f": 0.03268542647528212,
+      "cos": 0.01375501255446086,
+      "opposite": 0.48825464913985095,
+      "changed_v": 12871794,
+      "changed_f": 54536218
+    }
+  },
+  "by_layer": {
+    "thinker.audio_tower.conv2d1.bias": [
+      2.8613665103912354,
+      3.229713183827698e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      199,
+      0
+    ],
+    "thinker.audio_tower.conv2d1.weight": [
+      84.52084350585938,
+      0.0002304752415511757,
+      0.0,
+      0.0,
+      0,
+      0,
+      482,
+      0
+    ],
+    "thinker.audio_tower.conv2d2.bias": [
+      11.433731079101562,
+      8.722447091713548e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      29,
+      0
+    ],
+    "thinker.audio_tower.conv2d2.weight": [
+      3712.0103759765625,
+      1.0788534879684448,
+      0.0,
+      0.0,
+      0,
+      0,
+      1096308,
+      0
+    ],
+    "thinker.audio_tower.conv2d3.bias": [
+      16.314191818237305,
+      2.3453030735254288e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      14,
+      0
+    ],
+    "thinker.audio_tower.conv2d3.weight": [
+      1468.9442138671875,
+      0.8339500427246094,
+      0.0,
+      0.0,
+      0,
+      0,
+      1141903,
+      0
+    ],
+    "thinker.audio_tower.conv_out.weight": [
+      2527.979263305664,
+      2.015243336558342,
+      0.0,
+      0.0,
+      0,
+      0,
+      3022798,
+      0
+    ],
+    "thinker.audio_tower.layers.0.fc1.bias": [
+      54.1834831237793,
+      6.557711458299309e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      217,
+      0
+    ],
+    "thinker.audio_tower.layers.0.fc1.weight": [
+      559.5934295654297,
+      4.111091613769531,
+      0.0,
+      0.0,
+      0,
+      0,
+      3610443,
+      0
+    ],
+    "thinker.audio_tower.layers.0.fc2.bias": [
+      8.142794609069824,
+      2.201339702878613e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      89,
+      0
+    ],
+    "thinker.audio_tower.layers.0.fc2.weight": [
+      315.3580551147461,
+      9.865264654159546,
+      0.0,
+      0.0,
+      0,
+      0,
+      3736288,
+      0
+    ],
+    "thinker.audio_tower.layers.0.final_layer_norm.bias": [
+      8.552454948425293,
+      4.413323404151015e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      98,
+      0
+    ],
+    "thinker.audio_tower.layers.0.self_attn.k_proj.bias": [
+      3183.568115234375,
+      5.190318915992975e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      23,
+      0
+    ],
+    "thinker.audio_tower.layers.0.self_attn.k_proj.weight": [
+      644.2171020507812,
+      0.1960667371749878,
+      0.0,
+      0.0,
+      0,
+      0,
+      343702,
+      0
+    ],
+    "thinker.audio_tower.layers.0.self_attn.out_proj.bias": [
+      16.67318344116211,
+      3.927307716367068e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      37,
+      0
+    ],
+    "thinker.audio_tower.layers.0.self_attn.out_proj.weight": [
+      247.86944580078125,
+      0.2981397807598114,
+      0.0,
+      0.0,
+      0,
+      0,
+      496774,
+      0
+    ],
+    "thinker.audio_tower.layers.0.self_attn.q_proj.bias": [
+      1078.465087890625,
+      3.7331628846004605e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      11,
+      0
+    ],
+    "thinker.audio_tower.layers.0.self_attn.q_proj.weight": [
+      620.3841552734375,
+      0.20810028910636902,
+      0.0,
+      0.0,
+      0,
+      0,
+      363940,
+      0
+    ],
+    "thinker.audio_tower.layers.0.self_attn.v_proj.bias": [
+      1.053015947341919,
+      0.0002719289914239198,
+      0.0,
+      0.0,
+      0,
+      0,
+      682,
+      0
+    ],
+    "thinker.audio_tower.layers.0.self_attn.v_proj.weight": [
+      294.3819274902344,
+      0.32992488145828247,
+      0.0,
+      0.0,
+      0,
+      0,
+      494384,
+      0
+    ],
+    "thinker.audio_tower.layers.0.self_attn_layer_norm.bias": [
+      5.0969390869140625,
+      0.00014740486221853644,
+      0.0,
+      0.0,
+      0,
+      0,
+      230,
+      0
+    ],
+    "thinker.audio_tower.layers.0.self_attn_layer_norm.weight": [
+      31.9815673828125,
+      2.548702286730986e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      30,
+      0
+    ],
+    "thinker.audio_tower.layers.1.fc1.bias": [
+      122.60220336914062,
+      2.8274058422539383e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      101,
+      0
+    ],
+    "thinker.audio_tower.layers.1.fc1.weight": [
+      1694.7420959472656,
+      1.9093267917633057,
+      0.0,
+      0.0,
+      0,
+      0,
+      2118343,
+      0
+    ],
+    "thinker.audio_tower.layers.1.fc2.bias": [
+      5.818283557891846,
+      2.3653177777305245e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      100,
+      0
+    ],
+    "thinker.audio_tower.layers.1.fc2.weight": [
+      1102.6747131347656,
+      3.8173599243164062,
+      0.0,
+      0.0,
+      0,
+      0,
+      2369975,
+      0
+    ],
+    "thinker.audio_tower.layers.1.final_layer_norm.bias": [
+      9.580842971801758,
+      3.8845719245728105e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      92,
+      0
+    ],
+    "thinker.audio_tower.layers.1.final_layer_norm.weight": [
+      1055.721923828125,
+      3.8476719055324793e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.audio_tower.layers.1.self_attn.k_proj.bias": [
+      549.2142944335938,
+      3.6556848499458283e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      29,
+      0
+    ],
+    "thinker.audio_tower.layers.1.self_attn.k_proj.weight": [
+      1001.498779296875,
+      0.18968603014945984,
+      0.0,
+      0.0,
+      0,
+      0,
+      285514,
+      0
+    ],
+    "thinker.audio_tower.layers.1.self_attn.out_proj.bias": [
+      5.475263595581055,
+      2.123323065461591e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      105,
+      0
+    ],
+    "thinker.audio_tower.layers.1.self_attn.out_proj.weight": [
+      352.51220703125,
+      0.283703476190567,
+      0.0,
+      0.0,
+      0,
+      0,
+      404543,
+      0
+    ],
+    "thinker.audio_tower.layers.1.self_attn.q_proj.bias": [
+      300.87005615234375,
+      4.241528586135246e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      12,
+      0
+    ],
+    "thinker.audio_tower.layers.1.self_attn.q_proj.weight": [
+      974.56884765625,
+      0.19383792579174042,
+      0.0,
+      0.0,
+      0,
+      0,
+      286836,
+      0
+    ],
+    "thinker.audio_tower.layers.1.self_attn.v_proj.bias": [
+      0.7241940498352051,
+      0.00016206142026931047,
+      0.0,
+      0.0,
+      0,
+      0,
+      440,
+      0
+    ],
+    "thinker.audio_tower.layers.1.self_attn.v_proj.weight": [
+      362.4503479003906,
+      0.27755066752433777,
+      0.0,
+      0.0,
+      0,
+      0,
+      401876,
+      0
+    ],
+    "thinker.audio_tower.layers.1.self_attn_layer_norm.bias": [
+      7.093794345855713,
+      7.013511640252545e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      151,
+      0
+    ],
+    "thinker.audio_tower.layers.1.self_attn_layer_norm.weight": [
+      171.57154846191406,
+      2.0954757928848267e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.audio_tower.layers.10.fc1.bias": [
+      148.59971618652344,
+      2.4145956558641046e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      26,
+      0
+    ],
+    "thinker.audio_tower.layers.10.fc1.weight": [
+      1966.8663635253906,
+      1.0866761803627014,
+      0.0,
+      0.0,
+      0,
+      0,
+      1369463,
+      0
+    ],
+    "thinker.audio_tower.layers.10.fc2.bias": [
+      3.702256441116333,
+      6.530448445118964e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      153,
+      0
+    ],
+    "thinker.audio_tower.layers.10.fc2.weight": [
+      1885.3328857421875,
+      0.9704712927341461,
+      0.0,
+      0.0,
+      0,
+      0,
+      1348507,
+      0
+    ],
+    "thinker.audio_tower.layers.10.final_layer_norm.bias": [
+      8.481694221496582,
+      5.7952431234298274e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      82,
+      0
+    ],
+    "thinker.audio_tower.layers.10.self_attn.k_proj.bias": [
+      65.00713348388672,
+      3.0730334401596338e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      29,
+      0
+    ],
+    "thinker.audio_tower.layers.10.self_attn.k_proj.weight": [
+      654.4386596679688,
+      0.2288511097431183,
+      0.0,
+      0.0,
+      0,
+      0,
+      307467,
+      0
+    ],
+    "thinker.audio_tower.layers.10.self_attn.out_proj.bias": [
+      3.4204578399658203,
+      5.2332194172777236e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      133,
+      0
+    ],
+    "thinker.audio_tower.layers.10.self_attn.out_proj.weight": [
+      412.5108642578125,
+      0.2849786579608917,
+      0.0,
+      0.0,
+      0,
+      0,
+      331460,
+      0
+    ],
+    "thinker.audio_tower.layers.10.self_attn.q_proj.bias": [
+      130.62977600097656,
+      4.4737662392435595e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      35,
+      0
+    ],
+    "thinker.audio_tower.layers.10.self_attn.q_proj.weight": [
+      644.55908203125,
+      0.2328537553548813,
+      0.0,
+      0.0,
+      0,
+      0,
+      314130,
+      0
+    ],
+    "thinker.audio_tower.layers.10.self_attn.v_proj.bias": [
+      1.1375243663787842,
+      8.003247057786211e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      227,
+      0
+    ],
+    "thinker.audio_tower.layers.10.self_attn.v_proj.weight": [
+      417.36224365234375,
+      0.2931910753250122,
+      0.0,
+      0.0,
+      0,
+      0,
+      329314,
+      0
+    ],
+    "thinker.audio_tower.layers.10.self_attn_layer_norm.bias": [
+      11.954721450805664,
+      6.756076618330553e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      123,
+      0
+    ],
+    "thinker.audio_tower.layers.11.fc1.bias": [
+      135.6862030029297,
+      5.811351002193987e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      22,
+      0
+    ],
+    "thinker.audio_tower.layers.11.fc1.weight": [
+      1946.7372436523438,
+      1.117611825466156,
+      0.0,
+      0.0,
+      0,
+      0,
+      1343450,
+      0
+    ],
+    "thinker.audio_tower.layers.11.fc2.bias": [
+      4.3636698722839355,
+      5.997005064273253e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      152,
+      0
+    ],
+    "thinker.audio_tower.layers.11.fc2.weight": [
+      1879.6275329589844,
+      0.977908119559288,
+      0.0,
+      0.0,
+      0,
+      0,
+      1315244,
+      0
+    ],
+    "thinker.audio_tower.layers.11.final_layer_norm.bias": [
+      7.607550144195557,
+      5.487147063831799e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      88,
+      0
+    ],
+    "thinker.audio_tower.layers.11.self_attn.k_proj.bias": [
+      340.5826416015625,
+      1.1524824913067278e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      37,
+      0
+    ],
+    "thinker.audio_tower.layers.11.self_attn.k_proj.weight": [
+      630.1923828125,
+      0.23696297407150269,
+      0.0,
+      0.0,
+      0,
+      0,
+      326283,
+      0
+    ],
+    "thinker.audio_tower.layers.11.self_attn.out_proj.bias": [
+      3.9483022689819336,
+      4.182250631856732e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      120,
+      0
+    ],
+    "thinker.audio_tower.layers.11.self_attn.out_proj.weight": [
+      428.00439453125,
+      0.2891919016838074,
+      0.0,
+      0.0,
+      0,
+      0,
+      320180,
+      0
+    ],
+    "thinker.audio_tower.layers.11.self_attn.q_proj.bias": [
+      136.15248107910156,
+      4.686592728830874e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      54,
+      0
+    ],
+    "thinker.audio_tower.layers.11.self_attn.q_proj.weight": [
+      613.812744140625,
+      0.24418959021568298,
+      0.0,
+      0.0,
+      0,
+      0,
+      332643,
+      0
+    ],
+    "thinker.audio_tower.layers.11.self_attn.v_proj.bias": [
+      1.6010795831680298,
+      6.217172631295398e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      184,
+      0
+    ],
+    "thinker.audio_tower.layers.11.self_attn.v_proj.weight": [
+      439.01910400390625,
+      0.2966572046279907,
+      0.0,
+      0.0,
+      0,
+      0,
+      320268,
+      0
+    ],
+    "thinker.audio_tower.layers.11.self_attn_layer_norm.bias": [
+      11.664702415466309,
+      5.1088711188640445e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      163,
+      0
+    ],
+    "thinker.audio_tower.layers.12.fc1.bias": [
+      142.4747314453125,
+      2.9501941753551364e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      22,
+      0
+    ],
+    "thinker.audio_tower.layers.12.fc1.weight": [
+      1933.1805419921875,
+      1.2815304100513458,
+      0.0,
+      0.0,
+      0,
+      0,
+      1334197,
+      0
+    ],
+    "thinker.audio_tower.layers.12.fc2.bias": [
+      3.8399147987365723,
+      5.5713542678859085e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      159,
+      0
+    ],
+    "thinker.audio_tower.layers.12.fc2.weight": [
+      1873.3436584472656,
+      0.9972394853830338,
+      0.0,
+      0.0,
+      0,
+      0,
+      1281213,
+      0
+    ],
+    "thinker.audio_tower.layers.12.final_layer_norm.bias": [
+      8.967862129211426,
+      3.5249981010565534e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      74,
+      0
+    ],
+    "thinker.audio_tower.layers.12.self_attn.k_proj.bias": [
+      79.75975036621094,
+      3.8311368371068966e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      21,
+      0
+    ],
+    "thinker.audio_tower.layers.12.self_attn.k_proj.weight": [
+      611.0941772460938,
+      0.246393620967865,
+      0.0,
+      0.0,
+      0,
+      0,
+      352251,
+      0
+    ],
+    "thinker.audio_tower.layers.12.self_attn.out_proj.bias": [
+      3.696786403656006,
+      6.56898773740977e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      144,
+      0
+    ],
+    "thinker.audio_tower.layers.12.self_attn.out_proj.weight": [
+      422.65631103515625,
+      0.30942144989967346,
+      0.0,
+      0.0,
+      0,
+      0,
+      321581,
+      0
+    ],
+    "thinker.audio_tower.layers.12.self_attn.q_proj.bias": [
+      117.94243621826172,
+      2.540330206102226e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      32,
+      0
+    ],
+    "thinker.audio_tower.layers.12.self_attn.q_proj.weight": [
+      606.6847534179688,
+      0.24669313430786133,
+      0.0,
+      0.0,
+      0,
+      0,
+      350632,
+      0
+    ],
+    "thinker.audio_tower.layers.12.self_attn.v_proj.bias": [
+      1.1463552713394165,
+      6.672188465017825e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      180,
+      0
+    ],
+    "thinker.audio_tower.layers.12.self_attn.v_proj.weight": [
+      430.3203125,
+      0.29148733615875244,
+      0.0,
+      0.0,
+      0,
+      0,
+      320953,
+      0
+    ],
+    "thinker.audio_tower.layers.12.self_attn_layer_norm.bias": [
+      12.422015190124512,
+      5.059503382653929e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      97,
+      0
+    ],
+    "thinker.audio_tower.layers.13.fc1.bias": [
+      133.1729736328125,
+      1.3525132089853287e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      6,
+      0
+    ],
+    "thinker.audio_tower.layers.13.fc1.weight": [
+      1907.8236694335938,
+      1.536366581916809,
+      0.0,
+      0.0,
+      0,
+      0,
+      1323916,
+      0
+    ],
+    "thinker.audio_tower.layers.13.fc2.bias": [
+      2.2521321773529053,
+      7.407533848891035e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      195,
+      0
+    ],
+    "thinker.audio_tower.layers.13.fc2.weight": [
+      1753.3997192382812,
+      1.2643588185310364,
+      0.0,
+      0.0,
+      0,
+      0,
+      1284191,
+      0
+    ],
+    "thinker.audio_tower.layers.13.final_layer_norm.bias": [
+      8.58779239654541,
+      4.315995829529129e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      85,
+      0
+    ],
+    "thinker.audio_tower.layers.13.self_attn.k_proj.bias": [
+      233.92300415039062,
+      4.7470566642005e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      20,
+      0
+    ],
+    "thinker.audio_tower.layers.13.self_attn.k_proj.weight": [
+      623.8128051757812,
+      0.2433960735797882,
+      0.0,
+      0.0,
+      0,
+      0,
+      341753,
+      0
+    ],
+    "thinker.audio_tower.layers.13.self_attn.out_proj.bias": [
+      3.0168039798736572,
+      5.3346211643656716e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      164,
+      0
+    ],
+    "thinker.audio_tower.layers.13.self_attn.out_proj.weight": [
+      409.36761474609375,
+      0.30009517073631287,
+      0.0,
+      0.0,
+      0,
+      0,
+      314042,
+      0
+    ],
+    "thinker.audio_tower.layers.13.self_attn.q_proj.bias": [
+      98.7002944946289,
+      2.5950859708245844e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      30,
+      0
+    ],
+    "thinker.audio_tower.layers.13.self_attn.q_proj.weight": [
+      623.6300659179688,
+      0.2363874316215515,
+      0.0,
+      0.0,
+      0,
+      0,
+      338185,
+      0
+    ],
+    "thinker.audio_tower.layers.13.self_attn.v_proj.bias": [
+      1.3251111507415771,
+      8.825710392557085e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      182,
+      0
+    ],
+    "thinker.audio_tower.layers.13.self_attn.v_proj.weight": [
+      423.412353515625,
+      0.306471586227417,
+      0.0,
+      0.0,
+      0,
+      0,
+      313846,
+      0
+    ],
+    "thinker.audio_tower.layers.13.self_attn_layer_norm.bias": [
+      12.390707015991211,
+      5.7998786360258237e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      112,
+      0
+    ],
+    "thinker.audio_tower.layers.14.fc1.bias": [
+      132.67898559570312,
+      7.3657101893331856e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      28,
+      0
+    ],
+    "thinker.audio_tower.layers.14.fc1.weight": [
+      1836.9540710449219,
+      1.4862774312496185,
+      0.0,
+      0.0,
+      0,
+      0,
+      1287615,
+      0
+    ],
+    "thinker.audio_tower.layers.14.fc2.bias": [
+      1.8611010313034058,
+      5.8746452850755304e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      154,
+      0
+    ],
+    "thinker.audio_tower.layers.14.fc2.weight": [
+      1890.4273681640625,
+      1.0775442123413086,
+      0.0,
+      0.0,
+      0,
+      0,
+      1167986,
+      0
+    ],
+    "thinker.audio_tower.layers.14.final_layer_norm.bias": [
+      13.395123481750488,
+      3.6479090340435505e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      65,
+      0
+    ],
+    "thinker.audio_tower.layers.14.self_attn.k_proj.bias": [
+      74.87437438964844,
+      1.4074765203986317e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      28,
+      0
+    ],
+    "thinker.audio_tower.layers.14.self_attn.k_proj.weight": [
+      594.5866088867188,
+      0.24640074372291565,
+      0.0,
+      0.0,
+      0,
+      0,
+      311517,
+      0
+    ],
+    "thinker.audio_tower.layers.14.self_attn.out_proj.bias": [
+      3.2594282627105713,
+      5.307264655129984e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      122,
+      0
+    ],
+    "thinker.audio_tower.layers.14.self_attn.out_proj.weight": [
+      427.9542236328125,
+      0.340138703584671,
+      0.0,
+      0.0,
+      0,
+      0,
+      305346,
+      0
+    ],
+    "thinker.audio_tower.layers.14.self_attn.q_proj.bias": [
+      116.0734634399414,
+      5.1313047151779756e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      40,
+      0
+    ],
+    "thinker.audio_tower.layers.14.self_attn.q_proj.weight": [
+      593.9627685546875,
+      0.24901868402957916,
+      0.0,
+      0.0,
+      0,
+      0,
+      311827,
+      0
+    ],
+    "thinker.audio_tower.layers.14.self_attn.v_proj.bias": [
+      1.349095344543457,
+      6.165794911794364e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      186,
+      0
+    ],
+    "thinker.audio_tower.layers.14.self_attn.v_proj.weight": [
+      432.57098388671875,
+      0.3490590751171112,
+      0.0,
+      0.0,
+      0,
+      0,
+      311439,
+      0
+    ],
+    "thinker.audio_tower.layers.14.self_attn_layer_norm.bias": [
+      11.39316177368164,
+      2.318616498087067e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      81,
+      0
+    ],
+    "thinker.audio_tower.layers.15.fc1.bias": [
+      149.36688232421875,
+      2.3110558686312288e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      21,
+      0
+    ],
+    "thinker.audio_tower.layers.15.fc1.weight": [
+      1857.7613830566406,
+      1.4731737077236176,
+      0.0,
+      0.0,
+      0,
+      0,
+      1229012,
+      0
+    ],
+    "thinker.audio_tower.layers.15.fc2.bias": [
+      1.7784382104873657,
+      3.380911221029237e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      153,
+      0
+    ],
+    "thinker.audio_tower.layers.15.fc2.weight": [
+      1778.1213684082031,
+      1.2070697844028473,
+      0.0,
+      0.0,
+      0,
+      0,
+      1168748,
+      0
+    ],
+    "thinker.audio_tower.layers.15.final_layer_norm.bias": [
+      12.942652702331543,
+      1.4751453818462323e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      41,
+      0
+    ],
+    "thinker.audio_tower.layers.15.self_attn.k_proj.bias": [
+      103.22981262207031,
+      8.15717430668883e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      28,
+      0
+    ],
+    "thinker.audio_tower.layers.15.self_attn.k_proj.weight": [
+      589.67578125,
+      0.26440656185150146,
+      0.0,
+      0.0,
+      0,
+      0,
+      319751,
+      0
+    ],
+    "thinker.audio_tower.layers.15.self_attn.out_proj.bias": [
+      2.852041244506836,
+      6.647706322837621e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      128,
+      0
+    ],
+    "thinker.audio_tower.layers.15.self_attn.out_proj.weight": [
+      409.70770263671875,
+      0.3402879536151886,
+      0.0,
+      0.0,
+      0,
+      0,
+      310647,
+      0
+    ],
+    "thinker.audio_tower.layers.15.self_attn.q_proj.bias": [
+      97.26487731933594,
+      4.352895120973699e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      35,
+      0
+    ],
+    "thinker.audio_tower.layers.15.self_attn.q_proj.weight": [
+      593.361083984375,
+      0.2594456374645233,
+      0.0,
+      0.0,
+      0,
+      0,
+      312676,
+      0
+    ],
+    "thinker.audio_tower.layers.15.self_attn.v_proj.bias": [
+      1.7989046573638916,
+      4.9232814490096644e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      172,
+      0
+    ],
+    "thinker.audio_tower.layers.15.self_attn.v_proj.weight": [
+      417.7792053222656,
+      0.3463062644004822,
+      0.0,
+      0.0,
+      0,
+      0,
+      311550,
+      0
+    ],
+    "thinker.audio_tower.layers.15.self_attn_layer_norm.bias": [
+      12.562643051147461,
+      5.7129524066112936e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      96,
+      0
+    ],
+    "thinker.audio_tower.layers.16.fc1.bias": [
+      150.05213928222656,
+      1.8672106307349168e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      32,
+      0
+    ],
+    "thinker.audio_tower.layers.16.fc1.weight": [
+      1876.6266479492188,
+      1.5906120240688324,
+      0.08569477312266827,
+      0.02385328896343708,
+      537298,
+      1169537,
+      1247099,
+      3115713
+    ],
+    "thinker.audio_tower.layers.16.fc2.bias": [
+      1.3090760707855225,
+      3.359943366376683e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      167,
+      0
+    ],
+    "thinker.audio_tower.layers.16.fc2.weight": [
+      1764.4427795410156,
+      1.3229511082172394,
+      0.06374050490558147,
+      0.019783289171755314,
+      515999,
+      1129863,
+      1212416,
+      2994604
+    ],
+    "thinker.audio_tower.layers.16.final_layer_norm.bias": [
+      17.39783477783203,
+      2.2033183995517902e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      53,
+      0
+    ],
+    "thinker.audio_tower.layers.16.self_attn.k_proj.bias": [
+      1786.8349609375,
+      7.4882091212202795e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      26,
+      0
+    ],
+    "thinker.audio_tower.layers.16.self_attn.k_proj.weight": [
+      669.715576171875,
+      0.25819113850593567,
+      0.0,
+      0.0,
+      0,
+      0,
+      285721,
+      0
+    ],
+    "thinker.audio_tower.layers.16.self_attn.out_proj.bias": [
+      2.686744451522827,
+      5.436034552985802e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      123,
+      0
+    ],
+    "thinker.audio_tower.layers.16.self_attn.out_proj.weight": [
+      351.17779541015625,
+      0.38465645909309387,
+      5.6379547119140625,
+      0.0564759224653244,
+      157655,
+      331400,
+      332914,
+      1028071
+    ],
+    "thinker.audio_tower.layers.16.self_attn.q_proj.bias": [
+      86.52230834960938,
+      2.31684298341861e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      34,
+      0
+    ],
+    "thinker.audio_tower.layers.16.self_attn.q_proj.weight": [
+      678.357421875,
+      0.2683126628398895,
+      13.791488647460938,
+      0.028081901371479034,
+      138281,
+      280675,
+      282625,
+      1018063
+    ],
+    "thinker.audio_tower.layers.16.self_attn.v_proj.bias": [
+      1.859991192817688,
+      5.8308247389504686e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      185,
+      0
+    ],
+    "thinker.audio_tower.layers.16.self_attn.v_proj.weight": [
+      367.841552734375,
+      0.37747734785079956,
+      4.991085052490234,
+      0.04687698930501938,
+      156479,
+      326726,
+      328208,
+      1028600
+    ],
+    "thinker.audio_tower.layers.16.self_attn_layer_norm.bias": [
+      16.986379623413086,
+      2.590467374830041e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      66,
+      0
+    ],
+    "thinker.audio_tower.layers.17.fc1.bias": [
+      158.7243194580078,
+      3.629207640187815e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      47,
+      0
+    ],
+    "thinker.audio_tower.layers.17.fc1.weight": [
+      1863.5280151367188,
+      1.4888145327568054,
+      0.08137936517596245,
+      0.0253405524417758,
+      527422,
+      1163947,
+      1241236,
+      3107141
+    ],
+    "thinker.audio_tower.layers.17.fc2.bias": [
+      1.6060823202133179,
+      3.121763074886985e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      146,
+      0
+    ],
+    "thinker.audio_tower.layers.17.fc2.weight": [
+      1766.4216918945312,
+      1.4629118144512177,
+      0.06406324356794357,
+      0.02364783128723502,
+      531069,
+      1174504,
+      1260921,
+      3007405
+    ],
+    "thinker.audio_tower.layers.17.final_layer_norm.bias": [
+      21.611042022705078,
+      3.0473554943455383e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      49,
+      0
+    ],
+    "thinker.audio_tower.layers.17.self_attn.k_proj.bias": [
+      122.84501647949219,
+      1.8808510503731668e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      25,
+      0
+    ],
+    "thinker.audio_tower.layers.17.self_attn.k_proj.weight": [
+      666.4508666992188,
+      0.26098135113716125,
+      0.0,
+      0.0,
+      0,
+      0,
+      259827,
+      0
+    ],
+    "thinker.audio_tower.layers.17.self_attn.out_proj.bias": [
+      2.4687390327453613,
+      5.0576254579937086e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      121,
+      0
+    ],
+    "thinker.audio_tower.layers.17.self_attn.out_proj.weight": [
+      355.251708984375,
+      0.39280465245246887,
+      4.283883094787598,
+      0.07182620465755463,
+      155299,
+      331116,
+      332639,
+      1028680
+    ],
+    "thinker.audio_tower.layers.17.self_attn.q_proj.bias": [
+      106.31871795654297,
+      3.823270526481792e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      28,
+      0
+    ],
+    "thinker.audio_tower.layers.17.self_attn.q_proj.weight": [
+      672.376220703125,
+      0.2744598984718323,
+      4.800124168395996,
+      0.03612832352519035,
+      122670,
+      255339,
+      256796,
+      1016441
+    ],
+    "thinker.audio_tower.layers.17.self_attn.v_proj.bias": [
+      1.2660337686538696,
+      7.193410419858992e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      183,
+      0
+    ],
+    "thinker.audio_tower.layers.17.self_attn.v_proj.weight": [
+      363.879150390625,
+      0.3687128722667694,
+      4.611711502075195,
+      0.06603948026895523,
+      154702,
+      327363,
+      328753,
+      1029209
+    ],
+    "thinker.audio_tower.layers.17.self_attn_layer_norm.bias": [
+      13.095595359802246,
+      2.6895839255303144e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      82,
+      0
+    ],
+    "thinker.audio_tower.layers.18.fc1.bias": [
+      160.36688232421875,
+      2.746022437349893e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      45,
+      0
+    ],
+    "thinker.audio_tower.layers.18.fc1.weight": [
+      1883.2792358398438,
+      1.4763416647911072,
+      0.0835602805018425,
+      0.026282708160579205,
+      528477,
+      1167291,
+      1243224,
+      3122379
+    ],
+    "thinker.audio_tower.layers.18.fc2.bias": [
+      2.0661725997924805,
+      4.1930317820515484e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      121,
+      0
+    ],
+    "thinker.audio_tower.layers.18.fc2.weight": [
+      1887.3647155761719,
+      1.4890644550323486,
+      0.07045135647058487,
+      0.025353306904435158,
+      544548,
+      1203245,
+      1287481,
+      3051560
+    ],
+    "thinker.audio_tower.layers.18.final_layer_norm.bias": [
+      25.655860900878906,
+      2.2769578208681196e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      52,
+      0
+    ],
+    "thinker.audio_tower.layers.18.self_attn.k_proj.bias": [
+      210.36029052734375,
+      1.3246984053694177e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      22,
+      0
+    ],
+    "thinker.audio_tower.layers.18.self_attn.k_proj.weight": [
+      684.9389038085938,
+      0.25923633575439453,
+      0.0,
+      0.0,
+      0,
+      0,
+      257106,
+      0
+    ],
+    "thinker.audio_tower.layers.18.self_attn.out_proj.bias": [
+      3.058631658554077,
+      3.99053496948909e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      98,
+      0
+    ],
+    "thinker.audio_tower.layers.18.self_attn.out_proj.weight": [
+      351.2248840332031,
+      0.4153497815132141,
+      2.9409666061401367,
+      0.04757839813828468,
+      161802,
+      341388,
+      343344,
+      1024499
+    ],
+    "thinker.audio_tower.layers.18.self_attn.q_proj.bias": [
+      116.03821563720703,
+      3.401080903131515e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      23,
+      0
+    ],
+    "thinker.audio_tower.layers.18.self_attn.q_proj.weight": [
+      688.143310546875,
+      0.26443254947662354,
+      3.446969509124756,
+      0.02719687484204769,
+      123139,
+      255012,
+      256653,
+      1012206
+    ],
+    "thinker.audio_tower.layers.18.self_attn.v_proj.bias": [
+      1.267356038093567,
+      7.615506910951808e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      202,
+      0
+    ],
+    "thinker.audio_tower.layers.18.self_attn.v_proj.weight": [
+      359.503173828125,
+      0.3377630114555359,
+      3.011502265930176,
+      0.04625564068555832,
+      156789,
+      330584,
+      332286,
+      1025476
+    ],
+    "thinker.audio_tower.layers.18.self_attn_layer_norm.bias": [
+      12.58482551574707,
+      1.4251593711378518e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      70,
+      0
+    ],
+    "thinker.audio_tower.layers.19.fc1.bias": [
+      161.07565307617188,
+      3.2159543479792774e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      40,
+      0
+    ],
+    "thinker.audio_tower.layers.19.fc1.weight": [
+      1916.0344543457031,
+      1.4395023584365845,
+      0.08806185983121395,
+      0.025101445149630308,
+      537417,
+      1178679,
+      1253008,
+      3148331
+    ],
+    "thinker.audio_tower.layers.19.fc2.bias": [
+      2.089106321334839,
+      2.914918150054291e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      137,
+      0
+    ],
+    "thinker.audio_tower.layers.19.fc2.weight": [
+      1886.1497192382812,
+      1.5439695715904236,
+      0.07697022706270218,
+      0.0263606165535748,
+      566244,
+      1245740,
+      1327471,
+      3114150
+    ],
+    "thinker.audio_tower.layers.19.final_layer_norm.bias": [
+      27.517934799194336,
+      2.191099338233471e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      49,
+      0
+    ],
+    "thinker.audio_tower.layers.19.self_attn.k_proj.bias": [
+      66.76260375976562,
+      1.7405925973434933e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      23,
+      0
+    ],
+    "thinker.audio_tower.layers.19.self_attn.k_proj.weight": [
+      708.30078125,
+      0.23561125993728638,
+      0.0,
+      0.0,
+      0,
+      0,
+      255855,
+      0
+    ],
+    "thinker.audio_tower.layers.19.self_attn.out_proj.bias": [
+      2.4826407432556152,
+      3.497326179058291e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      113,
+      0
+    ],
+    "thinker.audio_tower.layers.19.self_attn.out_proj.weight": [
+      326.6166687011719,
+      0.3815964460372925,
+      3.7230138778686523,
+      0.047805819660425186,
+      168675,
+      352370,
+      354000,
+      1029239
+    ],
+    "thinker.audio_tower.layers.19.self_attn.q_proj.bias": [
+      97.56057739257812,
+      1.682644506217912e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      30,
+      0
+    ],
+    "thinker.audio_tower.layers.19.self_attn.q_proj.weight": [
+      715.7967529296875,
+      0.2422475814819336,
+      3.3916616439819336,
+      0.022496890276670456,
+      122397,
+      251362,
+      252724,
+      1017680
+    ],
+    "thinker.audio_tower.layers.19.self_attn.v_proj.bias": [
+      0.8520804643630981,
+      9.06876812223345e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      248,
+      0
+    ],
+    "thinker.audio_tower.layers.19.self_attn.v_proj.weight": [
+      335.4757080078125,
+      0.3485916554927826,
+      2.600729465484619,
+      0.035119522362947464,
+      163156,
+      339155,
+      341086,
+      1024625
+    ],
+    "thinker.audio_tower.layers.19.self_attn_layer_norm.bias": [
+      12.2661771774292,
+      2.060463884845376e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      62,
+      0
+    ],
+    "thinker.audio_tower.layers.2.fc1.bias": [
+      148.20785522460938,
+      8.74654870131053e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      15,
+      0
+    ],
+    "thinker.audio_tower.layers.2.fc1.weight": [
+      2132.64404296875,
+      0.9793097376823425,
+      0.0,
+      0.0,
+      0,
+      0,
+      1470792,
+      0
+    ],
+    "thinker.audio_tower.layers.2.fc2.bias": [
+      6.476346969604492,
+      4.038573388243094e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      99,
+      0
+    ],
+    "thinker.audio_tower.layers.2.fc2.weight": [
+      1514.8534545898438,
+      1.2185664474964142,
+      0.0,
+      0.0,
+      0,
+      0,
+      1671518,
+      0
+    ],
+    "thinker.audio_tower.layers.2.final_layer_norm.bias": [
+      6.030965328216553,
+      3.352828571223654e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      118,
+      0
+    ],
+    "thinker.audio_tower.layers.2.final_layer_norm.weight": [
+      1603.755615234375,
+      8.428469300270081e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.audio_tower.layers.2.self_attn.k_proj.bias": [
+      495.01031494140625,
+      4.966655978932977e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      33,
+      0
+    ],
+    "thinker.audio_tower.layers.2.self_attn.k_proj.weight": [
+      969.072265625,
+      0.20609547197818756,
+      0.0,
+      0.0,
+      0,
+      0,
+      293261,
+      0
+    ],
+    "thinker.audio_tower.layers.2.self_attn.out_proj.bias": [
+      4.812322616577148,
+      3.703835318447091e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      145,
+      0
+    ],
+    "thinker.audio_tower.layers.2.self_attn.out_proj.weight": [
+      345.1062316894531,
+      0.2833305895328522,
+      0.0,
+      0.0,
+      0,
+      0,
+      388321,
+      0
+    ],
+    "thinker.audio_tower.layers.2.self_attn.q_proj.bias": [
+      203.01278686523438,
+      1.7076803487725556e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      12,
+      0
+    ],
+    "thinker.audio_tower.layers.2.self_attn.q_proj.weight": [
+      932.3192749023438,
+      0.21467263996601105,
+      0.0,
+      0.0,
+      0,
+      0,
+      302166,
+      0
+    ],
+    "thinker.audio_tower.layers.2.self_attn.v_proj.bias": [
+      0.6526931524276733,
+      0.0001383283524774015,
+      0.0,
+      0.0,
+      0,
+      0,
+      391,
+      0
+    ],
+    "thinker.audio_tower.layers.2.self_attn.v_proj.weight": [
+      340.40704345703125,
+      0.2894100546836853,
+      0.0,
+      0.0,
+      0,
+      0,
+      396166,
+      0
+    ],
+    "thinker.audio_tower.layers.2.self_attn_layer_norm.bias": [
+      6.024909973144531,
+      6.307178409770131e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      157,
+      0
+    ],
+    "thinker.audio_tower.layers.2.self_attn_layer_norm.weight": [
+      403.5921630859375,
+      1.1330121196806431e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.audio_tower.layers.20.fc1.bias": [
+      125.21134185791016,
+      5.0613307394087315e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      17,
+      0
+    ],
+    "thinker.audio_tower.layers.20.fc1.weight": [
+      1885.5928649902344,
+      1.3709476292133331,
+      0.0870476458221674,
+      0.02205560216680169,
+      551250,
+      1195327,
+      1271550,
+      3152333
+    ],
+    "thinker.audio_tower.layers.20.fc2.bias": [
+      2.357389450073242,
+      3.4281943953828886e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      125,
+      0
+    ],
+    "thinker.audio_tower.layers.20.fc2.weight": [
+      1821.4399719238281,
+      1.5069176852703094,
+      0.07495656609535217,
+      0.02420565579086542,
+      577448,
+      1262640,
+      1347769,
+      3111757
+    ],
+    "thinker.audio_tower.layers.20.final_layer_norm.bias": [
+      23.701210021972656,
+      2.2267984604695812e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      48,
+      0
+    ],
+    "thinker.audio_tower.layers.20.self_attn.k_proj.bias": [
+      84.47349548339844,
+      1.058176530932542e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      21,
+      0
+    ],
+    "thinker.audio_tower.layers.20.self_attn.k_proj.weight": [
+      704.6502685546875,
+      0.24674257636070251,
+      0.0,
+      0.0,
+      0,
+      0,
+      261539,
+      0
+    ],
+    "thinker.audio_tower.layers.20.self_attn.out_proj.bias": [
+      3.7429842948913574,
+      3.0153747502481565e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      99,
+      0
+    ],
+    "thinker.audio_tower.layers.20.self_attn.out_proj.weight": [
+      324.75970458984375,
+      0.3914489448070526,
+      3.8141400814056396,
+      0.04545406624674797,
+      173933,
+      361300,
+      363028,
+      1029849
+    ],
+    "thinker.audio_tower.layers.20.self_attn.q_proj.bias": [
+      124.25733184814453,
+      1.9059621990891173e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      31,
+      0
+    ],
+    "thinker.audio_tower.layers.20.self_attn.q_proj.weight": [
+      695.8524780273438,
+      0.2472752034664154,
+      3.181948184967041,
+      0.024337049573659897,
+      124752,
+      258469,
+      260022,
+      1015502
+    ],
+    "thinker.audio_tower.layers.20.self_attn.v_proj.bias": [
+      1.6801855564117432,
+      4.749277650262229e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      193,
+      0
+    ],
+    "thinker.audio_tower.layers.20.self_attn.v_proj.weight": [
+      335.4659729003906,
+      0.378144234418869,
+      3.33864688873291,
+      0.04541728273034096,
+      169435,
+      354020,
+      355727,
+      1028139
+    ],
+    "thinker.audio_tower.layers.20.self_attn_layer_norm.bias": [
+      15.281209945678711,
+      1.8240485587739386e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      58,
+      0
+    ],
+    "thinker.audio_tower.layers.21.fc1.bias": [
+      97.19210815429688,
+      3.2698599170544185e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      13,
+      0
+    ],
+    "thinker.audio_tower.layers.21.fc1.weight": [
+      1772.1480102539062,
+      1.3974578082561493,
+      0.08645286969840527,
+      0.02199305221438408,
+      564754,
+      1225075,
+      1302210,
+      3178471
+    ],
+    "thinker.audio_tower.layers.21.fc2.bias": [
+      3.548801898956299,
+      2.2671889382763766e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      122,
+      0
+    ],
+    "thinker.audio_tower.layers.21.fc2.weight": [
+      1839.3715209960938,
+      1.3658767342567444,
+      0.06940302811563015,
+      0.02141584735363722,
+      563151,
+      1226989,
+      1311269,
+      3060497
+    ],
+    "thinker.audio_tower.layers.21.final_layer_norm.bias": [
+      20.97336769104004,
+      2.1554669729084708e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      38,
+      0
+    ],
+    "thinker.audio_tower.layers.21.self_attn.k_proj.bias": [
+      117.23992919921875,
+      2.735844100243412e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      26,
+      0
+    ],
+    "thinker.audio_tower.layers.21.self_attn.k_proj.weight": [
+      629.7765502929688,
+      0.25023752450942993,
+      0.0,
+      0.0,
+      0,
+      0,
+      283000,
+      0
+    ],
+    "thinker.audio_tower.layers.21.self_attn.out_proj.bias": [
+      3.6733362674713135,
+      4.240662383381277e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      89,
+      0
+    ],
+    "thinker.audio_tower.layers.21.self_attn.out_proj.weight": [
+      352.87933349609375,
+      0.31844785809516907,
+      2.4909653663635254,
+      0.027782544493675232,
+      163355,
+      337783,
+      339658,
+      1024544
+    ],
+    "thinker.audio_tower.layers.21.self_attn.q_proj.bias": [
+      96.80558776855469,
+      1.4096152881393209e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      31,
+      0
+    ],
+    "thinker.audio_tower.layers.21.self_attn.q_proj.weight": [
+      618.8712158203125,
+      0.2600477337837219,
+      2.0208582878112793,
+      0.011857623234391212,
+      137261,
+      280449,
+      282379,
+      1013054
+    ],
+    "thinker.audio_tower.layers.21.self_attn.v_proj.bias": [
+      2.6154892444610596,
+      4.331628224463202e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      157,
+      0
+    ],
+    "thinker.audio_tower.layers.21.self_attn.v_proj.weight": [
+      363.9871520996094,
+      0.3378705382347107,
+      2.3402254581451416,
+      0.02871214598417282,
+      160120,
+      332195,
+      334115,
+      1023133
+    ],
+    "thinker.audio_tower.layers.21.self_attn_layer_norm.bias": [
+      15.897202491760254,
+      3.194190503563732e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      66,
+      0
+    ],
+    "thinker.audio_tower.layers.22.fc1.bias": [
+      89.32691955566406,
+      1.5444864402525127e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      18,
+      0
+    ],
+    "thinker.audio_tower.layers.22.fc1.weight": [
+      1691.330322265625,
+      1.5456410944461823,
+      0.08520929887890816,
+      0.02232507523149252,
+      583502,
+      1259625,
+      1338791,
+      3199867
+    ],
+    "thinker.audio_tower.layers.22.fc2.bias": [
+      6.623617172241211,
+      4.674561932915822e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      137,
+      0
+    ],
+    "thinker.audio_tower.layers.22.fc2.weight": [
+      2171.98876953125,
+      1.4479659795761108,
+      0.06630336865782738,
+      0.01861527282744646,
+      528549,
+      1141305,
+      1227606,
+      2935459
+    ],
+    "thinker.audio_tower.layers.22.final_layer_norm.bias": [
+      21.002561569213867,
+      3.1816358387004584e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      44,
+      0
+    ],
+    "thinker.audio_tower.layers.22.self_attn.k_proj.bias": [
+      205.61929321289062,
+      8.128526133077685e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      10,
+      0
+    ],
+    "thinker.audio_tower.layers.22.self_attn.k_proj.weight": [
+      505.73419189453125,
+      0.2860557734966278,
+      0.0,
+      0.0,
+      0,
+      0,
+      303035,
+      0
+    ],
+    "thinker.audio_tower.layers.22.self_attn.out_proj.bias": [
+      5.343677520751953,
+      2.5713747163536027e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      93,
+      0
+    ],
+    "thinker.audio_tower.layers.22.self_attn.out_proj.weight": [
+      422.4190368652344,
+      0.34514346718788147,
+      2.1058526039123535,
+      0.02437637746334076,
+      153945,
+      317612,
+      319466,
+      1020626
+    ],
+    "thinker.audio_tower.layers.22.self_attn.q_proj.bias": [
+      86.24869537353516,
+      3.5913646570406854e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      39,
+      0
+    ],
+    "thinker.audio_tower.layers.22.self_attn.q_proj.weight": [
+      504.8569030761719,
+      0.29074686765670776,
+      2.693586587905884,
+      0.021446343511343002,
+      145220,
+      297977,
+      299841,
+      1017965
+    ],
+    "thinker.audio_tower.layers.22.self_attn.v_proj.bias": [
+      3.5131912231445312,
+      2.9471702873706818e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      148,
+      0
+    ],
+    "thinker.audio_tower.layers.22.self_attn.v_proj.weight": [
+      419.223876953125,
+      0.33551645278930664,
+      2.085590362548828,
+      0.025139059871435165,
+      152739,
+      315179,
+      317090,
+      1019621
+    ],
+    "thinker.audio_tower.layers.22.self_attn_layer_norm.bias": [
+      15.471324920654297,
+      1.5788546079420485e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      49,
+      0
+    ],
+    "thinker.audio_tower.layers.23.fc1.bias": [
+      86.67552185058594,
+      8.61265289131552e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      9,
+      0
+    ],
+    "thinker.audio_tower.layers.23.fc1.weight": [
+      1764.747314453125,
+      1.5333692133426666,
+      0.08692762069404125,
+      0.01921740733087063,
+      575534,
+      1228802,
+      1305875,
+      3192388
+    ],
+    "thinker.audio_tower.layers.23.fc2.bias": [
+      25.21149444580078,
+      4.979825098416768e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      124,
+      0
+    ],
+    "thinker.audio_tower.layers.23.fc2.weight": [
+      2103.1512145996094,
+      1.8422239422798157,
+      0.06363355927169323,
+      0.01868944615125656,
+      546535,
+      1171593,
+      1271946,
+      2904768
+    ],
+    "thinker.audio_tower.layers.23.final_layer_norm.bias": [
+      18.275781631469727,
+      3.443679088377394e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      43,
+      0
+    ],
+    "thinker.audio_tower.layers.23.self_attn.k_proj.bias": [
+      2060.772705078125,
+      7.779337465763092e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      7,
+      0
+    ],
+    "thinker.audio_tower.layers.23.self_attn.k_proj.weight": [
+      334.5304870605469,
+      0.34310203790664673,
+      0.0,
+      0.0,
+      0,
+      0,
+      356422,
+      0
+    ],
+    "thinker.audio_tower.layers.23.self_attn.out_proj.bias": [
+      25.413864135742188,
+      3.706183269969188e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      110,
+      0
+    ],
+    "thinker.audio_tower.layers.23.self_attn.out_proj.weight": [
+      463.5124206542969,
+      0.26843321323394775,
+      2.1106784343719482,
+      0.020958643406629562,
+      145598,
+      300357,
+      302204,
+      1019259
+    ],
+    "thinker.audio_tower.layers.23.self_attn.q_proj.bias": [
+      30.33636474609375,
+      9.14321281015873e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      88,
+      0
+    ],
+    "thinker.audio_tower.layers.23.self_attn.q_proj.weight": [
+      354.87799072265625,
+      0.3508521020412445,
+      2.7133100032806396,
+      0.021785441786050797,
+      168118,
+      344945,
+      347088,
+      1022018
+    ],
+    "thinker.audio_tower.layers.23.self_attn.v_proj.bias": [
+      2.3259048461914062,
+      6.484582263510674e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      148,
+      0
+    ],
+    "thinker.audio_tower.layers.23.self_attn.v_proj.weight": [
+      480.7173156738281,
+      0.34581583738327026,
+      1.7893187999725342,
+      0.017612483352422714,
+      145346,
+      298177,
+      300164,
+      1015508
+    ],
+    "thinker.audio_tower.layers.23.self_attn_layer_norm.bias": [
+      11.032089233398438,
+      1.2042540220136289e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      49,
+      0
+    ],
+    "thinker.audio_tower.layers.3.fc1.bias": [
+      162.55435180664062,
+      4.153934423811734e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      13,
+      0
+    ],
+    "thinker.audio_tower.layers.3.fc1.weight": [
+      2061.1525268554688,
+      1.0631664395332336,
+      0.0,
+      0.0,
+      0,
+      0,
+      1441928,
+      0
+    ],
+    "thinker.audio_tower.layers.3.fc2.bias": [
+      7.317084789276123,
+      2.8983025913476013e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      91,
+      0
+    ],
+    "thinker.audio_tower.layers.3.fc2.weight": [
+      1644.9686889648438,
+      1.1573718190193176,
+      0.0,
+      0.0,
+      0,
+      0,
+      1567284,
+      0
+    ],
+    "thinker.audio_tower.layers.3.final_layer_norm.bias": [
+      4.159101963043213,
+      6.578957254532725e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      134,
+      0
+    ],
+    "thinker.audio_tower.layers.3.final_layer_norm.weight": [
+      1392.0965576171875,
+      1.6240664990618825e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.audio_tower.layers.3.self_attn.k_proj.bias": [
+      454.6253662109375,
+      7.5572888817987405e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      22,
+      0
+    ],
+    "thinker.audio_tower.layers.3.self_attn.k_proj.weight": [
+      798.1446533203125,
+      0.23434950411319733,
+      0.0,
+      0.0,
+      0,
+      0,
+      312721,
+      0
+    ],
+    "thinker.audio_tower.layers.3.self_attn.out_proj.bias": [
+      5.749483585357666,
+      3.2579369872109964e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      113,
+      0
+    ],
+    "thinker.audio_tower.layers.3.self_attn.out_proj.weight": [
+      385.9281005859375,
+      0.2772596776485443,
+      0.0,
+      0.0,
+      0,
+      0,
+      359436,
+      0
+    ],
+    "thinker.audio_tower.layers.3.self_attn.q_proj.bias": [
+      183.125732421875,
+      1.0208143066847697e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      25,
+      0
+    ],
+    "thinker.audio_tower.layers.3.self_attn.q_proj.weight": [
+      781.7108154296875,
+      0.24214696884155273,
+      0.0,
+      0.0,
+      0,
+      0,
+      307542,
+      0
+    ],
+    "thinker.audio_tower.layers.3.self_attn.v_proj.bias": [
+      0.7789875268936157,
+      0.00013866103836335242,
+      0.0,
+      0.0,
+      0,
+      0,
+      341,
+      0
+    ],
+    "thinker.audio_tower.layers.3.self_attn.v_proj.weight": [
+      392.7188415527344,
+      0.27203816175460815,
+      0.0,
+      0.0,
+      0,
+      0,
+      362529,
+      0
+    ],
+    "thinker.audio_tower.layers.3.self_attn_layer_norm.bias": [
+      7.4166646003723145,
+      5.3617808589478955e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      182,
+      0
+    ],
+    "thinker.audio_tower.layers.4.fc1.bias": [
+      156.3371124267578,
+      1.3645636499859393e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      28,
+      0
+    ],
+    "thinker.audio_tower.layers.4.fc1.weight": [
+      2037.9873657226562,
+      0.9816200137138367,
+      0.0,
+      0.0,
+      0,
+      0,
+      1399231,
+      0
+    ],
+    "thinker.audio_tower.layers.4.fc2.bias": [
+      7.628864288330078,
+      1.606538353371434e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      87,
+      0
+    ],
+    "thinker.audio_tower.layers.4.fc2.weight": [
+      1762.2727355957031,
+      0.9444489032030106,
+      0.0,
+      0.0,
+      0,
+      0,
+      1430434,
+      0
+    ],
+    "thinker.audio_tower.layers.4.final_layer_norm.bias": [
+      4.416289329528809,
+      5.029908425058238e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      150,
+      0
+    ],
+    "thinker.audio_tower.layers.4.final_layer_norm.weight": [
+      1372.1170654296875,
+      5.960464477539063e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.audio_tower.layers.4.self_attn.k_proj.bias": [
+      770.5972290039062,
+      1.0825196113728452e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      31,
+      0
+    ],
+    "thinker.audio_tower.layers.4.self_attn.k_proj.weight": [
+      714.940673828125,
+      0.23804931342601776,
+      0.0,
+      0.0,
+      0,
+      0,
+      311578,
+      0
+    ],
+    "thinker.audio_tower.layers.4.self_attn.out_proj.bias": [
+      6.664831638336182,
+      5.001981116947718e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      105,
+      0
+    ],
+    "thinker.audio_tower.layers.4.self_attn.out_proj.weight": [
+      398.87115478515625,
+      0.2833237051963806,
+      0.0,
+      0.0,
+      0,
+      0,
+      351288,
+      0
+    ],
+    "thinker.audio_tower.layers.4.self_attn.q_proj.bias": [
+      141.760009765625,
+      1.7939237295649946e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      27,
+      0
+    ],
+    "thinker.audio_tower.layers.4.self_attn.q_proj.weight": [
+      707.2890625,
+      0.2333569973707199,
+      0.0,
+      0.0,
+      0,
+      0,
+      312595,
+      0
+    ],
+    "thinker.audio_tower.layers.4.self_attn.v_proj.bias": [
+      0.8738240003585815,
+      0.00013969546125736088,
+      0.0,
+      0.0,
+      0,
+      0,
+      351,
+      0
+    ],
+    "thinker.audio_tower.layers.4.self_attn.v_proj.weight": [
+      404.6224670410156,
+      0.2683827877044678,
+      0.0,
+      0.0,
+      0,
+      0,
+      347903,
+      0
+    ],
+    "thinker.audio_tower.layers.4.self_attn_layer_norm.bias": [
+      8.604398727416992,
+      3.947796722059138e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      129,
+      0
+    ],
+    "thinker.audio_tower.layers.5.fc1.bias": [
+      153.34739685058594,
+      1.0597766959108412e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      28,
+      0
+    ],
+    "thinker.audio_tower.layers.5.fc1.weight": [
+      2046.8441772460938,
+      0.9743689447641373,
+      0.0,
+      0.0,
+      0,
+      0,
+      1391110,
+      0
+    ],
+    "thinker.audio_tower.layers.5.fc2.bias": [
+      5.742708206176758,
+      3.090311656706035e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      122,
+      0
+    ],
+    "thinker.audio_tower.layers.5.fc2.weight": [
+      1819.690673828125,
+      1.0152033269405365,
+      0.0,
+      0.0,
+      0,
+      0,
+      1437024,
+      0
+    ],
+    "thinker.audio_tower.layers.5.final_layer_norm.bias": [
+      6.737911701202393,
+      3.920712333638221e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      99,
+      0
+    ],
+    "thinker.audio_tower.layers.5.self_attn.k_proj.bias": [
+      323.6514892578125,
+      9.683664757176302e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      29,
+      0
+    ],
+    "thinker.audio_tower.layers.5.self_attn.k_proj.weight": [
+      757.8141479492188,
+      0.2211366444826126,
+      0.0,
+      0.0,
+      0,
+      0,
+      322595,
+      0
+    ],
+    "thinker.audio_tower.layers.5.self_attn.out_proj.bias": [
+      7.177908897399902,
+      1.890078783617355e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      81,
+      0
+    ],
+    "thinker.audio_tower.layers.5.self_attn.out_proj.weight": [
+      396.4039306640625,
+      0.25746142864227295,
+      0.0,
+      0.0,
+      0,
+      0,
+      339309,
+      0
+    ],
+    "thinker.audio_tower.layers.5.self_attn.q_proj.bias": [
+      178.59454345703125,
+      2.1722502424381673e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      29,
+      0
+    ],
+    "thinker.audio_tower.layers.5.self_attn.q_proj.weight": [
+      751.6966552734375,
+      0.22072327136993408,
+      0.0,
+      0.0,
+      0,
+      0,
+      320541,
+      0
+    ],
+    "thinker.audio_tower.layers.5.self_attn.v_proj.bias": [
+      0.8562755584716797,
+      0.00011111420462839305,
+      0.0,
+      0.0,
+      0,
+      0,
+      258,
+      0
+    ],
+    "thinker.audio_tower.layers.5.self_attn.v_proj.weight": [
+      401.205078125,
+      0.2673307955265045,
+      0.0,
+      0.0,
+      0,
+      0,
+      344145,
+      0
+    ],
+    "thinker.audio_tower.layers.5.self_attn_layer_norm.bias": [
+      11.091751098632812,
+      4.2055980884470046e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      109,
+      0
+    ],
+    "thinker.audio_tower.layers.6.fc1.bias": [
+      161.1951141357422,
+      1.9516588508849964e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      26,
+      0
+    ],
+    "thinker.audio_tower.layers.6.fc1.weight": [
+      2041.1245422363281,
+      1.0080987811088562,
+      0.0,
+      0.0,
+      0,
+      0,
+      1393625,
+      0
+    ],
+    "thinker.audio_tower.layers.6.fc2.bias": [
+      4.682849884033203,
+      4.7225978050846606e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      104,
+      0
+    ],
+    "thinker.audio_tower.layers.6.fc2.weight": [
+      1927.5272216796875,
+      1.0091110169887543,
+      0.0,
+      0.0,
+      0,
+      0,
+      1409945,
+      0
+    ],
+    "thinker.audio_tower.layers.6.final_layer_norm.bias": [
+      8.34908676147461,
+      2.7248868718743324e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      84,
+      0
+    ],
+    "thinker.audio_tower.layers.6.self_attn.k_proj.bias": [
+      200.98146057128906,
+      1.5825349692022428e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      42,
+      0
+    ],
+    "thinker.audio_tower.layers.6.self_attn.k_proj.weight": [
+      707.034912109375,
+      0.22287218272686005,
+      0.0,
+      0.0,
+      0,
+      0,
+      330189,
+      0
+    ],
+    "thinker.audio_tower.layers.6.self_attn.out_proj.bias": [
+      5.765660285949707,
+      4.9934678827412426e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      118,
+      0
+    ],
+    "thinker.audio_tower.layers.6.self_attn.out_proj.weight": [
+      408.9258117675781,
+      0.2759595513343811,
+      0.0,
+      0.0,
+      0,
+      0,
+      336054,
+      0
+    ],
+    "thinker.audio_tower.layers.6.self_attn.q_proj.bias": [
+      171.86126708984375,
+      1.6937172404141165e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      31,
+      0
+    ],
+    "thinker.audio_tower.layers.6.self_attn.q_proj.weight": [
+      694.0838012695312,
+      0.22742719948291779,
+      0.0,
+      0.0,
+      0,
+      0,
+      337095,
+      0
+    ],
+    "thinker.audio_tower.layers.6.self_attn.v_proj.bias": [
+      0.9004785418510437,
+      8.950819028541446e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      251,
+      0
+    ],
+    "thinker.audio_tower.layers.6.self_attn.v_proj.weight": [
+      407.43780517578125,
+      0.27459725737571716,
+      0.0,
+      0.0,
+      0,
+      0,
+      336971,
+      0
+    ],
+    "thinker.audio_tower.layers.6.self_attn_layer_norm.bias": [
+      11.123249053955078,
+      4.1957486246246845e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      110,
+      0
+    ],
+    "thinker.audio_tower.layers.7.fc1.bias": [
+      162.58555603027344,
+      6.833703082520515e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      23,
+      0
+    ],
+    "thinker.audio_tower.layers.7.fc1.weight": [
+      2015.5077819824219,
+      1.03398597240448,
+      0.0,
+      0.0,
+      0,
+      0,
+      1392115,
+      0
+    ],
+    "thinker.audio_tower.layers.7.fc2.bias": [
+      4.305148124694824,
+      3.888240098604001e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      113,
+      0
+    ],
+    "thinker.audio_tower.layers.7.fc2.weight": [
+      1923.5092163085938,
+      0.9846998602151871,
+      0.0,
+      0.0,
+      0,
+      0,
+      1409689,
+      0
+    ],
+    "thinker.audio_tower.layers.7.final_layer_norm.bias": [
+      8.721525192260742,
+      3.5643788578454405e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      79,
+      0
+    ],
+    "thinker.audio_tower.layers.7.self_attn.k_proj.bias": [
+      53.255062103271484,
+      6.815083906985819e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      38,
+      0
+    ],
+    "thinker.audio_tower.layers.7.self_attn.k_proj.weight": [
+      673.2185668945312,
+      0.2236512005329132,
+      0.0,
+      0.0,
+      0,
+      0,
+      328453,
+      0
+    ],
+    "thinker.audio_tower.layers.7.self_attn.out_proj.bias": [
+      4.799619197845459,
+      3.445347465458326e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      95,
+      0
+    ],
+    "thinker.audio_tower.layers.7.self_attn.out_proj.weight": [
+      406.2481689453125,
+      0.2711620330810547,
+      0.0,
+      0.0,
+      0,
+      0,
+      336331,
+      0
+    ],
+    "thinker.audio_tower.layers.7.self_attn.q_proj.bias": [
+      137.84133911132812,
+      1.5371588233392686e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      51,
+      0
+    ],
+    "thinker.audio_tower.layers.7.self_attn.q_proj.weight": [
+      664.4755859375,
+      0.23555952310562134,
+      0.0,
+      0.0,
+      0,
+      0,
+      340049,
+      0
+    ],
+    "thinker.audio_tower.layers.7.self_attn.v_proj.bias": [
+      0.8838605880737305,
+      0.00012979960592929274,
+      0.0,
+      0.0,
+      0,
+      0,
+      278,
+      0
+    ],
+    "thinker.audio_tower.layers.7.self_attn.v_proj.weight": [
+      407.47967529296875,
+      0.2876156270503998,
+      0.0,
+      0.0,
+      0,
+      0,
+      337369,
+      0
+    ],
+    "thinker.audio_tower.layers.7.self_attn_layer_norm.bias": [
+      11.945488929748535,
+      3.775572622544132e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      115,
+      0
+    ],
+    "thinker.audio_tower.layers.8.fc1.bias": [
+      149.72056579589844,
+      2.1835339794051833e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      27,
+      0
+    ],
+    "thinker.audio_tower.layers.8.fc1.weight": [
+      1985.8338012695312,
+      1.0152873694896698,
+      0.0,
+      0.0,
+      0,
+      0,
+      1378317,
+      0
+    ],
+    "thinker.audio_tower.layers.8.fc2.bias": [
+      3.4055473804473877,
+      4.9035781557904556e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      138,
+      0
+    ],
+    "thinker.audio_tower.layers.8.fc2.weight": [
+      1842.9818115234375,
+      0.9838172793388367,
+      0.0,
+      0.0,
+      0,
+      0,
+      1394842,
+      0
+    ],
+    "thinker.audio_tower.layers.8.final_layer_norm.bias": [
+      9.563346862792969,
+      3.0890703783370554e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      81,
+      0
+    ],
+    "thinker.audio_tower.layers.8.self_attn.k_proj.bias": [
+      4540.9814453125,
+      1.1630593689915258e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      43,
+      0
+    ],
+    "thinker.audio_tower.layers.8.self_attn.k_proj.weight": [
+      702.090576171875,
+      0.23905155062675476,
+      0.0,
+      0.0,
+      0,
+      0,
+      356795,
+      0
+    ],
+    "thinker.audio_tower.layers.8.self_attn.out_proj.bias": [
+      4.153360366821289,
+      4.328105933382176e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      120,
+      0
+    ],
+    "thinker.audio_tower.layers.8.self_attn.out_proj.weight": [
+      395.16314697265625,
+      0.2733788788318634,
+      0.0,
+      0.0,
+      0,
+      0,
+      339277,
+      0
+    ],
+    "thinker.audio_tower.layers.8.self_attn.q_proj.bias": [
+      164.763671875,
+      1.706890543573536e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      31,
+      0
+    ],
+    "thinker.audio_tower.layers.8.self_attn.q_proj.weight": [
+      737.754150390625,
+      0.23574769496917725,
+      0.0,
+      0.0,
+      0,
+      0,
+      349771,
+      0
+    ],
+    "thinker.audio_tower.layers.8.self_attn.v_proj.bias": [
+      1.9483799934387207,
+      8.478591917082667e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      211,
+      0
+    ],
+    "thinker.audio_tower.layers.8.self_attn.v_proj.weight": [
+      418.86444091796875,
+      0.28972989320755005,
+      0.0,
+      0.0,
+      0,
+      0,
+      338113,
+      0
+    ],
+    "thinker.audio_tower.layers.8.self_attn_layer_norm.bias": [
+      15.615273475646973,
+      4.412755515659228e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      99,
+      0
+    ],
+    "thinker.audio_tower.layers.9.fc1.bias": [
+      153.4622039794922,
+      9.08728725335095e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      24,
+      0
+    ],
+    "thinker.audio_tower.layers.9.fc1.weight": [
+      1988.2864074707031,
+      1.0669061243534088,
+      0.0,
+      0.0,
+      0,
+      0,
+      1399758,
+      0
+    ],
+    "thinker.audio_tower.layers.9.fc2.bias": [
+      3.291964054107666,
+      4.401624028105289e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      131,
+      0
+    ],
+    "thinker.audio_tower.layers.9.fc2.weight": [
+      1929.9913635253906,
+      0.9821997433900833,
+      0.0,
+      0.0,
+      0,
+      0,
+      1373594,
+      0
+    ],
+    "thinker.audio_tower.layers.9.final_layer_norm.bias": [
+      10.078367233276367,
+      3.496029239613563e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      85,
+      0
+    ],
+    "thinker.audio_tower.layers.9.self_attn.k_proj.bias": [
+      50.84725570678711,
+      1.73160333361011e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      30,
+      0
+    ],
+    "thinker.audio_tower.layers.9.self_attn.k_proj.weight": [
+      651.0220336914062,
+      0.23004844784736633,
+      0.0,
+      0.0,
+      0,
+      0,
+      325547,
+      0
+    ],
+    "thinker.audio_tower.layers.9.self_attn.out_proj.bias": [
+      3.5663485527038574,
+      3.950205064029433e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      112,
+      0
+    ],
+    "thinker.audio_tower.layers.9.self_attn.out_proj.weight": [
+      422.65576171875,
+      0.28749504685401917,
+      0.0,
+      0.0,
+      0,
+      0,
+      328049,
+      0
+    ],
+    "thinker.audio_tower.layers.9.self_attn.q_proj.bias": [
+      116.97993469238281,
+      3.133134305244312e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      30,
+      0
+    ],
+    "thinker.audio_tower.layers.9.self_attn.q_proj.weight": [
+      647.5025024414062,
+      0.2385481595993042,
+      0.0,
+      0.0,
+      0,
+      0,
+      328308,
+      0
+    ],
+    "thinker.audio_tower.layers.9.self_attn.v_proj.bias": [
+      0.9057371616363525,
+      8.301685738842934e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      232,
+      0
+    ],
+    "thinker.audio_tower.layers.9.self_attn.v_proj.weight": [
+      425.3760986328125,
+      0.2843494117259979,
+      0.0,
+      0.0,
+      0,
+      0,
+      327130,
+      0
+    ],
+    "thinker.audio_tower.layers.9.self_attn_layer_norm.bias": [
+      11.213232040405273,
+      7.707925396971405e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      131,
+      0
+    ],
+    "thinker.audio_tower.ln_post.bias": [
+      2.526449203491211,
+      8.164026803569868e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      207,
+      0
+    ],
+    "thinker.audio_tower.proj1.bias": [
+      0.06455270200967789,
+      0.00022820827143732458,
+      0.0,
+      0.0,
+      0,
+      0,
+      741,
+      0
+    ],
+    "thinker.audio_tower.proj1.weight": [
+      125.0436782836914,
+      0.48286330699920654,
+      1.6871061325073242,
+      0.042247481644153595,
+      244257,
+      511193,
+      514320,
+      1031774
+    ],
+    "thinker.audio_tower.proj2.bias": [
+      0.054097481071949005,
+      0.0002871892065741122,
+      0.0,
+      0.0,
+      0,
+      0,
+      1684,
+      0
+    ],
+    "thinker.audio_tower.proj2.weight": [
+      92.03694915771484,
+      2.796386241912842,
+      2.093315005302429,
+      0.13008883595466614,
+      779612,
+      1620161,
+      1633518,
+      2071308
+    ],
+    "thinker.model.embed_tokens.weight": [
+      288561.7407836914,
+      45.00525540858507,
+      0.0,
+      0.0,
+      0,
+      0,
+      38655554,
+      0
+    ],
+    "thinker.model.layers.0.mlp.down_proj.weight": [
+      10316.245544433594,
+      5.089057803153992,
+      0.0,
+      0.0,
+      0,
+      0,
+      3246313,
+      0
+    ],
+    "thinker.model.layers.0.mlp.gate_proj.weight": [
+      14163.56494140625,
+      2.239924192428589,
+      0.0,
+      0.0,
+      0,
+      0,
+      2159107,
+      0
+    ],
+    "thinker.model.layers.0.mlp.up_proj.weight": [
+      9252.72802734375,
+      2.6098096668720245,
+      0.0,
+      0.0,
+      0,
+      0,
+      2521625,
+      0
+    ],
+    "thinker.model.layers.0.post_attention_layernorm.weight": [
+      143.7453155517578,
+      4.514808097155765e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      17,
+      0
+    ],
+    "thinker.model.layers.0.self_attn.k_proj.weight": [
+      1962.9715576171875,
+      0.5339159667491913,
+      0.0,
+      0.0,
+      0,
+      0,
+      504057,
+      0
+    ],
+    "thinker.model.layers.0.self_attn.o_proj.weight": [
+      3240.7766723632812,
+      1.039855420589447,
+      3.4227945804595947,
+      0.03229882288724184,
+      460713,
+      941914,
+      951455,
+      3952548
+    ],
+    "thinker.model.layers.0.self_attn.q_norm.weight": [
+      448.83282470703125,
+      1.1085066944360733e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.0.self_attn.q_proj.weight": [
+      3827.8118896484375,
+      0.8759860545396805,
+      4.040567517280579,
+      0.028002772480249405,
+      486101,
+      990443,
+      1002673,
+      3925405
+    ],
+    "thinker.model.layers.0.self_attn.v_proj.weight": [
+      1747.18408203125,
+      0.5920087397098541,
+      1.1610372066497803,
+      0.014868005644530058,
+      232971,
+      476266,
+      483075,
+      1939691
+    ],
+    "thinker.model.layers.1.input_layernorm.weight": [
+      20.547679901123047,
+      3.2551977255934617e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.1.mlp.down_proj.weight": [
+      7919.755432128906,
+      8.180848479270935,
+      0.0,
+      0.0,
+      0,
+      0,
+      3800735,
+      0
+    ],
+    "thinker.model.layers.1.mlp.gate_proj.weight": [
+      20042.892333984375,
+      2.793281137943268,
+      0.0,
+      0.0,
+      0,
+      0,
+      2313470,
+      0
+    ],
+    "thinker.model.layers.1.mlp.up_proj.weight": [
+      8180.445129394531,
+      4.367006212472916,
+      0.0,
+      0.0,
+      0,
+      0,
+      3222207,
+      0
+    ],
+    "thinker.model.layers.1.post_attention_layernorm.weight": [
+      723.1563720703125,
+      4.1148075524688466e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.1.self_attn.k_norm.weight": [
+      1641.02001953125,
+      3.187451511621475e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.1.self_attn.k_proj.weight": [
+      1769.3515625,
+      0.5495680868625641,
+      0.0,
+      0.0,
+      0,
+      0,
+      455657,
+      0
+    ],
+    "thinker.model.layers.1.self_attn.o_proj.weight": [
+      3274.677001953125,
+      0.811939001083374,
+      5.8048095703125,
+      0.04601737204939127,
+      392004,
+      809274,
+      816194,
+      3974673
+    ],
+    "thinker.model.layers.1.self_attn.q_proj.weight": [
+      3710.7601928710938,
+      1.1667202711105347,
+      4.889574766159058,
+      0.037065910175442696,
+      471662,
+      961692,
+      971647,
+      3954047
+    ],
+    "thinker.model.layers.1.self_attn.v_proj.weight": [
+      1855.9678344726562,
+      0.4814244955778122,
+      1.7740920782089233,
+      0.011708880309015512,
+      189588,
+      386740,
+      391206,
+      1944037
+    ],
+    "thinker.model.layers.10.mlp.down_proj.weight": [
+      9817.013000488281,
+      4.898919880390167,
+      0.0,
+      0.0,
+      0,
+      0,
+      3154914,
+      0
+    ],
+    "thinker.model.layers.10.mlp.gate_proj.weight": [
+      13707.357666015625,
+      2.839507579803467,
+      0.0,
+      0.0,
+      0,
+      0,
+      2302081,
+      0
+    ],
+    "thinker.model.layers.10.mlp.up_proj.weight": [
+      11030.804443359375,
+      2.9816924929618835,
+      0.0,
+      0.0,
+      0,
+      0,
+      2331665,
+      0
+    ],
+    "thinker.model.layers.10.post_attention_layernorm.weight": [
+      1090.050048828125,
+      4.456524038687348e-09,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.10.self_attn.k_norm.weight": [
+      1006.1651000976562,
+      7.026326784398407e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "thinker.model.layers.10.self_attn.k_proj.weight": [
+      1663.3636474609375,
+      0.7242520153522491,
+      0.0,
+      0.0,
+      0,
+      0,
+      437298,
+      0
+    ],
+    "thinker.model.layers.10.self_attn.o_proj.weight": [
+      3117.5972290039062,
+      1.5835968255996704,
+      3.748906910419464,
+      0.04950022790580988,
+      503805,
+      1034927,
+      1046834,
+      3957322
+    ],
+    "thinker.model.layers.10.self_attn.q_proj.weight": [
+      3609.263916015625,
+      1.2952491641044617,
+      3.8149259090423584,
+      0.03035246580839157,
+      408644,
+      832156,
+      841801,
+      3909279
+    ],
+    "thinker.model.layers.10.self_attn.v_proj.weight": [
+      1847.7950439453125,
+      0.9413632154464722,
+      1.5513652563095093,
+      0.013951285742223263,
+      203560,
+      416301,
+      422374,
+      1928299
+    ],
+    "thinker.model.layers.11.input_layernorm.weight": [
+      2491.2841796875,
+      9.313225746154785e-10,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.11.mlp.down_proj.weight": [
+      10498.671081542969,
+      5.002445727586746,
+      0.0,
+      0.0,
+      0,
+      0,
+      3015306,
+      0
+    ],
+    "thinker.model.layers.11.mlp.gate_proj.weight": [
+      12286.36474609375,
+      2.6605193465948105,
+      0.0,
+      0.0,
+      0,
+      0,
+      2288271,
+      0
+    ],
+    "thinker.model.layers.11.mlp.up_proj.weight": [
+      11538.917114257812,
+      2.6794401854276657,
+      0.0,
+      0.0,
+      0,
+      0,
+      2221768,
+      0
+    ],
+    "thinker.model.layers.11.post_attention_layernorm.weight": [
+      1313.7333984375,
+      2.393302565906197e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.11.self_attn.k_norm.weight": [
+      694.7532348632812,
+      1.0111064511875156e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      7,
+      0
+    ],
+    "thinker.model.layers.11.self_attn.k_proj.weight": [
+      1721.4408569335938,
+      0.8506516218185425,
+      0.0,
+      0.0,
+      0,
+      0,
+      521756,
+      0
+    ],
+    "thinker.model.layers.11.self_attn.o_proj.weight": [
+      2790.54296875,
+      2.0544750690460205,
+      3.625771164894104,
+      0.05157850496470928,
+      585199,
+      1198203,
+      1211989,
+      3980685
+    ],
+    "thinker.model.layers.11.self_attn.q_norm.weight": [
+      470.3534240722656,
+      9.872019290924072e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.11.self_attn.q_proj.weight": [
+      4106.7208251953125,
+      1.4322704076766968,
+      2.688458740711212,
+      0.028844161657616496,
+      487022,
+      993419,
+      1006658,
+      3890601
+    ],
+    "thinker.model.layers.11.self_attn.v_proj.weight": [
+      1644.8662109375,
+      1.0898340940475464,
+      1.1718770861625671,
+      0.014326989650726318,
+      247074,
+      503451,
+      510776,
+      1942450
+    ],
+    "thinker.model.layers.12.input_layernorm.weight": [
+      3546.064697265625,
+      4.830113198295294e-09,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.12.mlp.down_proj.weight": [
+      10510.716979980469,
+      4.572869271039963,
+      0.0,
+      0.0,
+      0,
+      0,
+      2934517,
+      0
+    ],
+    "thinker.model.layers.12.mlp.gate_proj.weight": [
+      11617.724060058594,
+      2.7870163172483444,
+      0.0,
+      0.0,
+      0,
+      0,
+      2332129,
+      0
+    ],
+    "thinker.model.layers.12.mlp.up_proj.weight": [
+      11471.144226074219,
+      2.7408767491579056,
+      0.0,
+      0.0,
+      0,
+      0,
+      2226834,
+      0
+    ],
+    "thinker.model.layers.12.post_attention_layernorm.weight": [
+      1337.760498046875,
+      8.61948592500994e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.12.self_attn.k_norm.weight": [
+      848.7368774414062,
+      8.442922990070656e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      7,
+      0
+    ],
+    "thinker.model.layers.12.self_attn.k_proj.weight": [
+      1611.28955078125,
+      0.9601916670799255,
+      0.0,
+      0.0,
+      0,
+      0,
+      505112,
+      0
+    ],
+    "thinker.model.layers.12.self_attn.o_proj.weight": [
+      2772.7015380859375,
+      1.7449190616607666,
+      3.7308539748191833,
+      0.0506230378523469,
+      533393,
+      1093193,
+      1105833,
+      3967042
+    ],
+    "thinker.model.layers.12.self_attn.q_norm.weight": [
+      510.0325927734375,
+      1.0640942491590977e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.12.self_attn.q_proj.weight": [
+      3749.5322875976562,
+      1.3409942388534546,
+      2.464893162250519,
+      0.0171057996340096,
+      439823,
+      893077,
+      904636,
+      3889216
+    ],
+    "thinker.model.layers.12.self_attn.v_proj.weight": [
+      1728.9868774414062,
+      3.8118943572044373,
+      0.9471012353897095,
+      0.00781733263283968,
+      237536,
+      480727,
+      489823,
+      1905913
+    ],
+    "thinker.model.layers.13.input_layernorm.weight": [
+      4342.84033203125,
+      1.825392246246338e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.13.mlp.down_proj.weight": [
+      10018.104370117188,
+      4.906199514865875,
+      0.0,
+      0.0,
+      0,
+      0,
+      3082023,
+      0
+    ],
+    "thinker.model.layers.13.mlp.gate_proj.weight": [
+      10839.580139160156,
+      2.927609860897064,
+      0.0,
+      0.0,
+      0,
+      0,
+      2405109,
+      0
+    ],
+    "thinker.model.layers.13.mlp.up_proj.weight": [
+      10900.736328125,
+      2.7583855241537094,
+      0.0,
+      0.0,
+      0,
+      0,
+      2275647,
+      0
+    ],
+    "thinker.model.layers.13.post_attention_layernorm.weight": [
+      1464.7154541015625,
+      2.2497615645988844e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.13.self_attn.k_norm.weight": [
+      525.5219116210938,
+      9.30713395064231e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      7,
+      0
+    ],
+    "thinker.model.layers.13.self_attn.k_proj.weight": [
+      1466.4429321289062,
+      0.9333126246929169,
+      0.0,
+      0.0,
+      0,
+      0,
+      503596,
+      0
+    ],
+    "thinker.model.layers.13.self_attn.o_proj.weight": [
+      2614.3284912109375,
+      1.85042205452919,
+      3.3179938793182373,
+      0.04821970406919718,
+      565311,
+      1157818,
+      1172411,
+      3957437
+    ],
+    "thinker.model.layers.13.self_attn.q_proj.weight": [
+      3862.3978271484375,
+      1.4059166312217712,
+      3.0864420533180237,
+      0.02001152466982603,
+      451590,
+      918172,
+      929867,
+      3898432
+    ],
+    "thinker.model.layers.13.self_attn.v_proj.weight": [
+      1702.841552734375,
+      2.2271339893341064,
+      0.9719565510749817,
+      0.010332350153476,
+      228088,
+      462804,
+      471208,
+      1909827
+    ],
+    "thinker.model.layers.14.input_layernorm.weight": [
+      7151.9658203125,
+      1.1397423804737628e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.14.mlp.down_proj.weight": [
+      9875.297302246094,
+      4.551019459962845,
+      0.03611107147298753,
+      0.0008297252552438295,
+      1212767,
+      2432667,
+      2986216,
+      5037926
+    ],
+    "thinker.model.layers.14.mlp.gate_proj.weight": [
+      9909.301635742188,
+      2.962631791830063,
+      0.12023928854614496,
+      0.0018334854903514497,
+      1123833,
+      2257965,
+      2480258,
+      7139269
+    ],
+    "thinker.model.layers.14.mlp.up_proj.weight": [
+      10237.941650390625,
+      2.7924294769763947,
+      0.11212924588471651,
+      0.0014948052412364632,
+      1067418,
+      2142163,
+      2359718,
+      6864483
+    ],
+    "thinker.model.layers.14.post_attention_layernorm.weight": [
+      1582.5093994140625,
+      3.6726783037011046e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.14.self_attn.k_norm.weight": [
+      636.2614135742188,
+      3.8745147321606055e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "thinker.model.layers.14.self_attn.k_proj.weight": [
+      1441.2915649414062,
+      1.2592408657073975,
+      0.0,
+      0.0,
+      0,
+      0,
+      551683,
+      0
+    ],
+    "thinker.model.layers.14.self_attn.o_proj.weight": [
+      2602.2042236328125,
+      1.6067559123039246,
+      3.6952531337738037,
+      0.04855106770992279,
+      561788,
+      1149402,
+      1162668,
+      3972779
+    ],
+    "thinker.model.layers.14.self_attn.q_norm.weight": [
+      569.78125,
+      1.6973353922367096e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.14.self_attn.q_proj.weight": [
+      3592.8185424804688,
+      1.429264485836029,
+      2.665313482284546,
+      0.017955430317670107,
+      474697,
+      962851,
+      976302,
+      3880185
+    ],
+    "thinker.model.layers.14.self_attn.v_proj.weight": [
+      1615.6763305664062,
+      2.99901807308197,
+      0.854420930147171,
+      0.009953055763617158,
+      243353,
+      493533,
+      503576,
+      1899998
+    ],
+    "thinker.model.layers.15.input_layernorm.weight": [
+      13613.509765625,
+      1.0982716958096717e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.15.mlp.down_proj.weight": [
+      9973.942565917969,
+      3.605441927909851,
+      0.03350193426012993,
+      0.0006051162272342481,
+      1136215,
+      2280574,
+      2767537,
+      4910518
+    ],
+    "thinker.model.layers.15.mlp.gate_proj.weight": [
+      10041.03125,
+      3.0483705401420593,
+      0.12426091823726892,
+      0.0015832883509574458,
+      1123137,
+      2254592,
+      2475159,
+      7183874
+    ],
+    "thinker.model.layers.15.mlp.up_proj.weight": [
+      10731.822570800781,
+      2.8282967060804367,
+      0.12100719194859266,
+      0.0016708393231965601,
+      1052468,
+      2118057,
+      2327024,
+      6929379
+    ],
+    "thinker.model.layers.15.post_attention_layernorm.weight": [
+      1563.877685546875,
+      2.66684082816937e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.15.self_attn.k_norm.weight": [
+      1523.046630859375,
+      1.3961835065856576e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.15.self_attn.k_proj.weight": [
+      1309.2014770507812,
+      1.2592463493347168,
+      0.0,
+      0.0,
+      0,
+      0,
+      560248,
+      0
+    ],
+    "thinker.model.layers.15.self_attn.o_proj.weight": [
+      2699.375,
+      1.402226746082306,
+      3.9014182090759277,
+      0.04777269437909126,
+      497299,
+      1021446,
+      1032131,
+      3967055
+    ],
+    "thinker.model.layers.15.self_attn.q_norm.weight": [
+      347.2901611328125,
+      5.331821739673615e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.15.self_attn.q_proj.weight": [
+      3747.4334106445312,
+      1.4715809524059296,
+      2.9596397280693054,
+      0.020849628373980522,
+      466719,
+      948060,
+      961021,
+      3883586
+    ],
+    "thinker.model.layers.15.self_attn.v_proj.weight": [
+      1585.098876953125,
+      2.2817695140838623,
+      1.0496968030929565,
+      0.006407034350559115,
+      242065,
+      489979,
+      499372,
+      1907309
+    ],
+    "thinker.model.layers.16.input_layernorm.weight": [
+      12396.6376953125,
+      1.8663649825612083e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.16.mlp.down_proj.weight": [
+      10137.915100097656,
+      4.629872292280197,
+      0.04130640113726258,
+      0.0010489548876648769,
+      1215985,
+      2441351,
+      2963968,
+      5209453
+    ],
+    "thinker.model.layers.16.mlp.gate_proj.weight": [
+      9901.76611328125,
+      3.07703560590744,
+      0.12395587284117937,
+      0.0014884618249197956,
+      1121583,
+      2254199,
+      2467982,
+      7227032
+    ],
+    "thinker.model.layers.16.mlp.up_proj.weight": [
+      11312.455871582031,
+      2.8486659079790115,
+      0.12154686264693737,
+      0.0017238188229384832,
+      1058066,
+      2128552,
+      2338054,
+      6884394
+    ],
+    "thinker.model.layers.16.post_attention_layernorm.weight": [
+      1573.6845703125,
+      9.538962331134826e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.16.self_attn.k_norm.weight": [
+      718.42529296875,
+      1.0411371476948261e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      4,
+      0
+    ],
+    "thinker.model.layers.16.self_attn.k_proj.weight": [
+      1414.5153198242188,
+      1.1575558185577393,
+      0.0,
+      0.0,
+      0,
+      0,
+      588463,
+      0
+    ],
+    "thinker.model.layers.16.self_attn.o_proj.weight": [
+      2717.7063598632812,
+      1.4860300123691559,
+      3.7160069942474365,
+      0.04785544238984585,
+      515190,
+      1056167,
+      1067600,
+      3972229
+    ],
+    "thinker.model.layers.16.self_attn.q_norm.weight": [
+      410.8597106933594,
+      6.5361527958884835e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.16.self_attn.q_proj.weight": [
+      4329.896301269531,
+      1.419161170721054,
+      3.0896703004837036,
+      0.02656392613425851,
+      474225,
+      965980,
+      977777,
+      3901346
+    ],
+    "thinker.model.layers.16.self_attn.v_proj.weight": [
+      1605.2159423828125,
+      3.200012445449829,
+      0.9556871354579926,
+      0.010153122246265411,
+      254239,
+      514726,
+      525657,
+      1900113
+    ],
+    "thinker.model.layers.17.input_layernorm.weight": [
+      38238.53125,
+      7.56992903916398e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.17.mlp.down_proj.weight": [
+      10831.825317382812,
+      5.1422485411167145,
+      0.039318305207416415,
+      0.0013150076265446842,
+      1197758,
+      2409751,
+      2987436,
+      4973121
+    ],
+    "thinker.model.layers.17.mlp.gate_proj.weight": [
+      9805.868469238281,
+      2.9312632977962494,
+      0.12803434301167727,
+      0.0018972457910422236,
+      1116311,
+      2246666,
+      2461302,
+      7243283
+    ],
+    "thinker.model.layers.17.mlp.up_proj.weight": [
+      12229.533020019531,
+      2.576637774705887,
+      0.12937440909445286,
+      0.0016756144686951302,
+      991194,
+      1992536,
+      2178645,
+      6804182
+    ],
+    "thinker.model.layers.17.post_attention_layernorm.weight": [
+      2388.202392578125,
+      1.4515412658511195e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.17.self_attn.k_norm.weight": [
+      859.2023315429688,
+      1.7539714463055134e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "thinker.model.layers.17.self_attn.k_proj.weight": [
+      1399.3975219726562,
+      1.1645168662071228,
+      0.0,
+      0.0,
+      0,
+      0,
+      524407,
+      0
+    ],
+    "thinker.model.layers.17.self_attn.o_proj.weight": [
+      2803.9464111328125,
+      1.3141188621520996,
+      4.621384263038635,
+      0.05825249385088682,
+      475215,
+      980658,
+      990228,
+      3983192
+    ],
+    "thinker.model.layers.17.self_attn.q_norm.weight": [
+      602.2213134765625,
+      2.3283064365386963e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.17.self_attn.q_proj.weight": [
+      3951.1519775390625,
+      1.3857587575912476,
+      3.342377543449402,
+      0.03177103726193309,
+      449777,
+      918153,
+      928508,
+      3928268
+    ],
+    "thinker.model.layers.17.self_attn.v_proj.weight": [
+      1742.2349853515625,
+      1.5237277150154114,
+      1.3031067848205566,
+      0.015450406353920698,
+      237170,
+      483990,
+      491743,
+      1936558
+    ],
+    "thinker.model.layers.18.input_layernorm.weight": [
+      40643.3359375,
+      1.9254230210208334e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.18.mlp.down_proj.weight": [
+      11476.567687988281,
+      5.176890641450882,
+      0.041431121760979295,
+      0.0015343684281106107,
+      1188486,
+      2390324,
+      2956529,
+      4963620
+    ],
+    "thinker.model.layers.18.mlp.gate_proj.weight": [
+      10037.795043945312,
+      2.611300975084305,
+      0.1328152734786272,
+      0.0017761107883416116,
+      1117784,
+      2245995,
+      2449166,
+      7302779
+    ],
+    "thinker.model.layers.18.mlp.up_proj.weight": [
+      12359.323974609375,
+      2.246741756796837,
+      0.14128919132053852,
+      0.002271607008879073,
+      987453,
+      1989816,
+      2166425,
+      6936065
+    ],
+    "thinker.model.layers.18.post_attention_layernorm.weight": [
+      3027.129150390625,
+      5.704375325876754e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.18.self_attn.k_norm.weight": [
+      580.8218383789062,
+      1.6839512682054192e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.18.self_attn.k_proj.weight": [
+      1344.89453125,
+      0.8687494695186615,
+      0.0,
+      0.0,
+      0,
+      0,
+      531885,
+      0
+    ],
+    "thinker.model.layers.18.self_attn.o_proj.weight": [
+      2479.1483154296875,
+      1.1886188387870789,
+      4.509451270103455,
+      0.045387908816337585,
+      473748,
+      972262,
+      981620,
+      3990942
+    ],
+    "thinker.model.layers.18.self_attn.q_norm.weight": [
+      356.3907470703125,
+      4.5332490117289126e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.18.self_attn.q_proj.weight": [
+      4198.926086425781,
+      1.261876255273819,
+      4.87099015712738,
+      0.035973090678453445,
+      439211,
+      897812,
+      906716,
+      3940104
+    ],
+    "thinker.model.layers.18.self_attn.v_proj.weight": [
+      1539.1182861328125,
+      1.2832330465316772,
+      1.34710294008255,
+      0.015304588247090578,
+      240739,
+      491681,
+      499473,
+      1943923
+    ],
+    "thinker.model.layers.19.input_layernorm.weight": [
+      70441.25,
+      3.3721045955559248e-09,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.19.mlp.down_proj.weight": [
+      12259.7646484375,
+      5.197745680809021,
+      0.04428664082661271,
+      0.0013488776676240377,
+      1230686,
+      2473791,
+      3058083,
+      5037532
+    ],
+    "thinker.model.layers.19.mlp.gate_proj.weight": [
+      10298.3212890625,
+      2.931728333234787,
+      0.15547804068773985,
+      0.0022736608298146166,
+      1179068,
+      2372436,
+      2579796,
+      7530828
+    ],
+    "thinker.model.layers.19.mlp.up_proj.weight": [
+      12860.073974609375,
+      2.489652618765831,
+      0.1496234880760312,
+      0.002334949022042565,
+      1047244,
+      2107262,
+      2297485,
+      6986163
+    ],
+    "thinker.model.layers.19.post_attention_layernorm.weight": [
+      3671.0419921875,
+      7.833459676476195e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.19.self_attn.k_norm.weight": [
+      608.7041015625,
+      4.571197678160388e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      4,
+      0
+    ],
+    "thinker.model.layers.19.self_attn.k_proj.weight": [
+      1362.52001953125,
+      0.8499489426612854,
+      0.0,
+      0.0,
+      0,
+      0,
+      539536,
+      0
+    ],
+    "thinker.model.layers.19.self_attn.o_proj.weight": [
+      2688.0978393554688,
+      1.5543142259120941,
+      6.5395729541778564,
+      0.09097426198422909,
+      499050,
+      1035479,
+      1044087,
+      4020243
+    ],
+    "thinker.model.layers.19.self_attn.q_norm.weight": [
+      417.2729187011719,
+      1.3096723705530167e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.19.self_attn.q_proj.weight": [
+      4486.874206542969,
+      1.3686696887016296,
+      4.566956520080566,
+      0.03916419390588999,
+      461053,
+      945328,
+      954236,
+      3956075
+    ],
+    "thinker.model.layers.19.self_attn.v_proj.weight": [
+      1543.5303955078125,
+      1.1545705199241638,
+      2.4937278032302856,
+      0.037311626598238945,
+      255274,
+      527325,
+      533810,
+      1981237
+    ],
+    "thinker.model.layers.2.input_layernorm.weight": [
+      38.43599319458008,
+      5.336064532457385e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.2.mlp.down_proj.weight": [
+      8672.153259277344,
+      1134.2582473754883,
+      0.0,
+      0.0,
+      0,
+      0,
+      3804906,
+      0
+    ],
+    "thinker.model.layers.2.mlp.gate_proj.weight": [
+      20633.410888671875,
+      2.573457509279251,
+      0.0,
+      0.0,
+      0,
+      0,
+      2289677,
+      0
+    ],
+    "thinker.model.layers.2.mlp.up_proj.weight": [
+      8119.9097900390625,
+      4.702019959688187,
+      0.0,
+      0.0,
+      0,
+      0,
+      3076598,
+      0
+    ],
+    "thinker.model.layers.2.post_attention_layernorm.weight": [
+      626.6417846679688,
+      3.444234835114912e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      4,
+      0
+    ],
+    "thinker.model.layers.2.self_attn.k_norm.weight": [
+      2028.7874755859375,
+      4.369998350739479e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.2.self_attn.k_proj.weight": [
+      1742.9503784179688,
+      0.5891018807888031,
+      0.0,
+      0.0,
+      0,
+      0,
+      486031,
+      0
+    ],
+    "thinker.model.layers.2.self_attn.o_proj.weight": [
+      3117.1712036132812,
+      1.3815803229808807,
+      6.887218117713928,
+      0.06549262814223766,
+      489005,
+      1005387,
+      1014067,
+      4010175
+    ],
+    "thinker.model.layers.2.self_attn.q_norm.weight": [
+      385.1256408691406,
+      3.725290298461914e-09,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.2.self_attn.q_proj.weight": [
+      3673.4711303710938,
+      1.1420074701309204,
+      4.481183290481567,
+      0.03427343722432852,
+      468482,
+      953597,
+      962967,
+      3963318
+    ],
+    "thinker.model.layers.2.self_attn.v_proj.weight": [
+      1860.210693359375,
+      0.45876285433769226,
+      1.721218764781952,
+      0.010636158287525177,
+      190736,
+      388306,
+      392600,
+      1947955
+    ],
+    "thinker.model.layers.20.input_layernorm.weight": [
+      91323.7734375,
+      9.636119102651719e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.20.mlp.down_proj.weight": [
+      12851.591674804688,
+      5.025183737277985,
+      0.052587134297937155,
+      0.001902169271488674,
+      1258763,
+      2530368,
+      3113638,
+      5181721
+    ],
+    "thinker.model.layers.20.mlp.gate_proj.weight": [
+      11091.645812988281,
+      2.791537716984749,
+      0.17127061262726784,
+      0.0029192345537012443,
+      1149980,
+      2314034,
+      2511384,
+      7531326
+    ],
+    "thinker.model.layers.20.mlp.up_proj.weight": [
+      13474.771484375,
+      2.4245379716157913,
+      0.14429177343845367,
+      0.002058425707218703,
+      1042135,
+      2095548,
+      2296508,
+      6787922
+    ],
+    "thinker.model.layers.20.post_attention_layernorm.weight": [
+      4687.01953125,
+      2.5784451281651855e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.20.self_attn.k_norm.weight": [
+      564.015869140625,
+      8.98260623216629e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "thinker.model.layers.20.self_attn.k_proj.weight": [
+      1492.7256469726562,
+      1.1640051007270813,
+      0.0,
+      0.0,
+      0,
+      0,
+      528807,
+      0
+    ],
+    "thinker.model.layers.20.self_attn.o_proj.weight": [
+      2908.6627197265625,
+      1.938146024942398,
+      8.059658885002136,
+      0.10814563184976578,
+      524072,
+      1082538,
+      1091326,
+      4035113
+    ],
+    "thinker.model.layers.20.self_attn.q_norm.weight": [
+      420.7794189453125,
+      6.725138518959284e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "thinker.model.layers.20.self_attn.q_proj.weight": [
+      4606.8643798828125,
+      1.2604508996009827,
+      4.946598827838898,
+      0.039450985845178366,
+      458210,
+      937996,
+      947373,
+      3951829
+    ],
+    "thinker.model.layers.20.self_attn.v_proj.weight": [
+      1670.5360107421875,
+      1.1132211685180664,
+      1.5864050388336182,
+      0.021320770494639874,
+      247733,
+      506874,
+      514128,
+      1956230
+    ],
+    "thinker.model.layers.21.input_layernorm.weight": [
+      146737.125,
+      6.148184183984995e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.21.mlp.down_proj.weight": [
+      13335.40576171875,
+      5.530868351459503,
+      0.05747566092759371,
+      0.002117301191901788,
+      1283686,
+      2584097,
+      3182400,
+      5251490
+    ],
+    "thinker.model.layers.21.mlp.gate_proj.weight": [
+      11646.776123046875,
+      2.5878742039203644,
+      0.2046194188296795,
+      0.003619858485762961,
+      1143806,
+      2305104,
+      2493162,
+      7666702
+    ],
+    "thinker.model.layers.21.mlp.up_proj.weight": [
+      13944.039306640625,
+      2.310199961066246,
+      0.17532166093587875,
+      0.003042542841285467,
+      1065645,
+      2146847,
+      2348315,
+      6989611
+    ],
+    "thinker.model.layers.21.post_attention_layernorm.weight": [
+      5715.0224609375,
+      5.89505930292944e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.21.self_attn.k_norm.weight": [
+      538.8509521484375,
+      7.3937799243140034e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      12,
+      0
+    ],
+    "thinker.model.layers.21.self_attn.k_proj.weight": [
+      1560.5191040039062,
+      0.9706187844276428,
+      0.0,
+      0.0,
+      0,
+      0,
+      568436,
+      0
+    ],
+    "thinker.model.layers.21.self_attn.o_proj.weight": [
+      3254.730712890625,
+      1.3636610209941864,
+      11.684823036193848,
+      0.13405660912394524,
+      439828,
+      917422,
+      922988,
+      4049758
+    ],
+    "thinker.model.layers.21.self_attn.q_norm.weight": [
+      356.4495849609375,
+      1.8000158888753504e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "thinker.model.layers.21.self_attn.q_proj.weight": [
+      4619.9576416015625,
+      1.184947520494461,
+      6.018799304962158,
+      0.04207315482199192,
+      449669,
+      919448,
+      927646,
+      3961903
+    ],
+    "thinker.model.layers.21.self_attn.v_proj.weight": [
+      1978.9542236328125,
+      1.3961393237113953,
+      2.592602014541626,
+      0.04297068901360035,
+      250099,
+      517474,
+      523993,
+      1970153
+    ],
+    "thinker.model.layers.22.mlp.down_proj.weight": [
+      13809.275512695312,
+      5.324863910675049,
+      0.05740073323249817,
+      0.0017546764138387516,
+      1285621,
+      2585101,
+      3197472,
+      5190299
+    ],
+    "thinker.model.layers.22.mlp.gate_proj.weight": [
+      12047.385559082031,
+      2.565627485513687,
+      0.20763138122856617,
+      0.0036544591275742278,
+      1139274,
+      2294848,
+      2488868,
+      7607037
+    ],
+    "thinker.model.layers.22.mlp.up_proj.weight": [
+      14212.580444335938,
+      2.3141826540231705,
+      0.20431136712431908,
+      0.0034634617622941732,
+      1093597,
+      2202576,
+      2407152,
+      7179320
+    ],
+    "thinker.model.layers.22.post_attention_layernorm.weight": [
+      7020.111328125,
+      1.1907847692782525e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.22.self_attn.k_norm.weight": [
+      414.2821044921875,
+      1.7815928003983572e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      9,
+      0
+    ],
+    "thinker.model.layers.22.self_attn.k_proj.weight": [
+      1519.0941162109375,
+      0.8818234801292419,
+      0.0,
+      0.0,
+      0,
+      0,
+      527180,
+      0
+    ],
+    "thinker.model.layers.22.self_attn.o_proj.weight": [
+      3170.3875732421875,
+      1.4682429730892181,
+      9.511997938156128,
+      0.1370774731040001,
+      440014,
+      921261,
+      927122,
+      4041848
+    ],
+    "thinker.model.layers.22.self_attn.q_norm.weight": [
+      350.240478515625,
+      1.6947835774772102e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      4,
+      0
+    ],
+    "thinker.model.layers.22.self_attn.q_proj.weight": [
+      4366.646545410156,
+      1.167835533618927,
+      5.896454572677612,
+      0.05099354591220617,
+      446735,
+      918235,
+      925818,
+      3978750
+    ],
+    "thinker.model.layers.22.self_attn.v_proj.weight": [
+      1900.134521484375,
+      1.238892912864685,
+      2.3093189001083374,
+      0.034038810059428215,
+      239062,
+      492017,
+      498143,
+      1970151
+    ],
+    "thinker.model.layers.23.input_layernorm.weight": [
+      286621.53125,
+      1.7448110156692564e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.23.mlp.down_proj.weight": [
+      14128.554931640625,
+      5.608847290277481,
+      0.05882866121828556,
+      0.002160865558835212,
+      1311550,
+      2638886,
+      3264797,
+      5201544
+    ],
+    "thinker.model.layers.23.mlp.gate_proj.weight": [
+      12341.611145019531,
+      2.5174023509025574,
+      0.3033385369926691,
+      0.007676830457057804,
+      1134364,
+      2296938,
+      2475970,
+      7953993
+    ],
+    "thinker.model.layers.23.mlp.up_proj.weight": [
+      14337.579223632812,
+      2.375805586576462,
+      0.22391661256551743,
+      0.0045319950877455994,
+      1124216,
+      2270799,
+      2482597,
+      7301496
+    ],
+    "thinker.model.layers.23.post_attention_layernorm.weight": [
+      8742.9736328125,
+      1.8969993107020855e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.23.self_attn.k_norm.weight": [
+      738.67041015625,
+      1.215726115333382e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      6,
+      0
+    ],
+    "thinker.model.layers.23.self_attn.k_proj.weight": [
+      1479.7674560546875,
+      0.7003457248210907,
+      0.0,
+      0.0,
+      0,
+      0,
+      465344,
+      0
+    ],
+    "thinker.model.layers.23.self_attn.o_proj.weight": [
+      3240.675537109375,
+      1.2928163707256317,
+      8.693649530410767,
+      0.14994722232222557,
+      419134,
+      890015,
+      895566,
+      4039160
+    ],
+    "thinker.model.layers.23.self_attn.q_norm.weight": [
+      303.44342041015625,
+      1.39937037602067e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.23.self_attn.q_proj.weight": [
+      3788.08251953125,
+      0.9823828339576721,
+      5.262888312339783,
+      0.04232719726860523,
+      401673,
+      829817,
+      836934,
+      3964560
+    ],
+    "thinker.model.layers.23.self_attn.v_proj.weight": [
+      1855.6054077148438,
+      1.2248557806015015,
+      1.9439478516578674,
+      0.031307742930948734,
+      229613,
+      474375,
+      480305,
+      1967485
+    ],
+    "thinker.model.layers.24.mlp.down_proj.weight": [
+      14294.87890625,
+      4.3908829391002655,
+      0.05875049391761422,
+      0.002179467301175464,
+      1163502,
+      2344324,
+      2852097,
+      5153132
+    ],
+    "thinker.model.layers.24.mlp.gate_proj.weight": [
+      12082.103332519531,
+      2.697664886713028,
+      0.2958021964877844,
+      0.009046249731909484,
+      1119333,
+      2271441,
+      2441901,
+      8017260
+    ],
+    "thinker.model.layers.24.mlp.up_proj.weight": [
+      14538.122314453125,
+      2.501556158065796,
+      0.24131182953715324,
+      0.005548248125705868,
+      1091498,
+      2208671,
+      2404185,
+      7372509
+    ],
+    "thinker.model.layers.24.post_attention_layernorm.weight": [
+      9425.3408203125,
+      2.7843056159326807e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.24.self_attn.k_norm.weight": [
+      852.5884399414062,
+      4.685716703534126e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.24.self_attn.k_proj.weight": [
+      1493.8667602539062,
+      0.7804964482784271,
+      0.0,
+      0.0,
+      0,
+      0,
+      495168,
+      0
+    ],
+    "thinker.model.layers.24.self_attn.o_proj.weight": [
+      3421.9617919921875,
+      1.1690059900283813,
+      9.192745923995972,
+      0.14374618232250214,
+      390476,
+      826993,
+      832101,
+      4033952
+    ],
+    "thinker.model.layers.24.self_attn.q_proj.weight": [
+      4131.699462890625,
+      1.1423481702804565,
+      7.538324952125549,
+      0.04781598597764969,
+      441511,
+      907412,
+      914809,
+      3979117
+    ],
+    "thinker.model.layers.24.self_attn.v_proj.weight": [
+      1922.7427368164062,
+      1.0769945681095123,
+      2.606746554374695,
+      0.04564398340880871,
+      219733,
+      458914,
+      463271,
+      1983432
+    ],
+    "thinker.model.layers.25.mlp.down_proj.weight": [
+      14130.602783203125,
+      3.9397282004356384,
+      0.06395974522456527,
+      0.0023931934556458145,
+      1094438,
+      2206093,
+      2631255,
+      5263510
+    ],
+    "thinker.model.layers.25.mlp.gate_proj.weight": [
+      11738.8369140625,
+      2.8173819482326508,
+      0.3445690292865038,
+      0.010721573722548783,
+      1134989,
+      2304335,
+      2477359,
+      8123189
+    ],
+    "thinker.model.layers.25.mlp.up_proj.weight": [
+      14678.142456054688,
+      2.557060107588768,
+      0.27812478691339493,
+      0.006960780476219952,
+      1085154,
+      2196776,
+      2383530,
+      7498740
+    ],
+    "thinker.model.layers.25.post_attention_layernorm.weight": [
+      10626.2783203125,
+      1.1126155186502729e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.25.self_attn.k_norm.weight": [
+      683.0571899414062,
+      2.860650056391023e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      12,
+      0
+    ],
+    "thinker.model.layers.25.self_attn.k_proj.weight": [
+      1375.0582275390625,
+      0.7922934293746948,
+      0.0,
+      0.0,
+      0,
+      0,
+      526085,
+      0
+    ],
+    "thinker.model.layers.25.self_attn.o_proj.weight": [
+      3765.5698852539062,
+      1.4541364908218384,
+      12.104212760925293,
+      0.21208765730261803,
+      401694,
+      862849,
+      867938,
+      4049730
+    ],
+    "thinker.model.layers.25.self_attn.q_norm.weight": [
+      335.00567626953125,
+      1.4156103134155273e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "thinker.model.layers.25.self_attn.q_proj.weight": [
+      3892.4837036132812,
+      1.0988569259643555,
+      6.945226550102234,
+      0.04736609850078821,
+      455433,
+      935049,
+      942558,
+      3981191
+    ],
+    "thinker.model.layers.25.self_attn.v_proj.weight": [
+      2341.868408203125,
+      1.2829650044441223,
+      3.9785215854644775,
+      0.06761789321899414,
+      220930,
+      463980,
+      468126,
+      1988524
+    ],
+    "thinker.model.layers.26.mlp.down_proj.weight": [
+      13697.0849609375,
+      2.521608978509903,
+      0.06346170883625746,
+      0.0015574854405713268,
+      919131,
+      1852830,
+      2150171,
+      5254104
+    ],
+    "thinker.model.layers.26.mlp.gate_proj.weight": [
+      11544.322265625,
+      2.872707650065422,
+      0.38874142803251743,
+      0.013593649317044765,
+      1177124,
+      2394305,
+      2588030,
+      8180794
+    ],
+    "thinker.model.layers.26.mlp.up_proj.weight": [
+      14516.684204101562,
+      2.663596585392952,
+      0.28966617211699486,
+      0.008497230417560786,
+      1131469,
+      2294899,
+      2511208,
+      7457523
+    ],
+    "thinker.model.layers.26.post_attention_layernorm.weight": [
+      13979.064453125,
+      9.611903806217015e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.26.self_attn.k_norm.weight": [
+      479.572998046875,
+      9.536835023027379e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      12,
+      0
+    ],
+    "thinker.model.layers.26.self_attn.k_proj.weight": [
+      1289.1290893554688,
+      1.1534149050712585,
+      0.0,
+      0.0,
+      0,
+      0,
+      594501,
+      0
+    ],
+    "thinker.model.layers.26.self_attn.o_proj.weight": [
+      3746.0317993164062,
+      1.4414507448673248,
+      9.957623958587646,
+      0.17777946218848228,
+      413269,
+      881093,
+      886411,
+      4037269
+    ],
+    "thinker.model.layers.26.self_attn.q_norm.weight": [
+      283.44732666015625,
+      7.763501344015822e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      8,
+      0
+    ],
+    "thinker.model.layers.26.self_attn.q_proj.weight": [
+      4560.697265625,
+      1.2961525321006775,
+      6.071064233779907,
+      0.054329730570316315,
+      482625,
+      993231,
+      1001634,
+      3978278
+    ],
+    "thinker.model.layers.26.self_attn.v_proj.weight": [
+      2238.63671875,
+      1.0987631380558014,
+      3.4131768941879272,
+      0.05654514953494072,
+      206227,
+      433041,
+      437215,
+      1981858
+    ],
+    "thinker.model.layers.27.mlp.down_proj.weight": [
+      12041.569763183594,
+      52.57294487953186,
+      0.027357200160622597,
+      0.0007563259387097787,
+      925124,
+      1861713,
+      2386399,
+      4204862
+    ],
+    "thinker.model.layers.27.mlp.gate_proj.weight": [
+      13095.112670898438,
+      3.16523340344429,
+      0.26033951714634895,
+      0.009133124141953886,
+      1262524,
+      2558173,
+      2820571,
+      7653846
+    ],
+    "thinker.model.layers.27.mlp.up_proj.weight": [
+      14240.60498046875,
+      3.0538170486688614,
+      0.20331944152712822,
+      0.005041729920776561,
+      1317591,
+      2660795,
+      2987089,
+      7170344
+    ],
+    "thinker.model.layers.27.post_attention_layernorm.weight": [
+      44771.4609375,
+      8.022325346246362e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.27.self_attn.k_norm.weight": [
+      573.3221435546875,
+      1.5821897250134498e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "thinker.model.layers.27.self_attn.k_proj.weight": [
+      1737.0677490234375,
+      0.4172642081975937,
+      0.0,
+      0.0,
+      0,
+      0,
+      375986,
+      0
+    ],
+    "thinker.model.layers.27.self_attn.o_proj.weight": [
+      3849.2147827148438,
+      0.8857686519622803,
+      14.136666297912598,
+      0.13514820113778114,
+      350818,
+      738699,
+      742572,
+      4041018
+    ],
+    "thinker.model.layers.27.self_attn.q_proj.weight": [
+      3836.528564453125,
+      0.7142462134361267,
+      7.698578596115112,
+      0.040008459240198135,
+      371400,
+      764234,
+      770039,
+      3994804
+    ],
+    "thinker.model.layers.27.self_attn.v_proj.weight": [
+      2224.688720703125,
+      0.6097272634506226,
+      5.2230002880096436,
+      0.04306838847696781,
+      176757,
+      368137,
+      371089,
+      1993343
+    ],
+    "thinker.model.layers.3.mlp.down_proj.weight": [
+      8628.397033691406,
+      5.926765143871307,
+      0.0,
+      0.0,
+      0,
+      0,
+      3613742,
+      0
+    ],
+    "thinker.model.layers.3.mlp.gate_proj.weight": [
+      20277.063110351562,
+      2.083055540919304,
+      0.0,
+      0.0,
+      0,
+      0,
+      2252062,
+      0
+    ],
+    "thinker.model.layers.3.mlp.up_proj.weight": [
+      8527.9580078125,
+      3.3839357793331146,
+      0.0,
+      0.0,
+      0,
+      0,
+      2799073,
+      0
+    ],
+    "thinker.model.layers.3.post_attention_layernorm.weight": [
+      797.951416015625,
+      1.1637685020104982e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.3.self_attn.k_norm.weight": [
+      896.5336303710938,
+      1.2260466974112205e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      8,
+      0
+    ],
+    "thinker.model.layers.3.self_attn.k_proj.weight": [
+      1803.8819580078125,
+      0.6746382713317871,
+      0.0,
+      0.0,
+      0,
+      0,
+      488668,
+      0
+    ],
+    "thinker.model.layers.3.self_attn.o_proj.weight": [
+      3502.508056640625,
+      0.984512135386467,
+      9.789649486541748,
+      0.05581370834261179,
+      410029,
+      842061,
+      848065,
+      4020654
+    ],
+    "thinker.model.layers.3.self_attn.q_norm.weight": [
+      539.3982543945312,
+      1.4551915228366852e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.3.self_attn.q_proj.weight": [
+      3757.001220703125,
+      0.9978755861520767,
+      6.557957410812378,
+      0.03525019809603691,
+      450592,
+      917624,
+      926937,
+      3945997
+    ],
+    "thinker.model.layers.3.self_attn.v_proj.weight": [
+      2102.90673828125,
+      0.5441434979438782,
+      2.8351776599884033,
+      0.017077957279980183,
+      192146,
+      392733,
+      396820,
+      1958175
+    ],
+    "thinker.model.layers.4.mlp.down_proj.weight": [
+      8627.881591796875,
+      3.3727282285690308,
+      0.0,
+      0.0,
+      0,
+      0,
+      3023443,
+      0
+    ],
+    "thinker.model.layers.4.mlp.gate_proj.weight": [
+      19282.810180664062,
+      2.1024843603372574,
+      0.0,
+      0.0,
+      0,
+      0,
+      2242733,
+      0
+    ],
+    "thinker.model.layers.4.mlp.up_proj.weight": [
+      8654.582946777344,
+      3.0222756415605545,
+      0.0,
+      0.0,
+      0,
+      0,
+      2648712,
+      0
+    ],
+    "thinker.model.layers.4.post_attention_layernorm.weight": [
+      940.15576171875,
+      1.9072382428930723e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.4.self_attn.k_norm.weight": [
+      3003.80517578125,
+      1.0931626093224622e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.4.self_attn.k_proj.weight": [
+      1692.155029296875,
+      0.6611990928649902,
+      0.0,
+      0.0,
+      0,
+      0,
+      457942,
+      0
+    ],
+    "thinker.model.layers.4.self_attn.o_proj.weight": [
+      3361.6610717773438,
+      0.7967774718999863,
+      7.281141400337219,
+      0.049110835418105125,
+      389880,
+      803172,
+      808926,
+      4008757
+    ],
+    "thinker.model.layers.4.self_attn.q_proj.weight": [
+      3640.954833984375,
+      0.9825731515884399,
+      5.016398906707764,
+      0.026003324426710606,
+      429537,
+      874649,
+      883039,
+      3950330
+    ],
+    "thinker.model.layers.4.self_attn.v_proj.weight": [
+      2046.7056884765625,
+      0.5760629624128342,
+      2.9059146642684937,
+      0.02031506597995758,
+      190385,
+      390092,
+      393780,
+      1973558
+    ],
+    "thinker.model.layers.5.input_layernorm.weight": [
+      339.2827453613281,
+      9.255109034711495e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.5.mlp.down_proj.weight": [
+      9873.019409179688,
+      4.3067467212677,
+      0.0,
+      0.0,
+      0,
+      0,
+      2905348,
+      0
+    ],
+    "thinker.model.layers.5.mlp.gate_proj.weight": [
+      14995.630981445312,
+      2.263357937335968,
+      0.0,
+      0.0,
+      0,
+      0,
+      2146189,
+      0
+    ],
+    "thinker.model.layers.5.mlp.up_proj.weight": [
+      10034.976684570312,
+      2.6801789700984955,
+      0.0,
+      0.0,
+      0,
+      0,
+      2336302,
+      0
+    ],
+    "thinker.model.layers.5.post_attention_layernorm.weight": [
+      652.0418701171875,
+      8.234587767219637e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.5.self_attn.k_norm.weight": [
+      2444.39013671875,
+      1.151493052020669e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.5.self_attn.k_proj.weight": [
+      1738.7135009765625,
+      0.6694348454475403,
+      0.0,
+      0.0,
+      0,
+      0,
+      457730,
+      0
+    ],
+    "thinker.model.layers.5.self_attn.o_proj.weight": [
+      3388.8264770507812,
+      1.2391746640205383,
+      6.260481953620911,
+      0.05306471884250641,
+      454920,
+      934280,
+      942079,
+      3997398
+    ],
+    "thinker.model.layers.5.self_attn.q_norm.weight": [
+      470.7679138183594,
+      3.4511322155594826e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.5.self_attn.q_proj.weight": [
+      3877.9625854492188,
+      1.080343872308731,
+      4.717949390411377,
+      0.02922228118404746,
+      432789,
+      882067,
+      891587,
+      3933358
+    ],
+    "thinker.model.layers.5.self_attn.v_proj.weight": [
+      1906.8611450195312,
+      1.0327988266944885,
+      2.529962420463562,
+      0.015701888594776392,
+      213327,
+      433540,
+      438505,
+      1967686
+    ],
+    "thinker.model.layers.6.input_layernorm.weight": [
+      290.8850402832031,
+      2.0090737962163985e-09,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.6.mlp.down_proj.weight": [
+      9625.533081054688,
+      4.2441704869270325,
+      0.0,
+      0.0,
+      0,
+      0,
+      2933077,
+      0
+    ],
+    "thinker.model.layers.6.mlp.gate_proj.weight": [
+      14669.651611328125,
+      2.481678321957588,
+      0.0,
+      0.0,
+      0,
+      0,
+      2271632,
+      0
+    ],
+    "thinker.model.layers.6.mlp.up_proj.weight": [
+      10127.929504394531,
+      2.8981178998947144,
+      0.0,
+      0.0,
+      0,
+      0,
+      2385912,
+      0
+    ],
+    "thinker.model.layers.6.post_attention_layernorm.weight": [
+      816.9425048828125,
+      1.9603248802013695e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.6.self_attn.k_norm.weight": [
+      1341.6314697265625,
+      1.583766788826324e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      6,
+      0
+    ],
+    "thinker.model.layers.6.self_attn.k_proj.weight": [
+      1676.1138916015625,
+      0.9691542387008667,
+      0.0,
+      0.0,
+      0,
+      0,
+      539971,
+      0
+    ],
+    "thinker.model.layers.6.self_attn.o_proj.weight": [
+      3134.8368530273438,
+      1.3380592465400696,
+      5.528191447257996,
+      0.0437239957973361,
+      466397,
+      952944,
+      962061,
+      3969549
+    ],
+    "thinker.model.layers.6.self_attn.q_norm.weight": [
+      539.9080810546875,
+      2.505257725715637e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.6.self_attn.q_proj.weight": [
+      3719.0993041992188,
+      1.2672433853149414,
+      4.168025255203247,
+      0.02742455480620265,
+      474953,
+      964507,
+      973876,
+      3959119
+    ],
+    "thinker.model.layers.6.self_attn.v_proj.weight": [
+      1983.73193359375,
+      0.6898342967033386,
+      1.7267211079597473,
+      0.011458194348961115,
+      198485,
+      402655,
+      407631,
+      1938195
+    ],
+    "thinker.model.layers.7.mlp.down_proj.weight": [
+      9302.249694824219,
+      5.221790581941605,
+      0.0,
+      0.0,
+      0,
+      0,
+      3235117,
+      0
+    ],
+    "thinker.model.layers.7.mlp.gate_proj.weight": [
+      15659.74462890625,
+      2.4333090633153915,
+      0.0,
+      0.0,
+      0,
+      0,
+      2242816,
+      0
+    ],
+    "thinker.model.layers.7.mlp.up_proj.weight": [
+      9827.749206542969,
+      2.9645614326000214,
+      0.0,
+      0.0,
+      0,
+      0,
+      2401217,
+      0
+    ],
+    "thinker.model.layers.7.post_attention_layernorm.weight": [
+      1048.685302734375,
+      2.449824023642577e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.7.self_attn.k_norm.weight": [
+      1008.8245239257812,
+      1.4314486179500818e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      6,
+      0
+    ],
+    "thinker.model.layers.7.self_attn.k_proj.weight": [
+      1535.6548461914062,
+      0.9507824182510376,
+      0.0,
+      0.0,
+      0,
+      0,
+      481009,
+      0
+    ],
+    "thinker.model.layers.7.self_attn.o_proj.weight": [
+      3177.1221313476562,
+      1.2140187621116638,
+      6.552745699882507,
+      0.05698918737471104,
+      453070,
+      930507,
+      938867,
+      3981782
+    ],
+    "thinker.model.layers.7.self_attn.q_proj.weight": [
+      3472.3062133789062,
+      1.0264020264148712,
+      4.49457859992981,
+      0.018188277492299676,
+      415054,
+      840571,
+      848864,
+      3944074
+    ],
+    "thinker.model.layers.7.self_attn.v_proj.weight": [
+      1884.4241943359375,
+      0.6839068830013275,
+      1.6437861919403076,
+      0.0128152328543365,
+      196651,
+      400818,
+      405735,
+      1945360
+    ],
+    "thinker.model.layers.8.mlp.down_proj.weight": [
+      9852.27490234375,
+      4.974607825279236,
+      0.0,
+      0.0,
+      0,
+      0,
+      3122009,
+      0
+    ],
+    "thinker.model.layers.8.mlp.gate_proj.weight": [
+      14244.230712890625,
+      2.621302530169487,
+      0.0,
+      0.0,
+      0,
+      0,
+      2309722,
+      0
+    ],
+    "thinker.model.layers.8.mlp.up_proj.weight": [
+      10092.92236328125,
+      3.0770856738090515,
+      0.0,
+      0.0,
+      0,
+      0,
+      2404876,
+      0
+    ],
+    "thinker.model.layers.8.post_attention_layernorm.weight": [
+      1036.6826171875,
+      3.444474714342505e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.8.self_attn.k_norm.weight": [
+      474.911865234375,
+      1.575118221808225e-05,
+      0.0,
+      0.0,
+      0,
+      0,
+      8,
+      0
+    ],
+    "thinker.model.layers.8.self_attn.k_proj.weight": [
+      1613.558837890625,
+      0.7815234959125519,
+      0.0,
+      0.0,
+      0,
+      0,
+      503048,
+      0
+    ],
+    "thinker.model.layers.8.self_attn.o_proj.weight": [
+      3051.8820190429688,
+      1.3056300282478333,
+      3.9239875078201294,
+      0.0351433577015996,
+      458121,
+      935474,
+      945813,
+      3939809
+    ],
+    "thinker.model.layers.8.self_attn.q_norm.weight": [
+      330.0460205078125,
+      6.05359673500061e-08,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.8.self_attn.q_proj.weight": [
+      3654.9921264648438,
+      1.0576435178518295,
+      3.2843289375305176,
+      0.022665498312562704,
+      441500,
+      897820,
+      907154,
+      3927892
+    ],
+    "thinker.model.layers.8.self_attn.v_proj.weight": [
+      1923.4234008789062,
+      0.7216151058673859,
+      1.2531539797782898,
+      0.010494971182197332,
+      198747,
+      404790,
+      410880,
+      1913926
+    ],
+    "thinker.model.layers.9.input_layernorm.weight": [
+      1384.95947265625,
+      4.946035915054381e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.9.mlp.down_proj.weight": [
+      9969.420715332031,
+      4.958487033843994,
+      0.0,
+      0.0,
+      0,
+      0,
+      3041886,
+      0
+    ],
+    "thinker.model.layers.9.mlp.gate_proj.weight": [
+      14053.399291992188,
+      2.6867039501667023,
+      0.0,
+      0.0,
+      0,
+      0,
+      2246488,
+      0
+    ],
+    "thinker.model.layers.9.mlp.up_proj.weight": [
+      10916.987609863281,
+      3.043007552623749,
+      0.0,
+      0.0,
+      0,
+      0,
+      2299311,
+      0
+    ],
+    "thinker.model.layers.9.post_attention_layernorm.weight": [
+      1057.848876953125,
+      9.100267561734654e-07,
+      0.0,
+      0.0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "thinker.model.layers.9.self_attn.k_norm.weight": [
+      955.911865234375,
+      7.2909433583845384e-06,
+      0.0,
+      0.0,
+      0,
+      0,
+      7,
+      0
+    ],
+    "thinker.model.layers.9.self_attn.k_proj.weight": [
+      1595.73779296875,
+      0.6848033666610718,
+      0.0,
+      0.0,
+      0,
+      0,
+      466512,
+      0
+    ],
+    "thinker.model.layers.9.self_attn.o_proj.weight": [
+      3239.4127197265625,
+      1.4619623720645905,
+      5.709149479866028,
+      0.06543056294322014,
+      490344,
+      1006342,
+      1015720,
+      3987100
+    ],
+    "thinker.model.layers.9.self_attn.q_norm.weight": [
+      551.3135986328125,
+      2.3283064365386963e-10,
+      0.0,
+      0.0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "thinker.model.layers.9.self_attn.q_proj.weight": [
+      3757.7787475585938,
+      1.070526733994484,
+      3.822085380554199,
+      0.025366771034896374,
+      418451,
+      849709,
+      858543,
+      3917176
+    ],
+    "thinker.model.layers.9.self_attn.v_proj.weight": [
+      1830.9522094726562,
+      1.5126173496246338,
+      1.522046983242035,
+      0.012718088924884796,
+      216989,
+      441542,
+      447480,
+      1940832
+    ]
+  }
+}

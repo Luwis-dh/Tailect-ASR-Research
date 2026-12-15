@@ -1,0 +1,39 @@
+{
+ "count": 548400,
+ "design": "8b2a873c873f2f96d5184d1a5462562d6ae357fbdb571266b57467a97cfc4e5a",
+ "err": 4.76837158203125e-07,
+ "mode": "cut",
+ "positive": 1678,
+ "program": "70fcc05a67e176f82e8115cb252c4e626c1c1a8522a96d4a3f13b4150d8dff46",
+ "scope": {
+  "frames": [
+   5.538,
+   2.48604,
+   1.92,
+   3.945,
+   5.1,
+   6.75,
+   10.152
+  ],
+  "hash": "6d425ba0c1b7987ed96f30dca98d46b2834ac575ed8c2245032a4359e196dcb1",
+  "n": 120,
+  "overlap_by_key_only": {
+   "cold": {
+    "query": 0,
+    "teacher": 0
+   },
+   "proxy": {
+    "query": 0,
+    "teacher": 0
+   }
+  },
+  "sameLength": {
+   "bin": 119,
+   "outside": 1
+  },
+  "talkers": 30,
+  "unique": 120
+ },
+ "sha": "d4c1a27986dfe70297ed7ebfc3a7881dd489f9708c148bae2d9cb806018027e6",
+ "touched": 964
+}

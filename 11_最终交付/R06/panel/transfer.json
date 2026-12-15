@@ -1,0 +1,62 @@
+{
+  "files": {
+    "transfer.gold.jsonl": "9cb25617756ee407af51c67258e9df147ff7e1fabde74feabed8a9637c821d69",
+    "transfer.inputs.jsonl": "2f0bbcd2f9d95bf7fbc26569051cafe0c005cbcd7392a4b9d270ee6ede8ab16e"
+  },
+  "full": {
+    "groups": {
+      "foil": 49,
+      "hard": 12,
+      "negative": 113,
+      "other": 426
+    },
+    "n": 600,
+    "overlap": {
+      "exact_learn": 47,
+      "exact_train": 443,
+      "known": 516,
+      "near_learn": 61,
+      "seen_learn": 381,
+      "seen_train": 516
+    },
+    "r05": 221,
+    "s": 3015.5,
+    "solo": 136,
+    "src": {
+      "audio/110_audio": 48,
+      "douyin": 4,
+      "luyin": 1,
+      "magic": 518,
+      "scene": 26,
+      "ttrjs": 3
+    }
+  },
+  "novel": {
+    "groups": {
+      "foil": 1,
+      "hard": 1,
+      "negative": 110,
+      "other": 36
+    },
+    "n": 148,
+    "overlap": {
+      "exact_learn": 0,
+      "exact_train": 0,
+      "known": 79,
+      "near_learn": 0,
+      "seen_learn": 25,
+      "seen_train": 79
+    },
+    "r05": 9,
+    "s": 282.11,
+    "solo": 6,
+    "src": {
+      "audio/110_audio": 35,
+      "douyin": 4,
+      "luyin": 1,
+      "magic": 80,
+      "scene": 25,
+      "ttrjs": 3
+    }
+  }
+}

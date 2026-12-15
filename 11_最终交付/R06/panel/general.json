@@ -1,0 +1,18 @@
+{
+  "files": {
+    "general.gold.jsonl": "57dcb8bcc47ba82427779a1b46997cf3201f945367ac3f9ec70324d182a0579d",
+    "general.inputs.jsonl": "6c24be5817f19d3d3750ef7f04a81d790a7a175914194820d47977ef93928628"
+  },
+  "n": 600,
+  "negation": 206,
+  "numbers": 178,
+  "seconds": 3001.324,
+  "sources": {
+    "audio/110_audio": 252,
+    "douyin": 5,
+    "luyin": 9,
+    "magic": 243,
+    "scene": 48,
+    "ttrjs": 43
+  }
+}

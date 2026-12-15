@@ -1,0 +1,580 @@
+{
+  "header": {
+    "team": [
+      "训练 · 原声和留白使用同一份完整标签，比较一致性正则",
+      "独立质疑 · 核实稿尾缺失和未提醒错误",
+      "检索 · 跨语境听懂同一义项",
+      "听辨 · 只在本机 127.0.0.1:6016/listen 选做"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段。第二阶段 487 条开发录音，同推理 V5.1 与 F0 分别删除 339 和 330 个字，各有 1 条连续删除至少 6 字。仅为对稿。"
+  },
+  "wait": [
+    "R03_C6probe",
+    "R03_Q19"
+  ],
+  "stages": [
+    {
+      "job": "R03_C6dry",
+      "run": "R03_C6dry",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · C6 · 实机最大微批与梯度测试",
+      "count": "仅训练内，前向和反向，不更新参数",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "核验双臂恢复与损失守恒",
+      "cmd": [
+        "bash",
+        "r3_c6train.sh",
+        "--dry"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "r3_censor_audit.py",
+        "r3_c6probe.py",
+        "r3_c6train.py",
+        "r3_c6train.sh"
+      ],
+      "needs": [
+        "R03_C6probe"
+      ],
+      "require": [
+        "runs/R03_C6dry/summary.json"
+      ]
+    },
+    {
+      "job": "R03_EC0pause",
+      "run": "R03_EC0",
+      "stage": 4,
+      "status": "训练",
+      "task": "R03 · EC0 · 第 2 步恢复演练",
+      "count": "每步 16 对 · 同样的录音、次序与增强",
+      "issue": "偏好稳定但不听原声的答案视为失败",
+      "next": "检查原音和仅移动起点后的真实识别",
+      "cmd": [
+        "bash",
+        "r3_c6train.sh",
+        "EC0",
+        "--pause-at",
+        "2"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "r3_censor_audit.py",
+        "r3_c6probe.py",
+        "r3_c6train.py",
+        "r3_c6train.sh"
+      ],
+      "needs": [
+        "R03_C6dry"
+      ],
+      "require": [
+        "runs/R03_EC0/latest.json",
+        "runs/R03_EC0/best_proxy.json",
+        "runs/R03_EC0/config.json",
+        "runs/R03_EC0/schedule.json",
+        "runs/R03_EC0/paired.json",
+        "runs/R03_EC0/objective.json"
+      ],
+      "updates": 2,
+      "space": 11
+    },
+    {
+      "job": "R03_EC0train",
+      "run": "R03_EC0",
+      "stage": 4,
+      "status": "训练",
+      "task": "R03 · EC0 · 等量对照",
+      "count": "每步 16 对 · 同样的录音、次序与增强",
+      "issue": "偏好稳定但不听原声的答案视为失败",
+      "next": "检查原音和仅移动起点后的真实识别",
+      "cmd": [
+        "bash",
+        "r3_c6train.sh",
+        "EC0",
+        "--resume",
+        "latest"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "r3_censor_audit.py",
+        "r3_c6probe.py",
+        "r3_c6train.py",
+        "r3_c6train.sh"
+      ],
+      "needs": [
+        "R03_EC0pause"
+      ],
+      "require": [
+        "runs/R03_EC0/latest.json",
+        "runs/R03_EC0/best_proxy.json",
+        "runs/R03_EC0/config.json",
+        "runs/R03_EC0/schedule.json",
+        "runs/R03_EC0/paired.json",
+        "runs/R03_EC0/objective.json"
+      ],
+      "updates": 512,
+      "space": 11
+    },
+    {
+      "job": "R03_EC0assess",
+      "run": "R03_EC0_internal",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · EC0 · 同波形、移位与换音对照",
+      "count": "512 对内部核查，父模型可能见过",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "确认是否削弱了声音依赖",
+      "cmd": [
+        "bash",
+        "r3_c6train.sh",
+        "--assess",
+        "EC0"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "r3_censor_audit.py",
+        "r3_c6probe.py",
+        "r3_c6train.py",
+        "r3_c6train.sh"
+      ],
+      "needs": [
+        "R03_EC0train"
+      ],
+      "require": [
+        "runs/R03_EC0_internal/summary.json"
+      ]
+    },
+    {
+      "job": "R03_EC0dev",
+      "run": "R03_EC0_dev_512",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · EC0 · 自然短句和完整长句核对",
+      "count": "487 条开发录音",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "检查长删除与数字退步",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_dev.py",
+        "R03_EC0",
+        "--step",
+        "512"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "r3_censor_audit.py",
+        "r3_c6probe.py",
+        "r3_c6train.py",
+        "r3_c6train.sh"
+      ],
+      "needs": [
+        "R03_EC0train"
+      ],
+      "require": [
+        "runs/R03_EC0_dev_512/summary.json"
+      ]
+    },
+    {
+      "job": "R03_EC1pause",
+      "run": "R03_EC1",
+      "stage": 4,
+      "status": "训练",
+      "task": "R03 · EC1 · 第 2 步恢复演练",
+      "count": "每步 16 对 · 同样的录音、次序与增强",
+      "issue": "偏好稳定但不听原声的答案视为失败",
+      "next": "检查原音和仅移动起点后的真实识别",
+      "cmd": [
+        "bash",
+        "r3_c6train.sh",
+        "EC1",
+        "--pause-at",
+        "2"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "r3_censor_audit.py",
+        "r3_c6probe.py",
+        "r3_c6train.py",
+        "r3_c6train.sh"
+      ],
+      "needs": [
+        "R03_C6dry"
+      ],
+      "require": [
+        "runs/R03_EC1/latest.json",
+        "runs/R03_EC1/best_proxy.json",
+        "runs/R03_EC1/config.json",
+        "runs/R03_EC1/schedule.json",
+        "runs/R03_EC1/paired.json",
+        "runs/R03_EC1/objective.json"
+      ],
+      "updates": 2,
+      "space": 11
+    },
+    {
+      "job": "R03_EC1train",
+      "run": "R03_EC1",
+      "stage": 4,
+      "status": "训练",
+      "task": "R03 · EC1 · 相同声音两种留白，约束后验分歧",
+      "count": "每步 16 对 · 同样的录音、次序与增强",
+      "issue": "偏好稳定但不听原声的答案视为失败",
+      "next": "检查原音和仅移动起点后的真实识别",
+      "cmd": [
+        "bash",
+        "r3_c6train.sh",
+        "EC1",
+        "--resume",
+        "latest"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "r3_censor_audit.py",
+        "r3_c6probe.py",
+        "r3_c6train.py",
+        "r3_c6train.sh"
+      ],
+      "needs": [
+        "R03_EC1pause"
+      ],
+      "require": [
+        "runs/R03_EC1/latest.json",
+        "runs/R03_EC1/best_proxy.json",
+        "runs/R03_EC1/config.json",
+        "runs/R03_EC1/schedule.json",
+        "runs/R03_EC1/paired.json",
+        "runs/R03_EC1/objective.json"
+      ],
+      "updates": 512,
+      "space": 11
+    },
+    {
+      "job": "R03_EC1assess",
+      "run": "R03_EC1_internal",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · EC1 · 同波形、移位与换音对照",
+      "count": "512 对内部核查，父模型可能见过",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "确认是否削弱了声音依赖",
+      "cmd": [
+        "bash",
+        "r3_c6train.sh",
+        "--assess",
+        "EC1"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "r3_censor_audit.py",
+        "r3_c6probe.py",
+        "r3_c6train.py",
+        "r3_c6train.sh"
+      ],
+      "needs": [
+        "R03_EC1train"
+      ],
+      "require": [
+        "runs/R03_EC1_internal/summary.json"
+      ]
+    },
+    {
+      "job": "R03_EC1dev",
+      "run": "R03_EC1_dev_512",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · EC1 · 自然短句和完整长句核对",
+      "count": "487 条开发录音",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "检查长删除与数字退步",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_dev.py",
+        "R03_EC1",
+        "--step",
+        "512"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "r3_censor_audit.py",
+        "r3_c6probe.py",
+        "r3_c6train.py",
+        "r3_c6train.sh"
+      ],
+      "needs": [
+        "R03_EC1train"
+      ],
+      "require": [
+        "runs/R03_EC1_dev_512/summary.json"
+      ]
+    },
+    {
+      "job": "R03_StEC0",
+      "run": "R03_St_EC0",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 留白位置和组批复核 · EC0",
+      "count": "全部合格的短句与 32 条单请求对照",
+      "issue": "组批长度、前置偏移、尾部静音分开比较",
+      "next": "按位置和组批拆开复核",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_stability.py",
+        "--tag",
+        "R03_EC0",
+        "--step",
+        "512",
+        "--scope",
+        "all",
+        "--out",
+        "runs/R03_St_EC0"
+      ],
+      "scripts": [
+        "r3_stability.py",
+        "r3_after.py",
+        "r3_candidates.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_EC0train"
+      ],
+      "require": [
+        "runs/R03_St_EC0/summary.json"
+      ],
+      "progress": "runs/R03_St_EC0/progress.json"
+    },
+    {
+      "job": "R03_StEC1",
+      "run": "R03_St_EC1",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 留白位置和组批复核 · EC1",
+      "count": "全部合格的短句与 32 条单请求对照",
+      "issue": "组批长度、前置偏移、尾部静音分开比较",
+      "next": "按位置和组批拆开复核",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_stability.py",
+        "--tag",
+        "R03_EC1",
+        "--step",
+        "512",
+        "--scope",
+        "all",
+        "--out",
+        "runs/R03_St_EC1"
+      ],
+      "scripts": [
+        "r3_stability.py",
+        "r3_after.py",
+        "r3_candidates.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_EC1train"
+      ],
+      "require": [
+        "runs/R03_St_EC1/summary.json"
+      ],
+      "progress": "runs/R03_St_EC1/progress.json"
+    }
+  ],
+  "hashes": {
+    "r3_cand4.py": "bb73ccd7d09c5f4275a358fa747cd6150c0babea68a8fca01ce7cbf7e78ca837",
+    "r3_split.py": "14e07a5acd67c3cc85002c8ded2de7da514f8720a89796146f52bfcc13672e7f",
+    "r3_uncertainty.py": "71b9a5d16a18c4d6b39093cd34cd62c46565e6b6662ead5952505f8ae38f1039",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_reviewengine.py": "c4e60d35a1ce395b958c4321a8f46347cd96a2703ee2b8ad3947710afcfb691a",
+    "r3_stream.py": "ddb48754daa3353fa2800b5c6135b3a6d589f5932262a31a13aac51192f94297",
+    "r3_train.py": "aa98d4bb1be9165db89dac84f9ba9af7366dc9375cb0ece8d167e3955e7b9ef5",
+    "r3_pairs.py": "113b091e0376a64fedc5a8afb93d2e8b037e039abe4c3a433982872b8fa42846",
+    "r3_censor_audit.py": "078ae9454ec32fac92e4ad7a6fe2b66e2044aa2f13522f0ffa8a63748a47b9f3",
+    "r3_c6probe.py": "37c6e1224bf3dfec047be0f37e7266c916e20f35f50c1435560df9f932e54657",
+    "r3_c6train.py": "a6f90825e9aaba29aae63e582ad01735733bddc5788de69d46fedd9dd4246cea",
+    "r3_c6train.sh": "8dca58ff7d9b3cd75e013f91b0ec0f9f2852b85df114642ec957248683e4dee8",
+    "r3_stability.py": "fd2e6543611acad848f1a1f5caf7b031a5b4e83edc79a54a290286c0f3c6b9ef",
+    "r3_after.py": "3e243639220d0d6de29b6292b662536e669a87a201a60e0bbc4c0446b46cee79",
+    "r3_candidates.py": "a81bd92f84a38f9c9f9c63a6d0f59b16c3ac073018cded77e4fae7a7ae6a312a",
+    "r3_pipeline2.py": "c4c28f55963d26833b1fdd3556529188b7f62b7b1bf183b75091bd030c68900a"
+  }
+}

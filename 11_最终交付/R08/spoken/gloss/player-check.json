@@ -1,0 +1,18 @@
+{
+ "cards": 16,
+ "windows": 3,
+ "denied": 5,
+ "external": 0,
+ "errors": 0,
+ "widths": [
+  375,
+  1200
+ ],
+ "export_checked": true,
+ "muted": true,
+ "stopped": true,
+ "full_recordings": 9,
+ "full_pcm_group_sha256": "f55519346f201af682f049798c0e4272b56a14cdc54f42c1dacbf61676547b42",
+ "partial_recordings": 7,
+ "distinct_registered_examples": 4
+}

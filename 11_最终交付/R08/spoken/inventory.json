@@ -1,0 +1,526 @@
+{
+ "by_source": {
+  "all4": {
+   "final": {
+    "bare_serial": 0,
+    "known_metadata_rows": 870,
+    "letter_tail": 0,
+    "long4": 95,
+    "long8": 5,
+    "n": 891,
+    "number_tail": 891,
+    "parent_dir": [
+     4,
+     0,
+     0
+    ],
+    "parent_prefix": [
+     4,
+     0,
+     0
+    ],
+    "pcm": 891,
+    "proxy30": [
+     194,
+     178,
+     16
+    ],
+    "scripts": 891,
+    "seconds": 1870.93,
+    "shape": [
+     1,
+     0,
+     0
+    ],
+    "speaker_metadata": [
+     4,
+     0,
+     0
+    ]
+   },
+   "locked": 471,
+   "n": 5819,
+   "prior_unassigned": 922,
+   "strict": 1393,
+   "trained": 974,
+   "vocab": {
+    "cold14": {
+     "events": 1,
+     "long4": 0,
+     "n": 1,
+     "types": 1
+    },
+    "factory": {
+     "events": 12,
+     "long4": 0,
+     "n": 12,
+     "types": 9
+    },
+    "foil": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "food": {
+     "events": 5,
+     "long4": 1,
+     "n": 5,
+     "types": 4
+    },
+    "kinship": {
+     "events": 4,
+     "long4": 1,
+     "n": 4,
+     "types": 2
+    },
+    "money": {
+     "events": 7,
+     "long4": 1,
+     "n": 7,
+     "types": 2
+    }
+   }
+  },
+  "douyin": {
+   "final": {
+    "bare_serial": 0,
+    "known_metadata_rows": 189,
+    "letter_tail": 0,
+    "long4": 1,
+    "long8": 0,
+    "n": 196,
+    "number_tail": 196,
+    "parent_dir": [
+     1,
+     0,
+     0
+    ],
+    "parent_prefix": [
+     1,
+     0,
+     0
+    ],
+    "pcm": 196,
+    "proxy30": [
+     36,
+     32,
+     4
+    ],
+    "scripts": 196,
+    "seconds": 207.46,
+    "shape": [
+     1,
+     0,
+     0
+    ],
+    "speaker_metadata": [
+     1,
+     0,
+     0
+    ]
+   },
+   "locked": 80,
+   "n": 874,
+   "prior_unassigned": 204,
+   "strict": 284,
+   "trained": 73,
+   "vocab": {
+    "cold14": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "factory": {
+     "events": 8,
+     "long4": 0,
+     "n": 8,
+     "types": 7
+    },
+    "foil": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "food": {
+     "events": 3,
+     "long4": 0,
+     "n": 3,
+     "types": 3
+    },
+    "kinship": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "money": {
+     "events": 2,
+     "long4": 0,
+     "n": 2,
+     "types": 1
+    }
+   }
+  },
+  "luyin": {
+   "final": {
+    "bare_serial": 0,
+    "known_metadata_rows": 44,
+    "letter_tail": 0,
+    "long4": 13,
+    "long8": 1,
+    "n": 44,
+    "number_tail": 44,
+    "parent_dir": [
+     1,
+     0,
+     0
+    ],
+    "parent_prefix": [
+     1,
+     0,
+     0
+    ],
+    "pcm": 44,
+    "proxy30": [
+     22,
+     21,
+     1
+    ],
+    "scripts": 44,
+    "seconds": 160.26,
+    "shape": [
+     1,
+     0,
+     0
+    ],
+    "speaker_metadata": [
+     1,
+     0,
+     0
+    ]
+   },
+   "locked": 90,
+   "n": 862,
+   "prior_unassigned": 47,
+   "strict": 137,
+   "trained": 119,
+   "vocab": {
+    "cold14": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "factory": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "foil": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "food": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "kinship": {
+     "events": 1,
+     "long4": 1,
+     "n": 1,
+     "types": 1
+    },
+    "money": {
+     "events": 2,
+     "long4": 0,
+     "n": 2,
+     "types": 2
+    }
+   }
+  },
+  "media_both": {
+   "final": {
+    "bare_serial": 0,
+    "known_metadata_rows": 459,
+    "letter_tail": 0,
+    "long4": 63,
+    "long8": 1,
+    "n": 478,
+    "number_tail": 478,
+    "parent_dir": [
+     2,
+     0,
+     0
+    ],
+    "parent_prefix": [
+     2,
+     0,
+     0
+    ],
+    "pcm": 478,
+    "proxy30": [
+     97,
+     88,
+     8
+    ],
+    "scripts": 478,
+    "seconds": 930.13,
+    "shape": [
+     1,
+     0,
+     0
+    ],
+    "speaker_metadata": [
+     2,
+     0,
+     0
+    ]
+   },
+   "locked": 239,
+   "n": 2717,
+   "prior_unassigned": 492,
+   "strict": 731,
+   "trained": 433,
+   "vocab": {
+    "cold14": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "factory": {
+     "events": 11,
+     "long4": 0,
+     "n": 11,
+     "types": 9
+    },
+    "foil": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "food": {
+     "events": 5,
+     "long4": 1,
+     "n": 5,
+     "types": 4
+    },
+    "kinship": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "money": {
+     "events": 2,
+     "long4": 0,
+     "n": 2,
+     "types": 1
+    }
+   }
+  },
+  "scene": {
+   "final": {
+    "bare_serial": 0,
+    "known_metadata_rows": 367,
+    "letter_tail": 0,
+    "long4": 19,
+    "long8": 3,
+    "n": 369,
+    "number_tail": 369,
+    "parent_dir": [
+     1,
+     0,
+     0
+    ],
+    "parent_prefix": [
+     1,
+     0,
+     0
+    ],
+    "pcm": 369,
+    "proxy30": [
+     75,
+     69,
+     7
+    ],
+    "scripts": 369,
+    "seconds": 780.54,
+    "shape": [
+     1,
+     0,
+     0
+    ],
+    "speaker_metadata": [
+     1,
+     0,
+     0
+    ]
+   },
+   "locked": 142,
+   "n": 2240,
+   "prior_unassigned": 383,
+   "strict": 525,
+   "trained": 422,
+   "vocab": {
+    "cold14": {
+     "events": 1,
+     "long4": 0,
+     "n": 1,
+     "types": 1
+    },
+    "factory": {
+     "events": 1,
+     "long4": 0,
+     "n": 1,
+     "types": 1
+    },
+    "foil": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "food": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "kinship": {
+     "events": 3,
+     "long4": 0,
+     "n": 3,
+     "types": 1
+    },
+    "money": {
+     "events": 3,
+     "long4": 1,
+     "n": 3,
+     "types": 1
+    }
+   }
+  },
+  "ttrjs": {
+   "final": {
+    "bare_serial": 0,
+    "known_metadata_rows": 270,
+    "letter_tail": 0,
+    "long4": 62,
+    "long8": 1,
+    "n": 282,
+    "number_tail": 282,
+    "parent_dir": [
+     1,
+     0,
+     0
+    ],
+    "parent_prefix": [
+     1,
+     0,
+     0
+    ],
+    "pcm": 282,
+    "proxy30": [
+     61,
+     56,
+     4
+    ],
+    "scripts": 282,
+    "seconds": 722.67,
+    "shape": [
+     1,
+     0,
+     0
+    ],
+    "speaker_metadata": [
+     1,
+     0,
+     0
+    ]
+   },
+   "locked": 159,
+   "n": 1843,
+   "prior_unassigned": 288,
+   "strict": 447,
+   "trained": 360,
+   "vocab": {
+    "cold14": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "factory": {
+     "events": 3,
+     "long4": 0,
+     "n": 3,
+     "types": 2
+    },
+    "foil": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "food": {
+     "events": 2,
+     "long4": 1,
+     "n": 2,
+     "types": 2
+    },
+    "kinship": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    },
+    "money": {
+     "events": 0,
+     "long4": 0,
+     "n": 0,
+     "types": 0
+    }
+   }
+  }
+ },
+ "license": 95140,
+ "masked": 34580,
+ "strict": 35502,
+ "trained_noncall": 53901,
+ "why": {
+  "douyin": {
+   "duplicate": 1,
+   "reserved_forms": 2,
+   "retained": 196,
+   "self_similar": 1,
+   "train_or_locked_copy": 4
+  },
+  "luyin": {
+   "retained": 44,
+   "sensitive": 2,
+   "train_or_locked_similar": 1
+  },
+  "scene": {
+   "duplicate": 3,
+   "reserved_forms": 2,
+   "retained": 369,
+   "train_or_locked_copy": 7,
+   "train_or_locked_similar": 2
+  },
+  "ttrjs": {
+   "reserved_forms": 5,
+   "retained": 282,
+   "train_or_locked_copy": 1
+  }
+ }
+}

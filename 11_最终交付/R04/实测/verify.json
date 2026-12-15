@@ -1,0 +1,551 @@
+{
+  "all": {
+    "n": 3251,
+    "chars": 66089,
+    "incomplete": 1,
+    "orig": {
+      "error": 12800,
+      "changed": 559,
+      "gain": 219,
+      "loss": 230,
+      "broke": 16,
+      "exact": 632,
+      "unmatched": 55,
+      "conf": 0,
+      "negmiss": 145,
+      "negadd": 174,
+      "nummiss": 250,
+      "numadd": 292
+    },
+    "guard": {
+      "error": 12762,
+      "changed": 0,
+      "gain": 0,
+      "loss": 0,
+      "broke": 0,
+      "exact": 631,
+      "unmatched": 50,
+      "conf": 0,
+      "negmiss": 143,
+      "negadd": 162,
+      "nummiss": 223,
+      "numadd": 258
+    },
+    "f1": {
+      "error": 12606,
+      "changed": 2039,
+      "gain": 851,
+      "loss": 838,
+      "broke": 147,
+      "exact": 620,
+      "unmatched": 57,
+      "conf": 0,
+      "negmiss": 146,
+      "negadd": 158,
+      "nummiss": 238,
+      "numadd": 286
+    },
+    "safe": {
+      "error": 12748,
+      "changed": 39,
+      "gain": 21,
+      "loss": 14,
+      "broke": 1,
+      "exact": 632,
+      "unmatched": 51,
+      "conf": 0,
+      "negmiss": 143,
+      "negadd": 162,
+      "nummiss": 223,
+      "numadd": 258
+    },
+    "alltargets": {
+      "orig": {
+        "hits": 276,
+        "events": 331,
+        "types": 43,
+        "micro": 0.8338368580060423,
+        "macro": 0.6502187106496395
+      },
+      "guard": {
+        "hits": 277,
+        "events": 331,
+        "types": 43,
+        "micro": 0.8368580060422961,
+        "macro": 0.6616661845870896
+      },
+      "f1": {
+        "hits": 279,
+        "events": 331,
+        "types": 43,
+        "micro": 0.8429003021148036,
+        "macro": 0.7020181331773364
+      },
+      "safe": {
+        "hits": 279,
+        "events": 331,
+        "types": 43,
+        "micro": 0.8429003021148036,
+        "macro": 0.6709685101684849
+      },
+      "paired": {
+        "gain": 2,
+        "loss": 0,
+        "delta_micro": 0.006042296072507553,
+        "delta_macro": 0.009302325581395349,
+        "micro_row95": [
+          0.0,
+          0.015432098765432098
+        ],
+        "macro_word95": [
+          0.0,
+          0.02790697674418605
+        ]
+      }
+    },
+    "yubao": {
+      "orig": {
+        "hits": 138,
+        "events": 184,
+        "types": 35,
+        "micro": 0.75,
+        "macro": 0.6465661589872116
+      },
+      "guard": {
+        "hits": 138,
+        "events": 184,
+        "types": 35,
+        "micro": 0.75,
+        "macro": 0.6462486986697513
+      },
+      "f1": {
+        "hits": 140,
+        "events": 184,
+        "types": 35,
+        "micro": 0.7608695652173914,
+        "macro": 0.6959197352355246
+      },
+      "safe": {
+        "hits": 140,
+        "events": 184,
+        "types": 35,
+        "micro": 0.7608695652173914,
+        "macro": 0.6576772700983227
+      },
+      "paired": {
+        "gain": 2,
+        "loss": 0,
+        "delta_micro": 0.010869565217391304,
+        "delta_macro": 0.011428571428571429,
+        "micro_row95": [
+          0.0,
+          0.027777777777777776
+        ],
+        "macro_word95": [
+          0.0,
+          0.03428571428571429
+        ]
+      }
+    },
+    "changed_ids": [
+      "validation-464",
+      "validation-4538",
+      "validation-5916",
+      "validation-4619",
+      "validation-5853",
+      "validation-2529",
+      "validation-6027",
+      "validation-2535",
+      "validation-5500",
+      "validation-5222",
+      "validation-5491",
+      "validation-3924",
+      "validation-5459",
+      "validation-5843",
+      "validation-4565",
+      "validation-5645",
+      "validation-160",
+      "validation-3724",
+      "validation-4356",
+      "validation-1161",
+      "validation-675",
+      "validation-5936",
+      "validation-1772",
+      "validation-2627",
+      "validation-2575",
+      "validation-5162",
+      "validation-6110",
+      "validation-416",
+      "validation-715",
+      "validation-5802",
+      "validation-5790",
+      "validation-2877",
+      "validation-6167",
+      "validation-457",
+      "validation-4924",
+      "validation-3645",
+      "validation-6059",
+      "validation-4835",
+      "validation-4674"
+    ]
+  },
+  "phone": {
+    "n": 252,
+    "chars": 4046,
+    "incomplete": 1,
+    "orig": {
+      "error": 1685,
+      "changed": 56,
+      "gain": 16,
+      "loss": 23,
+      "broke": 0,
+      "exact": 17,
+      "unmatched": 9,
+      "conf": 0,
+      "negmiss": 20,
+      "negadd": 16,
+      "nummiss": 50,
+      "numadd": 48
+    },
+    "guard": {
+      "error": 1674,
+      "changed": 0,
+      "gain": 0,
+      "loss": 0,
+      "broke": 0,
+      "exact": 16,
+      "unmatched": 10,
+      "conf": 0,
+      "negmiss": 21,
+      "negadd": 15,
+      "nummiss": 42,
+      "numadd": 40
+    },
+    "f1": {
+      "error": 1650,
+      "changed": 200,
+      "gain": 77,
+      "loss": 79,
+      "broke": 6,
+      "exact": 15,
+      "unmatched": 8,
+      "conf": 0,
+      "negmiss": 20,
+      "negadd": 15,
+      "nummiss": 46,
+      "numadd": 56
+    },
+    "safe": {
+      "error": 1674,
+      "changed": 0,
+      "gain": 0,
+      "loss": 0,
+      "broke": 0,
+      "exact": 16,
+      "unmatched": 10,
+      "conf": 0,
+      "negmiss": 21,
+      "negadd": 15,
+      "nummiss": 42,
+      "numadd": 40
+    },
+    "alltargets": {
+      "orig": {
+        "hits": 21,
+        "events": 35,
+        "types": 20,
+        "micro": 0.6,
+        "macro": 0.5066666666666666
+      },
+      "guard": {
+        "hits": 22,
+        "events": 35,
+        "types": 20,
+        "micro": 0.6285714285714286,
+        "macro": 0.5316666666666665
+      },
+      "f1": {
+        "hits": 23,
+        "events": 35,
+        "types": 20,
+        "micro": 0.6571428571428571,
+        "macro": 0.5691666666666666
+      },
+      "safe": {
+        "hits": 22,
+        "events": 35,
+        "types": 20,
+        "micro": 0.6285714285714286,
+        "macro": 0.5316666666666665
+      },
+      "paired": {
+        "gain": 0,
+        "loss": 0,
+        "delta_micro": 0.0,
+        "delta_macro": 0.0,
+        "micro_row95": [
+          0.0,
+          0.0
+        ],
+        "macro_word95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "yubao": {
+      "orig": {
+        "hits": 14,
+        "events": 23,
+        "types": 14,
+        "micro": 0.6086956521739131,
+        "macro": 0.5238095238095238
+      },
+      "guard": {
+        "hits": 14,
+        "events": 23,
+        "types": 14,
+        "micro": 0.6086956521739131,
+        "macro": 0.5238095238095238
+      },
+      "f1": {
+        "hits": 14,
+        "events": 23,
+        "types": 14,
+        "micro": 0.6086956521739131,
+        "macro": 0.5416666666666666
+      },
+      "safe": {
+        "hits": 14,
+        "events": 23,
+        "types": 14,
+        "micro": 0.6086956521739131,
+        "macro": 0.5238095238095238
+      },
+      "paired": {
+        "gain": 0,
+        "loss": 0,
+        "delta_micro": 0.0,
+        "delta_macro": 0.0,
+        "micro_row95": [
+          0.0,
+          0.0
+        ],
+        "macro_word95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "other": {
+    "n": 2999,
+    "chars": 62043,
+    "incomplete": 0,
+    "orig": {
+      "error": 11115,
+      "changed": 503,
+      "gain": 203,
+      "loss": 207,
+      "broke": 16,
+      "exact": 615,
+      "unmatched": 46,
+      "conf": 0,
+      "negmiss": 125,
+      "negadd": 158,
+      "nummiss": 200,
+      "numadd": 244
+    },
+    "guard": {
+      "error": 11088,
+      "changed": 0,
+      "gain": 0,
+      "loss": 0,
+      "broke": 0,
+      "exact": 615,
+      "unmatched": 40,
+      "conf": 0,
+      "negmiss": 122,
+      "negadd": 147,
+      "nummiss": 181,
+      "numadd": 218
+    },
+    "f1": {
+      "error": 10956,
+      "changed": 1839,
+      "gain": 774,
+      "loss": 759,
+      "broke": 141,
+      "exact": 605,
+      "unmatched": 49,
+      "conf": 0,
+      "negmiss": 126,
+      "negadd": 143,
+      "nummiss": 192,
+      "numadd": 230
+    },
+    "safe": {
+      "error": 11074,
+      "changed": 39,
+      "gain": 21,
+      "loss": 14,
+      "broke": 1,
+      "exact": 616,
+      "unmatched": 41,
+      "conf": 0,
+      "negmiss": 122,
+      "negadd": 147,
+      "nummiss": 181,
+      "numadd": 218
+    },
+    "alltargets": {
+      "orig": {
+        "hits": 255,
+        "events": 296,
+        "types": 28,
+        "micro": 0.8614864864864865,
+        "macro": 0.7772817302752817
+      },
+      "guard": {
+        "hits": 255,
+        "events": 296,
+        "types": 28,
+        "micro": 0.8614864864864865,
+        "macro": 0.7769676193847427
+      },
+      "f1": {
+        "hits": 256,
+        "events": 296,
+        "types": 28,
+        "micro": 0.8648648648648649,
+        "macro": 0.8375900330835846
+      },
+      "safe": {
+        "hits": 257,
+        "events": 296,
+        "types": 28,
+        "micro": 0.8682432432432432,
+        "macro": 0.7912533336704569
+      },
+      "paired": {
+        "gain": 2,
+        "loss": 0,
+        "delta_micro": 0.006756756756756757,
+        "delta_macro": 0.014285714285714287,
+        "micro_row95": [
+          0.0,
+          0.01718213058419244
+        ],
+        "macro_word95": [
+          0.0,
+          0.042857142857142864
+        ]
+      }
+    },
+    "yubao": {
+      "orig": {
+        "hits": 124,
+        "events": 161,
+        "types": 24,
+        "micro": 0.7701863354037267,
+        "macro": 0.7429390816155522
+      },
+      "guard": {
+        "hits": 124,
+        "events": 161,
+        "types": 24,
+        "micro": 0.7701863354037267,
+        "macro": 0.7424761186525893
+      },
+      "f1": {
+        "hits": 126,
+        "events": 161,
+        "types": 24,
+        "micro": 0.782608695652174,
+        "macro": 0.8179283978548684
+      },
+      "safe": {
+        "hits": 126,
+        "events": 161,
+        "types": 24,
+        "micro": 0.782608695652174,
+        "macro": 0.7591427853192559
+      },
+      "paired": {
+        "gain": 2,
+        "loss": 0,
+        "delta_micro": 0.012422360248447204,
+        "delta_macro": 0.016666666666666666,
+        "micro_row95": [
+          0.0,
+          0.03184713375796178
+        ],
+        "macro_word95": [
+          0.0,
+          0.05000000000000001
+        ]
+      }
+    }
+  },
+  "negatives": {
+    "n": 2968,
+    "chars": 58788,
+    "incomplete": 1,
+    "orig": {
+      "error": 11300,
+      "changed": 489,
+      "gain": 197,
+      "loss": 196,
+      "broke": 12,
+      "exact": 609,
+      "unmatched": 42,
+      "conf": 0,
+      "negmiss": 132,
+      "negadd": 154,
+      "nummiss": 228,
+      "numadd": 276
+    },
+    "guard": {
+      "error": 11315,
+      "changed": 0,
+      "gain": 0,
+      "loss": 0,
+      "broke": 0,
+      "exact": 604,
+      "unmatched": 39,
+      "conf": 0,
+      "negmiss": 128,
+      "negadd": 147,
+      "nummiss": 202,
+      "numadd": 243
+    },
+    "f1": {
+      "error": 11154,
+      "changed": 1833,
+      "gain": 766,
+      "loss": 753,
+      "broke": 139,
+      "exact": 593,
+      "unmatched": 41,
+      "conf": 0,
+      "negmiss": 135,
+      "negadd": 146,
+      "nummiss": 214,
+      "numadd": 270
+    },
+    "safe": {
+      "error": 11299,
+      "changed": 30,
+      "gain": 17,
+      "loss": 10,
+      "broke": 0,
+      "exact": 605,
+      "unmatched": 39,
+      "conf": 0,
+      "negmiss": 128,
+      "negadd": 147,
+      "nummiss": 202,
+      "numadd": 243
+    }
+  }
+}

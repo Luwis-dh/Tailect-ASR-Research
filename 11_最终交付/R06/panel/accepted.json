@@ -1,0 +1,258 @@
+{
+  "上学": {
+    "covered": 0,
+    "rules": null
+  },
+  "下午": {
+    "covered": 0,
+    "rules": null
+  },
+  "什么时候": {
+    "covered": 5,
+    "rules": "啥时候|何时"
+  },
+  "今天": {
+    "covered": 0,
+    "rules": "今日"
+  },
+  "今年": {
+    "covered": 0,
+    "rules": null
+  },
+  "休息": {
+    "covered": 0,
+    "rules": null
+  },
+  "做梦": {
+    "covered": 0,
+    "rules": null
+  },
+  "做饭": {
+    "covered": 0,
+    "rules": "烧饭|煮饭"
+  },
+  "半夜": {
+    "covered": 0,
+    "rules": null
+  },
+  "厨师": {
+    "covered": 0,
+    "rules": null
+  },
+  "去年": {
+    "covered": 0,
+    "rules": null
+  },
+  "名字": {
+    "covered": 0,
+    "rules": null
+  },
+  "味道": {
+    "covered": 0,
+    "rules": null
+  },
+  "哥哥": {
+    "covered": 0,
+    "rules": null
+  },
+  "回来": {
+    "covered": 0,
+    "rules": null
+  },
+  "地震": {
+    "covered": 0,
+    "rules": null
+  },
+  "垃圾": {
+    "covered": 0,
+    "rules": null
+  },
+  "外面": {
+    "covered": 0,
+    "rules": null
+  },
+  "天气": {
+    "covered": 0,
+    "rules": null
+  },
+  "太阳": {
+    "covered": 0,
+    "rules": null
+  },
+  "头发": {
+    "covered": 0,
+    "rules": null
+  },
+  "女人": {
+    "covered": 0,
+    "rules": null
+  },
+  "女儿": {
+    "covered": 1,
+    "rules": "闺女"
+  },
+  "姐姐": {
+    "covered": 0,
+    "rules": null
+  },
+  "学校": {
+    "covered": 0,
+    "rules": null
+  },
+  "容易": {
+    "covered": 0,
+    "rules": null
+  },
+  "对面": {
+    "covered": 0,
+    "rules": null
+  },
+  "小孩": {
+    "covered": 101,
+    "rules": "孩子|儿童"
+  },
+  "师傅": {
+    "covered": 1,
+    "rules": "师父"
+  },
+  "帽子": {
+    "covered": 0,
+    "rules": null
+  },
+  "干什么": {
+    "covered": 33,
+    "rules": "干嘛|干啥|做什么"
+  },
+  "开玩笑": {
+    "covered": 1,
+    "rules": "说笑"
+  },
+  "徒弟": {
+    "covered": 0,
+    "rules": null
+  },
+  "忘记": {
+    "covered": 0,
+    "rules": null
+  },
+  "手指": {
+    "covered": 0,
+    "rules": null
+  },
+  "打工": {
+    "covered": 0,
+    "rules": "务工"
+  },
+  "指甲": {
+    "covered": 0,
+    "rules": null
+  },
+  "放学": {
+    "covered": 0,
+    "rules": null
+  },
+  "明天": {
+    "covered": 2,
+    "rules": "明日"
+  },
+  "朋友": {
+    "covered": 0,
+    "rules": null
+  },
+  "母亲": {
+    "covered": 79,
+    "rules": "妈妈|他妈|我妈|老妈"
+  },
+  "水果": {
+    "covered": 0,
+    "rules": null
+  },
+  "水泥": {
+    "covered": 0,
+    "rules": null
+  },
+  "炒菜": {
+    "covered": 0,
+    "rules": null
+  },
+  "热水": {
+    "covered": 0,
+    "rules": null
+  },
+  "父亲": {
+    "covered": 32,
+    "rules": "爸爸|他爸|我爸|老爸"
+  },
+  "父母": {
+    "covered": 20,
+    "rules": "爸妈|爹妈|父亲和母亲|妈妈和爸爸|爸爸和妈妈"
+  },
+  "爸爸": {
+    "covered": 32,
+    "rules": "父亲|他爸|我爸|老爸"
+  },
+  "生日": {
+    "covered": 0,
+    "rules": null
+  },
+  "生气": {
+    "covered": 0,
+    "rules": null
+  },
+  "相亲": {
+    "covered": 0,
+    "rules": null
+  },
+  "眼睛": {
+    "covered": 0,
+    "rules": null
+  },
+  "筷子": {
+    "covered": 0,
+    "rules": null
+  },
+  "老鼠": {
+    "covered": 0,
+    "rules": null
+  },
+  "肚子": {
+    "covered": 0,
+    "rules": null
+  },
+  "背后": {
+    "covered": 0,
+    "rules": null
+  },
+  "苹果": {
+    "covered": 0,
+    "rules": null
+  },
+  "裤子": {
+    "covered": 0,
+    "rules": null
+  },
+  "认识": {
+    "covered": 0,
+    "rules": null
+  },
+  "讨厌": {
+    "covered": 0,
+    "rules": null
+  },
+  "进去": {
+    "covered": 0,
+    "rules": null
+  },
+  "随便": {
+    "covered": 0,
+    "rules": null
+  },
+  "难过": {
+    "covered": 8,
+    "rules": "伤心"
+  },
+  "面条": {
+    "covered": 0,
+    "rules": null
+  }
+}

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';media-src data:;style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>天台话 R06｜把一个词放回句子里听</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1e9;color:#152e2b;font:17px/1.68 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1090px;margin:auto;padding:32px 24px 58px}
+header,.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header,.tag{font-size:14px;color:#895332;letter-spacing:.04em}
+h1{font:700 clamp(28px,4.2vw,42px)/1.25 serif;margin:22px 0 10px}
+p,h2,h3{margin:8px 0}h2{font-size:22px}h3{font-size:16px}strong{color:#18504b}
+.layout{display:grid;grid-template-columns:205px minmax(0,1fr);gap:22px;margin-top:23px}
+section,aside,article{border-radius:16px;min-width:0}section{background:#fff;border:1px solid #d4ded7;padding:clamp(14px,2vw,25px)}
+select,button{font:inherit;font-size:15px;cursor:pointer;border:1px solid #94b3a7;border-radius:9px;padding:8px 12px;color:inherit;background:white;max-width:100%}
+button:hover{border-color:#15594d;background:#f0f8f2}button[aria-pressed=true],.main,.main:hover{background:#135848;color:white;border-color:#135848}
+nav{display:grid;gap:5px}nav button{width:100%;text-align:left;padding:8px 10px;background:transparent;border-color:transparent}
+nav small{font-variant-numeric:tabular-nums;margin-right:11px}aside p{border-bottom:1px solid #d1d7cc;padding:6px 9px}
+#choose{display:none}.pair{display:grid;grid-template-columns:1fr 1.65fr;gap:14px;margin:10px 0 15px}
+article{background:#eef4f0;padding:12px 16px}audio{width:100%;height:44px;display:block;margin:12px 0 5px}
+.sub,footer{font-size:14px;color:#4d6760}.row{display:grid;grid-template-columns:115px minmax(0,1fr);gap:10px;border-top:1px solid #d6e1da;padding:10px 0;overflow-wrap:anywhere}
+.row strong{font-size:15px}#obs,#note{background:#fbf3e4;border-radius:10px;color:#71401b;padding:12px 16px;margin:13px 0}
+details{margin-top:16px}summary{cursor:pointer;color:#155748;font-weight:600}
+details p{font-size:15px}footer{margin-top:18px}
+@media(max-width:830px){.layout{grid-template-columns:minmax(0,1fr);gap:10px}#choose{display:block;width:100%}aside{display:none}}
+@media(max-width:570px){main{padding:22px 14px 42px}.pair{grid-template-columns:1fr}.row{grid-template-columns:minmax(0,1fr);gap:1px}.bar button{font-size:14px;padding:7px 10px}h2{font-size:19px}}
+</style>
+<main><header>TAILECT · 单词专项 <span>R06 研究分支 / 本机私用</span></header>
+<h1>把一个词放回句子里听</h1>
+<p>录音里的一个词，换人说、连着说，还能听懂吗？先听单词和原句，再比较三份译文。展开最后的七路对照，看看拿掉这个词或故意配错以后，识别结果会怎样。</p>
+<p class="sub">这12条是看过结果后挑出的例子。D 是开发例，R 是新增留出组。Tutor 是在 V5.1 上单独测试的词音分支。这里不代表已发布的 R06 整体效果。</p>
+<div class="layout">
+<aside><p class="tag">开发例 · 2 句</p><nav id="dev"></nav><p class="tag">留出复盘 · 10 句</p><nav id="hold"></nav></aside>
+<select id="choose" aria-label="切换原句"></select>
+<section><div class="bar"><h2 id="title"></h2><span class="tag" id="source"></span></div>
+<div class="pair">
+<article><strong>01　原录孤词</strong><audio controls id="q" preload="metadata"></audio></article>
+<article><strong>02　进入句子</strong><audio controls id="s" preload="metadata"></audio></article>
+</div>
+<div class="bar"><button class="main" id="both">单词 → 句中连听</button><button id="slow">慢听句中 0.8×</button><button id="answer" aria-expanded="false">核对三版译文</button></div>
+<p id="hint" class="sub"></p>
+<div id="results" hidden>
+<h3>第一轮 · 同一条录音</h3>
+<div id="lines"></div><p id="note"></p>
+<p class="sub">“词义全错位”保留声音条目，把全部64个词对应的文字向量循环错开一位。即使译文仍对，也不能直接认定原词的文字向量必不可少。</p>
+<details id="more"><summary>进一步看同一批的七路对照</summary>
+<p>把同一句复制七份同时识别。单独比较下面七份结果。同批关闭分支的译文可能与第一轮 V5.1 有差别，全开结果也可能变化。</p>
+<p id="how" class="sub"></p><div id="abl"></div><p id="obs"></p></details></div>
+</section>
+</div>
+<footer>单词去掉两端静音并调平音量，句子保留原速，D02 仅播放后半句。近音记号只表示初次听感。称谓和省音请结合当地语境核对。此页内嵌授权原声，没有联网功能，请勿转发。</footer>
+</main>
+<script>
+const cases=__PACK__, $=x=>document.getElementById(x),q=$('q'),s=$('s');
+let j=0,seq=false;
+const tabs=cases.map((c,i)=>{
+ const b=document.createElement('button'),k=document.createElement('small');k.textContent=c.key;b.append(k,c.title);
+ b.onclick=()=>load(i);$(c.part==='dev'?'dev':'hold').append(b);
+ const o=document.createElement('option');o.textContent=c.key+'　'+c.title;$('choose').append(o);return b
+});
+function lines(node,names,values){
+ const el=$(node);el.replaceChildren();
+ names.forEach((k,i)=>{const r=document.createElement('div'),a=document.createElement('strong'),b=document.createElement('span');r.className='row';a.textContent=k;b.textContent=values[i]||'（空）';r.append(a,b);el.append(r)})
+}
+function reveal(on){$('results').hidden=!on;$('answer').setAttribute('aria-expanded',String(on));$('answer').textContent=on?'收起译文':'核对三版译文';$('more').open=false}
+function load(i){
+ j=i;seq=false;s.pause();q.pause();q.playbackRate=s.playbackRate=1;const z=cases[i];
+ $('choose').selectedIndex=i;tabs.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));reveal(false);
+ $('source').textContent=(z.part==='dev'?'开发':'留出')+' · '+z.source+' · '+z.id;
+ $('title').textContent=z.key+'　'+z.word+'　'+z.title;
+ q.src='data:audio/wav;base64,'+z.query;s.src='data:audio/wav;base64,'+z.sentence;
+ $('hint').textContent='单词听感约 '+z.qform+'，句中约 '+z.sform+'。连听时第二段从关键词附近开始。';
+ lines('lines',['参考稿','V5.1','Tutor','词义全错位'],[z.ref,...z.text]);$('note').textContent=z.note;
+ $('how').textContent='只留一个条目时，以“'+z.word+'”为目标，另外两路分别改用“'+z.other+'”的声音或文字向量。删词一项仅取消目标，其他条目仍可用。';
+ lines('abl',['关闭分支','全部启用','删掉当前词','只留当前词','只换声音','只换词义','全开再现'],z.seven);$('obs').textContent=z.obs;
+}
+function play(e,pos,rate){
+ const go=()=>{e.currentTime=pos;e.playbackRate=rate;e.play().catch(err=>{if(err.name!=='AbortError')$('hint').textContent='请在音频条上直接点播放。'})};
+ if(e.readyState>=1)go();else e.addEventListener('loadedmetadata',go,{once:true})
+}
+q.onplay=()=>s.pause();s.onplay=()=>q.pause();
+q.onended=()=>{if(seq){seq=false;play(s,cases[j].cue,1)}};
+$('both').onclick=()=>{seq=true;s.pause();play(q,0,1)};
+$('slow').onclick=()=>{seq=false;q.pause();play(s,cases[j].cue,.8)};
+$('answer').onclick=()=>reveal($('results').hidden);
+$('choose').onchange=()=>load($('choose').selectedIndex);load(0);
+</script></html>

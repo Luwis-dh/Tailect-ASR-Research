@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>先听再对照 · 天台话听记</title>
+<style>
+:root{--paper:#f6f4ed;--ink:#19382f;--dim:#50665c;--accent:#0d6854;--cream:#fffefa;--edge:#d6ded4;--amber:#aa491d;--green:#e0f0e4;--serif:"Source Han Serif SC","Songti SC","STSong","SimSun",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink)}
+button,input,textarea,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{border:1px solid var(--edge);border-radius:9px;padding:.52rem 1rem;background:var(--cream);line-height:1.55}
+button:hover:not(:disabled),button[aria-pressed=true]{background:var(--green);border-color:var(--accent)}
+button.active{font-weight:700;color:white;background:var(--accent);border-color:var(--accent)}
+button.active:hover:not(:disabled){color:#fff;background:#154939}
+button:disabled{opacity:.48;cursor:default}
+button:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e2ab3c;outline-offset:3px}
+button.plain{border:0;background:none;padding:.32rem .2rem;font-size:14px;color:var(--accent)}
+button.plain:hover:not(:disabled){text-decoration:underline;background:none}
+button.stop{color:var(--amber)}
+.wrap{max-width:930px;margin:auto;padding:0 24px}
+header{border-bottom:1px solid var(--edge);background:#fffefa}
+header .wrap,.bar,.line,.forward,.tasks,.status,.pair{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header .wrap{min-height:68px;justify-content:space-between;padding-block:10px}
+header b{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.04em}
+header svg{width:34px;height:34px}
+main{padding-top:24px}
+h1{font:700 clamp(27px,4vw,40px)/1.35 var(--serif);letter-spacing:.025em;margin:0 0 .3em}
+h2,h3,p{margin:.5em 0}
+h2{font-size:1.17rem}
+h3{font-weight:650;font-size:1.05rem}
+span.small,.small,footer{color:var(--dim);font-size:.9rem}
+.intro{padding-top:24px}
+.tasks{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:18px 0 16px}
+.tasks div{font-size:14px;border-top:3px solid #d6ded4;color:#66756c;padding:6px 0 0}
+.tasks div.now{color:var(--accent);font-weight:700;border-color:var(--accent)}
+.tasks div.was{color:#496653;border-color:#9ab8a7}
+.bar{justify-content:space-between;margin-top:18px}
+.bar strong{font-variant-numeric:tabular-nums;font-size:1.11rem}
+section{background:var(--cream);border:1px solid var(--edge);border-radius:15px;padding:20px 24px;margin:0 0 14px}
+.status{justify-content:space-between}
+select{border:1px solid var(--edge);border-radius:8px;background:#fffefa;font-size:.92rem;padding:6px 10px}
+.audio{background:#f0f4ec;border:1px solid #dce7dc;border-radius:12px;display:flex;align-items:center;gap:14px;padding:12px 14px;margin:12px 0}
+.audio .play{background:var(--ink);border:0;min-width:80px;color:white;font-size:.92rem}
+.audio .play:hover{background:var(--accent)}
+.wavebox{flex:1;min-width:64px;position:relative;height:56px}
+.wavebox canvas,.wavebox input{width:100%;height:100%;display:block;position:absolute;inset:0;margin:0}
+.wavebox input{appearance:none;background:none;cursor:pointer}
+.wavebox input::-webkit-slider-thumb{appearance:none;width:3px;height:44px;border-radius:3px;background:var(--amber)}
+.wavebox input::-moz-range-thumb{width:3px;height:44px;background:var(--amber)}
+.wavebox input::-moz-range-track{background:none}
+.audio .title{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:13px;color:var(--dim);text-align:center}
+.audio time{font:12px/1.5 monospace;white-space:nowrap;color:var(--dim);font-variant-numeric:tabular-nums}
+textarea{width:100%;padding:11px 12px;resize:vertical;display:block;margin:6px 0;border:1px solid #bdd0c2;border-radius:9px;line-height:1.58;background:white}
+label{font-weight:600}
+label small,.meta{font-weight:400;font-size:.9rem;color:var(--dim)}
+.forward{justify-content:space-between;margin-top:14px}
+.options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;padding:7px 0}
+.options button{padding:.58em .25em}
+.action{padding:.55rem 1.4rem}
+.typed{overflow-wrap:anywhere;font-size:.9rem;color:var(--dim)}
+.concept{font:700 28px/1.4 var(--serif);display:inline-block;letter-spacing:.07em;padding:1px 6px;background:#f8ecca}
+#answer{border-color:#aecbb7;background:#f9fff9}
+.note{font-size:1.11rem;line-height:1.8}
+.meta{overflow-wrap:anywhere}
+.chip{background:#e4f0e8;padding:3px 9px;border-radius:6px;color:#18533c;font-size:.85rem}
+.chip.warn{color:#94441d;background:#f9ead8}
+blockquote{margin:1em 0;padding:.55em .9em;border-left:3px solid #a9bfa9;color:#45594c;background:#f1f5ef}
+details{font-size:14px;color:var(--dim);margin-top:9px}
+summary{cursor:pointer;color:var(--accent)}
+footer{padding:16px 0 30px}
+footer p{margin:.25em 0}
+.hide,[hidden]{display:none!important}
+#error{background:#fdf0e1;color:#6f2f17;padding:9px 16px;border-radius:8px;overflow-wrap:anywhere}
+#count{font-variant-numeric:tabular-nums}
+@media(max-width:620px){
+.wrap{padding-inline:14px}.intro{padding-top:14px}header .wrap{gap:8px}header svg{width:26px;height:26px}
+header b{font-size:14px}header button{font-size:13px;padding:6px}.bar{gap:8px;margin-top:12px}
+.tasks{gap:4px;margin:10px 0}.tasks div{font-size:13px}section{padding:12px 13px}
+.audio{gap:8px;padding:8px 9px;display:grid;grid-template-columns:72px 1fr;grid-template-rows:1fr auto}
+.audio .title{grid-row:1/3;font-size:12px}.audio .play{min-width:64px;padding:.48rem .52rem}
+.audio time{grid-column:2/3;text-align:right}.wavebox{height:42px}
+.options{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.forward{gap:8px}.small,footer{font-size:13px}
+main{padding-top:0}.action{padding:8px 12px}.note{font-size:1rem}.line{gap:8px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<b><svg aria-hidden="true" viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#0d6854"/><path stroke="#f6f4ed" stroke-width="2.5" stroke-linecap="round" d="M7 14v6m5-11v16m5-20v24m5-18v12m5-9v6"/></svg>天台话听记</b>
+<div class="line"><button id="save">导出听记</button><button id="close" class="plain stop">结束</button></div>
+</div></header>
+<main class="wrap">
+<div class="intro">
+<h1>先听一句，再对照词音</h1>
+<p class="small">先按自己的理解记一笔。听不清也可以保留疑问。揭示后可换一条有关联的录音，比较声音和用法。</p>
+</div>
+<div id="error" role="alert" hidden></div>
+<div id="desk" hidden>
+<div class="bar"><strong id="place"></strong><span id="count" class="small" aria-live="polite"></span>
+<div class="line"><button class="plain" id="prev">上一条</button><button class="plain" id="next">下一条</button></div></div>
+<div class="tasks" aria-label="听记步骤"><div>1 听原句</div><div>2 比声音</div><div>3 辨词义</div><div>4 看听记</div></div>
+<section>
+<div class="status"><h2 id="heading">听这一段原话</h2>
+<label class="small">速度 <select id="speed"><option value="1">原速</option><option value=".8">0.8 倍</option><option value=".65">0.65 倍</option></select></label></div>
+<div id="tracks"></div>
+<div id="stage0">
+<label for="heard">你听到了什么 <small>可选</small></label>
+<textarea rows="2" id="heard" placeholder="可写近音、意思，或你拿不准的地方" maxlength="1200"></textarea>
+<div class="forward"><span class="small">先听原句，暂时不看词。</span><button class="active action" id="step1">再听词音</button></div>
+</div>
+<p id="prior" class="typed" hidden></p>
+<div id="stage1" hidden>
+<h3>在原句里听到相近的发音了吗？</h3>
+<div class="options" id="soundChoices">
+<button>很接近</button><button>部分相似</button><button>没听到</button><button>拿不准</button>
+</div>
+<div class="forward"><span class="small">先凭声音判断，意思稍后再看。</span><button class="active action" id="step2">对照词义</button></div>
+</div>
+<div id="stage2" hidden>
+<h3>示范音的登记词是 <span id="target" class="concept"></span></h3>
+<p>在这段话里，它表达的是同一个意思吗？</p>
+<div class="options" id="senseChoices"><button>同一个意思</button><button>意思不同</button><button>没有这个词</button><button>无法判断</button></div>
+<div class="forward"><span class="small">提交后保留最初判断。</span><button class="active action" id="step3">查看旧听记</button></div>
+</div>
+<div id="shortcuts" class="forward"><button class="plain" id="quick">直接对照，跳过独立听记</button><span class="small" id="prompted"></span></div>
+</section>
+<section id="answer" hidden>
+<div class="line"><span id="concept" class="concept"></span><span id="kind" class="chip"></span><span class="chip" id="sound"></span></div>
+<p class="note" id="explain"></p>
+<blockquote id="rough"></blockquote>
+<p class="small" id="previous"></p>
+<div id="extras"></div><p id="extraNote" class="small"></p>
+<label for="comment">你的补充或纠正 <small>可选</small></label>
+<textarea id="comment" maxlength="1200" rows="2" placeholder="本地人会怎么说？哪一处听记可能有误？"></textarea>
+<details><summary>查看材料出处与限制</summary><p id="trace" class="meta"></p><p>摘自以往授权材料。旧听记由 AI 辅助整理，音节仅为近似记录。部分题目在历史试验后选取，不能用来推算自然对话准确率。</p></details>
+<div class="forward"><button id="related">听关联片段</button><button id="fresh" class="active">下一条未听录音</button></div>
+<p class="small">听关联片段会留下“有提示”标记，不会混入未提示的判断。</p>
+</section>
+<footer><p>仅供获授权的本机核听。音频取自已有的私有文件，不含电话录音。</p>
+<p>听记只保存在当前页面。关闭前可导出，不含原声。前 18 组为挑选的对比例，顺序随机。</p>
+<p>页面会区分只听一小段、已看过同词和主动查看提示。首听充分表示首次见词前两段都已播放九成，进度只反映浏览器播放了多少。</p></footer>
+</div>
+</main>
+<script nonce="__NONCE__">
+"use strict";
+const $=id=>document.getElementById(id);
+const all=s=>Array.from(document.querySelectorAll(s));
+const state={n:0,index:0,items:[],view:0,busy:false,tracks:[],done:false,known:new Set()};
+const now=()=>state.items[state.index];
+const text=(id,s)=>{$(id).textContent=s};
+const hide=(id,h)=>{$(id).hidden=h};
+const fail=e=>{hide("error",false);text("error","无法继续回听。请重新启动本机回听程序。已写下的听记仍可导出。")};
+const json=async url=>{const r=await fetch(url);if(!r.ok)throw Error();return r.json()};
+const time=t=>Number(t||0).toFixed(1)+" 秒";
+const progress=()=>{
+ const complete=state.items.filter(x=>x.stage===3);
+ const independent=complete.filter(x=>!x.direct&&!x.prompted&&!x.hadPrevious&&x.coverage.every(v=>v>=.9));
+ text("place","第 "+String(state.index+1).padStart(2,"0")+" / "+state.n+" 组");
+ text("count","已对照 "+complete.length+" 组 · 首听充分 "+independent.length+" 组");
+ $("save").disabled=!state.items.some(x=>x.heard||x.stage>0);
+};
+const clean=()=>{
+ for(const x of state.tracks){x.audio.pause();x.audio.removeAttribute("src");x.audio.load();URL.revokeObjectURL(x.url)}
+ state.tracks=[];
+ $("tracks").replaceChildren();$("extras").replaceChildren();
+};
+const pauseAll=except=>state.tracks.forEach(x=>{if(x.audio!==except)x.audio.pause()});
+function recordPlayback(){
+ const x=now();
+ if(!x||x.stage>=2)return;
+ for(const t of state.tracks){
+  if(t.index>1||t.item!==x)continue;
+  const seen=t.audio.played;
+  let secs=0;
+  for(let j=0;j<seen.length;j++)secs+=seen.end(j)-seen.start(j);
+  x.coverage[t.index]=Math.max(x.coverage[t.index],Math.min(1,Math.floor(1000*secs/t.duration)/1000))
+ }
+}
+function refresh(){
+ const x=now();
+ $("step1").disabled=!x.played[0];
+ $("step2").disabled=!x.played[1]||!x.sound;
+ $("step3").disabled=!x.meaning;
+ progress();
+}
+function draw(canvas,peaks,ratio){
+ const ctx=canvas.getContext("2d");
+ const w=canvas.width,h=canvas.height;
+ ctx.clearRect(0,0,w,h);
+ peaks.forEach((a,j)=>{
+  const height=Math.max(3,a*h/100);
+  ctx.fillStyle=j/peaks.length<ratio?"#0c6651":"#8ba99b";
+  ctx.fillRect(j*w/peaks.length,(h-height)/2,w/peaks.length*.7,height)
+ });
+}
+async function track(index,title,dest,view){
+ const num=state.index,item=now();
+ const id=num+"/"+index;
+ const [data,res]=await Promise.all([json("wave/"+id),fetch("audio/"+id)]);
+ if(!res.ok)throw Error("audio");
+ const blob=await res.blob();
+ if(view!==state.view)return;
+ const url=URL.createObjectURL(blob);
+ const a=new Audio(url);a.preload="auto";a.playbackRate=Number($("speed").value);
+ const el=document.createElement("div");
+ el.className="audio";
+ el.innerHTML='<div class="title"><span></span><button class="play">播放</button></div><div class="wavebox"><canvas width="900" height="108"></canvas><input type="range" min="0" step=".01" value="0"></div><time></time>';
+ const but=el.querySelector("button"),seek=el.querySelector("input"),canvas=el.querySelector("canvas"),clock=el.querySelector("time");
+ el.querySelector("span").textContent=title;
+ seek.setAttribute("aria-label",title+"进度");seek.max=data.sec;
+ const move=()=>{
+  const t=a.currentTime||0;
+  seek.value=t;clock.textContent=time(t)+" / "+time(data.sec);
+  draw(canvas,data.peaks,Math.min(1,t/data.sec));
+ };
+ seek.oninput=()=>{a.currentTime=Number(seek.value);move()};
+ but.onclick=async()=>{
+  try{
+   if(!a.paused){a.pause();return}
+   pauseAll(a);
+   if(a.ended||a.currentTime>=data.sec-.02)a.currentTime=0;
+   a.playbackRate=Number($("speed").value);
+   await a.play();
+  }catch(e){if(view===state.view)fail(e)}
+ };
+ a.onplaying=()=>{but.textContent="暂停";if(index<2&&item.stage<2&&view===state.view){item.played[index]=true;refresh()}};
+ a.onpause=()=>{but.textContent="播放"};
+ a.onended=()=>{but.textContent="重听";move()};
+ a.ontimeupdate=move;
+ state.tracks.push({audio:a,url,index,item,duration:data.sec});
+ $(dest).append(el);move();
+}
+function pick(name,key){
+ all("#"+name+" button").forEach(b=>{
+  b.setAttribute("aria-pressed",String(now()[key]===b.textContent));
+  b.onclick=()=>{now()[key]=b.textContent;pick(name,key);refresh()}
+ });
+}
+async function paint(){
+ const x=now(),n=state.index;
+ const view=++state.view;
+ clean();
+ $("heard").value=x.heard;$("comment").value=x.comment;
+ hide("error",true);
+ for(let i=0;i<3;i++) hide("stage"+i,x.stage!==i);
+ hide("answer",x.stage!==3);hide("shortcuts",x.stage===3);
+ all(".tasks div").forEach((el,i)=>el.className=i===x.stage?"now":i<x.stage?"was":"");
+ text("heading",["听这一段原话","只比较声音","再对照意思","回听原句和词音"][x.stage]);
+ text("prompted",x.prompted?"已有关联提示":"");
+ const prior=[x.heard?"起初听到 “"+x.heard+"”":"", x.stage>=2&&x.sound?"声音判断 · "+x.sound:""].filter(Boolean).join("　");
+ hide("prior",!prior||!x.stage);text("prior",prior);
+ pick("soundChoices","sound");pick("senseChoices","meaning");
+ if(x.stage===2)text("target",x.target);
+ if(x.stage===3){
+  const q=x.answer;
+  text("concept",q.word);text("explain",q.note);text("kind",q.kind);text("sound",q.form);
+  $("kind").classList.toggle("warn",q.kind!=="原注倾向目标义");
+  text("rough",[q.reference?"示范音近 "+q.reference:"",q.heard?"句中听记 · "+q.heard:"完整读法尚未核实"].filter(Boolean).join("　"));
+  text("previous",(x.direct?"已跳过独立听记":x.prompted?"有提示的回答":x.hadPrevious?"本轮已见同词":x.coverage.some(v=>v<.9)?"首次播放不足九成":"本轮初次判断")+(x.meaning?"　词义判断 · "+x.meaning:""));
+  text("trace",[q.tier,q.clip,q.tag,q.record,"录音片段摘要 "+q.sha.slice(0,16)].join(" · "));
+  text("extraNote",q.extra.length?(q.tag==="C14"?"第二段按旧估时间裁切，可能只剩词尾。":"第二段取自靠前的钞票音，和收银员找零的位置不同。"):"");
+  $("fresh").disabled=state.items.every(a=>a.stage===3);
+  document.querySelector("details").open=false;
+ }
+ refresh();
+ try{
+  await track(0,"原句","tracks",view);
+  if(x.stage>0&&view===state.view)await track(1,"示范词音","tracks",view);
+  if(x.stage===3&&view===state.view){
+   for(let j=0;j<x.answer.extra.length;j++)await track(j+2,x.answer.extra[j],"extras",view)
+  }
+ }catch(e){if(view===state.view)fail(e)}
+}
+async function stage(next,direct=false){
+ if(state.busy)return;
+ state.busy=true;
+ const n=state.index,x=now();
+ try{
+  recordPlayback();
+  if(next===2)x.target=await json("concept/"+n);
+  if(next===3){
+   x.answer=await json("answer/"+n);x.direct=direct;x.target=x.answer.word;
+   x.revealedAt=new Date().toISOString();
+  }
+  if(next>=2){
+   if(x.hadPrevious==null)x.hadPrevious=state.known.has(x.target);
+   state.known.add(x.target);
+  }
+  x.stage=next;await paint();
+ }catch(e){fail(e)}finally{state.busy=false}
+}
+function openAt(n,prompt=false){
+ if(state.busy||state.done)return;
+ recordPlayback();
+ n=(n+state.n)%state.n;
+ if(prompt&&state.items[n].stage<3)state.items[n].prompted=true;
+ state.index=n;paint();window.scrollTo({top:0,behavior:"instant"})
+}
+$("heard").oninput=e=>{now().heard=e.target.value;refresh()};
+$("comment").oninput=e=>{now().comment=e.target.value};
+$("prev").onclick=()=>openAt(state.index-1);
+$("next").onclick=()=>openAt(state.index+1);
+$("speed").onchange=()=>state.tracks.forEach(t=>t.audio.playbackRate=Number($("speed").value));
+$("step1").onclick=()=>stage(1);
+$("step2").onclick=()=>stage(2);
+$("step3").onclick=()=>stage(3);
+$("quick").onclick=()=>stage(3,true);
+$("related").onclick=()=>openAt(now().answer.next,true);
+$("fresh").onclick=()=>{
+ for(let k=1;k<state.n;k++){
+  const j=(state.index+k)%state.n;
+  if(state.items[j].stage<3){openAt(j);return}
+ }
+};
+$("save").onclick=async()=>{
+ try{
+  recordPlayback();
+  const items=[];
+  for(const [i,x] of state.items.entries()){
+   if(!x.stage&&!x.heard)continue;
+   const c=x.answer||await json("answer/"+i);
+   items.push({tag:c.tag,clipHash:c.sha,heard:x.heard,firstSound:x.sound,firstSense:x.meaning,
+    correction:x.comment,assisted:x.prompted,skipped:x.direct,stage:x.stage,revealedAt:x.revealedAt||null,started:x.played,
+    sameTargetSeen:x.hadPrevious??null,coverageBeforeTarget:x.coverage});
+  }
+  if(!items.length)return;
+  const result={schema:"r08-old-hearing-v1",saved:new Date().toISOString(),items};
+  const u=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:"application/json"}));
+  const link=document.createElement("a");link.href=u;link.download="天台话听记-"+Date.now()+".json";
+  document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)
+ }catch(e){fail(e)}
+};
+$("close").onclick=async()=>{
+ if(state.items.some(x=>x.stage||x.heard)&&!window.confirm("结束后本页听记会丢失。需要留存时请先导出。确定结束吗？"))return;
+ state.done=true;clean();clearInterval(heartbeat);
+ try{await fetch("stop",{method:"POST"})}catch{}
+ hide("desk",true);hide("error",true);$("save").disabled=true;$("close").disabled=true;
+ document.querySelector(".intro").innerHTML="<h1>本次回听已结束</h1><p>现在可以关闭页面。</p>";
+};
+const heartbeat=setInterval(()=>{if(!state.done)json("pulse").catch(fail)},20000);
+(async()=>{
+ try{
+  const d=await json("deck");state.n=d.total;
+  state.items=Array.from({length:state.n},()=>({heard:"",sound:"",meaning:"",comment:"",played:[false,false],coverage:[0,0],hadPrevious:null,stage:0,answer:null,prompted:false,direct:false}));
+  hide("desk",false);await paint()
+ }catch(e){fail(e)}
+})();
+</script></body></html>

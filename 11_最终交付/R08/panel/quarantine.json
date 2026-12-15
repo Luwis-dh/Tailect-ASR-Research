@@ -1,0 +1,19 @@
+{
+ "audit_reason": "One 240ms anchor. No full signal identity claimed.",
+ "final": {
+  "cut.gold.jsonl": "728cb35a283b658b24f5b1a47ed20830b2983e00d0a036ee26c0c7f142d62a8b",
+  "cut.inputs.jsonl": "fbd1c181943f39021622557aebcb5a2b4d32ff70ddd0e9e8c8d9e2f59209a0c8",
+  "cut.json": "bc4b2c6cd9d569959f763c4b056793f6eb5f6118b298a707be78f966040e38bf",
+  "panels.json": "95072abfb597ad5b4374334e8397f9f5167beb6b534c72113128dc8a2cde23c7"
+ },
+ "final_targets": 2230,
+ "original": {
+  "cut.gold.jsonl": "4a86f24ee6d752e98c6dd81a79dcd58df12fc56d5424aee91e440b56dc238678",
+  "cut.inputs.jsonl": "1c988ea3874ad78e9e1835ed8fdd0bbb2e68dec3c7b391374232490abcc0ca25",
+  "cut.json": "0805f16021e89de915d7a1e902eefd3596dd483b9982fba1e5eb2d173f2167b4",
+  "panels.json": "10b0e541237275935c53a5fdc23d04778f2590e35b59c5f28ddc680cffa00620"
+ },
+ "preflight_targets": 2231,
+ "removed": 1,
+ "shared_anchors_retained": 0
+}

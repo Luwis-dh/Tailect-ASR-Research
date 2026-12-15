@@ -1,0 +1,104 @@
+{
+  "wait": [
+    "R03_Q04",
+    "R03_R01"
+  ],
+  "header": {
+    "team": [
+      "反证 · 只取消特定结尾的停止信号",
+      "听辨 · 标注可能少于实际口语，逐项核对",
+      "审查 · 保留所有稿件并按潜在偏差分层",
+      "本机听辨 · 127.0.0.1:6016/listen 可切换题组"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段。E0 开发集比 V5.1 少错 18 字，单列 12 条特定长度的稿件后反而多错 22 字。开发排序不稳定。"
+  },
+  "stages": [
+    {
+      "job": "R03_T02",
+      "run": "R03_T02",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 末段复听与完整录音重解码",
+      "count": "763 项开发与对照，8 个单请求复测",
+      "issue": "出现后半段线索时先标疑，不能假设有声就该续写",
+      "next": "检查无声对照和不该增加内容的真短句",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_suffix_dev.py",
+        "--work",
+        "runs/R03_T02",
+        "--singles",
+        "8"
+      ],
+      "scripts": [
+        "r3_suffix.py",
+        "r3_suffix_dev.py",
+        "r3_retention.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_R01"
+      ],
+      "require": [
+        "runs/R03_T02/summary.json"
+      ],
+      "progress": "runs/R03_T02/progress.json"
+    }
+  ],
+  "hashes": {
+    "r3_suffix.py": "cffc7d0a85eb5e440877a11940e3b87530536c43e68c70a9f35d471fb7d03ef5",
+    "r3_suffix_dev.py": "dd068319add10464b71205d6edb9a2ae35676a639b2b2da8e3533c38754f6804",
+    "r3_retention.py": "a3e855c7cbbc23f0b1ccbb32ac4c16e8656983abd969ba4b269f1a7942021690",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

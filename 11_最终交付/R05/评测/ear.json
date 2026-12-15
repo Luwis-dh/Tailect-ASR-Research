@@ -1,0 +1,8222 @@
+{
+ "labels": {
+  "ear": "6abfcfc983a0943fcb31a90a1ab6cd6a434a3a57ffdb2622686a6913deed09f5",
+  "kin": "c98969ce1b426a7d61ed9d9ce58a46b17b1a4a782b420bb79b8c530d1178b361"
+ },
+ "models": {
+  "F1": {
+   "groups": {
+    "ear": {
+     "all": {
+      "by_word": {
+       "今天": [
+        1,
+        2
+       ],
+       "今年": [
+        2,
+        2
+       ],
+       "出去": [
+        2,
+        2
+       ],
+       "后悔": [
+        2,
+        2
+       ],
+       "哥哥": [
+        1,
+        2
+       ],
+       "唱歌": [
+        2,
+        2
+       ],
+       "垃圾": [
+        1,
+        2
+       ],
+       "天气": [
+        2,
+        2
+       ],
+       "太阳": [
+        2,
+        2
+       ],
+       "头发": [
+        2,
+        2
+       ],
+       "女儿": [
+        2,
+        2
+       ],
+       "女孩": [
+        2,
+        2
+       ],
+       "妈妈": [
+        1,
+        2
+       ],
+       "对面": [
+        1,
+        2
+       ],
+       "师傅": [
+        2,
+        2
+       ],
+       "开玩笑": [
+        2,
+        2
+       ],
+       "手指": [
+        2,
+        2
+       ],
+       "生气": [
+        2,
+        2
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        2,
+        2
+       ],
+       "苹果": [
+        2,
+        2
+       ],
+       "记得": [
+        2,
+        2
+       ],
+       "随便": [
+        2,
+        2
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 41,
+      "macro": 0.8541666666666666,
+      "n": 48,
+      "terms": 24
+     },
+     "boundary": {
+      "by_word": {
+       "哥哥": [
+        1,
+        2
+       ],
+       "太阳": [
+        1,
+        1
+       ],
+       "生气": [
+        1,
+        1
+       ],
+       "苹果": [
+        1,
+        1
+       ]
+      },
+      "hits": 4,
+      "macro": 0.875,
+      "n": 5,
+      "terms": 4
+     },
+     "full": {
+      "by_word": {
+       "今天": [
+        1,
+        1
+       ],
+       "今年": [
+        2,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        2,
+        2
+       ],
+       "太阳": [
+        1,
+        1
+       ],
+       "头发": [
+        2,
+        2
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        1,
+        1
+       ],
+       "妈妈": [
+        0,
+        1
+       ],
+       "手指": [
+        1,
+        1
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        2,
+        2
+       ],
+       "苹果": [
+        1,
+        1
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 16,
+      "macro": 0.7857142857142857,
+      "n": 20,
+      "terms": 14
+     },
+     "other": {
+      "by_word": {
+       "垃圾": [
+        1,
+        1
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        1,
+        1
+       ],
+       "师傅": [
+        2,
+        2
+       ],
+       "记得": [
+        2,
+        2
+       ]
+      },
+      "hits": 7,
+      "macro": 1.0,
+      "n": 7,
+      "terms": 5
+     },
+     "part": {
+      "by_word": {
+       "出去": [
+        2,
+        2
+       ],
+       "后悔": [
+        2,
+        2
+       ],
+       "唱歌": [
+        2,
+        2
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "对面": [
+        1,
+        2
+       ],
+       "开玩笑": [
+        2,
+        2
+       ],
+       "手指": [
+        1,
+        1
+       ],
+       "生气": [
+        1,
+        1
+       ],
+       "随便": [
+        2,
+        2
+       ]
+      },
+      "hits": 14,
+      "macro": 0.9444444444444444,
+      "n": 15,
+      "terms": 9
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {
+        "垃圾": [
+         0,
+         1
+        ],
+        "女儿": [
+         1,
+         1
+        ],
+        "女孩": [
+         1,
+         1
+        ]
+       },
+       "hits": 2,
+       "macro": 0.6666666666666666,
+       "n": 3,
+       "terms": 3
+      },
+      "other": {
+       "by_word": {
+        "垃圾": [
+         1,
+         1
+        ],
+        "女儿": [
+         1,
+         1
+        ],
+        "女孩": [
+         1,
+         1
+        ]
+       },
+       "hits": 3,
+       "macro": 1.0,
+       "n": 3,
+       "terms": 3
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "今天": [
+        1,
+        1
+       ],
+       "今年": [
+        2,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        2,
+        2
+       ],
+       "太阳": [
+        1,
+        1
+       ],
+       "头发": [
+        2,
+        2
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        1,
+        1
+       ],
+       "妈妈": [
+        0,
+        1
+       ],
+       "手指": [
+        1,
+        1
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        2,
+        2
+       ],
+       "苹果": [
+        1,
+        1
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 16,
+      "macro": 0.7857142857142857,
+      "n": 20,
+      "terms": 14
+     },
+     "strict_other": {
+      "by_word": {
+       "垃圾": [
+        1,
+        1
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        1,
+        1
+       ],
+       "记得": [
+        2,
+        2
+       ]
+      },
+      "hits": 5,
+      "macro": 1.0,
+      "n": 5,
+      "terms": 4
+     },
+     "strict_part": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    },
+    "kin": {
+     "all": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "母亲": [
+        4,
+        5
+       ],
+       "爷爷": [
+        8,
+        8
+       ],
+       "爸爸": [
+        4,
+        8
+       ]
+      },
+      "hits": 16,
+      "macro": 0.575,
+      "n": 24,
+      "terms": 4
+     },
+     "boundary": {
+      "by_word": {
+       "母亲": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     },
+     "full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        1,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.3333333333333333,
+      "n": 6,
+      "terms": 3
+     },
+     "other": {
+      "by_word": {
+       "母亲": [
+        4,
+        4
+       ]
+      },
+      "hits": 4,
+      "macro": 1.0,
+      "n": 4,
+      "terms": 1
+     },
+     "part": {
+      "by_word": {
+       "爷爷": [
+        7,
+        7
+       ],
+       "爸爸": [
+        4,
+        5
+       ]
+      },
+      "hits": 11,
+      "macro": 0.9,
+      "n": 12,
+      "terms": 2
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      },
+      "other": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        1,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.3333333333333333,
+      "n": 6,
+      "terms": 3
+     },
+     "strict_other": {
+      "by_word": {
+       "母亲": [
+        3,
+        3
+       ]
+      },
+      "hits": 3,
+      "macro": 1.0,
+      "n": 3,
+      "terms": 1
+     },
+     "strict_part": {
+      "by_word": {
+       "爷爷": [
+        5,
+        5
+       ],
+       "爸爸": [
+        3,
+        4
+       ]
+      },
+      "hits": 8,
+      "macro": 0.875,
+      "n": 9,
+      "terms": 2
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "爸爸": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    }
+   },
+   "items": [
+    {
+     "hit": true,
+     "i": 952,
+     "id": 67063,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "唱歌"
+    },
+    {
+     "hit": true,
+     "i": 783,
+     "id": 111506,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "唱歌"
+    },
+    {
+     "hit": false,
+     "i": 428,
+     "id": 46553,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "对面"
+    },
+    {
+     "hit": true,
+     "i": 79,
+     "id": 118654,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "对面"
+    },
+    {
+     "hit": true,
+     "i": 946,
+     "id": 117519,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "头发"
+    },
+    {
+     "hit": true,
+     "i": 441,
+     "id": 111414,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "头发"
+    },
+    {
+     "hit": true,
+     "i": 393,
+     "id": 97900,
+     "j": 18,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "太阳"
+    },
+    {
+     "hit": true,
+     "i": 959,
+     "id": 118387,
+     "j": 18,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "太阳"
+    },
+    {
+     "hit": true,
+     "i": 1001,
+     "id": 94766,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "后悔"
+    },
+    {
+     "hit": true,
+     "i": 206,
+     "id": 124879,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "后悔"
+    },
+    {
+     "hit": true,
+     "i": 283,
+     "id": 102940,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "高兴"
+    },
+    {
+     "hit": true,
+     "i": 697,
+     "id": 120760,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "高兴"
+    },
+    {
+     "hit": true,
+     "i": 1016,
+     "id": 121064,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "天气"
+    },
+    {
+     "hit": true,
+     "i": 49,
+     "id": 114292,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "天气"
+    },
+    {
+     "hit": true,
+     "i": 725,
+     "id": 116939,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "随便"
+    },
+    {
+     "hit": true,
+     "i": 153,
+     "id": 108089,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "随便"
+    },
+    {
+     "hit": true,
+     "i": 91,
+     "id": 4698,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "胡子"
+    },
+    {
+     "hit": true,
+     "i": 991,
+     "id": 123830,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "胡子"
+    },
+    {
+     "hit": true,
+     "i": 699,
+     "id": 113787,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "女孩"
+    },
+    {
+     "hit": true,
+     "i": 751,
+     "id": 59098,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "女孩"
+    },
+    {
+     "hit": true,
+     "i": 687,
+     "id": 91650,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "生气"
+    },
+    {
+     "hit": true,
+     "i": 831,
+     "id": 83148,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "生气"
+    },
+    {
+     "hit": false,
+     "i": 197,
+     "id": 112864,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "老鼠"
+    },
+    {
+     "hit": false,
+     "i": 646,
+     "id": 87054,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "老鼠"
+    },
+    {
+     "hit": true,
+     "i": 419,
+     "id": 107642,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "记得"
+    },
+    {
+     "hit": true,
+     "i": 896,
+     "id": 110693,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "记得"
+    },
+    {
+     "hit": true,
+     "i": 523,
+     "id": 116530,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "今年"
+    },
+    {
+     "hit": true,
+     "i": 816,
+     "id": 56929,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "今年"
+    },
+    {
+     "hit": false,
+     "i": 686,
+     "id": 72856,
+     "j": 3,
+     "source": "ear",
+     "strict": false,
+     "type": "unclear",
+     "word": "今天"
+    },
+    {
+     "hit": true,
+     "i": 464,
+     "id": 119315,
+     "j": 3,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "今天"
+    },
+    {
+     "hit": true,
+     "i": 35,
+     "id": 116164,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "女儿"
+    },
+    {
+     "hit": true,
+     "i": 614,
+     "id": 59262,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "女儿"
+    },
+    {
+     "hit": true,
+     "i": 640,
+     "id": 121842,
+     "j": 30,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "手指"
+    },
+    {
+     "hit": true,
+     "i": 59,
+     "id": 98238,
+     "j": 30,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "手指"
+    },
+    {
+     "hit": true,
+     "i": 712,
+     "id": 119042,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "开玩笑"
+    },
+    {
+     "hit": true,
+     "i": 8,
+     "id": 78119,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "开玩笑"
+    },
+    {
+     "hit": true,
+     "i": 525,
+     "id": 93762,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "哥哥"
+    },
+    {
+     "hit": false,
+     "i": 638,
+     "id": 115073,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "哥哥"
+    },
+    {
+     "hit": true,
+     "i": 194,
+     "id": 116539,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "出去"
+    },
+    {
+     "hit": true,
+     "i": 186,
+     "id": 114955,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "出去"
+    },
+    {
+     "hit": false,
+     "i": 753,
+     "id": 100883,
+     "j": 22,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "妈妈"
+    },
+    {
+     "hit": true,
+     "i": 977,
+     "id": 92987,
+     "j": 22,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "妈妈"
+    },
+    {
+     "hit": true,
+     "i": 949,
+     "id": 119631,
+     "j": 51,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "苹果"
+    },
+    {
+     "hit": true,
+     "i": 835,
+     "id": 116148,
+     "j": 51,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "苹果"
+    },
+    {
+     "hit": true,
+     "i": 1015,
+     "id": 80169,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "word": "师傅"
+    },
+    {
+     "hit": true,
+     "i": 991,
+     "id": 123830,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "word": "师傅"
+    },
+    {
+     "hit": true,
+     "i": 413,
+     "id": 117322,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "垃圾"
+    },
+    {
+     "hit": false,
+     "i": 39,
+     "id": 99553,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "垃圾"
+    },
+    {
+     "hit": true,
+     "i": 543,
+     "id": 99240,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 610,
+     "id": 107909,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "妻子"
+    },
+    {
+     "hit": true,
+     "i": 490,
+     "id": 93187,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": true,
+     "i": 189,
+     "id": 119732,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 732,
+     "id": 124201,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 768,
+     "id": 116590,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 915,
+     "id": 86467,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "boundary",
+     "word": "母亲"
+    },
+    {
+     "hit": true,
+     "i": 438,
+     "id": 106462,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 270,
+     "id": 69514,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 860,
+     "id": 98903,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 739,
+     "id": 51450,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 943,
+     "id": 94075,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": true,
+     "i": 309,
+     "id": 111871,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 306,
+     "id": 122538,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": true,
+     "i": 631,
+     "id": 83537,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 441,
+     "id": 111414,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 519,
+     "id": 102063,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "unclear",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 672,
+     "id": 96104,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 810,
+     "id": 4112,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 817,
+     "id": 121887,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "妻子"
+    },
+    {
+     "hit": true,
+     "i": 858,
+     "id": 74903,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 495,
+     "id": 95704,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 730,
+     "id": 80904,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 160,
+     "id": 105133,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "妻子"
+    }
+   ],
+   "sha256": "17719e5a60db313db45d3ded1477ded7c3874b8e85ac7b998a0e36b70bc96a40"
+  },
+  "R04B": {
+   "groups": {
+    "ear": {
+     "all": {
+      "by_word": {
+       "今天": [
+        1,
+        2
+       ],
+       "今年": [
+        2,
+        2
+       ],
+       "出去": [
+        2,
+        2
+       ],
+       "后悔": [
+        2,
+        2
+       ],
+       "哥哥": [
+        1,
+        2
+       ],
+       "唱歌": [
+        2,
+        2
+       ],
+       "垃圾": [
+        1,
+        2
+       ],
+       "天气": [
+        2,
+        2
+       ],
+       "太阳": [
+        2,
+        2
+       ],
+       "头发": [
+        2,
+        2
+       ],
+       "女儿": [
+        2,
+        2
+       ],
+       "女孩": [
+        1,
+        2
+       ],
+       "妈妈": [
+        2,
+        2
+       ],
+       "对面": [
+        1,
+        2
+       ],
+       "师傅": [
+        2,
+        2
+       ],
+       "开玩笑": [
+        2,
+        2
+       ],
+       "手指": [
+        1,
+        2
+       ],
+       "生气": [
+        2,
+        2
+       ],
+       "老鼠": [
+        1,
+        2
+       ],
+       "胡子": [
+        2,
+        2
+       ],
+       "苹果": [
+        2,
+        2
+       ],
+       "记得": [
+        2,
+        2
+       ],
+       "随便": [
+        2,
+        2
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 41,
+      "macro": 0.8541666666666666,
+      "n": 48,
+      "terms": 24
+     },
+     "boundary": {
+      "by_word": {
+       "哥哥": [
+        1,
+        2
+       ],
+       "太阳": [
+        1,
+        1
+       ],
+       "生气": [
+        1,
+        1
+       ],
+       "苹果": [
+        1,
+        1
+       ]
+      },
+      "hits": 4,
+      "macro": 0.875,
+      "n": 5,
+      "terms": 4
+     },
+     "full": {
+      "by_word": {
+       "今天": [
+        1,
+        1
+       ],
+       "今年": [
+        2,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        2,
+        2
+       ],
+       "太阳": [
+        1,
+        1
+       ],
+       "头发": [
+        2,
+        2
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "手指": [
+        1,
+        1
+       ],
+       "老鼠": [
+        1,
+        2
+       ],
+       "胡子": [
+        2,
+        2
+       ],
+       "苹果": [
+        1,
+        1
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 17,
+      "macro": 0.8214285714285714,
+      "n": 20,
+      "terms": 14
+     },
+     "other": {
+      "by_word": {
+       "垃圾": [
+        1,
+        1
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        1,
+        1
+       ],
+       "师傅": [
+        2,
+        2
+       ],
+       "记得": [
+        2,
+        2
+       ]
+      },
+      "hits": 7,
+      "macro": 1.0,
+      "n": 7,
+      "terms": 5
+     },
+     "part": {
+      "by_word": {
+       "出去": [
+        2,
+        2
+       ],
+       "后悔": [
+        2,
+        2
+       ],
+       "唱歌": [
+        2,
+        2
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "对面": [
+        1,
+        2
+       ],
+       "开玩笑": [
+        2,
+        2
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "生气": [
+        1,
+        1
+       ],
+       "随便": [
+        2,
+        2
+       ]
+      },
+      "hits": 13,
+      "macro": 0.8333333333333334,
+      "n": 15,
+      "terms": 9
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {
+        "垃圾": [
+         0,
+         1
+        ],
+        "女儿": [
+         1,
+         1
+        ],
+        "女孩": [
+         0,
+         1
+        ]
+       },
+       "hits": 1,
+       "macro": 0.3333333333333333,
+       "n": 3,
+       "terms": 3
+      },
+      "other": {
+       "by_word": {
+        "垃圾": [
+         1,
+         1
+        ],
+        "女儿": [
+         1,
+         1
+        ],
+        "女孩": [
+         1,
+         1
+        ]
+       },
+       "hits": 3,
+       "macro": 1.0,
+       "n": 3,
+       "terms": 3
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "今天": [
+        1,
+        1
+       ],
+       "今年": [
+        2,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        2,
+        2
+       ],
+       "太阳": [
+        1,
+        1
+       ],
+       "头发": [
+        2,
+        2
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "手指": [
+        1,
+        1
+       ],
+       "老鼠": [
+        1,
+        2
+       ],
+       "胡子": [
+        2,
+        2
+       ],
+       "苹果": [
+        1,
+        1
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 17,
+      "macro": 0.8214285714285714,
+      "n": 20,
+      "terms": 14
+     },
+     "strict_other": {
+      "by_word": {
+       "垃圾": [
+        1,
+        1
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        1,
+        1
+       ],
+       "记得": [
+        2,
+        2
+       ]
+      },
+      "hits": 5,
+      "macro": 1.0,
+      "n": 5,
+      "terms": 4
+     },
+     "strict_part": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    },
+    "kin": {
+     "all": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "母亲": [
+        3,
+        5
+       ],
+       "爷爷": [
+        7,
+        8
+       ],
+       "爸爸": [
+        4,
+        8
+       ]
+      },
+      "hits": 14,
+      "macro": 0.49375,
+      "n": 24,
+      "terms": 4
+     },
+     "boundary": {
+      "by_word": {
+       "母亲": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     },
+     "full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        1,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.3333333333333333,
+      "n": 6,
+      "terms": 3
+     },
+     "other": {
+      "by_word": {
+       "母亲": [
+        3,
+        4
+       ]
+      },
+      "hits": 3,
+      "macro": 0.75,
+      "n": 4,
+      "terms": 1
+     },
+     "part": {
+      "by_word": {
+       "爷爷": [
+        6,
+        7
+       ],
+       "爸爸": [
+        4,
+        5
+       ]
+      },
+      "hits": 10,
+      "macro": 0.8285714285714285,
+      "n": 12,
+      "terms": 2
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      },
+      "other": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        1,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.3333333333333333,
+      "n": 6,
+      "terms": 3
+     },
+     "strict_other": {
+      "by_word": {
+       "母亲": [
+        3,
+        3
+       ]
+      },
+      "hits": 3,
+      "macro": 1.0,
+      "n": 3,
+      "terms": 1
+     },
+     "strict_part": {
+      "by_word": {
+       "爷爷": [
+        4,
+        5
+       ],
+       "爸爸": [
+        3,
+        4
+       ]
+      },
+      "hits": 7,
+      "macro": 0.775,
+      "n": 9,
+      "terms": 2
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "爸爸": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    }
+   },
+   "items": [
+    {
+     "hit": true,
+     "i": 952,
+     "id": 67063,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "唱歌"
+    },
+    {
+     "hit": true,
+     "i": 783,
+     "id": 111506,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "唱歌"
+    },
+    {
+     "hit": false,
+     "i": 428,
+     "id": 46553,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "对面"
+    },
+    {
+     "hit": true,
+     "i": 79,
+     "id": 118654,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "对面"
+    },
+    {
+     "hit": true,
+     "i": 946,
+     "id": 117519,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "头发"
+    },
+    {
+     "hit": true,
+     "i": 441,
+     "id": 111414,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "头发"
+    },
+    {
+     "hit": true,
+     "i": 393,
+     "id": 97900,
+     "j": 18,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "太阳"
+    },
+    {
+     "hit": true,
+     "i": 959,
+     "id": 118387,
+     "j": 18,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "太阳"
+    },
+    {
+     "hit": true,
+     "i": 1001,
+     "id": 94766,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "后悔"
+    },
+    {
+     "hit": true,
+     "i": 206,
+     "id": 124879,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "后悔"
+    },
+    {
+     "hit": true,
+     "i": 283,
+     "id": 102940,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "高兴"
+    },
+    {
+     "hit": true,
+     "i": 697,
+     "id": 120760,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "高兴"
+    },
+    {
+     "hit": true,
+     "i": 1016,
+     "id": 121064,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "天气"
+    },
+    {
+     "hit": true,
+     "i": 49,
+     "id": 114292,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "天气"
+    },
+    {
+     "hit": true,
+     "i": 725,
+     "id": 116939,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "随便"
+    },
+    {
+     "hit": true,
+     "i": 153,
+     "id": 108089,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "随便"
+    },
+    {
+     "hit": true,
+     "i": 91,
+     "id": 4698,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "胡子"
+    },
+    {
+     "hit": true,
+     "i": 991,
+     "id": 123830,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "胡子"
+    },
+    {
+     "hit": true,
+     "i": 699,
+     "id": 113787,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "女孩"
+    },
+    {
+     "hit": false,
+     "i": 751,
+     "id": 59098,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "女孩"
+    },
+    {
+     "hit": true,
+     "i": 687,
+     "id": 91650,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "生气"
+    },
+    {
+     "hit": true,
+     "i": 831,
+     "id": 83148,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "生气"
+    },
+    {
+     "hit": true,
+     "i": 197,
+     "id": 112864,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "老鼠"
+    },
+    {
+     "hit": false,
+     "i": 646,
+     "id": 87054,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "老鼠"
+    },
+    {
+     "hit": true,
+     "i": 419,
+     "id": 107642,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "记得"
+    },
+    {
+     "hit": true,
+     "i": 896,
+     "id": 110693,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "记得"
+    },
+    {
+     "hit": true,
+     "i": 523,
+     "id": 116530,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "今年"
+    },
+    {
+     "hit": true,
+     "i": 816,
+     "id": 56929,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "今年"
+    },
+    {
+     "hit": false,
+     "i": 686,
+     "id": 72856,
+     "j": 3,
+     "source": "ear",
+     "strict": false,
+     "type": "unclear",
+     "word": "今天"
+    },
+    {
+     "hit": true,
+     "i": 464,
+     "id": 119315,
+     "j": 3,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "今天"
+    },
+    {
+     "hit": true,
+     "i": 35,
+     "id": 116164,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "女儿"
+    },
+    {
+     "hit": true,
+     "i": 614,
+     "id": 59262,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "女儿"
+    },
+    {
+     "hit": true,
+     "i": 640,
+     "id": 121842,
+     "j": 30,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "手指"
+    },
+    {
+     "hit": false,
+     "i": 59,
+     "id": 98238,
+     "j": 30,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "手指"
+    },
+    {
+     "hit": true,
+     "i": 712,
+     "id": 119042,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "开玩笑"
+    },
+    {
+     "hit": true,
+     "i": 8,
+     "id": 78119,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "开玩笑"
+    },
+    {
+     "hit": true,
+     "i": 525,
+     "id": 93762,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "哥哥"
+    },
+    {
+     "hit": false,
+     "i": 638,
+     "id": 115073,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "哥哥"
+    },
+    {
+     "hit": true,
+     "i": 194,
+     "id": 116539,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "出去"
+    },
+    {
+     "hit": true,
+     "i": 186,
+     "id": 114955,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "出去"
+    },
+    {
+     "hit": true,
+     "i": 753,
+     "id": 100883,
+     "j": 22,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "妈妈"
+    },
+    {
+     "hit": true,
+     "i": 977,
+     "id": 92987,
+     "j": 22,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "妈妈"
+    },
+    {
+     "hit": true,
+     "i": 949,
+     "id": 119631,
+     "j": 51,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "苹果"
+    },
+    {
+     "hit": true,
+     "i": 835,
+     "id": 116148,
+     "j": 51,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "苹果"
+    },
+    {
+     "hit": true,
+     "i": 1015,
+     "id": 80169,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "word": "师傅"
+    },
+    {
+     "hit": true,
+     "i": 991,
+     "id": 123830,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "word": "师傅"
+    },
+    {
+     "hit": true,
+     "i": 413,
+     "id": 117322,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "垃圾"
+    },
+    {
+     "hit": false,
+     "i": 39,
+     "id": 99553,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "垃圾"
+    },
+    {
+     "hit": true,
+     "i": 543,
+     "id": 99240,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 610,
+     "id": 107909,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "妻子"
+    },
+    {
+     "hit": true,
+     "i": 490,
+     "id": 93187,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 189,
+     "id": 119732,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 732,
+     "id": 124201,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 768,
+     "id": 116590,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 915,
+     "id": 86467,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "boundary",
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 438,
+     "id": 106462,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 270,
+     "id": 69514,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 860,
+     "id": 98903,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 739,
+     "id": 51450,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 943,
+     "id": 94075,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": true,
+     "i": 309,
+     "id": 111871,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 306,
+     "id": 122538,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": true,
+     "i": 631,
+     "id": 83537,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 441,
+     "id": 111414,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 519,
+     "id": 102063,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "unclear",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 672,
+     "id": 96104,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 810,
+     "id": 4112,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 817,
+     "id": 121887,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "妻子"
+    },
+    {
+     "hit": true,
+     "i": 858,
+     "id": 74903,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 495,
+     "id": 95704,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 730,
+     "id": 80904,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 160,
+     "id": 105133,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "妻子"
+    }
+   ],
+   "sha256": "0cd91de7b391f681562e463d1752ebf67fe1569f4d56c2d74653ba545e838256"
+  },
+  "V51": {
+   "groups": {
+    "ear": {
+     "all": {
+      "by_word": {
+       "今天": [
+        1,
+        2
+       ],
+       "今年": [
+        2,
+        2
+       ],
+       "出去": [
+        2,
+        2
+       ],
+       "后悔": [
+        2,
+        2
+       ],
+       "哥哥": [
+        1,
+        2
+       ],
+       "唱歌": [
+        2,
+        2
+       ],
+       "垃圾": [
+        1,
+        2
+       ],
+       "天气": [
+        2,
+        2
+       ],
+       "太阳": [
+        2,
+        2
+       ],
+       "头发": [
+        2,
+        2
+       ],
+       "女儿": [
+        2,
+        2
+       ],
+       "女孩": [
+        1,
+        2
+       ],
+       "妈妈": [
+        2,
+        2
+       ],
+       "对面": [
+        1,
+        2
+       ],
+       "师傅": [
+        2,
+        2
+       ],
+       "开玩笑": [
+        2,
+        2
+       ],
+       "手指": [
+        1,
+        2
+       ],
+       "生气": [
+        2,
+        2
+       ],
+       "老鼠": [
+        1,
+        2
+       ],
+       "胡子": [
+        2,
+        2
+       ],
+       "苹果": [
+        2,
+        2
+       ],
+       "记得": [
+        2,
+        2
+       ],
+       "随便": [
+        2,
+        2
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 41,
+      "macro": 0.8541666666666666,
+      "n": 48,
+      "terms": 24
+     },
+     "boundary": {
+      "by_word": {
+       "哥哥": [
+        1,
+        2
+       ],
+       "太阳": [
+        1,
+        1
+       ],
+       "生气": [
+        1,
+        1
+       ],
+       "苹果": [
+        1,
+        1
+       ]
+      },
+      "hits": 4,
+      "macro": 0.875,
+      "n": 5,
+      "terms": 4
+     },
+     "full": {
+      "by_word": {
+       "今天": [
+        1,
+        1
+       ],
+       "今年": [
+        2,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        2,
+        2
+       ],
+       "太阳": [
+        1,
+        1
+       ],
+       "头发": [
+        2,
+        2
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "手指": [
+        1,
+        1
+       ],
+       "老鼠": [
+        1,
+        2
+       ],
+       "胡子": [
+        2,
+        2
+       ],
+       "苹果": [
+        1,
+        1
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 17,
+      "macro": 0.8214285714285714,
+      "n": 20,
+      "terms": 14
+     },
+     "other": {
+      "by_word": {
+       "垃圾": [
+        1,
+        1
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        1,
+        1
+       ],
+       "师傅": [
+        2,
+        2
+       ],
+       "记得": [
+        2,
+        2
+       ]
+      },
+      "hits": 7,
+      "macro": 1.0,
+      "n": 7,
+      "terms": 5
+     },
+     "part": {
+      "by_word": {
+       "出去": [
+        2,
+        2
+       ],
+       "后悔": [
+        2,
+        2
+       ],
+       "唱歌": [
+        2,
+        2
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "对面": [
+        1,
+        2
+       ],
+       "开玩笑": [
+        2,
+        2
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "生气": [
+        1,
+        1
+       ],
+       "随便": [
+        2,
+        2
+       ]
+      },
+      "hits": 13,
+      "macro": 0.8333333333333334,
+      "n": 15,
+      "terms": 9
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {
+        "垃圾": [
+         0,
+         1
+        ],
+        "女儿": [
+         1,
+         1
+        ],
+        "女孩": [
+         0,
+         1
+        ]
+       },
+       "hits": 1,
+       "macro": 0.3333333333333333,
+       "n": 3,
+       "terms": 3
+      },
+      "other": {
+       "by_word": {
+        "垃圾": [
+         1,
+         1
+        ],
+        "女儿": [
+         1,
+         1
+        ],
+        "女孩": [
+         1,
+         1
+        ]
+       },
+       "hits": 3,
+       "macro": 1.0,
+       "n": 3,
+       "terms": 3
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "今天": [
+        1,
+        1
+       ],
+       "今年": [
+        2,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        2,
+        2
+       ],
+       "太阳": [
+        1,
+        1
+       ],
+       "头发": [
+        2,
+        2
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "手指": [
+        1,
+        1
+       ],
+       "老鼠": [
+        1,
+        2
+       ],
+       "胡子": [
+        2,
+        2
+       ],
+       "苹果": [
+        1,
+        1
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 17,
+      "macro": 0.8214285714285714,
+      "n": 20,
+      "terms": 14
+     },
+     "strict_other": {
+      "by_word": {
+       "垃圾": [
+        1,
+        1
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        1,
+        1
+       ],
+       "记得": [
+        2,
+        2
+       ]
+      },
+      "hits": 5,
+      "macro": 1.0,
+      "n": 5,
+      "terms": 4
+     },
+     "strict_part": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    },
+    "kin": {
+     "all": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "母亲": [
+        3,
+        5
+       ],
+       "爷爷": [
+        4,
+        8
+       ],
+       "爸爸": [
+        4,
+        8
+       ]
+      },
+      "hits": 11,
+      "macro": 0.4,
+      "n": 24,
+      "terms": 4
+     },
+     "boundary": {
+      "by_word": {
+       "母亲": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     },
+     "full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        1,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.3333333333333333,
+      "n": 6,
+      "terms": 3
+     },
+     "other": {
+      "by_word": {
+       "母亲": [
+        3,
+        4
+       ]
+      },
+      "hits": 3,
+      "macro": 0.75,
+      "n": 4,
+      "terms": 1
+     },
+     "part": {
+      "by_word": {
+       "爷爷": [
+        3,
+        7
+       ],
+       "爸爸": [
+        4,
+        5
+       ]
+      },
+      "hits": 7,
+      "macro": 0.6142857142857143,
+      "n": 12,
+      "terms": 2
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      },
+      "other": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        1,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.3333333333333333,
+      "n": 6,
+      "terms": 3
+     },
+     "strict_other": {
+      "by_word": {
+       "母亲": [
+        3,
+        3
+       ]
+      },
+      "hits": 3,
+      "macro": 1.0,
+      "n": 3,
+      "terms": 1
+     },
+     "strict_part": {
+      "by_word": {
+       "爷爷": [
+        2,
+        5
+       ],
+       "爸爸": [
+        3,
+        4
+       ]
+      },
+      "hits": 5,
+      "macro": 0.575,
+      "n": 9,
+      "terms": 2
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "爸爸": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    }
+   },
+   "items": [
+    {
+     "hit": true,
+     "i": 952,
+     "id": 67063,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "唱歌"
+    },
+    {
+     "hit": true,
+     "i": 783,
+     "id": 111506,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "唱歌"
+    },
+    {
+     "hit": false,
+     "i": 428,
+     "id": 46553,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "对面"
+    },
+    {
+     "hit": true,
+     "i": 79,
+     "id": 118654,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "对面"
+    },
+    {
+     "hit": true,
+     "i": 946,
+     "id": 117519,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "头发"
+    },
+    {
+     "hit": true,
+     "i": 441,
+     "id": 111414,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "头发"
+    },
+    {
+     "hit": true,
+     "i": 393,
+     "id": 97900,
+     "j": 18,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "太阳"
+    },
+    {
+     "hit": true,
+     "i": 959,
+     "id": 118387,
+     "j": 18,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "太阳"
+    },
+    {
+     "hit": true,
+     "i": 1001,
+     "id": 94766,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "后悔"
+    },
+    {
+     "hit": true,
+     "i": 206,
+     "id": 124879,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "后悔"
+    },
+    {
+     "hit": true,
+     "i": 283,
+     "id": 102940,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "高兴"
+    },
+    {
+     "hit": true,
+     "i": 697,
+     "id": 120760,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "高兴"
+    },
+    {
+     "hit": true,
+     "i": 1016,
+     "id": 121064,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "天气"
+    },
+    {
+     "hit": true,
+     "i": 49,
+     "id": 114292,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "天气"
+    },
+    {
+     "hit": true,
+     "i": 725,
+     "id": 116939,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "随便"
+    },
+    {
+     "hit": true,
+     "i": 153,
+     "id": 108089,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "随便"
+    },
+    {
+     "hit": true,
+     "i": 91,
+     "id": 4698,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "胡子"
+    },
+    {
+     "hit": true,
+     "i": 991,
+     "id": 123830,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "胡子"
+    },
+    {
+     "hit": true,
+     "i": 699,
+     "id": 113787,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "女孩"
+    },
+    {
+     "hit": false,
+     "i": 751,
+     "id": 59098,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "女孩"
+    },
+    {
+     "hit": true,
+     "i": 687,
+     "id": 91650,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "生气"
+    },
+    {
+     "hit": true,
+     "i": 831,
+     "id": 83148,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "生气"
+    },
+    {
+     "hit": true,
+     "i": 197,
+     "id": 112864,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "老鼠"
+    },
+    {
+     "hit": false,
+     "i": 646,
+     "id": 87054,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "老鼠"
+    },
+    {
+     "hit": true,
+     "i": 419,
+     "id": 107642,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "记得"
+    },
+    {
+     "hit": true,
+     "i": 896,
+     "id": 110693,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "记得"
+    },
+    {
+     "hit": true,
+     "i": 523,
+     "id": 116530,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "今年"
+    },
+    {
+     "hit": true,
+     "i": 816,
+     "id": 56929,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "今年"
+    },
+    {
+     "hit": false,
+     "i": 686,
+     "id": 72856,
+     "j": 3,
+     "source": "ear",
+     "strict": false,
+     "type": "unclear",
+     "word": "今天"
+    },
+    {
+     "hit": true,
+     "i": 464,
+     "id": 119315,
+     "j": 3,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "今天"
+    },
+    {
+     "hit": true,
+     "i": 35,
+     "id": 116164,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "女儿"
+    },
+    {
+     "hit": true,
+     "i": 614,
+     "id": 59262,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "女儿"
+    },
+    {
+     "hit": true,
+     "i": 640,
+     "id": 121842,
+     "j": 30,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "手指"
+    },
+    {
+     "hit": false,
+     "i": 59,
+     "id": 98238,
+     "j": 30,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "手指"
+    },
+    {
+     "hit": true,
+     "i": 712,
+     "id": 119042,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "开玩笑"
+    },
+    {
+     "hit": true,
+     "i": 8,
+     "id": 78119,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "开玩笑"
+    },
+    {
+     "hit": true,
+     "i": 525,
+     "id": 93762,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "哥哥"
+    },
+    {
+     "hit": false,
+     "i": 638,
+     "id": 115073,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "哥哥"
+    },
+    {
+     "hit": true,
+     "i": 194,
+     "id": 116539,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "出去"
+    },
+    {
+     "hit": true,
+     "i": 186,
+     "id": 114955,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "出去"
+    },
+    {
+     "hit": true,
+     "i": 753,
+     "id": 100883,
+     "j": 22,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "妈妈"
+    },
+    {
+     "hit": true,
+     "i": 977,
+     "id": 92987,
+     "j": 22,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "word": "妈妈"
+    },
+    {
+     "hit": true,
+     "i": 949,
+     "id": 119631,
+     "j": 51,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "苹果"
+    },
+    {
+     "hit": true,
+     "i": 835,
+     "id": 116148,
+     "j": 51,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "word": "苹果"
+    },
+    {
+     "hit": true,
+     "i": 1015,
+     "id": 80169,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "word": "师傅"
+    },
+    {
+     "hit": true,
+     "i": 991,
+     "id": 123830,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "word": "师傅"
+    },
+    {
+     "hit": true,
+     "i": 413,
+     "id": 117322,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "word": "垃圾"
+    },
+    {
+     "hit": false,
+     "i": 39,
+     "id": 99553,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "word": "垃圾"
+    },
+    {
+     "hit": true,
+     "i": 543,
+     "id": 99240,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 610,
+     "id": 107909,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "妻子"
+    },
+    {
+     "hit": true,
+     "i": 490,
+     "id": 93187,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 189,
+     "id": 119732,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 732,
+     "id": 124201,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 768,
+     "id": 116590,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 915,
+     "id": 86467,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "boundary",
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 438,
+     "id": 106462,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 270,
+     "id": 69514,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 860,
+     "id": 98903,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 739,
+     "id": 51450,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 943,
+     "id": 94075,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": true,
+     "i": 309,
+     "id": 111871,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 306,
+     "id": 122538,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "word": "母亲"
+    },
+    {
+     "hit": true,
+     "i": 631,
+     "id": 83537,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 441,
+     "id": 111414,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 519,
+     "id": 102063,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "unclear",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 672,
+     "id": 96104,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 810,
+     "id": 4112,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 817,
+     "id": 121887,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "妻子"
+    },
+    {
+     "hit": false,
+     "i": 858,
+     "id": 74903,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 495,
+     "id": 95704,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 730,
+     "id": 80904,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 160,
+     "id": 105133,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "word": "妻子"
+    }
+   ],
+   "sha256": "755ac101279572f783cfc810afaeb60182eee50405be937290fabd07bdc75858"
+  },
+  "both": {
+   "groups": {
+    "ear": {
+     "all": {
+      "by_word": {
+       "今天": [
+        0,
+        2
+       ],
+       "今年": [
+        0,
+        2
+       ],
+       "出去": [
+        0,
+        2
+       ],
+       "后悔": [
+        0,
+        2
+       ],
+       "哥哥": [
+        0,
+        2
+       ],
+       "唱歌": [
+        0,
+        2
+       ],
+       "垃圾": [
+        0,
+        2
+       ],
+       "天气": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        2
+       ],
+       "头发": [
+        1,
+        2
+       ],
+       "女儿": [
+        1,
+        2
+       ],
+       "女孩": [
+        0,
+        2
+       ],
+       "妈妈": [
+        1,
+        2
+       ],
+       "对面": [
+        0,
+        2
+       ],
+       "师傅": [
+        0,
+        2
+       ],
+       "开玩笑": [
+        0,
+        2
+       ],
+       "手指": [
+        0,
+        2
+       ],
+       "生气": [
+        1,
+        2
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        0,
+        2
+       ],
+       "苹果": [
+        0,
+        2
+       ],
+       "记得": [
+        0,
+        2
+       ],
+       "随便": [
+        1,
+        2
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 7,
+      "macro": 0.14583333333333334,
+      "n": 48,
+      "terms": 24
+     },
+     "boundary": {
+      "by_word": {
+       "哥哥": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        1
+       ],
+       "生气": [
+        1,
+        1
+       ],
+       "苹果": [
+        0,
+        1
+       ]
+      },
+      "hits": 1,
+      "macro": 0.25,
+      "n": 5,
+      "terms": 4
+     },
+     "full": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ],
+       "今年": [
+        0,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        1
+       ],
+       "头发": [
+        1,
+        2
+       ],
+       "女儿": [
+        0,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        0,
+        2
+       ],
+       "苹果": [
+        0,
+        1
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 4,
+      "macro": 0.17857142857142858,
+      "n": 20,
+      "terms": 14
+     },
+     "other": {
+      "by_word": {
+       "垃圾": [
+        0,
+        1
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "师傅": [
+        0,
+        2
+       ],
+       "记得": [
+        0,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.2,
+      "n": 7,
+      "terms": 5
+     },
+     "part": {
+      "by_word": {
+       "出去": [
+        0,
+        2
+       ],
+       "后悔": [
+        0,
+        2
+       ],
+       "唱歌": [
+        0,
+        2
+       ],
+       "妈妈": [
+        0,
+        1
+       ],
+       "对面": [
+        0,
+        2
+       ],
+       "开玩笑": [
+        0,
+        2
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "生气": [
+        0,
+        1
+       ],
+       "随便": [
+        1,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.05555555555555555,
+      "n": 15,
+      "terms": 9
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {
+        "垃圾": [
+         0,
+         1
+        ],
+        "女儿": [
+         0,
+         1
+        ],
+        "女孩": [
+         0,
+         1
+        ]
+       },
+       "hits": 0,
+       "macro": 0.0,
+       "n": 3,
+       "terms": 3
+      },
+      "other": {
+       "by_word": {
+        "垃圾": [
+         0,
+         1
+        ],
+        "女儿": [
+         1,
+         1
+        ],
+        "女孩": [
+         0,
+         1
+        ]
+       },
+       "hits": 1,
+       "macro": 0.3333333333333333,
+       "n": 3,
+       "terms": 3
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ],
+       "今年": [
+        0,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        1
+       ],
+       "头发": [
+        1,
+        2
+       ],
+       "女儿": [
+        0,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        0,
+        2
+       ],
+       "苹果": [
+        0,
+        1
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 4,
+      "macro": 0.17857142857142858,
+      "n": 20,
+      "terms": 14
+     },
+     "strict_other": {
+      "by_word": {
+       "垃圾": [
+        0,
+        1
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "记得": [
+        0,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.25,
+      "n": 5,
+      "terms": 4
+     },
+     "strict_part": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    },
+    "kin": {
+     "all": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "母亲": [
+        0,
+        5
+       ],
+       "爷爷": [
+        1,
+        8
+       ],
+       "爸爸": [
+        0,
+        8
+       ]
+      },
+      "hits": 1,
+      "macro": 0.03125,
+      "n": 24,
+      "terms": 4
+     },
+     "boundary": {
+      "by_word": {
+       "母亲": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     },
+     "full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        0,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 6,
+      "terms": 3
+     },
+     "other": {
+      "by_word": {
+       "母亲": [
+        0,
+        4
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 4,
+      "terms": 1
+     },
+     "part": {
+      "by_word": {
+       "爷爷": [
+        1,
+        7
+       ],
+       "爸爸": [
+        0,
+        5
+       ]
+      },
+      "hits": 1,
+      "macro": 0.07142857142857142,
+      "n": 12,
+      "terms": 2
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      },
+      "other": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        0,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 6,
+      "terms": 3
+     },
+     "strict_other": {
+      "by_word": {
+       "母亲": [
+        0,
+        3
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 3,
+      "terms": 1
+     },
+     "strict_part": {
+      "by_word": {
+       "爷爷": [
+        1,
+        5
+       ],
+       "爸爸": [
+        0,
+        4
+       ]
+      },
+      "hits": 1,
+      "macro": 0.1,
+      "n": 9,
+      "terms": 2
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "爸爸": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    }
+   },
+   "items": [
+    {
+     "hit": false,
+     "i": 952,
+     "id": 67063,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.35537147521972656,
+     "word": "唱歌"
+    },
+    {
+     "hit": false,
+     "i": 783,
+     "id": 111506,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -3.775649070739746,
+     "word": "唱歌"
+    },
+    {
+     "hit": false,
+     "i": 428,
+     "id": 46553,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -3.595506191253662,
+     "word": "对面"
+    },
+    {
+     "hit": false,
+     "i": 79,
+     "id": 118654,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -1.379021167755127,
+     "word": "对面"
+    },
+    {
+     "hit": false,
+     "i": 946,
+     "id": 117519,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 1.0903644561767578,
+     "word": "头发"
+    },
+    {
+     "hit": true,
+     "i": 441,
+     "id": 111414,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 3.8899364471435547,
+     "word": "头发"
+    },
+    {
+     "hit": false,
+     "i": 393,
+     "id": 97900,
+     "j": 18,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -6.333713531494141,
+     "word": "太阳"
+    },
+    {
+     "hit": false,
+     "i": 959,
+     "id": 118387,
+     "j": 18,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -0.23983430862426758,
+     "word": "太阳"
+    },
+    {
+     "hit": false,
+     "i": 1001,
+     "id": 94766,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.19183349609375,
+     "word": "后悔"
+    },
+    {
+     "hit": false,
+     "i": 206,
+     "id": 124879,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.4178962707519531,
+     "word": "后悔"
+    },
+    {
+     "hit": true,
+     "i": 283,
+     "id": 102940,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 3.0703582763671875,
+     "word": "高兴"
+    },
+    {
+     "hit": true,
+     "i": 697,
+     "id": 120760,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 3.2640857696533203,
+     "word": "高兴"
+    },
+    {
+     "hit": false,
+     "i": 1016,
+     "id": 121064,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -1.209721565246582,
+     "word": "天气"
+    },
+    {
+     "hit": false,
+     "i": 49,
+     "id": 114292,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -2.452582359313965,
+     "word": "天气"
+    },
+    {
+     "hit": false,
+     "i": 725,
+     "id": 116939,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.8275308609008789,
+     "word": "随便"
+    },
+    {
+     "hit": true,
+     "i": 153,
+     "id": 108089,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 1.6294965744018555,
+     "word": "随便"
+    },
+    {
+     "hit": false,
+     "i": 91,
+     "id": 4698,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -2.358574390411377,
+     "word": "胡子"
+    },
+    {
+     "hit": false,
+     "i": 991,
+     "id": 123830,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -1.9459547996520996,
+     "word": "胡子"
+    },
+    {
+     "hit": false,
+     "i": 699,
+     "id": 113787,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -2.691650390625,
+     "word": "女孩"
+    },
+    {
+     "hit": false,
+     "i": 751,
+     "id": 59098,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -1.6630897521972656,
+     "word": "女孩"
+    },
+    {
+     "hit": true,
+     "i": 687,
+     "id": 91650,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": 2.047701835632324,
+     "word": "生气"
+    },
+    {
+     "hit": false,
+     "i": 831,
+     "id": 83148,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.68634033203125,
+     "word": "生气"
+    },
+    {
+     "hit": false,
+     "i": 197,
+     "id": 112864,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -2.1568737030029297,
+     "word": "老鼠"
+    },
+    {
+     "hit": false,
+     "i": 646,
+     "id": 87054,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.612452507019043,
+     "word": "老鼠"
+    },
+    {
+     "hit": false,
+     "i": 419,
+     "id": 107642,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -5.414613723754883,
+     "word": "记得"
+    },
+    {
+     "hit": false,
+     "i": 896,
+     "id": 110693,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -3.116997718811035,
+     "word": "记得"
+    },
+    {
+     "hit": false,
+     "i": 523,
+     "id": 116530,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.018039703369140625,
+     "word": "今年"
+    },
+    {
+     "hit": false,
+     "i": 816,
+     "id": 56929,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 0.2464303970336914,
+     "word": "今年"
+    },
+    {
+     "hit": false,
+     "i": 686,
+     "id": 72856,
+     "j": 3,
+     "source": "ear",
+     "strict": false,
+     "type": "unclear",
+     "value": -6.595053672790527,
+     "word": "今天"
+    },
+    {
+     "hit": false,
+     "i": 464,
+     "id": 119315,
+     "j": 3,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.27463483810424805,
+     "word": "今天"
+    },
+    {
+     "hit": false,
+     "i": 35,
+     "id": 116164,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 1.3238449096679688,
+     "word": "女儿"
+    },
+    {
+     "hit": true,
+     "i": 614,
+     "id": 59262,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": 1.5293807983398438,
+     "word": "女儿"
+    },
+    {
+     "hit": false,
+     "i": 640,
+     "id": 121842,
+     "j": 30,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 0.8662433624267578,
+     "word": "手指"
+    },
+    {
+     "hit": false,
+     "i": 59,
+     "id": 98238,
+     "j": 30,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -0.9907112121582031,
+     "word": "手指"
+    },
+    {
+     "hit": false,
+     "i": 712,
+     "id": 119042,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.5286703109741211,
+     "word": "开玩笑"
+    },
+    {
+     "hit": false,
+     "i": 8,
+     "id": 78119,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.38219165802001953,
+     "word": "开玩笑"
+    },
+    {
+     "hit": false,
+     "i": 525,
+     "id": 93762,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -0.016416549682617188,
+     "word": "哥哥"
+    },
+    {
+     "hit": false,
+     "i": 638,
+     "id": 115073,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -2.7056021690368652,
+     "word": "哥哥"
+    },
+    {
+     "hit": false,
+     "i": 194,
+     "id": 116539,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -3.882868766784668,
+     "word": "出去"
+    },
+    {
+     "hit": false,
+     "i": 186,
+     "id": 114955,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -3.5742363929748535,
+     "word": "出去"
+    },
+    {
+     "hit": true,
+     "i": 753,
+     "id": 100883,
+     "j": 22,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 1.4968795776367188,
+     "word": "妈妈"
+    },
+    {
+     "hit": false,
+     "i": 977,
+     "id": 92987,
+     "j": 22,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.2604818344116211,
+     "word": "妈妈"
+    },
+    {
+     "hit": false,
+     "i": 949,
+     "id": 119631,
+     "j": 51,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -4.55404806137085,
+     "word": "苹果"
+    },
+    {
+     "hit": false,
+     "i": 835,
+     "id": 116148,
+     "j": 51,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -4.997038841247559,
+     "word": "苹果"
+    },
+    {
+     "hit": false,
+     "i": 1015,
+     "id": 80169,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "value": -4.124492645263672,
+     "word": "师傅"
+    },
+    {
+     "hit": false,
+     "i": 991,
+     "id": 123830,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "value": -1.3502779006958008,
+     "word": "师傅"
+    },
+    {
+     "hit": false,
+     "i": 413,
+     "id": 117322,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -6.427162170410156,
+     "word": "垃圾"
+    },
+    {
+     "hit": false,
+     "i": 39,
+     "id": 99553,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -4.847279071807861,
+     "word": "垃圾"
+    },
+    {
+     "hit": false,
+     "i": 543,
+     "id": 99240,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": 1.1803321838378906,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 610,
+     "id": 107909,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -4.995290756225586,
+     "word": "妻子"
+    },
+    {
+     "hit": false,
+     "i": 490,
+     "id": 93187,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "value": -4.805132865905762,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 189,
+     "id": 119732,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -3.4132003784179688,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 732,
+     "id": 124201,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -1.9137792587280273,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 768,
+     "id": 116590,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -2.316761016845703,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 915,
+     "id": 86467,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "boundary",
+     "value": -9.047904014587402,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 438,
+     "id": 106462,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "other",
+     "value": -4.589095115661621,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 270,
+     "id": 69514,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -0.4441337585449219,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 860,
+     "id": 98903,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "value": -3.278099536895752,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 739,
+     "id": 51450,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -8.172706604003906,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 943,
+     "id": 94075,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "value": -1.8868322372436523,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 309,
+     "id": 111871,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -4.2395477294921875,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 306,
+     "id": 122538,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "value": 0.37198829650878906,
+     "word": "母亲"
+    },
+    {
+     "hit": true,
+     "i": 631,
+     "id": 83537,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": 2.1974000930786133,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 441,
+     "id": 111414,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -1.4051713943481445,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 519,
+     "id": 102063,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "unclear",
+     "value": -2.4565324783325195,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 672,
+     "id": 96104,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": 0.3527956008911133,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 810,
+     "id": 4112,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "value": -0.47752857208251953,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 817,
+     "id": 121887,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -2.910214424133301,
+     "word": "妻子"
+    },
+    {
+     "hit": false,
+     "i": 858,
+     "id": 74903,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -3.9097061157226562,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 495,
+     "id": 95704,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "value": 0.18874359130859375,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 730,
+     "id": 80904,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -2.308742046356201,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 160,
+     "id": 105133,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -6.148286819458008,
+     "word": "妻子"
+    }
+   ],
+   "sha256": "59d58916a594fad8f9f73421d95868e20e15ab2bef7aae1bc36a35162684829e",
+   "threshold": 1.4945154190063479
+  },
+  "speech": {
+   "groups": {
+    "ear": {
+     "all": {
+      "by_word": {
+       "今天": [
+        0,
+        2
+       ],
+       "今年": [
+        0,
+        2
+       ],
+       "出去": [
+        0,
+        2
+       ],
+       "后悔": [
+        0,
+        2
+       ],
+       "哥哥": [
+        0,
+        2
+       ],
+       "唱歌": [
+        0,
+        2
+       ],
+       "垃圾": [
+        0,
+        2
+       ],
+       "天气": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        2
+       ],
+       "头发": [
+        0,
+        2
+       ],
+       "女儿": [
+        1,
+        2
+       ],
+       "女孩": [
+        0,
+        2
+       ],
+       "妈妈": [
+        0,
+        2
+       ],
+       "对面": [
+        0,
+        2
+       ],
+       "师傅": [
+        0,
+        2
+       ],
+       "开玩笑": [
+        0,
+        2
+       ],
+       "手指": [
+        0,
+        2
+       ],
+       "生气": [
+        0,
+        2
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        0,
+        2
+       ],
+       "苹果": [
+        0,
+        2
+       ],
+       "记得": [
+        0,
+        2
+       ],
+       "随便": [
+        0,
+        2
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 3,
+      "macro": 0.0625,
+      "n": 48,
+      "terms": 24
+     },
+     "boundary": {
+      "by_word": {
+       "哥哥": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        1
+       ],
+       "生气": [
+        0,
+        1
+       ],
+       "苹果": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 5,
+      "terms": 4
+     },
+     "full": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ],
+       "今年": [
+        0,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        1
+       ],
+       "头发": [
+        0,
+        2
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "妈妈": [
+        0,
+        1
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        0,
+        2
+       ],
+       "苹果": [
+        0,
+        1
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 3,
+      "macro": 0.14285714285714285,
+      "n": 20,
+      "terms": 14
+     },
+     "other": {
+      "by_word": {
+       "垃圾": [
+        0,
+        1
+       ],
+       "女儿": [
+        0,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "师傅": [
+        0,
+        2
+       ],
+       "记得": [
+        0,
+        2
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 7,
+      "terms": 5
+     },
+     "part": {
+      "by_word": {
+       "出去": [
+        0,
+        2
+       ],
+       "后悔": [
+        0,
+        2
+       ],
+       "唱歌": [
+        0,
+        2
+       ],
+       "妈妈": [
+        0,
+        1
+       ],
+       "对面": [
+        0,
+        2
+       ],
+       "开玩笑": [
+        0,
+        2
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "生气": [
+        0,
+        1
+       ],
+       "随便": [
+        0,
+        2
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 15,
+      "terms": 9
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {
+        "垃圾": [
+         0,
+         1
+        ],
+        "女儿": [
+         1,
+         1
+        ],
+        "女孩": [
+         0,
+         1
+        ]
+       },
+       "hits": 1,
+       "macro": 0.3333333333333333,
+       "n": 3,
+       "terms": 3
+      },
+      "other": {
+       "by_word": {
+        "垃圾": [
+         0,
+         1
+        ],
+        "女儿": [
+         0,
+         1
+        ],
+        "女孩": [
+         0,
+         1
+        ]
+       },
+       "hits": 0,
+       "macro": 0.0,
+       "n": 3,
+       "terms": 3
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ],
+       "今年": [
+        0,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        1
+       ],
+       "头发": [
+        0,
+        2
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "妈妈": [
+        0,
+        1
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        0,
+        2
+       ],
+       "苹果": [
+        0,
+        1
+       ],
+       "高兴": [
+        2,
+        2
+       ]
+      },
+      "hits": 3,
+      "macro": 0.14285714285714285,
+      "n": 20,
+      "terms": 14
+     },
+     "strict_other": {
+      "by_word": {
+       "垃圾": [
+        0,
+        1
+       ],
+       "女儿": [
+        0,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "记得": [
+        0,
+        2
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 5,
+      "terms": 4
+     },
+     "strict_part": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    },
+    "kin": {
+     "all": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "母亲": [
+        0,
+        5
+       ],
+       "爷爷": [
+        0,
+        8
+       ],
+       "爸爸": [
+        0,
+        8
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 24,
+      "terms": 4
+     },
+     "boundary": {
+      "by_word": {
+       "母亲": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     },
+     "full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        0,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 6,
+      "terms": 3
+     },
+     "other": {
+      "by_word": {
+       "母亲": [
+        0,
+        4
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 4,
+      "terms": 1
+     },
+     "part": {
+      "by_word": {
+       "爷爷": [
+        0,
+        7
+       ],
+       "爸爸": [
+        0,
+        5
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 12,
+      "terms": 2
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      },
+      "other": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        0,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 6,
+      "terms": 3
+     },
+     "strict_other": {
+      "by_word": {
+       "母亲": [
+        0,
+        3
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 3,
+      "terms": 1
+     },
+     "strict_part": {
+      "by_word": {
+       "爷爷": [
+        0,
+        5
+       ],
+       "爸爸": [
+        0,
+        4
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 9,
+      "terms": 2
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "爸爸": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    }
+   },
+   "items": [
+    {
+     "hit": false,
+     "i": 952,
+     "id": 67063,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -5.167652130126953,
+     "word": "唱歌"
+    },
+    {
+     "hit": false,
+     "i": 783,
+     "id": 111506,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -5.970223903656006,
+     "word": "唱歌"
+    },
+    {
+     "hit": false,
+     "i": 428,
+     "id": 46553,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -5.734896183013916,
+     "word": "对面"
+    },
+    {
+     "hit": false,
+     "i": 79,
+     "id": 118654,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -6.322278022766113,
+     "word": "对面"
+    },
+    {
+     "hit": false,
+     "i": 946,
+     "id": 117519,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -3.6318564414978027,
+     "word": "头发"
+    },
+    {
+     "hit": false,
+     "i": 441,
+     "id": 111414,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -1.8615832328796387,
+     "word": "头发"
+    },
+    {
+     "hit": false,
+     "i": 393,
+     "id": 97900,
+     "j": 18,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -3.1100430488586426,
+     "word": "太阳"
+    },
+    {
+     "hit": false,
+     "i": 959,
+     "id": 118387,
+     "j": 18,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -5.432772636413574,
+     "word": "太阳"
+    },
+    {
+     "hit": false,
+     "i": 1001,
+     "id": 94766,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -1.8873682022094727,
+     "word": "后悔"
+    },
+    {
+     "hit": false,
+     "i": 206,
+     "id": 124879,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -0.5763359069824219,
+     "word": "后悔"
+    },
+    {
+     "hit": true,
+     "i": 283,
+     "id": 102940,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 0.5868310928344727,
+     "word": "高兴"
+    },
+    {
+     "hit": true,
+     "i": 697,
+     "id": 120760,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 1.2434325218200684,
+     "word": "高兴"
+    },
+    {
+     "hit": false,
+     "i": 1016,
+     "id": 121064,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.3717789649963379,
+     "word": "天气"
+    },
+    {
+     "hit": false,
+     "i": 49,
+     "id": 114292,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -1.4388489723205566,
+     "word": "天气"
+    },
+    {
+     "hit": false,
+     "i": 725,
+     "id": 116939,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -5.4825334548950195,
+     "word": "随便"
+    },
+    {
+     "hit": false,
+     "i": 153,
+     "id": 108089,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -4.523926734924316,
+     "word": "随便"
+    },
+    {
+     "hit": false,
+     "i": 91,
+     "id": 4698,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.9322128295898438,
+     "word": "胡子"
+    },
+    {
+     "hit": false,
+     "i": 991,
+     "id": 123830,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.1327662467956543,
+     "word": "胡子"
+    },
+    {
+     "hit": false,
+     "i": 699,
+     "id": 113787,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -5.699463367462158,
+     "word": "女孩"
+    },
+    {
+     "hit": false,
+     "i": 751,
+     "id": 59098,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.5821394920349121,
+     "word": "女孩"
+    },
+    {
+     "hit": false,
+     "i": 687,
+     "id": 91650,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -2.648932695388794,
+     "word": "生气"
+    },
+    {
+     "hit": false,
+     "i": 831,
+     "id": 83148,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -4.176144599914551,
+     "word": "生气"
+    },
+    {
+     "hit": false,
+     "i": 197,
+     "id": 112864,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -2.9067320823669434,
+     "word": "老鼠"
+    },
+    {
+     "hit": false,
+     "i": 646,
+     "id": 87054,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -2.9909605979919434,
+     "word": "老鼠"
+    },
+    {
+     "hit": false,
+     "i": 419,
+     "id": 107642,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -7.373366355895996,
+     "word": "记得"
+    },
+    {
+     "hit": false,
+     "i": 896,
+     "id": 110693,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -5.525388240814209,
+     "word": "记得"
+    },
+    {
+     "hit": false,
+     "i": 523,
+     "id": 116530,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.981013298034668,
+     "word": "今年"
+    },
+    {
+     "hit": false,
+     "i": 816,
+     "id": 56929,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -2.7300593852996826,
+     "word": "今年"
+    },
+    {
+     "hit": false,
+     "i": 686,
+     "id": 72856,
+     "j": 3,
+     "source": "ear",
+     "strict": false,
+     "type": "unclear",
+     "value": -6.612901210784912,
+     "word": "今天"
+    },
+    {
+     "hit": false,
+     "i": 464,
+     "id": 119315,
+     "j": 3,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -3.286839008331299,
+     "word": "今天"
+    },
+    {
+     "hit": true,
+     "i": 35,
+     "id": 116164,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 0.7350468635559082,
+     "word": "女儿"
+    },
+    {
+     "hit": false,
+     "i": 614,
+     "id": 59262,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -6.390777587890625,
+     "word": "女儿"
+    },
+    {
+     "hit": false,
+     "i": 640,
+     "id": 121842,
+     "j": 30,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -2.242403030395508,
+     "word": "手指"
+    },
+    {
+     "hit": false,
+     "i": 59,
+     "id": 98238,
+     "j": 30,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -3.423342704772949,
+     "word": "手指"
+    },
+    {
+     "hit": false,
+     "i": 712,
+     "id": 119042,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -4.143007278442383,
+     "word": "开玩笑"
+    },
+    {
+     "hit": false,
+     "i": 8,
+     "id": 78119,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -4.258546829223633,
+     "word": "开玩笑"
+    },
+    {
+     "hit": false,
+     "i": 525,
+     "id": 93762,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -6.045443058013916,
+     "word": "哥哥"
+    },
+    {
+     "hit": false,
+     "i": 638,
+     "id": 115073,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -5.384893417358398,
+     "word": "哥哥"
+    },
+    {
+     "hit": false,
+     "i": 194,
+     "id": 116539,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -4.521506309509277,
+     "word": "出去"
+    },
+    {
+     "hit": false,
+     "i": 186,
+     "id": 114955,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -3.8130245208740234,
+     "word": "出去"
+    },
+    {
+     "hit": false,
+     "i": 753,
+     "id": 100883,
+     "j": 22,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -3.7373268604278564,
+     "word": "妈妈"
+    },
+    {
+     "hit": false,
+     "i": 977,
+     "id": 92987,
+     "j": 22,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -3.4031014442443848,
+     "word": "妈妈"
+    },
+    {
+     "hit": false,
+     "i": 949,
+     "id": 119631,
+     "j": 51,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.34073448181152344,
+     "word": "苹果"
+    },
+    {
+     "hit": false,
+     "i": 835,
+     "id": 116148,
+     "j": 51,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -0.962921142578125,
+     "word": "苹果"
+    },
+    {
+     "hit": false,
+     "i": 1015,
+     "id": 80169,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "value": -5.086792945861816,
+     "word": "师傅"
+    },
+    {
+     "hit": false,
+     "i": 991,
+     "id": 123830,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "value": -4.762223243713379,
+     "word": "师傅"
+    },
+    {
+     "hit": false,
+     "i": 413,
+     "id": 117322,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -3.3919546604156494,
+     "word": "垃圾"
+    },
+    {
+     "hit": false,
+     "i": 39,
+     "id": 99553,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.7808876037597656,
+     "word": "垃圾"
+    },
+    {
+     "hit": false,
+     "i": 543,
+     "id": 99240,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -4.863335609436035,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 610,
+     "id": 107909,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -0.66552734375,
+     "word": "妻子"
+    },
+    {
+     "hit": false,
+     "i": 490,
+     "id": 93187,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "value": -9.529105186462402,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 189,
+     "id": 119732,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -5.9577860832214355,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 732,
+     "id": 124201,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -3.433863639831543,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 768,
+     "id": 116590,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -3.8928239345550537,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 915,
+     "id": 86467,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "boundary",
+     "value": -9.855029106140137,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 438,
+     "id": 106462,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "other",
+     "value": -9.789586067199707,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 270,
+     "id": 69514,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -5.6025390625,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 860,
+     "id": 98903,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "value": -4.614058494567871,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 739,
+     "id": 51450,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -6.184876918792725,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 943,
+     "id": 94075,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "value": -10.01453971862793,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 309,
+     "id": 111871,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -6.307704925537109,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 306,
+     "id": 122538,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "value": -5.426873207092285,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 631,
+     "id": 83537,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -2.9659481048583984,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 441,
+     "id": 111414,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -5.7461395263671875,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 519,
+     "id": 102063,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "unclear",
+     "value": -4.900685787200928,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 672,
+     "id": 96104,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -5.305408000946045,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 810,
+     "id": 4112,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "value": -4.252501487731934,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 817,
+     "id": 121887,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -1.5664124488830566,
+     "word": "妻子"
+    },
+    {
+     "hit": false,
+     "i": 858,
+     "id": 74903,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -4.183446884155273,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 495,
+     "id": 95704,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "value": -4.433409214019775,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 730,
+     "id": 80904,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -4.7451653480529785,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 160,
+     "id": 105133,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -2.2062878608703613,
+     "word": "妻子"
+    }
+   ],
+   "sha256": "31648f5517093f66d049060d45fa0f03bf33aea679aa847b2605919055d36d68",
+   "threshold": 0.1362571716308594
+  },
+  "text": {
+   "groups": {
+    "ear": {
+     "all": {
+      "by_word": {
+       "今天": [
+        0,
+        2
+       ],
+       "今年": [
+        0,
+        2
+       ],
+       "出去": [
+        0,
+        2
+       ],
+       "后悔": [
+        0,
+        2
+       ],
+       "哥哥": [
+        1,
+        2
+       ],
+       "唱歌": [
+        1,
+        2
+       ],
+       "垃圾": [
+        0,
+        2
+       ],
+       "天气": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        2
+       ],
+       "头发": [
+        1,
+        2
+       ],
+       "女儿": [
+        1,
+        2
+       ],
+       "女孩": [
+        0,
+        2
+       ],
+       "妈妈": [
+        1,
+        2
+       ],
+       "对面": [
+        0,
+        2
+       ],
+       "师傅": [
+        0,
+        2
+       ],
+       "开玩笑": [
+        0,
+        2
+       ],
+       "手指": [
+        0,
+        2
+       ],
+       "生气": [
+        2,
+        2
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        0,
+        2
+       ],
+       "苹果": [
+        0,
+        2
+       ],
+       "记得": [
+        0,
+        2
+       ],
+       "随便": [
+        2,
+        2
+       ],
+       "高兴": [
+        0,
+        2
+       ]
+      },
+      "hits": 9,
+      "macro": 0.1875,
+      "n": 48,
+      "terms": 24
+     },
+     "boundary": {
+      "by_word": {
+       "哥哥": [
+        1,
+        2
+       ],
+       "太阳": [
+        0,
+        1
+       ],
+       "生气": [
+        1,
+        1
+       ],
+       "苹果": [
+        0,
+        1
+       ]
+      },
+      "hits": 2,
+      "macro": 0.375,
+      "n": 5,
+      "terms": 4
+     },
+     "full": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ],
+       "今年": [
+        0,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        1
+       ],
+       "头发": [
+        1,
+        2
+       ],
+       "女儿": [
+        0,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        0,
+        2
+       ],
+       "苹果": [
+        0,
+        1
+       ],
+       "高兴": [
+        0,
+        2
+       ]
+      },
+      "hits": 2,
+      "macro": 0.10714285714285714,
+      "n": 20,
+      "terms": 14
+     },
+     "other": {
+      "by_word": {
+       "垃圾": [
+        0,
+        1
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "师傅": [
+        0,
+        2
+       ],
+       "记得": [
+        0,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.2,
+      "n": 7,
+      "terms": 5
+     },
+     "part": {
+      "by_word": {
+       "出去": [
+        0,
+        2
+       ],
+       "后悔": [
+        0,
+        2
+       ],
+       "唱歌": [
+        1,
+        2
+       ],
+       "妈妈": [
+        0,
+        1
+       ],
+       "对面": [
+        0,
+        2
+       ],
+       "开玩笑": [
+        0,
+        2
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "生气": [
+        1,
+        1
+       ],
+       "随便": [
+        2,
+        2
+       ]
+      },
+      "hits": 4,
+      "macro": 0.2777777777777778,
+      "n": 15,
+      "terms": 9
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {
+        "垃圾": [
+         0,
+         1
+        ],
+        "女儿": [
+         0,
+         1
+        ],
+        "女孩": [
+         0,
+         1
+        ]
+       },
+       "hits": 0,
+       "macro": 0.0,
+       "n": 3,
+       "terms": 3
+      },
+      "other": {
+       "by_word": {
+        "垃圾": [
+         0,
+         1
+        ],
+        "女儿": [
+         1,
+         1
+        ],
+        "女孩": [
+         0,
+         1
+        ]
+       },
+       "hits": 1,
+       "macro": 0.3333333333333333,
+       "n": 3,
+       "terms": 3
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ],
+       "今年": [
+        0,
+        2
+       ],
+       "垃圾": [
+        0,
+        1
+       ],
+       "天气": [
+        0,
+        2
+       ],
+       "太阳": [
+        0,
+        1
+       ],
+       "头发": [
+        1,
+        2
+       ],
+       "女儿": [
+        0,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "妈妈": [
+        1,
+        1
+       ],
+       "手指": [
+        0,
+        1
+       ],
+       "老鼠": [
+        0,
+        2
+       ],
+       "胡子": [
+        0,
+        2
+       ],
+       "苹果": [
+        0,
+        1
+       ],
+       "高兴": [
+        0,
+        2
+       ]
+      },
+      "hits": 2,
+      "macro": 0.10714285714285714,
+      "n": 20,
+      "terms": 14
+     },
+     "strict_other": {
+      "by_word": {
+       "垃圾": [
+        0,
+        1
+       ],
+       "女儿": [
+        1,
+        1
+       ],
+       "女孩": [
+        0,
+        1
+       ],
+       "记得": [
+        0,
+        2
+       ]
+      },
+      "hits": 1,
+      "macro": 0.25,
+      "n": 5,
+      "terms": 4
+     },
+     "strict_part": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "今天": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    },
+    "kin": {
+     "all": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "母亲": [
+        2,
+        5
+       ],
+       "爷爷": [
+        1,
+        8
+       ],
+       "爸爸": [
+        2,
+        8
+       ]
+      },
+      "hits": 5,
+      "macro": 0.19375,
+      "n": 24,
+      "terms": 4
+     },
+     "boundary": {
+      "by_word": {
+       "母亲": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     },
+     "full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        0,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 6,
+      "terms": 3
+     },
+     "other": {
+      "by_word": {
+       "母亲": [
+        2,
+        4
+       ]
+      },
+      "hits": 2,
+      "macro": 0.5,
+      "n": 4,
+      "terms": 1
+     },
+     "part": {
+      "by_word": {
+       "爷爷": [
+        1,
+        7
+       ],
+       "爸爸": [
+        2,
+        5
+       ]
+      },
+      "hits": 3,
+      "macro": 0.27142857142857146,
+      "n": 12,
+      "terms": 2
+     },
+     "same_word_comparison": {
+      "full": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      },
+      "other": {
+       "by_word": {},
+       "hits": 0,
+       "macro": null,
+       "n": 0,
+       "terms": 0
+      }
+     },
+     "strict_boundary": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "strict_full": {
+      "by_word": {
+       "妻子": [
+        0,
+        3
+       ],
+       "爷爷": [
+        0,
+        1
+       ],
+       "爸爸": [
+        0,
+        2
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 6,
+      "terms": 3
+     },
+     "strict_other": {
+      "by_word": {
+       "母亲": [
+        2,
+        3
+       ]
+      },
+      "hits": 2,
+      "macro": 0.6666666666666666,
+      "n": 3,
+      "terms": 1
+     },
+     "strict_part": {
+      "by_word": {
+       "爷爷": [
+        1,
+        5
+       ],
+       "爸爸": [
+        2,
+        4
+       ]
+      },
+      "hits": 3,
+      "macro": 0.35,
+      "n": 9,
+      "terms": 2
+     },
+     "strict_unclear": {
+      "by_word": {},
+      "hits": 0,
+      "macro": null,
+      "n": 0,
+      "terms": 0
+     },
+     "unclear": {
+      "by_word": {
+       "爸爸": [
+        0,
+        1
+       ]
+      },
+      "hits": 0,
+      "macro": 0.0,
+      "n": 1,
+      "terms": 1
+     }
+    }
+   },
+   "items": [
+    {
+     "hit": true,
+     "i": 952,
+     "id": 67063,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 1.356783390045166,
+     "word": "唱歌"
+    },
+    {
+     "hit": false,
+     "i": 783,
+     "id": 111506,
+     "j": 13,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -3.014756202697754,
+     "word": "唱歌"
+    },
+    {
+     "hit": false,
+     "i": 428,
+     "id": 46553,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -2.833380699157715,
+     "word": "对面"
+    },
+    {
+     "hit": false,
+     "i": 79,
+     "id": 118654,
+     "j": 25,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.3188967704772949,
+     "word": "对面"
+    },
+    {
+     "hit": false,
+     "i": 946,
+     "id": 117519,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 0.573519229888916,
+     "word": "头发"
+    },
+    {
+     "hit": true,
+     "i": 441,
+     "id": 111414,
+     "j": 19,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 2.783133029937744,
+     "word": "头发"
+    },
+    {
+     "hit": false,
+     "i": 393,
+     "id": 97900,
+     "j": 18,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -7.764585971832275,
+     "word": "太阳"
+    },
+    {
+     "hit": false,
+     "i": 959,
+     "id": 118387,
+     "j": 18,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": 0.6515383720397949,
+     "word": "太阳"
+    },
+    {
+     "hit": false,
+     "i": 1001,
+     "id": 94766,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -1.480412483215332,
+     "word": "后悔"
+    },
+    {
+     "hit": false,
+     "i": 206,
+     "id": 124879,
+     "j": 10,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -2.2289962768554688,
+     "word": "后悔"
+    },
+    {
+     "hit": false,
+     "i": 283,
+     "id": 102940,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 0.606224536895752,
+     "word": "高兴"
+    },
+    {
+     "hit": false,
+     "i": 697,
+     "id": 120760,
+     "j": 59,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 0.3380460739135742,
+     "word": "高兴"
+    },
+    {
+     "hit": false,
+     "i": 1016,
+     "id": 121064,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -3.494263172149658,
+     "word": "天气"
+    },
+    {
+     "hit": false,
+     "i": 49,
+     "id": 114292,
+     "j": 17,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -4.200645446777344,
+     "word": "天气"
+    },
+    {
+     "hit": true,
+     "i": 725,
+     "id": 116939,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 1.5979113578796387,
+     "word": "随便"
+    },
+    {
+     "hit": true,
+     "i": 153,
+     "id": 108089,
+     "j": 56,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 2.091930866241455,
+     "word": "随便"
+    },
+    {
+     "hit": false,
+     "i": 91,
+     "id": 4698,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -4.780047416687012,
+     "word": "胡子"
+    },
+    {
+     "hit": false,
+     "i": 991,
+     "id": 123830,
+     "j": 50,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -4.5394287109375,
+     "word": "胡子"
+    },
+    {
+     "hit": false,
+     "i": 699,
+     "id": 113787,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -2.333756446838379,
+     "word": "女孩"
+    },
+    {
+     "hit": false,
+     "i": 751,
+     "id": 59098,
+     "j": 21,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -4.006175518035889,
+     "word": "女孩"
+    },
+    {
+     "hit": true,
+     "i": 687,
+     "id": 91650,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": 1.613725185394287,
+     "word": "生气"
+    },
+    {
+     "hit": true,
+     "i": 831,
+     "id": 83148,
+     "j": 45,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.9248461723327637,
+     "word": "生气"
+    },
+    {
+     "hit": false,
+     "i": 197,
+     "id": 112864,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -3.493428945541382,
+     "word": "老鼠"
+    },
+    {
+     "hit": false,
+     "i": 646,
+     "id": 87054,
+     "j": 49,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -1.4694099426269531,
+     "word": "老鼠"
+    },
+    {
+     "hit": false,
+     "i": 419,
+     "id": 107642,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -3.9037811756134033,
+     "word": "记得"
+    },
+    {
+     "hit": false,
+     "i": 896,
+     "id": 110693,
+     "j": 54,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -2.0545201301574707,
+     "word": "记得"
+    },
+    {
+     "hit": false,
+     "i": 523,
+     "id": 116530,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -1.8827638626098633,
+     "word": "今年"
+    },
+    {
+     "hit": false,
+     "i": 816,
+     "id": 56929,
+     "j": 4,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.44453907012939453,
+     "word": "今年"
+    },
+    {
+     "hit": false,
+     "i": 686,
+     "id": 72856,
+     "j": 3,
+     "source": "ear",
+     "strict": false,
+     "type": "unclear",
+     "value": -5.811086654663086,
+     "word": "今天"
+    },
+    {
+     "hit": false,
+     "i": 464,
+     "id": 119315,
+     "j": 3,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -0.38181543350219727,
+     "word": "今天"
+    },
+    {
+     "hit": false,
+     "i": 35,
+     "id": 116164,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -1.7855253219604492,
+     "word": "女儿"
+    },
+    {
+     "hit": true,
+     "i": 614,
+     "id": 59262,
+     "j": 20,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": 2.969362735748291,
+     "word": "女儿"
+    },
+    {
+     "hit": false,
+     "i": 640,
+     "id": 121842,
+     "j": 30,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 0.1901249885559082,
+     "word": "手指"
+    },
+    {
+     "hit": false,
+     "i": 59,
+     "id": 98238,
+     "j": 30,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -1.423079490661621,
+     "word": "手指"
+    },
+    {
+     "hit": false,
+     "i": 712,
+     "id": 119042,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.6779608726501465,
+     "word": "开玩笑"
+    },
+    {
+     "hit": false,
+     "i": 8,
+     "id": 78119,
+     "j": 28,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": 0.7340435981750488,
+     "word": "开玩笑"
+    },
+    {
+     "hit": true,
+     "i": 525,
+     "id": 93762,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": 1.09873628616333,
+     "word": "哥哥"
+    },
+    {
+     "hit": false,
+     "i": 638,
+     "id": 115073,
+     "j": 12,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -2.471505641937256,
+     "word": "哥哥"
+    },
+    {
+     "hit": false,
+     "i": 194,
+     "id": 116539,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -3.787792205810547,
+     "word": "出去"
+    },
+    {
+     "hit": false,
+     "i": 186,
+     "id": 114955,
+     "j": 5,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -3.933565139770508,
+     "word": "出去"
+    },
+    {
+     "hit": true,
+     "i": 753,
+     "id": 100883,
+     "j": 22,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": 1.110048770904541,
+     "word": "妈妈"
+    },
+    {
+     "hit": false,
+     "i": 977,
+     "id": 92987,
+     "j": 22,
+     "source": "ear",
+     "strict": false,
+     "type": "part",
+     "value": -0.39937257766723633,
+     "word": "妈妈"
+    },
+    {
+     "hit": false,
+     "i": 949,
+     "id": 119631,
+     "j": 51,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -8.40274715423584,
+     "word": "苹果"
+    },
+    {
+     "hit": false,
+     "i": 835,
+     "id": 116148,
+     "j": 51,
+     "source": "ear",
+     "strict": false,
+     "type": "boundary",
+     "value": -8.40274715423584,
+     "word": "苹果"
+    },
+    {
+     "hit": false,
+     "i": 1015,
+     "id": 80169,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "value": -4.370570182800293,
+     "word": "师傅"
+    },
+    {
+     "hit": false,
+     "i": 991,
+     "id": 123830,
+     "j": 26,
+     "source": "ear",
+     "strict": false,
+     "type": "other",
+     "value": -1.2877507209777832,
+     "word": "师傅"
+    },
+    {
+     "hit": false,
+     "i": 413,
+     "id": 117322,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "other",
+     "value": -8.40274715423584,
+     "word": "垃圾"
+    },
+    {
+     "hit": false,
+     "i": 39,
+     "id": 99553,
+     "j": 16,
+     "source": "ear",
+     "strict": true,
+     "type": "full",
+     "value": -8.40274715423584,
+     "word": "垃圾"
+    },
+    {
+     "hit": true,
+     "i": 543,
+     "id": 99240,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": 1.4095101356506348,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 610,
+     "id": 107909,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -7.744526386260986,
+     "word": "妻子"
+    },
+    {
+     "hit": false,
+     "i": 490,
+     "id": 93187,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "value": -1.7852697372436523,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 189,
+     "id": 119732,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -2.9905190467834473,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 732,
+     "id": 124201,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -2.9737625122070312,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 768,
+     "id": 116590,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -3.310957908630371,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 915,
+     "id": 86467,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "boundary",
+     "value": -6.38614559173584,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 438,
+     "id": 106462,
+     "j": 37,
+     "source": "kin",
+     "strict": false,
+     "type": "other",
+     "value": -1.577096939086914,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 270,
+     "id": 69514,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -0.020171642303466797,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 860,
+     "id": 98903,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "value": -3.8676793575286865,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 739,
+     "id": 51450,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -8.338533401489258,
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 943,
+     "id": 94075,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "value": 1.807741641998291,
+     "word": "母亲"
+    },
+    {
+     "hit": false,
+     "i": 309,
+     "id": 111871,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -3.489499807357788,
+     "word": "爷爷"
+    },
+    {
+     "hit": true,
+     "i": 306,
+     "id": 122538,
+     "j": 37,
+     "source": "kin",
+     "strict": true,
+     "type": "other",
+     "value": 1.1203703880310059,
+     "word": "母亲"
+    },
+    {
+     "hit": true,
+     "i": 631,
+     "id": 83537,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": 1.4623656272888184,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 441,
+     "id": 111414,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -0.9707698822021484,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 519,
+     "id": 102063,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "unclear",
+     "value": -2.485245704650879,
+     "word": "爸爸"
+    },
+    {
+     "hit": true,
+     "i": 672,
+     "id": 96104,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": 1.1316704750061035,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 810,
+     "id": 4112,
+     "j": 42,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "value": -0.8346681594848633,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 817,
+     "id": 121887,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -5.115235805511475,
+     "word": "妻子"
+    },
+    {
+     "hit": false,
+     "i": 858,
+     "id": 74903,
+     "j": 42,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -4.373934745788574,
+     "word": "爷爷"
+    },
+    {
+     "hit": false,
+     "i": 495,
+     "id": 95704,
+     "j": 43,
+     "source": "kin",
+     "strict": false,
+     "type": "part",
+     "value": 0.15256309509277344,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 730,
+     "id": 80904,
+     "j": 43,
+     "source": "kin",
+     "strict": true,
+     "type": "part",
+     "value": -2.293572425842285,
+     "word": "爸爸"
+    },
+    {
+     "hit": false,
+     "i": 160,
+     "id": 105133,
+     "j": 23,
+     "source": "kin",
+     "strict": true,
+     "type": "full",
+     "value": -7.858944416046143,
+     "word": "妻子"
+    }
+   ],
+   "sha256": "e89e63cb3a42b00e8f2228ad2be9936e8b02b9454b289fd6945cee3a4b5ceb9d",
+   "threshold": 0.8073763847351075
+  }
+ },
+ "panel": "f0b76df04fa40f4d78ca2f9c8f352e258a5c6d403445d1994eb0e341183c9730",
+ "part": "lock",
+ "script": "86a4a78d3fd3501b0ea530f84d6cdb57e16f9cecc4c13637e727f98f579bb7cf"
+}

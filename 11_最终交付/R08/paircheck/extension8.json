@@ -1,0 +1,51 @@
+{
+ "all": {
+  "entries": 52,
+  "groups": 35,
+  "unique": 52,
+  "words": 31
+ },
+ "bank": {
+  "entries": 17,
+  "groups": 14,
+  "unique": 17,
+  "words": 13
+ },
+ "both": 20,
+ "code": "00caa338592316e2accdd5578b0e54a1333bcf606e45546ad13f39dd35693f11",
+ "design": "df8ed417e3603c159277867eef0562459e9722ac3af11646e4ed9949bc4a8c07",
+ "equal": 27,
+ "folds": {
+  "0": 16,
+  "1": 15
+ },
+ "lengths": {
+  "2": 11,
+  "3": 15,
+  "4": 5
+ },
+ "lures": 19,
+ "n": 31,
+ "nohold": {
+  "entries": 38,
+  "groups": 25,
+  "unique": 38,
+  "words": 24
+ },
+ "plan": "bb7218f4022bf6762a47e8bc956afa7a15c3c11c39c679d2b9a7dc91587d8f70",
+ "same": 7,
+ "teachers": 26,
+ "unseen": {
+  "entries": 13,
+  "groups": 10,
+  "unique": 13,
+  "words": 11
+ },
+ "valid": {
+  "entries": 51,
+  "groups": 35,
+  "unique": 51,
+  "words": 30
+ },
+ "verynear": 3
+}

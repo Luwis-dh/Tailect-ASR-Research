@@ -1,0 +1,748 @@
+{
+ "legacy": "bb71a987d6dcfe1bafd6627b51f87d700c1fd9d5ab621fd1a1be35d557dcf6f3",
+ "rows": {
+  "C1": {
+   "bf_corrected": {
+    "pair": "00",
+    "same_text": true
+   },
+   "bf_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "focus": "V51",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "word": "忘记"
+  },
+  "C2": {
+   "bf_corrected": {
+    "pair": "00",
+    "same_text": true
+   },
+   "bf_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "focus": "V51",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "word": "天气"
+  },
+  "C3": {
+   "bf_corrected": {
+    "pair": "00",
+    "same_text": true
+   },
+   "bf_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "focus": "V51",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "word": "去年"
+  },
+  "C4": {
+   "bf_corrected": {
+    "pair": "00",
+    "same_text": true
+   },
+   "bf_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "focus": "V51",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "word": "水果"
+  },
+  "C5": {
+   "bf_corrected": {
+    "pair": "11",
+    "same_text": true
+   },
+   "bf_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "focus": "R07",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "word": "苹果"
+  },
+  "C6": {
+   "bf_corrected": {
+    "pair": "00",
+    "same_text": true
+   },
+   "bf_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "focus": "V51",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "word": "学校"
+  },
+  "C7": {
+   "bf_corrected": {
+    "pair": "11",
+    "same_text": true
+   },
+   "bf_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "focus": "R07",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "word": "小孩"
+  },
+  "C8": {
+   "bf_corrected": {
+    "pair": "11",
+    "same_text": true
+   },
+   "bf_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "focus": "R07",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "base",
+    "first_step": 2,
+    "pair": "11",
+    "same_text": false
+   },
+   "word": "父母"
+  },
+  "D1": {
+   "bf_corrected": {
+    "pair": "10",
+    "same_text": false
+   },
+   "bf_legacy": {
+    "first_kind": "base",
+    "first_step": 1,
+    "pair": "10",
+    "same_text": false
+   },
+   "focus": "V51",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "word": "下午"
+  },
+  "D2": {
+   "bf_corrected": {
+    "pair": "11",
+    "same_text": true
+   },
+   "bf_legacy": {
+    "first_kind": "base",
+    "first_step": 2,
+    "pair": "10",
+    "same_text": false
+   },
+   "focus": "V51",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "word": "苹果"
+  },
+  "D3": {
+   "bf_corrected": {
+    "pair": "10",
+    "same_text": false
+   },
+   "bf_legacy": {
+    "first_kind": "base",
+    "first_step": 15,
+    "pair": "10",
+    "same_text": false
+   },
+   "focus": "V51",
+   "fp32_corrected": {
+    "first_kind": "base",
+    "first_step": 15,
+    "pair": "10",
+    "same_text": false
+   },
+   "fp32_legacy": {
+    "first_kind": "base",
+    "first_step": 15,
+    "pair": "10",
+    "same_text": false
+   },
+   "word": "父亲"
+  },
+  "D4": {
+   "bf_corrected": {
+    "pair": "10",
+    "same_text": false
+   },
+   "bf_legacy": {
+    "first_kind": "base",
+    "first_step": 33,
+    "pair": "10",
+    "same_text": false
+   },
+   "focus": "V51",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "00",
+    "same_text": true
+   },
+   "word": "对面"
+  },
+  "D5": {
+   "bf_corrected": {
+    "pair": "01",
+    "same_text": false
+   },
+   "bf_legacy": {
+    "first_kind": "switch_gate",
+    "first_step": 1,
+    "pair": "01",
+    "same_text": false
+   },
+   "focus": "R07",
+   "fp32_corrected": {
+    "first_kind": "switch_gate",
+    "first_step": 1,
+    "pair": "01",
+    "same_text": false
+   },
+   "fp32_legacy": {
+    "first_kind": "switch_gate",
+    "first_step": 1,
+    "pair": "01",
+    "same_text": false
+   },
+   "word": "朋友"
+  },
+  "D6": {
+   "bf_corrected": {
+    "pair": "11",
+    "same_text": true
+   },
+   "bf_legacy": {
+    "first_kind": "base",
+    "first_step": 9,
+    "pair": "10",
+    "same_text": false
+   },
+   "focus": "V51",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "word": "裤子"
+  },
+  "D7": {
+   "bf_corrected": {
+    "pair": "01",
+    "same_text": false
+   },
+   "bf_legacy": {
+    "first_kind": "switch_gate",
+    "first_step": 2,
+    "pair": "01",
+    "same_text": false
+   },
+   "focus": "R07",
+   "fp32_corrected": {
+    "first_kind": "switch_gate",
+    "first_step": 2,
+    "pair": "01",
+    "same_text": false
+   },
+   "fp32_legacy": {
+    "first_kind": "switch_gate",
+    "first_step": 2,
+    "pair": "01",
+    "same_text": false
+   },
+   "word": "女儿"
+  },
+  "D8": {
+   "bf_corrected": {
+    "pair": "01",
+    "same_text": false
+   },
+   "bf_legacy": {
+    "first_kind": "switch_gate",
+    "first_step": 21,
+    "pair": "01",
+    "same_text": false
+   },
+   "focus": "R07",
+   "fp32_corrected": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "fp32_legacy": {
+    "first_kind": "same",
+    "first_step": null,
+    "pair": "11",
+    "same_text": true
+   },
+   "word": "对面"
+  }
+ },
+ "source": "7ef1d2f6c83aab6cadc00944dbea8821a02bd76d1a092b0e91d577851d173c4f",
+ "summary": {
+  "C": {
+   "bf_corrected": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 3,
+    "both_miss": 5,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 8,
+    "norm_flip": 0,
+    "single": 3,
+    "term_flip": 0
+   },
+   "bf_legacy": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 3,
+    "both_miss": 5,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 8,
+    "norm_flip": 0,
+    "single": 3,
+    "term_flip": 0
+   },
+   "fp32_corrected": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 3,
+    "both_miss": 5,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 8,
+    "norm_flip": 0,
+    "single": 3,
+    "term_flip": 0
+   },
+   "fp32_legacy": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 3,
+    "both_miss": 5,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 8,
+    "norm_flip": 1,
+    "single": 3,
+    "term_flip": 0
+   }
+  },
+  "C_R07": {
+   "bf_corrected": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 3,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 3,
+    "norm_flip": 0,
+    "single": 3,
+    "term_flip": 0
+   },
+   "bf_legacy": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 3,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 3,
+    "norm_flip": 0,
+    "single": 3,
+    "term_flip": 0
+   },
+   "fp32_corrected": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 3,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 3,
+    "norm_flip": 0,
+    "single": 3,
+    "term_flip": 0
+   },
+   "fp32_legacy": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 3,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 3,
+    "norm_flip": 1,
+    "single": 3,
+    "term_flip": 0
+   }
+  },
+  "C_V51": {
+   "bf_corrected": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 0,
+    "both_hit": 0,
+    "both_miss": 5,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 5,
+    "norm_flip": 0,
+    "single": 0,
+    "term_flip": 0
+   },
+   "bf_legacy": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 0,
+    "both_hit": 0,
+    "both_miss": 5,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 5,
+    "norm_flip": 0,
+    "single": 0,
+    "term_flip": 0
+   },
+   "fp32_corrected": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 0,
+    "both_hit": 0,
+    "both_miss": 5,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 5,
+    "norm_flip": 0,
+    "single": 0,
+    "term_flip": 0
+   },
+   "fp32_legacy": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 0,
+    "both_hit": 0,
+    "both_miss": 5,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 5,
+    "norm_flip": 0,
+    "single": 0,
+    "term_flip": 0
+   }
+  },
+  "D": {
+   "bf_corrected": {
+    "added_batch": 2,
+    "added_single": 0,
+    "batch": 5,
+    "both_hit": 2,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 8,
+    "norm_flip": 6,
+    "single": 5,
+    "term_flip": 6
+   },
+   "bf_legacy": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 0,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 8,
+    "norm_flip": 8,
+    "single": 5,
+    "term_flip": 8
+   },
+   "fp32_corrected": {
+    "added_batch": 2,
+    "added_single": 1,
+    "batch": 5,
+    "both_hit": 3,
+    "both_miss": 2,
+    "lost_batch": 0,
+    "lost_single": 2,
+    "n": 8,
+    "norm_flip": 3,
+    "single": 4,
+    "term_flip": 3
+   },
+   "fp32_legacy": {
+    "added_batch": 2,
+    "added_single": 1,
+    "batch": 5,
+    "both_hit": 3,
+    "both_miss": 2,
+    "lost_batch": 0,
+    "lost_single": 2,
+    "n": 8,
+    "norm_flip": 3,
+    "single": 4,
+    "term_flip": 3
+   }
+  },
+  "D_R07": {
+   "bf_corrected": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 0,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 3,
+    "norm_flip": 3,
+    "single": 0,
+    "term_flip": 3
+   },
+   "bf_legacy": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 3,
+    "both_hit": 0,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 3,
+    "norm_flip": 3,
+    "single": 0,
+    "term_flip": 3
+   },
+   "fp32_corrected": {
+    "added_batch": 0,
+    "added_single": 1,
+    "batch": 3,
+    "both_hit": 1,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 3,
+    "norm_flip": 2,
+    "single": 1,
+    "term_flip": 2
+   },
+   "fp32_legacy": {
+    "added_batch": 0,
+    "added_single": 1,
+    "batch": 3,
+    "both_hit": 1,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 3,
+    "norm_flip": 2,
+    "single": 1,
+    "term_flip": 2
+   }
+  },
+  "D_V51": {
+   "bf_corrected": {
+    "added_batch": 2,
+    "added_single": 0,
+    "batch": 2,
+    "both_hit": 2,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 5,
+    "norm_flip": 3,
+    "single": 5,
+    "term_flip": 3
+   },
+   "bf_legacy": {
+    "added_batch": 0,
+    "added_single": 0,
+    "batch": 0,
+    "both_hit": 0,
+    "both_miss": 0,
+    "lost_batch": 0,
+    "lost_single": 0,
+    "n": 5,
+    "norm_flip": 5,
+    "single": 5,
+    "term_flip": 5
+   },
+   "fp32_corrected": {
+    "added_batch": 2,
+    "added_single": 0,
+    "batch": 2,
+    "both_hit": 2,
+    "both_miss": 2,
+    "lost_batch": 0,
+    "lost_single": 2,
+    "n": 5,
+    "norm_flip": 1,
+    "single": 3,
+    "term_flip": 1
+   },
+   "fp32_legacy": {
+    "added_batch": 2,
+    "added_single": 0,
+    "batch": 2,
+    "both_hit": 2,
+    "both_miss": 2,
+    "lost_batch": 0,
+    "lost_single": 2,
+    "n": 5,
+    "norm_flip": 1,
+    "single": 3,
+    "term_flip": 1
+   }
+  }
+ }
+}

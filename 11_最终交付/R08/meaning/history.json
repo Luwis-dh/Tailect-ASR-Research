@@ -1,0 +1,79 @@
+{
+  "bank": 82,
+  "checks": 440,
+  "counts": {
+    "form": {
+      "absent": 78,
+      "boundary": 6,
+      "common": 28,
+      "dialect": 36,
+      "far": 49,
+      "near": 133,
+      "part": 65,
+      "uncertain": 40,
+      "unknown": 5
+    },
+    "group": {
+      "A": 48,
+      "C": 27,
+      "D": 69,
+      "E": 48,
+      "F": 12,
+      "H": 24,
+      "L": 24,
+      "M": 95,
+      "N": 8,
+      "T": 42,
+      "U": 16,
+      "W": 5,
+      "X": 7,
+      "Y": 15
+    },
+    "kind": {
+      "foil": 44,
+      "review": 80,
+      "shared": 37,
+      "support": 279
+    },
+    "role": {
+      "add": 227,
+      "factory": 189,
+      "none": 24
+    },
+    "tier": {
+      "legacy": 48,
+      "post": 58,
+      "pre": 329,
+      "special": 5
+    }
+  },
+  "cuts": 24,
+  "m_only": 5,
+  "records": 406,
+  "sources": {
+    "R04/词证/词汇索引.csv": "1d0a724196cb8f6ad97a9e4a34d534e5697a6c324b45fb56abc9023c0032b4a9",
+    "R05/原声/alias.audit.jsonl": "4471a72fcc73941018bac84810439d69af5e732f6831745085d814efa4288a1e",
+    "R05/原声/alias_cut.txt": "7ae97584ebdcce3ebf8b8c819ac751c8b8e2f59aeb5b15cc6b171ae3c1117d00",
+    "R05/原声/cashgold.v2.jsonl": "f29c2e5d84680e4e843bf7b50aaf920f6141ce2a347adc77e638c86e4e50df93",
+    "R05/原声/gold.jsonl": "34ece7a7e0d1afc42fc99fa24d9da42183d815fbb35080d773e6b5821a3764a8",
+    "R05/原声/panel.phones.jsonl": "c98969ce1b426a7d61ed9d9ce58a46b17b1a4a782b420bb79b8c530d1178b361",
+    "R05/评测/ear_labels.jsonl": "6abfcfc983a0943fcb31a90a1ab6cd6a434a3a57ffdb2622686a6913deed09f5",
+    "R05/评测/声义复核.md": "ea64dcee37e5be46b02d7d2485ae08cb67723319c0c937bed64213f82f721ef2",
+    "R06/panel/ear.jsonl": "292036c99adb64a49ed73e2f17be4306764bf10eab411d0599a5da8427def4eb",
+    "R06/panel/triplets.jsonl": "51c0102564eb6eb9dc91c0517aded3a5e7d47f25cc8d88925725b8f167640a28",
+    "R06/panel/tutor_review.jsonl": "8d59b0e061e7ab8f4a71e0b0c80c345406b819f648dca504c28f4ecc60e8616d",
+    "R06/panel/单词复核.md": "51508a0c34a220dd80521789122944388c6ea277e81eaa8cdf18807ad8a4c731",
+    "R06/panel/扩展两词复核.md": "e363751de3b9b848e4d7b5531b9583e7634af2306db345b390000649f9d3e5de",
+    "R06/panel/指定词复核.md": "7f7949825f145b4d2d12545ec41ca7cb36b804c37c1121d08e63acde130066b0",
+    "R07/panel/ear7.tsv": "a32e63f4559161f28ca982f3b110397f422af4acb33c97a721058dcfd237b056",
+    "R07/panel/ear7foil.tsv": "fede31a88403f6ab3f211b7edc6124150c4866cf6102b59bfb619fd455c21ca1",
+    "R07/panel/ear7fresh.tsv": "70b5da52ece1be7980f4c4a266bdf6aea31ade6d65d6773db5e8b7c44f9483cd",
+    "R07/实测/出厂64词.csv": "d99d666788d79fd46ec8d671b46419f0dd1867edf5fec8ecb5106ccb2a97d9e4",
+    "R07本机盲辨/blind7.仅元数据": "8d0d07cba11168ac596e971bbdf0ac8ab6952a647bd4be035bd9f8df9ee95fd6",
+    "R07本机盲辨/post7.foil.仅元数据": "2649bffa15a54115b608379adabf12ac7ea61c97f1f5c703de2fcb5ffc121bea",
+    "R07本机盲辨/post7.fresh.仅元数据": "c278f4b66783de9b88ef17c8905cc33360a0fa7dc58d866b42673219d0a7d11b",
+    "R08/rival/cases8.json": "b17c93535d0529b0199b505655c99683cbb604f2e64c24a28d9c453ed6c7f5c1"
+  },
+  "spans": 45,
+  "targets": 70
+}

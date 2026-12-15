@@ -1,0 +1,311 @@
+{
+ "base": {
+  "FP": 30,
+  "events": 353,
+  "f1": 0.8668639053254438,
+  "hits": 293,
+  "p": 0.9071207430340558,
+  "r": 0.830028328611898
+ },
+ "methods": {
+  "both": {
+   "extra": {
+    "FP": 10,
+    "events": 353,
+    "f1": 0.005494505494505495,
+    "hits": 1,
+    "p": 0.09090909090909091,
+    "r": 0.0028328611898017
+   },
+   "items": [
+    {
+     "id": 120366,
+     "loc_frames": [
+      65,
+      73
+     ],
+     "present": false,
+     "word": "妈妈"
+    },
+    {
+     "id": 116708,
+     "loc_frames": [
+      12,
+      20
+     ],
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 87442,
+     "loc_frames": [
+      12,
+      20
+     ],
+     "present": false,
+     "word": "妈妈"
+    },
+    {
+     "id": 78191,
+     "loc_frames": [
+      35,
+      43
+     ],
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 91316,
+     "loc_frames": [
+      50,
+      58
+     ],
+     "present": true,
+     "word": "难过"
+    },
+    {
+     "id": 57074,
+     "loc_frames": [
+      16,
+      24
+     ],
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 59106,
+     "loc_frames": [
+      10,
+      18
+     ],
+     "present": false,
+     "word": "妈妈"
+    },
+    {
+     "id": 116225,
+     "loc_frames": [
+      110,
+      118
+     ],
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 91731,
+     "loc_frames": [
+      38,
+      46
+     ],
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 100791,
+     "loc_frames": [
+      66,
+      74
+     ],
+     "present": false,
+     "word": "爸爸"
+    },
+    {
+     "id": 98903,
+     "loc_frames": [
+      21,
+      29
+     ],
+     "present": false,
+     "word": "妈妈"
+    }
+   ],
+   "own": {
+    "FP": 11,
+    "events": 353,
+    "f1": 0.17543859649122806,
+    "hits": 35,
+    "p": 0.7608695652173914,
+    "r": 0.09915014164305949
+   },
+   "union": {
+    "FP": 40,
+    "events": 353,
+    "f1": 0.8558951965065502,
+    "hits": 294,
+    "p": 0.8802395209580839,
+    "r": 0.8328611898016998
+   }
+  },
+  "speech": {
+   "extra": {
+    "FP": 3,
+    "events": 353,
+    "f1": 0.0056022408963585435,
+    "hits": 1,
+    "p": 0.25,
+    "r": 0.0028328611898017
+   },
+   "items": [
+    {
+     "id": 116164,
+     "loc_frames": [
+      87,
+      95
+     ],
+     "present": false,
+     "word": "妻子"
+    },
+    {
+     "id": 87342,
+     "loc_frames": [
+      33,
+      41
+     ],
+     "present": false,
+     "word": "妻子"
+    },
+    {
+     "id": 81192,
+     "loc_frames": [
+      19,
+      27
+     ],
+     "present": false,
+     "word": "哥哥"
+    },
+    {
+     "id": 72081,
+     "loc_frames": [
+      9,
+      17
+     ],
+     "present": true,
+     "word": "帽子"
+    }
+   ],
+   "own": {
+    "FP": 3,
+    "events": 353,
+    "f1": 0.08086253369272237,
+    "hits": 15,
+    "p": 0.8333333333333334,
+    "r": 0.042492917847025496
+   },
+   "union": {
+    "FP": 33,
+    "events": 353,
+    "f1": 0.8647058823529412,
+    "hits": 294,
+    "p": 0.8990825688073395,
+    "r": 0.8328611898016998
+   }
+  },
+  "text": {
+   "extra": {
+    "FP": 16,
+    "events": 353,
+    "f1": 0.0,
+    "hits": 0,
+    "p": 0.0,
+    "r": 0.0
+   },
+   "items": [
+    {
+     "id": 6263,
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 120366,
+     "present": false,
+     "word": "妈妈"
+    },
+    {
+     "id": 116708,
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 87442,
+     "present": false,
+     "word": "妈妈"
+    },
+    {
+     "id": 78191,
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 57074,
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 59106,
+     "present": false,
+     "word": "妈妈"
+    },
+    {
+     "id": 68411,
+     "present": false,
+     "word": "妈妈"
+    },
+    {
+     "id": 68411,
+     "present": false,
+     "word": "爸爸"
+    },
+    {
+     "id": 116225,
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 94315,
+     "present": false,
+     "word": "爸爸"
+    },
+    {
+     "id": 91731,
+     "present": false,
+     "word": "难过"
+    },
+    {
+     "id": 122116,
+     "present": false,
+     "word": "生气"
+    },
+    {
+     "id": 100791,
+     "present": false,
+     "word": "爸爸"
+    },
+    {
+     "id": 98903,
+     "present": false,
+     "word": "妈妈"
+    },
+    {
+     "id": 87480,
+     "present": false,
+     "word": "爸爸"
+    }
+   ],
+   "own": {
+    "FP": 19,
+    "events": 353,
+    "f1": 0.2327790973871734,
+    "hits": 49,
+    "p": 0.7205882352941176,
+    "r": 0.1388101983002833
+   },
+   "union": {
+    "FP": 46,
+    "events": 353,
+    "f1": 0.846820809248555,
+    "hits": 293,
+    "p": 0.8643067846607669,
+    "r": 0.830028328611898
+   }
+  }
+ }
+}

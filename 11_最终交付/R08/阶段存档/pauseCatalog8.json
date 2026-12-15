@@ -1,0 +1,6566 @@
+{
+ "launches": [
+  {
+   "device_bookends": [
+    [
+     12729,
+     0
+    ],
+    [
+     12729,
+     34
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:38:13+08:00",
+   "job": "features1",
+   "last": "2026-12-15T20:40:17+08:00",
+   "launch": "R08/core/cache8.py learn coldref cold coldoldref dev lock fresh",
+   "log": {
+    "path": "logs/features1.log",
+    "sha256": "7d92687a360c3ce861284ae564fc9ffc643567f7ef075092e49ec0cf20e687ff",
+    "size": 2906
+   },
+   "rc": 0,
+   "wall_including_queue_s": 124
+  },
+  {
+   "device_bookends": [
+    [
+     20422,
+     11
+    ],
+    [
+     20422,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:39:48+08:00",
+   "job": "align1",
+   "last": "2026-12-15T20:40:04+08:00",
+   "launch": "cpu R08/core/cache8.py align learn",
+   "log": {
+    "path": "logs/align1.log",
+    "sha256": "f454f8d5fda3646146809236ddfe43f2b02a155fb7f1c5ea9e905dab5fc3ceb8",
+    "size": 502
+   },
+   "rc": 0,
+   "wall_including_queue_s": 16
+  },
+  {
+   "device_bookends": [
+    [
+     12729,
+     0
+    ],
+    [
+     12729,
+     79
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:41:47+08:00",
+   "job": "native1",
+   "last": "2026-12-15T20:44:22+08:00",
+   "launch": "R08/core/native8.py learn dev lock coldref cold fresh coldoldref foil reserve",
+   "log": {
+    "path": "logs/native1.log",
+    "sha256": "a8bdf4f8f3d7455b56dedd6d607e3dd1597a1e15ab5a2d15d2734037efc5c67c",
+    "size": 3371
+   },
+   "rc": 0,
+   "wall_including_queue_s": 155
+  },
+  {
+   "device_bookends": [
+    [
+     24832,
+     10
+    ],
+    [
+     12729,
+     100
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:43:05+08:00",
+   "job": "ctc1",
+   "last": "2026-12-15T20:45:03+08:00",
+   "launch": "R08/core/trainctc8.py hearA --epochs 10 --taps 1 --seed 815",
+   "log": {
+    "path": "logs/ctc1.log",
+    "sha256": "97a623b4862debbea84ec711a34653d5ea9ff8d64734e8a3e59dd2ce227645d3",
+    "size": 2659
+   },
+   "rc": 0,
+   "wall_including_queue_s": 118
+  },
+  {
+   "device_bookends": [
+    [
+     12729,
+     0
+    ],
+    [
+     12729,
+     38
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:46:07+08:00",
+   "job": "tapes1",
+   "last": "2026-12-15T20:46:15+08:00",
+   "launch": "R08/core/tapes8.py hearA learn dev lock cold coldref coldoldref fresh foil reserve",
+   "log": {
+    "path": "logs/tapes1.log",
+    "sha256": "797a8e1e34e73d287425af8c2d224aa0b7560a7087c723758c4b16a337c039e9",
+    "size": 825
+   },
+   "rc": 0,
+   "wall_including_queue_s": 8
+  },
+  {
+   "device_bookends": [
+    [
+     12729,
+     0
+    ],
+    [
+     12729,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:46:29+08:00",
+   "job": "nativealign1",
+   "last": "2026-12-15T20:46:48+08:00",
+   "launch": "cpu R08/core/tapes8.py align hearA",
+   "log": {
+    "path": "logs/nativealign1.log",
+    "sha256": "63ff44da158daf2128e7aa8ea22aa9dd7925847a1df90d7d9cc03c1845edac1b",
+    "size": 840
+   },
+   "rc": 0,
+   "wall_including_queue_s": 19
+  },
+  {
+   "device_bookends": [
+    [
+     12729,
+     0
+    ],
+    [
+     12729,
+     20
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:49:10+08:00",
+   "job": "epi1",
+   "last": "2026-12-15T20:50:23+08:00",
+   "launch": "R08/core/episode8.py hearA pairA --steps 3000",
+   "log": {
+    "path": "logs/epi1.log",
+    "sha256": "d6f4dfe0cd7491ca853224a38b5f2c93731f73dd30adf4b818937e956815792b",
+    "size": 1757
+   },
+   "rc": 0,
+   "wall_including_queue_s": 73
+  },
+  {
+   "device_bookends": [
+    [
+     13832,
+     8
+    ],
+    [
+     12729,
+     2
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:50:00+08:00",
+   "job": "crop1",
+   "last": "2026-12-15T20:50:39+08:00",
+   "launch": "R08/core/crop8.py",
+   "log": {
+    "path": "logs/crop1.log",
+    "sha256": "31abbfe672606650b411c7d47679e3959a696870fa31de10af437770462ccb08",
+    "size": 985
+   },
+   "rc": 0,
+   "wall_including_queue_s": 39
+  },
+  {
+   "device_bookends": [
+    [
+     17690,
+     30
+    ],
+    [
+     12729,
+     14
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:51:47+08:00",
+   "job": "gauge1",
+   "last": "2026-12-15T20:53:39+08:00",
+   "launch": "R08/core/gauges8.py old mean_pairA pairA-500 pairA-1500 pairA",
+   "log": {
+    "path": "logs/gauge1.log",
+    "sha256": "1fd589d2aeade5dcdc9ae1cbb7c3084690f03efcba0e249c2990dac145124f2d",
+    "size": 2774
+   },
+   "rc": 0,
+   "wall_including_queue_s": 112
+  },
+  {
+   "device_bookends": [
+    [
+     18228,
+     32
+    ],
+    [
+     12729,
+     81
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:51:50+08:00",
+   "job": "nativeplus",
+   "last": "2026-12-15T20:57:49+08:00",
+   "launch": "R08/core/native8.py augment",
+   "log": {
+    "path": "logs/nativeplus.log",
+    "sha256": "0b4336c85984cbe7aae9137bb534338783cc2d77cd1069458d992830aca707a8",
+    "size": 5143
+   },
+   "rc": 0,
+   "wall_including_queue_s": 359
+  },
+  {
+   "device_bookends": [
+    [
+     18534,
+     30
+    ],
+    [
+     19866,
+     36
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:55:07+08:00",
+   "job": "clean1",
+   "last": "2026-12-15T20:55:30+08:00",
+   "launch": "cpu R08/core/tidy8.py first first --commit",
+   "log": {
+    "path": "logs/clean1.log",
+    "sha256": "b341e7064108e75b5fff034d95a0e8fc3ebc72718a30423c9e352b9c7f2dec0c",
+    "size": 541
+   },
+   "rc": 0,
+   "wall_including_queue_s": 23
+  },
+  {
+   "device_bookends": [
+    [
+     18912,
+     30
+    ],
+    [
+     12729,
+     34
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:55:10+08:00",
+   "job": "ctc2",
+   "last": "2026-12-15T21:01:03+08:00",
+   "launch": "R08/core/trainctc8.py hearB --parts learn augment --epochs 10 --taps 2 --seed 815",
+   "log": {
+    "path": "logs/ctc2.log",
+    "sha256": "8b714131d154face07db4871ed135ae19ebb074493279d1b781a239d8240f2fd",
+    "size": 3679
+   },
+   "rc": 0,
+   "wall_including_queue_s": 353
+  },
+  {
+   "device_bookends": [
+    [
+     15064,
+     43
+    ],
+    [
+     15072,
+     49
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:58:07+08:00",
+   "job": "practice0",
+   "last": "2026-12-15T20:58:16+08:00",
+   "launch": "cpu R08/core/practice8.py prepare",
+   "log": {
+    "path": "logs/practice0.log",
+    "sha256": "09a17b72e6135ee207eae49f214c8bc3c23711fbd6b0e7f9d80fa7e518dd4070",
+    "size": 624
+   },
+   "rc": 0,
+   "wall_including_queue_s": 9
+  },
+  {
+   "device_bookends": [
+    [
+     15074,
+     41
+    ],
+    [
+     12729,
+     30
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T20:58:46+08:00",
+   "job": "proxy1",
+   "last": "2026-12-15T21:02:05+08:00",
+   "launch": "bash R08/core/sequence8.sh proxy",
+   "log": {
+    "path": "logs/proxy1.log",
+    "sha256": "1a0b3a01413755ad3d77ec1f11fb56a371ba19e1ae1e200b180db782904d96c3",
+    "size": 1753
+   },
+   "rc": 0,
+   "wall_including_queue_s": 199
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     12729,
+     12
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:01:52+08:00",
+   "job": "clusterB",
+   "last": "2026-12-15T21:09:35+08:00",
+   "launch": "bash R08/core/sequence8.sh cluster",
+   "log": {
+    "path": "logs/clusterB.log",
+    "sha256": "b75477730bf97f0478e4218904e295cf4bf1af5e82cb1f9478f3e8857cc23186",
+    "size": 4376
+   },
+   "rc": 0,
+   "wall_including_queue_s": 463
+  },
+  {
+   "device_bookends": [
+    [
+     17526,
+     86
+    ],
+    [
+     12729,
+     100
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:01:59+08:00",
+   "job": "gaugeproxy1",
+   "last": "2026-12-15T21:02:41+08:00",
+   "launch": "R08/core/proxy8.py old pairA",
+   "log": {
+    "path": "logs/gaugeproxy1.log",
+    "sha256": "8e0a8187c3dc2462c3c1618d8394ffb36791ced7733a65eaff00317dd4506ecd",
+    "size": 1622
+   },
+   "rc": 0,
+   "wall_including_queue_s": 42
+  },
+  {
+   "device_bookends": [
+    [
+     15904,
+     8
+    ],
+    [
+     12729,
+     55
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:04:03+08:00",
+   "job": "cutsB",
+   "last": "2026-12-15T21:09:10+08:00",
+   "launch": "R08/core/cropset8.py hearB 90000 817",
+   "log": {
+    "path": "logs/cutsB.log",
+    "sha256": "f885e040dbe98ead05fc072fc7c0beea3fe10d2d5052bd503dc927e5435f4c85",
+    "size": 2607
+   },
+   "rc": 0,
+   "wall_including_queue_s": 307
+  },
+  {
+   "device_bookends": [
+    [
+     12729,
+     0
+    ],
+    [
+     12729,
+     9
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:05:29+08:00",
+   "job": "prx2",
+   "last": "2026-12-15T21:09:41+08:00",
+   "launch": "R08/core/proxy8.py pairB-500 pairB-2000 pairB",
+   "log": {
+    "path": "logs/prx2.log",
+    "sha256": "6f7424416c9056e3b31a23d2affce7397488176058614a92a474a7141511ab18",
+    "size": 1349
+   },
+   "rc": 0,
+   "wall_including_queue_s": 252
+  },
+  {
+   "device_bookends": [
+    [
+     18124,
+     25
+    ],
+    [
+     12729,
+     84
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:06:32+08:00",
+   "job": "metanet1",
+   "last": "2026-12-15T21:12:38+08:00",
+   "launch": "R08/core/metatrain8.py hearB patchA --steps 4800 --batch 160",
+   "log": {
+    "path": "logs/metanet1.log",
+    "sha256": "475aa1768f88088648e700fc25a08fd697f783110b7255dc8b8e83b053809119",
+    "size": 2940
+   },
+   "rc": 0,
+   "wall_including_queue_s": 366
+  },
+  {
+   "device_bookends": [
+    [
+     18126,
+     25
+    ],
+    [
+     18126,
+     21
+    ]
+   ],
+   "failures": [
+    "OSError"
+   ],
+   "first": "2026-12-15T21:07:41+08:00",
+   "job": "icu1",
+   "last": "2026-12-15T21:07:41+08:00",
+   "launch": "cpu R08/core/outline8.py",
+   "log": {
+    "path": "logs/icu1.log",
+    "sha256": "9ba465463bbee67a1eb54a30916561c7a9a4a2072d78b41c650009d9cefda7c6",
+    "size": 1065
+   },
+   "rc": 1,
+   "wall_including_queue_s": 0
+  },
+  {
+   "device_bookends": [
+    [
+     13408,
+     0
+    ],
+    [
+     12729,
+     35
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:09:21+08:00",
+   "job": "evalmeta1",
+   "last": "2026-12-15T21:13:00+08:00",
+   "launch": "R08/core/inspectmeta8.py patchA-500 patchA-2400 patchA",
+   "log": {
+    "path": "logs/evalmeta1.log",
+    "sha256": "2e3ca47adc5a5136f891fa9ddd939fd98ae8d828d28c89fa5ca6b8d58dd5796e",
+    "size": 5283
+   },
+   "rc": 0,
+   "wall_including_queue_s": 219
+  },
+  {
+   "device_bookends": [
+    [
+     13408,
+     0
+    ],
+    [
+     12729,
+     61
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:09:23+08:00",
+   "job": "cleanASR1",
+   "last": "2026-12-15T21:20:56+08:00",
+   "launch": "R08/core/cleantrain8.py 550",
+   "log": {
+    "path": "logs/cleanASR1.log",
+    "sha256": "4cdef86bf82d8d0fd27b0a951c63242173d2e41f14d5232f69452758ddae0ec9",
+    "size": 303934
+   },
+   "rc": 0,
+   "wall_including_queue_s": 693
+  },
+  {
+   "device_bookends": [
+    [
+     24306,
+     37
+    ],
+    [
+     12729,
+     88
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:18:15+08:00",
+   "job": "factory1",
+   "last": "2026-12-15T21:21:11+08:00",
+   "launch": "R08/core/factory8.py",
+   "log": {
+    "path": "logs/factory1.log",
+    "sha256": "c9a526454fffca494a51d4fb19e81aba1f7aecbb9954f3c3799e2ef373c570d9",
+    "size": 1003
+   },
+   "rc": 0,
+   "wall_including_queue_s": 176
+  },
+  {
+   "device_bookends": [
+    [
+     24306,
+     32
+    ],
+    [
+     12729,
+     93
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:18:40+08:00",
+   "job": "acousticOnly1",
+   "last": "2026-12-15T21:23:54+08:00",
+   "launch": "R08/core/metatrain8.py hearB patchSound --steps 4800 --batch 160 --aux 0",
+   "log": {
+    "path": "logs/acousticOnly1.log",
+    "sha256": "451e899ffa34b9b8075db28cc0f93a1233e8496a7b4e90298730a9d10b5bd4b9",
+    "size": 2773
+   },
+   "rc": 0,
+   "wall_including_queue_s": 314
+  },
+  {
+   "device_bookends": [
+    [
+     24306,
+     43
+    ],
+    [
+     12729,
+     40
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:18:49+08:00",
+   "job": "evalOnly1",
+   "last": "2026-12-15T21:24:10+08:00",
+   "launch": "R08/core/inspectmeta8.py patchSound-2400 patchSound",
+   "log": {
+    "path": "logs/evalOnly1.log",
+    "sha256": "f5a5e2de943d17ce42f530a978ac023c0bbbe68cf8c6b450f81d4df555fbfe6b",
+    "size": 3785
+   },
+   "rc": 0,
+   "wall_including_queue_s": 321
+  },
+  {
+   "device_bookends": [
+    [
+     25166,
+     31
+    ],
+    [
+     25166,
+     45
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:20:01+08:00",
+   "job": "tasks1",
+   "last": "2026-12-15T21:20:33+08:00",
+   "launch": "cpu R08/core/dialogue8.py hearB",
+   "log": {
+    "path": "logs/tasks1.log",
+    "sha256": "0def022313287c8948dcdcb7e158a28b0cb9a15319596a1b91ff25aa09d57f28",
+    "size": 1353
+   },
+   "rc": 0,
+   "wall_including_queue_s": 32
+  },
+  {
+   "device_bookends": [
+    [
+     17918,
+     12
+    ],
+    [
+     12729,
+     88
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:22:18+08:00",
+   "job": "dyn1",
+   "last": "2026-12-15T21:25:59+08:00",
+   "launch": "R08/core/dynamic8.py manyA --warm patchA --steps 2300",
+   "log": {
+    "path": "logs/dyn1.log",
+    "sha256": "0b62d1aabb70b3f45dc280a5b9c3caaf56e4310961a62fea56818d386c5252e3",
+    "size": 1801
+   },
+   "rc": 0,
+   "wall_including_queue_s": 221
+  },
+  {
+   "device_bookends": [
+    [
+     17918,
+     11
+    ],
+    [
+     12729,
+     15
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:22:31+08:00",
+   "job": "evaldyn1",
+   "last": "2026-12-15T21:26:16+08:00",
+   "launch": "R08/core/inspectmeta8.py manyA-1150 manyA",
+   "log": {
+    "path": "logs/evaldyn1.log",
+    "sha256": "586773dca284bac53c6c4219a7c6e0b70f2e38bbee6265981ea445492c90b589",
+    "size": 3631
+   },
+   "rc": 0,
+   "wall_including_queue_s": 225
+  },
+  {
+   "device_bookends": [
+    [
+     17918,
+     0
+    ],
+    [
+     12729,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:23:54+08:00",
+   "job": "grid1",
+   "last": "2026-12-15T21:28:45+08:00",
+   "launch": "R08/rival/grid8/gridtrain8.py gridA --seconds 600",
+   "log": {
+    "path": "logs/grid1.log",
+    "sha256": "861084ae908055fe9d7a8e1dd3c8b8fbbcd60a2a79a356c85d8f9ce1d2033a0a",
+    "size": 4925
+   },
+   "rc": 0,
+   "wall_including_queue_s": 291
+  },
+  {
+   "device_bookends": [
+    [
+     14234,
+     63
+    ],
+    [
+     12729,
+     100
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:24:01+08:00",
+   "job": "cleanASR2",
+   "last": "2026-12-15T21:36:54+08:00",
+   "launch": "R08/core/cleantrain8.py 1100",
+   "log": {
+    "path": "logs/cleanASR2.log",
+    "sha256": "9513ea284235d51f95d9f20e9dbbdd7ee6ad38c69d984608ea189f43790cb082",
+    "size": 303590
+   },
+   "rc": 0,
+   "wall_including_queue_s": 773
+  },
+  {
+   "device_bookends": [
+    [
+     12729,
+     0
+    ],
+    [
+     12729,
+     4
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:26:02+08:00",
+   "job": "rankstep1",
+   "last": "2026-12-15T21:37:06+08:00",
+   "launch": "R08/core/voice8.py step1100",
+   "log": {
+    "path": "logs/rankstep1.log",
+    "sha256": "3f100d86fba71418c85c22af2ec9b9f92efb181a9e656c3a549e6bd468024847",
+    "size": 1022
+   },
+   "rc": 0,
+   "wall_including_queue_s": 664
+  },
+  {
+   "device_bookends": [
+    [
+     12794,
+     1
+    ],
+    [
+     12729,
+     50
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:26:03+08:00",
+   "job": "devq1",
+   "last": "2026-12-15T21:39:39+08:00",
+   "launch": "R08/core/trial8.py v51 proxy,cold free all b5",
+   "log": {
+    "path": "logs/devq1.log",
+    "sha256": "464187a389913932ac1d14e7e114121de1e585b47824b30bc7a58f55fac6dace",
+    "size": 2242
+   },
+   "rc": 0,
+   "wall_including_queue_s": 816
+  },
+  {
+   "device_bookends": [
+    [
+     17934,
+     20
+    ],
+    [
+     17934,
+     19
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:27:28+08:00",
+   "job": "scale1",
+   "last": "2026-12-15T21:27:34+08:00",
+   "launch": "cpu R08/core/scale8.py manyA patchA",
+   "log": {
+    "path": "logs/scale1.log",
+    "sha256": "dcf85c497fe56aefff368009c2894de032a96763ef74b8f4519b36377428fad4",
+    "size": 3406
+   },
+   "rc": 0,
+   "wall_including_queue_s": 6
+  },
+  {
+   "device_bookends": [
+    [
+     17934,
+     18
+    ],
+    [
+     12729,
+     48
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:28:02+08:00",
+   "job": "cleanASR3",
+   "last": "2026-12-15T21:50:42+08:00",
+   "launch": "R08/core/cleantrain8.py 1650",
+   "log": {
+    "path": "logs/cleanASR3.log",
+    "sha256": "d4f1e458ea02be05081f40f7831034e72ba4444ce2190dc49b640447681a09c8",
+    "size": 304254
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1360
+  },
+  {
+   "device_bookends": [
+    [
+     17934,
+     18
+    ],
+    [
+     12729,
+     3
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:28:02+08:00",
+   "job": "grid2",
+   "last": "2026-12-15T21:42:27+08:00",
+   "launch": "R08/rival/grid8/gridtrain8.py gridB --kind mixed --seconds 500",
+   "log": {
+    "path": "logs/grid2.log",
+    "sha256": "6d40dc13a0a55c5e49c637a392aff56b126e4bf5d0bec7dc729894ed10b83ad7",
+    "size": 4908
+   },
+   "rc": 0,
+   "wall_including_queue_s": 865
+  },
+  {
+   "device_bookends": [
+    [
+     25238,
+     27
+    ],
+    [
+     12729,
+     7
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:30:35+08:00",
+   "job": "gridtime1",
+   "last": "2026-12-15T21:50:47+08:00",
+   "launch": "R08/rival/grid8/gridtime8.py gridA",
+   "log": {
+    "path": "logs/gridtime1.log",
+    "sha256": "b66dd9d48c39d4f481ae3b4ea57ac487c62ea7b67bf0fc73603c11c7d9893690",
+    "size": 1316
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1212
+  },
+  {
+   "device_bookends": [
+    [
+     25238,
+     46
+    ],
+    [
+     27548,
+     98
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:30:58+08:00",
+   "job": "dialect1",
+   "last": "2026-12-15T21:31:43+08:00",
+   "launch": "cpu R08/core/near8.py hearB",
+   "log": {
+    "path": "logs/dialect1.log",
+    "sha256": "621da45a86d0b42428f16ce1a1c089ad940c38b167e845e3c04df4292b957bb2",
+    "size": 2029
+   },
+   "rc": 0,
+   "wall_including_queue_s": 45
+  },
+  {
+   "device_bookends": [
+    [
+     28198,
+     44
+    ],
+    [
+     28198,
+     37
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:35:35+08:00",
+   "job": "curves1",
+   "last": "2026-12-15T21:35:40+08:00",
+   "launch": "cpu R08/core/curves8.py gridA",
+   "log": {
+    "path": "logs/curves1.log",
+    "sha256": "7f603e09671ea9989d750818d399f32a2ffb4e1b500fd810e1868d801938f0f5",
+    "size": 3418
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5
+  },
+  {
+   "device_bookends": [
+    [
+     28198,
+     37
+    ],
+    [
+     28198,
+     63
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:35:35+08:00",
+   "job": "null1",
+   "last": "2026-12-15T21:35:41+08:00",
+   "launch": "cpu R08/core/null8.py 640",
+   "log": {
+    "path": "logs/null1.log",
+    "sha256": "0926bdafa8523d6d19c5e62d0cbf592c43a49aac79e13d50d13653cd38e94b3d",
+    "size": 620
+   },
+   "rc": 0,
+   "wall_including_queue_s": 6
+  },
+  {
+   "device_bookends": [
+    [
+     31538,
+     40
+    ],
+    [
+     12729,
+     13
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:38:50+08:00",
+   "job": "review1",
+   "last": "2026-12-15T21:54:29+08:00",
+   "launch": "R08/core/probe8.py v51 r1 cold proxy dev --grids gridA gridB",
+   "log": {
+    "path": "logs/review1.log",
+    "sha256": "0bf3813ebf39ef79927c717f55e330e3c68c64a5af111affd3bf8d269bdd14ee",
+    "size": 10559
+   },
+   "rc": 0,
+   "wall_including_queue_s": 939
+  },
+  {
+   "device_bookends": [
+    [
+     24962,
+     100
+    ],
+    [
+     24962,
+     85
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:43:05+08:00",
+   "job": "ticket1",
+   "last": "2026-12-15T21:43:35+08:00",
+   "launch": "cpu R08/core/ticket8.py 16384",
+   "log": {
+    "path": "logs/ticket1.log",
+    "sha256": "5e0c0cfe997f8695025cd01cbd4041ba4cf91cef3c21ba264fc9825321714037",
+    "size": 735
+   },
+   "rc": 0,
+   "wall_including_queue_s": 30
+  },
+  {
+   "device_bookends": [
+    [
+     24962,
+     87
+    ],
+    [
+     12729,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:43:24+08:00",
+   "job": "occlude1",
+   "last": "2026-12-15T21:54:54+08:00",
+   "launch": "R08/rival/grid8/occlude8.py gridA gridB",
+   "log": {
+    "path": "logs/occlude1.log",
+    "sha256": "e5bdccc2b32a04fb685512f492b83f2e45e469f0123a57c08188e3ac827c2562",
+    "size": 2166
+   },
+   "rc": 0,
+   "wall_including_queue_s": 690
+  },
+  {
+   "device_bookends": [
+    [
+     27658,
+     45
+    ],
+    [
+     27658,
+     75
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:45:19+08:00",
+   "job": "curves2",
+   "last": "2026-12-15T21:45:24+08:00",
+   "launch": "cpu R08/core/curves8.py gridB",
+   "log": {
+    "path": "logs/curves2.log",
+    "sha256": "98f52583041088372f47c1091f22f989332f0380a6a15a038d3be787143bbd56",
+    "size": 3448
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5
+  },
+  {
+   "device_bookends": [
+    [
+     27658,
+     38
+    ],
+    [
+     27658,
+     61
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:45:19+08:00",
+   "job": "curves3",
+   "last": "2026-12-15T21:45:24+08:00",
+   "launch": "cpu R08/core/curves8.py gridA gridB",
+   "log": {
+    "path": "logs/curves3.log",
+    "sha256": "48d802e23a7700a21c29b07a133169681c2ab6fd4725c2298a8194443b7369b2",
+    "size": 3442
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5
+  },
+  {
+   "device_bookends": [
+    [
+     27658,
+     46
+    ],
+    [
+     12729,
+     80
+    ]
+   ],
+   "failures": [
+    "AttributeError"
+   ],
+   "first": "2026-12-15T21:45:19+08:00",
+   "job": "lesson1",
+   "last": "2026-12-15T21:55:13+08:00",
+   "launch": "R08/core/pack8.py 16384",
+   "log": {
+    "path": "logs/lesson1.log",
+    "sha256": "73966cb87ce2193a4171ebc564b8445a71cbaac5e02465c019d8bec97b8a6ef7",
+    "size": 1341
+   },
+   "rc": 1,
+   "wall_including_queue_s": 594
+  },
+  {
+   "device_bookends": [
+    [
+     27658,
+     41
+    ],
+    [
+     12729,
+     64
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:48:00+08:00",
+   "job": "widecrop1",
+   "last": "2026-12-15T21:55:32+08:00",
+   "launch": "R08/core/widecrop8.py",
+   "log": {
+    "path": "logs/widecrop1.log",
+    "sha256": "4b9ee69b13f75f78b40d797e43c7537ecec618c0b4cb77938a3b7136f221e4d3",
+    "size": 1076
+   },
+   "rc": 0,
+   "wall_including_queue_s": 452
+  },
+  {
+   "device_bookends": [
+    [
+     27658,
+     80
+    ],
+    [
+     12729,
+     61
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:48:01+08:00",
+   "job": "cleanASR4",
+   "last": "2026-12-15T22:03:52+08:00",
+   "launch": "R08/core/cleantrain8.py 2200",
+   "log": {
+    "path": "logs/cleanASR4.log",
+    "sha256": "97950bbb39d23f63c4507caf802fefede71503bf152509379c014568d56e1778",
+    "size": 303880
+   },
+   "rc": 0,
+   "wall_including_queue_s": 951
+  },
+  {
+   "device_bookends": [
+    [
+     27658,
+     25
+    ],
+    [
+     12729,
+     58
+    ]
+   ],
+   "failures": [
+    "FileNotFoundError"
+   ],
+   "first": "2026-12-15T21:48:01+08:00",
+   "job": "mentor1",
+   "last": "2026-12-15T21:55:45+08:00",
+   "launch": "R08/core/trainmem8.py mentorA --pause 400",
+   "log": {
+    "path": "logs/mentor1.log",
+    "sha256": "497f5851843c5d18de08082832cebaec2a40f3898d5ac7b1e50f88240c1334b2",
+    "size": 1799
+   },
+   "rc": 1,
+   "wall_including_queue_s": 464
+  },
+  {
+   "device_bookends": [
+    [
+     18028,
+     96
+    ],
+    [
+     12729,
+     5
+    ]
+   ],
+   "failures": [
+    "FileNotFoundError"
+   ],
+   "first": "2026-12-15T21:51:27+08:00",
+   "job": "trymem1",
+   "last": "2026-12-15T22:03:56+08:00",
+   "launch": "R08/core/trymem8.py mentorA-400 cold,proxy normal alias",
+   "log": {
+    "path": "logs/trymem1.log",
+    "sha256": "f15f89bc460a761f0d9d5fc760b23f2d10149b8a3d949f9b839cadebb080d193",
+    "size": 1576
+   },
+   "rc": 1,
+   "wall_including_queue_s": 749
+  },
+  {
+   "device_bookends": [
+    [
+     19570,
+     77
+    ],
+    [
+     19570,
+     96
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:53:13+08:00",
+   "job": "compareedit1",
+   "last": "2026-12-15T21:53:18+08:00",
+   "launch": "cpu R08/core/evaluate_edits8.py v51 r1 proxy cold show full",
+   "log": {
+    "path": "logs/compareedit1.log",
+    "sha256": "cb2f341ee4875f057b934f7a522d2d8798b32c2a10a0e64bb2cacf60efdfa032",
+    "size": 7226
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5
+  },
+  {
+   "device_bookends": [
+    [
+     12729,
+     0
+    ],
+    [
+     17122,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:55:16+08:00",
+   "job": "compareedit2",
+   "last": "2026-12-15T21:55:22+08:00",
+   "launch": "cpu R08/core/evaluate_edits8.py v51 r1 dev show full",
+   "log": {
+    "path": "logs/compareedit2.log",
+    "sha256": "1a8a085207ab1273ae0426fb62c9a543b5221a4b34be9fa08c7fc1d0a70fc06a",
+    "size": 4826
+   },
+   "rc": 0,
+   "wall_including_queue_s": 6
+  },
+  {
+   "device_bookends": [
+    [
+     24240,
+     82
+    ],
+    [
+     12729,
+     55
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:56:37+08:00",
+   "job": "lesson2",
+   "last": "2026-12-15T22:20:31+08:00",
+   "launch": "bash R08/core/trainsequence8.sh initial",
+   "log": {
+    "path": "logs/lesson2.log",
+    "sha256": "a58322d82083a2d4ff5f044120385bd9694a9ebf18be4ee36a83252d58da8733",
+    "size": 7115
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1434
+  },
+  {
+   "device_bookends": [
+    [
+     28278,
+     33
+    ],
+    [
+     12729,
+     44
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:58:59+08:00",
+   "job": "bank1",
+   "last": "2026-12-15T22:07:09+08:00",
+   "launch": "R08/core/banks8.py proxy cold factory core cut wideA wideB meaning",
+   "log": {
+    "path": "logs/bank1.log",
+    "sha256": "7df7384372c80c1424da814e32e6f5c5bba789bb9e0c245abbed3db298e92a83",
+    "size": 1543
+   },
+   "rc": 0,
+   "wall_including_queue_s": 490
+  },
+  {
+   "device_bookends": [
+    [
+     28278,
+     43
+    ],
+    [
+     12729,
+     67
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T21:58:59+08:00",
+   "job": "hearddev1",
+   "last": "2026-12-15T22:08:01+08:00",
+   "launch": "R08/core/sound8.py R08/training/heard01 proxy cold",
+   "log": {
+    "path": "logs/hearddev1.log",
+    "sha256": "73bba7424661dd15936d86ff8605f886047a23137818831d1a3485c653102125",
+    "size": 1141
+   },
+   "rc": 0,
+   "wall_including_queue_s": 542
+  },
+  {
+   "device_bookends": [
+    [
+     20682,
+     29
+    ],
+    [
+     12729,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:05:36+08:00",
+   "job": "sanity1",
+   "last": "2026-12-15T22:08:36+08:00",
+   "launch": "R08/core/sanity8.py",
+   "log": {
+    "path": "logs/sanity1.log",
+    "sha256": "7f0afb0f5cb87d527d367c620389561ecb99c811e97d707b788ac7ab65984b4f",
+    "size": 2452
+   },
+   "rc": 0,
+   "wall_including_queue_s": 180
+  },
+  {
+   "device_bookends": [
+    [
+     17678,
+     15
+    ],
+    [
+     12729,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:07:05+08:00",
+   "job": "reviewguard1",
+   "last": "2026-12-15T22:07:11+08:00",
+   "launch": "cpu R08/core/review8.py v51 r1 cold proxy dev --more",
+   "log": {
+    "path": "logs/reviewguard1.log",
+    "sha256": "559ab38c568d59a2f000b6919bfe41606ba667660788422e06bc462f3c556a29",
+    "size": 5469
+   },
+   "rc": 0,
+   "wall_including_queue_s": 6
+  },
+  {
+   "device_bookends": [
+    [
+     17678,
+     15
+    ],
+    [
+     12729,
+     67
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:07:06+08:00",
+   "job": "cleanASR5",
+   "last": "2026-12-15T22:18:25+08:00",
+   "launch": "R08/core/cleantrain8.py 2750",
+   "log": {
+    "path": "logs/cleanASR5.log",
+    "sha256": "703e498209cf95a5af458e24aefc8ada9415d9619bbbce5d1315e942c776c0ec",
+    "size": 303939
+   },
+   "rc": 0,
+   "wall_including_queue_s": 679
+  },
+  {
+   "device_bookends": [
+    [
+     24242,
+     22
+    ],
+    [
+     24242,
+     24
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:08:28+08:00",
+   "job": "curveheard1",
+   "last": "2026-12-15T22:08:31+08:00",
+   "launch": "cpu R08/core/hearddev8.py R08/training/heard01 proxy cold",
+   "log": {
+    "path": "logs/curveheard1.log",
+    "sha256": "d448955a0cb1250a3caf71c1a194d5f3f5aa146c80f5738f16af2292198ed428",
+    "size": 7821
+   },
+   "rc": 0,
+   "wall_including_queue_s": 3
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     12729,
+     67
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:10:01+08:00",
+   "job": "memoryStrict1",
+   "last": "2026-12-15T22:21:52+08:00",
+   "launch": "R08/core/strictmem8.py mentorB --pause 400",
+   "log": {
+    "path": "logs/memoryStrict1.log",
+    "sha256": "d2b3e02e595c87797c87f39603cd52f978b65aaf5d4c8c38401b9850305939ca",
+    "size": 4036
+   },
+   "rc": 0,
+   "wall_including_queue_s": 711
+  },
+  {
+   "device_bookends": [
+    [
+     22870,
+     74
+    ],
+    [
+     26674,
+     41
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:11:00+08:00",
+   "job": "unpaired1",
+   "last": "2026-12-15T22:11:14+08:00",
+   "launch": "cpu R08/core/unit8.py",
+   "log": {
+    "path": "logs/unpaired1.log",
+    "sha256": "710704c259f852d5316e76e9c3dab3df07c8e4d55b8cf4959e3d365aa387899f",
+    "size": 741
+   },
+   "rc": 0,
+   "wall_including_queue_s": 14
+  },
+  {
+   "device_bookends": [
+    [
+     26674,
+     98
+    ],
+    [
+     12729,
+     27
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:11:47+08:00",
+   "job": "unitcache1",
+   "last": "2026-12-15T22:25:49+08:00",
+   "launch": "R08/core/unitcache8.py",
+   "log": {
+    "path": "logs/unitcache1.log",
+    "sha256": "9ed57b98643b122faadee16856e90fa1330fcaec91920041e16ca34123019781",
+    "size": 1801
+   },
+   "rc": 0,
+   "wall_including_queue_s": 842
+  },
+  {
+   "device_bookends": [
+    [
+     27912,
+     51
+    ],
+    [
+     12729,
+     15
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:14:08+08:00",
+   "job": "probeExpand1",
+   "last": "2026-12-15T22:37:40+08:00",
+   "launch": "R08/core/probe8.py v51 r2 cold proxy dev old --grids gridA gridB",
+   "log": {
+    "path": "logs/probeExpand1.log",
+    "sha256": "8363e6f3f0c730447a00d57c03c9e7ea1c1c2090744e5e9ccf272370685c5625",
+    "size": 15922
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1412
+  },
+  {
+   "device_bookends": [
+    [
+     28562,
+     97
+    ],
+    [
+     12729,
+     69
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:17:13+08:00",
+   "job": "hardGrid1",
+   "last": "2026-12-15T22:39:33+08:00",
+   "launch": "R08/rival/gridc/ctrain8.py --steps 2000 --batch 128 --seed 8139 --seconds 295",
+   "log": {
+    "path": "logs/hardGrid1.log",
+    "sha256": "d3e3c080d072cd8f593714c6be57f6326a5923c2cd1c6234af8c260ed0a2793b",
+    "size": 3513
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1340
+  },
+  {
+   "device_bookends": [
+    [
+     28562,
+     98
+    ],
+    [
+     12729,
+     5
+    ]
+   ],
+   "failures": [
+    "UnboundLocalError"
+   ],
+   "first": "2026-12-15T22:17:45+08:00",
+   "job": "teachGate1",
+   "last": "2026-12-15T22:39:39+08:00",
+   "launch": "R08/core/examples8.py 0 1024",
+   "log": {
+    "path": "logs/teachGate1.log",
+    "sha256": "491b77648cb943d420c50cf6bdbe6f6bdf2ee89fff551e5b6a34b6312b046a53",
+    "size": 1117
+   },
+   "rc": 1,
+   "wall_including_queue_s": 1314
+  },
+  {
+   "device_bookends": [
+    [
+     17776,
+     33
+    ],
+    [
+     12729,
+     100
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:18:47+08:00",
+   "job": "cleanASR6",
+   "last": "2026-12-15T22:47:44+08:00",
+   "launch": "R08/core/cleantrain8.py 3300",
+   "log": {
+    "path": "logs/cleanASR6.log",
+    "sha256": "d8610f8dfc0bd830d3f9ca7525b2ffbff62c5976739dcb6d1e6a712f87291147",
+    "size": 304400
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1737
+  },
+  {
+   "device_bookends": [
+    [
+     23536,
+     82
+    ],
+    [
+     12729,
+     10
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:20:59+08:00",
+   "job": "quiet1",
+   "last": "2026-12-15T22:48:15+08:00",
+   "launch": "R08/core/background8.py",
+   "log": {
+    "path": "logs/quiet1.log",
+    "sha256": "b687b674ce6503f416b5cb72505e3c2272ae25b21db655798b82e0d19733b03c",
+    "size": 2141
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1636
+  },
+  {
+   "device_bookends": [
+    [
+     14654,
+     0
+    ],
+    [
+     12729,
+     68
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:23:39+08:00",
+   "job": "demoscope1",
+   "last": "2026-12-15T22:48:30+08:00",
+   "launch": "R08/rival/gridc/cwaves8.py",
+   "log": {
+    "path": "logs/demoscope1.log",
+    "sha256": "0a2d6d73805fd077c0320ccfc7987811fa2f10e4ef6e6fbdd6fb2abdf6e51655",
+    "size": 1832
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1491
+  },
+  {
+   "device_bookends": [
+    [
+     18028,
+     100
+    ],
+    [
+     12729,
+     12
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:26:09+08:00",
+   "job": "teachGloss1",
+   "last": "2026-12-15T22:48:46+08:00",
+   "launch": "R08/core/intake8.py",
+   "log": {
+    "path": "logs/teachGloss1.log",
+    "sha256": "60d3a33e5fb27adb026288e22d2288b0b8f539451171c865b65645213abf68bd",
+    "size": 960
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1357
+  },
+  {
+   "device_bookends": [
+    [
+     18028,
+     96
+    ],
+    [
+     12729,
+     68
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:26:12+08:00",
+   "job": "earlyView1",
+   "last": "2026-12-15T23:41:55+08:00",
+   "launch": "bash R08/core/unitchain8.sh early",
+   "log": {
+    "path": "logs/earlyView1.log",
+    "sha256": "da6311f1df1636dfb8179eebb9f89ca3f7e04d1ff997e73ee4705644031d4b27",
+    "size": 4847
+   },
+   "rc": 0,
+   "wall_including_queue_s": 4543
+  },
+  {
+   "device_bookends": [
+    [
+     19826,
+     86
+    ],
+    [
+     12729,
+     0
+    ]
+   ],
+   "failures": [
+    "RuntimeError"
+   ],
+   "first": "2026-12-15T22:29:43+08:00",
+   "job": "redemo1",
+   "last": "2026-12-15T22:51:36+08:00",
+   "launch": "R08/rival/gridc/revoice8.py",
+   "log": {
+    "path": "logs/redemo1.log",
+    "sha256": "bd44a50074f090be53d5ac8be56aa76d011e4c3354f7c85591296848f499806f",
+    "size": 1332
+   },
+   "rc": 1,
+   "wall_including_queue_s": 1313
+  },
+  {
+   "device_bookends": [
+    [
+     21940,
+     90
+    ],
+    [
+     21940,
+     95
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:31:32+08:00",
+   "job": "transfer1",
+   "last": "2026-12-15T22:32:01+08:00",
+   "launch": "cpu R08/core/transfer8.py",
+   "log": {
+    "path": "logs/transfer1.log",
+    "sha256": "cdd11767b3264cd6be057a77a93108359ead5d7cf3e22a46cf41fa6c88e73362",
+    "size": 845
+   },
+   "rc": 0,
+   "wall_including_queue_s": 29
+  },
+  {
+   "device_bookends": [
+    [
+     21940,
+     100
+    ],
+    [
+     12729,
+     55
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:32:20+08:00",
+   "job": "extratapes1",
+   "last": "2026-12-15T22:52:21+08:00",
+   "launch": "R08/core/transfercache8.py",
+   "log": {
+    "path": "logs/extratapes1.log",
+    "sha256": "438e493a0b570388c8f3de9807f2768da4d9c94d95b321c5bba23bed80fc96d2",
+    "size": 1059
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1201
+  },
+  {
+   "device_bookends": [
+    [
+     21940,
+     95
+    ],
+    [
+     12729,
+     29
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:33:43+08:00",
+   "job": "precision1",
+   "last": "2026-12-15T22:54:29+08:00",
+   "launch": "R08/precision/mechanism8.py",
+   "log": {
+    "path": "logs/precision1.log",
+    "sha256": "1c08b3e7c7b06be60ee357dc9f257f3904a9150c056bbca5ad2905f376962f12",
+    "size": 3826
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1246
+  },
+  {
+   "device_bookends": [
+    [
+     21940,
+     100
+    ],
+    [
+     21940,
+     100
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:36:14+08:00",
+   "job": "checksensor1",
+   "last": "2026-12-15T22:36:16+08:00",
+   "launch": "cpu R08/core/sensortest8.py",
+   "log": {
+    "path": "logs/checksensor1.log",
+    "sha256": "3fa0559d0c394d2f5b0c402e5398e50f28401166d123bc15df42f45082cb05d4",
+    "size": 604
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2
+  },
+  {
+   "device_bookends": [
+    [
+     21940,
+     96
+    ],
+    [
+     12743,
+     81
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:36:34+08:00",
+   "job": "mentorBtest1",
+   "last": "2026-12-15T22:56:22+08:00",
+   "launch": "R08/core/trymem8.py mentorB-400 cold,proxy normal alias",
+   "log": {
+    "path": "logs/mentorBtest1.log",
+    "sha256": "1349619faa86dcd7075652c5209dfa6f70a96b13b0429750302fffcadcd583e3",
+    "size": 1767
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1188
+  },
+  {
+   "device_bookends": [
+    [
+     15726,
+     15
+    ],
+    [
+     16832,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:38:04+08:00",
+   "job": "revguard2",
+   "last": "2026-12-15T22:38:14+08:00",
+   "launch": "cpu R08/core/review8.py v51 r2 proxy cold dev old --more",
+   "log": {
+    "path": "logs/revguard2.log",
+    "sha256": "325b06a2afd19260395c0a24a2f3ec4e74a3f9a5e95c510dcde8d3484818a4bd",
+    "size": 6916
+   },
+   "rc": 0,
+   "wall_including_queue_s": 10
+  },
+  {
+   "device_bookends": [
+    [
+     16832,
+     0
+    ],
+    [
+     12729,
+     6
+    ]
+   ],
+   "failures": [
+    "NameError"
+   ],
+   "first": "2026-12-15T22:38:16+08:00",
+   "job": "calibraw1",
+   "last": "2026-12-15T22:56:46+08:00",
+   "launch": "R08/core/calibset8.py cup --unit unitearly",
+   "log": {
+    "path": "logs/calibraw1.log",
+    "sha256": "732215fe2c6dcdbac6069a67a5d770386fd0c2bf9192bb4b8dfbf30fc243b713",
+    "size": 1233
+   },
+   "rc": 1,
+   "wall_including_queue_s": 1110
+  },
+  {
+   "device_bookends": [
+    [
+     16832,
+     0
+    ],
+    [
+     12729,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:38:19+08:00",
+   "job": "devdaily1",
+   "last": "2026-12-15T23:10:35+08:00",
+   "launch": "R08/core/daily8.py v51 normal before cold proxy meaning",
+   "log": {
+    "path": "logs/devdaily1.log",
+    "sha256": "674d16bd25b01ec1f552991254856f35de3a59dd093823a3ca1c75188dd0188a",
+    "size": 2125
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1936
+  },
+  {
+   "device_bookends": [
+    [
+     26902,
+     62
+    ],
+    [
+     12729,
+     97
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:40:32+08:00",
+   "job": "teachGate2",
+   "last": "2026-12-15T23:15:34+08:00",
+   "launch": "R08/core/examples8.py 0 1536",
+   "log": {
+    "path": "logs/teachGate2.log",
+    "sha256": "0c06fb9da8af65cacec50b85213883e9430d82c2d159f1b9ad18c91137a48958",
+    "size": 1916
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2102
+  },
+  {
+   "device_bookends": [
+    [
+     27638,
+     34
+    ],
+    [
+     12729,
+     5
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:46:33+08:00",
+   "job": "trialrun1",
+   "last": "2026-12-15T23:15:51+08:00",
+   "launch": "R08/core/run8.py cold V51 --dev trial --spec {\"method\":\"v51\"} --limit 8",
+   "log": {
+    "path": "logs/trialrun1.log",
+    "sha256": "22848f2a28a44603a8a955e55666096a21e2076de606669897d188e1e49e95b3",
+    "size": 628
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1758
+  },
+  {
+   "device_bookends": [
+    [
+     27638,
+     23
+    ],
+    [
+     12729,
+     79
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:46:42+08:00",
+   "job": "allView1",
+   "last": "2026-12-15T23:59:36+08:00",
+   "launch": "bash R08/core/unitchain8.sh all",
+   "log": {
+    "path": "logs/allView1.log",
+    "sha256": "6bc69e8216794f086b605a0292a9f8cf836d36d1bdb6c0c3cb59465243f88ecb",
+    "size": 4803
+   },
+   "rc": 0,
+   "wall_including_queue_s": 4374
+  },
+  {
+   "device_bookends": [
+    [
+     27638,
+     38
+    ],
+    [
+     12729,
+     7
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:46:42+08:00",
+   "job": "memoryStrict2",
+   "last": "2026-12-16T00:05:15+08:00",
+   "launch": "bash R08/core/unitchain8.sh strict",
+   "log": {
+    "path": "logs/memoryStrict2.log",
+    "sha256": "fe9f0976149349d43562aa4688e85244296bf9c08ec52b74fb32ef8c00aea752",
+    "size": 11680
+   },
+   "rc": 0,
+   "wall_including_queue_s": 4713
+  },
+  {
+   "device_bookends": [
+    [
+     27638,
+     86
+    ],
+    [
+     12729,
+     22
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:46:43+08:00",
+   "job": "calibcompact1",
+   "last": "2026-12-15T23:23:21+08:00",
+   "launch": "R08/core/calibset8.py compact --ab",
+   "log": {
+    "path": "logs/calibcompact1.log",
+    "sha256": "3f94a9d442258d412628a8d893c495886e3942dcc832d30d831dd525350496fc",
+    "size": 2916
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2198
+  },
+  {
+   "device_bookends": [
+    [
+     27638,
+     83
+    ],
+    [
+     12729,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:46:43+08:00",
+   "job": "trialR061",
+   "last": "2026-12-15T23:23:39+08:00",
+   "launch": "R08/core/run8.py cold R06 --dev trial --spec {\"method\":\"r06\"} --limit 8",
+   "log": {
+    "path": "logs/trialR061.log",
+    "sha256": "9612ed353efaa1591aebfe7eedd3375053e41aa04aa0848bff2e951de98d6ecd",
+    "size": 629
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2216
+  },
+  {
+   "device_bookends": [
+    [
+     27638,
+     57
+    ],
+    [
+     12729,
+     84
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:46:43+08:00",
+   "job": "trialR071",
+   "last": "2026-12-15T23:23:56+08:00",
+   "launch": "R08/core/run8.py cold R07 --dev trial --spec {\"method\":\"r07\"} --limit 8",
+   "log": {
+    "path": "logs/trialR071.log",
+    "sha256": "d8f5d047891e5cd729e4646cb35ffac40d97c16b74ee21f0519f00a6ac05bd73",
+    "size": 630
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2233
+  },
+  {
+   "device_bookends": [
+    [
+     13304,
+     57
+    ],
+    [
+     12729,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:48:00+08:00",
+   "job": "aux01",
+   "last": "2026-12-15T23:24:21+08:00",
+   "launch": "R08/core/auxrefs8.py factory proxy cold core cut wideA wideB meaning",
+   "log": {
+    "path": "logs/aux01.log",
+    "sha256": "d02965de6ff91069f3418868eb39d2fe40be806b925adcfa89f45cc17f4bae20",
+    "size": 1580
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2181
+  },
+  {
+   "device_bookends": [
+    [
+     13304,
+     57
+    ],
+    [
+     12729,
+     27
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:48:13+08:00",
+   "job": "cleanTest1",
+   "last": "2026-12-15T23:24:33+08:00",
+   "launch": "R08/core/voice8.py step3300",
+   "log": {
+    "path": "logs/cleanTest1.log",
+    "sha256": "b9b120a8a1706ef9af8848f6557cd278e40a2491ef5681ebb64cb16e893a05ee",
+    "size": 1026
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2180
+  },
+  {
+   "device_bookends": [
+    [
+     13304,
+     65
+    ],
+    [
+     12729,
+     5
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:48:13+08:00",
+   "job": "cleanTest2",
+   "last": "2026-12-15T23:25:26+08:00",
+   "launch": "R08/core/trial8.py step3300 proxy,cold free",
+   "log": {
+    "path": "logs/cleanTest2.log",
+    "sha256": "8446fc2fd7ef2b8ac4eacc1ae60752a74cc07bd00c889896608ea16acd448b72",
+    "size": 1538
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2233
+  },
+  {
+   "device_bookends": [
+    [
+     13304,
+     55
+    ],
+    [
+     12729,
+     96
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:48:14+08:00",
+   "job": "actual1",
+   "last": "2026-12-16T00:11:59+08:00",
+   "launch": "bash R08/core/unitchain8.sh actual",
+   "log": {
+    "path": "logs/actual1.log",
+    "sha256": "7e2208fe48b0ed3ef819a1e98afcb34eef75f718d67c8ce3769ea540d8a541b3",
+    "size": 12560
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5025
+  },
+  {
+   "device_bookends": [
+    [
+     13304,
+     60
+    ],
+    [
+     12729,
+     25
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:48:14+08:00",
+   "job": "jointView1",
+   "last": "2026-12-16T00:12:18+08:00",
+   "launch": "bash R08/core/unitchain8.sh joined",
+   "log": {
+    "path": "logs/jointView1.log",
+    "sha256": "25a6bf22aec5a0c0bcf54e1517af42dc6b91610d097090c57d7388ab7446c09f",
+    "size": 4859
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5044
+  },
+  {
+   "device_bookends": [
+    [
+     16640,
+     17
+    ],
+    [
+     12729,
+     90
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:49:41+08:00",
+   "job": "quietmem1",
+   "last": "2026-12-16T00:20:27+08:00",
+   "launch": "bash R08/core/quietchain8.sh",
+   "log": {
+    "path": "logs/quietmem1.log",
+    "sha256": "4cd777d8104846646eaf6d2c501d2215395d8c6b7e0dc89771ec9fb3bfa23c86",
+    "size": 21706
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5446
+  },
+  {
+   "device_bookends": [
+    [
+     19250,
+     46
+    ],
+    [
+     12729,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:52:51+08:00",
+   "job": "redemo2",
+   "last": "2026-12-15T23:42:08+08:00",
+   "launch": "R08/rival/gridc/donorgpu8.py",
+   "log": {
+    "path": "logs/redemo2.log",
+    "sha256": "bc7f0744ca3e5948c513545afa56a524e49e2413d70d5daa7cb2c1910f3e394b",
+    "size": 964
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2957
+  },
+  {
+   "device_bookends": [
+    [
+     20302,
+     94
+    ],
+    [
+     20304,
+     31
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:57:52+08:00",
+   "job": "checkcal1",
+   "last": "2026-12-15T22:58:04+08:00",
+   "launch": "cpu R08/core/checkcal8.py",
+   "log": {
+    "path": "logs/checkcal1.log",
+    "sha256": "ecf87ea5fea73a78900fbec9333a16d28e3d96216b98baae9f849bb086f6a613",
+    "size": 550
+   },
+   "rc": 0,
+   "wall_including_queue_s": 12
+  },
+  {
+   "device_bookends": [
+    [
+     20304,
+     60
+    ],
+    [
+     12729,
+     50
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:58:11+08:00",
+   "job": "precision2",
+   "last": "2026-12-15T23:43:39+08:00",
+   "launch": "R08/precision/projection8.py",
+   "log": {
+    "path": "logs/precision2.log",
+    "sha256": "ca8d4458ef592973f25d8969a5403660406e59a14e351b5faaf0c1237032411c",
+    "size": 2411
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2728
+  },
+  {
+   "device_bookends": [
+    [
+     20304,
+     32
+    ],
+    [
+     12729,
+     67
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:58:11+08:00",
+   "job": "trialF11",
+   "last": "2026-12-15T23:43:57+08:00",
+   "launch": "R08/core/run8.py cold F1 --dev trial --spec {\"method\":\"f1\"} --limit 8",
+   "log": {
+    "path": "logs/trialF11.log",
+    "sha256": "3344ceb7a5aae08733bf6d8d3d294c161ecf40bf84ae536e6128363f2e66fab3",
+    "size": 959
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2746
+  },
+  {
+   "device_bookends": [
+    [
+     20304,
+     31
+    ],
+    [
+     12729,
+     39
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:58:12+08:00",
+   "job": "trialMem1",
+   "last": "2026-12-15T23:44:17+08:00",
+   "launch": "R08/core/run8.py cold Alias --dev trial --spec {\"method\":\"memory\",\"weight\":\"mentorB-400\",\"mode\":\"alias\"} --limit 8",
+   "log": {
+    "path": "logs/trialMem1.log",
+    "sha256": "598628938091d71079f764c30ee960fcee1b2bcac0eef3ae8e37f1de7cedc5c8",
+    "size": 1013
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2765
+  },
+  {
+   "device_bookends": [
+    [
+     20316,
+     33
+    ],
+    [
+     12729,
+     23
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:58:28+08:00",
+   "job": "calibraw2",
+   "last": "2026-12-15T23:46:17+08:00",
+   "launch": "R08/core/calibset8.py cup --unit unitearly",
+   "log": {
+    "path": "logs/calibraw2.log",
+    "sha256": "8b147b79ac0a24f3cc4843b2c6d2ccd075d4b4c0991a47f328870c1985541bb5",
+    "size": 3054
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2869
+  },
+  {
+   "device_bookends": [
+    [
+     20316,
+     32
+    ],
+    [
+     12729,
+     72
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T22:58:29+08:00",
+   "job": "lateView1",
+   "last": "2026-12-16T00:23:24+08:00",
+   "launch": "bash R08/core/unitchain8.sh late",
+   "log": {
+    "path": "logs/lateView1.log",
+    "sha256": "c7e595ec4cad366c9c53d4ef8c127eb39b3468e13f03ae70668f7157205e4d7c",
+    "size": 4831
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5095
+  },
+  {
+   "device_bookends": [
+    [
+     20318,
+     50
+    ],
+    [
+     20318,
+     33
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:01:37+08:00",
+   "job": "reCold1",
+   "last": "2026-12-15T23:01:40+08:00",
+   "launch": "cpu R08/core/replaydev8.py updCold1 cold --keep manual0.0 prior1.45",
+   "log": {
+    "path": "logs/reCold1.log",
+    "sha256": "c414f35f98a03cf13f1c45ea9a95c528a22f8f7a2947d4ab5dceb01175e1e39d",
+    "size": 1166
+   },
+   "rc": 0,
+   "wall_including_queue_s": 3
+  },
+  {
+   "device_bookends": [
+    [
+     20318,
+     32
+    ],
+    [
+     20318,
+     36
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:04:01+08:00",
+   "job": "getBert1",
+   "last": "2026-12-15T23:05:38+08:00",
+   "launch": "cpu R08/core/fetchbert8.py",
+   "log": {
+    "path": "logs/getBert1.log",
+    "sha256": "5f678ba6cdf0cb692b534cb0659a23a348f3546b16de3e68bc81355f6fa40405",
+    "size": 1032
+   },
+   "rc": 0,
+   "wall_including_queue_s": 97
+  },
+  {
+   "device_bookends": [
+    [
+     20320,
+     31
+    ],
+    [
+     20320,
+     34
+    ]
+   ],
+   "failures": [
+    "IndexError"
+   ],
+   "first": "2026-12-15T23:06:07+08:00",
+   "job": "readerCheck1",
+   "last": "2026-12-15T23:06:13+08:00",
+   "launch": "cpu R08/core/reader8.py cpu",
+   "log": {
+    "path": "logs/readerCheck1.log",
+    "sha256": "5f86e56993c50e5b6179212b9789070c3ec9a99d941935b6ee625e76a4866771",
+    "size": 2275
+   },
+   "rc": 1,
+   "wall_including_queue_s": 6
+  },
+  {
+   "device_bookends": [
+    [
+     20320,
+     90
+    ],
+    [
+     20320,
+     94
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:07:58+08:00",
+   "job": "reProxy1",
+   "last": "2026-12-15T23:08:03+08:00",
+   "launch": "cpu R08/core/replaydev8.py updProxy1 proxy --keep manual0.0 prior1.45",
+   "log": {
+    "path": "logs/reProxy1.log",
+    "sha256": "26ccfa7734f91f187e91a6204a0d3c44a79b49f080d1959be50c608c7e8c9054",
+    "size": 1902
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5
+  },
+  {
+   "device_bookends": [
+    [
+     20320,
+     31
+    ],
+    [
+     20320,
+     31
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:07:58+08:00",
+   "job": "readerCheck2",
+   "last": "2026-12-15T23:08:05+08:00",
+   "launch": "cpu R08/core/reader8.py cpu",
+   "log": {
+    "path": "logs/readerCheck2.log",
+    "sha256": "931f25299ae34ca87a608447388da3cdc41a36898b3b427f1394d91501234da4",
+    "size": 1945
+   },
+   "rc": 0,
+   "wall_including_queue_s": 7
+  },
+  {
+   "device_bookends": [
+    [
+     20320,
+     33
+    ],
+    [
+     20320,
+     71
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:07:58+08:00",
+   "job": "readerComp1",
+   "last": "2026-12-15T23:08:08+08:00",
+   "launch": "cpu R08/core/textdev8.py cpu cold",
+   "log": {
+    "path": "logs/readerComp1.log",
+    "sha256": "7be7470b5fa60a273d2dbee09eff0eacb2d8cf0f2653e4886e7eb9568347d58f",
+    "size": 2305
+   },
+   "rc": 0,
+   "wall_including_queue_s": 10
+  },
+  {
+   "device_bookends": [
+    [
+     20320,
+     33
+    ],
+    [
+     12729,
+     14
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:07:59+08:00",
+   "job": "bertStudy1",
+   "last": "2026-12-15T23:49:47+08:00",
+   "launch": "R08/core/textdev8.py cold proxy meaning",
+   "log": {
+    "path": "logs/bertStudy1.log",
+    "sha256": "09dcd2f590aef817f227aa7feea9b0a98086e9f2a658b56dfe2b8bfbeb53ec31",
+    "size": 2042
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2508
+  },
+  {
+   "device_bookends": [
+    [
+     20320,
+     30
+    ],
+    [
+     20320,
+     35
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:08:35+08:00",
+   "job": "getHubert1",
+   "last": "2026-12-15T23:09:26+08:00",
+   "launch": "cpu R08/core/fetchhalf8.py",
+   "log": {
+    "path": "logs/getHubert1.log",
+    "sha256": "4b2cc0dd9a1fb34fa8bb84500b47ee50ae5fe988bc60dfbded5c7de571506207",
+    "size": 768
+   },
+   "rc": 0,
+   "wall_including_queue_s": 51
+  },
+  {
+   "device_bookends": [
+    [
+     20320,
+     30
+    ],
+    [
+     16656,
+     16
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:09:44+08:00",
+   "job": "whitenHalf1",
+   "last": "2026-12-15T23:18:03+08:00",
+   "launch": "cpu R08/core/sslfit8.py cpu",
+   "log": {
+    "path": "logs/whitenHalf1.log",
+    "sha256": "ab8ededb6dbf690f60d9677c86ee5a4fd85f0be11cc44b8571f40fa008828b56",
+    "size": 815
+   },
+   "rc": 0,
+   "wall_including_queue_s": 499
+  },
+  {
+   "device_bookends": [
+    [
+     18070,
+     4
+    ],
+    [
+     12729,
+     58
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:12:42+08:00",
+   "job": "SSLSurvey1",
+   "last": "2026-12-15T23:50:36+08:00",
+   "launch": "R08/core/ssldev8.py cuda cold proxy",
+   "log": {
+    "path": "logs/SSLSurvey1.log",
+    "sha256": "823c7e8aec5ace0ec05a37d79c574ee4bcb1236ca5745a407f4b01c2a235f3e8",
+    "size": 1412
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2274
+  },
+  {
+   "device_bookends": [
+    [
+     18070,
+     35
+    ],
+    [
+     18070,
+     68
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:12:42+08:00",
+   "job": "meaningPrep1",
+   "last": "2026-12-15T23:12:44+08:00",
+   "launch": "cpu R08/core/replaydev8.py rebefore meaning --keep manual0.0 prior1.45 manual-0.5",
+   "log": {
+    "path": "logs/meaningPrep1.log",
+    "sha256": "f78b5a9214fe778006488ba455293861ce84eb92d6bd3b04088be738896ff33f",
+    "size": 616
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2
+  },
+  {
+   "device_bookends": [
+    [
+     18070,
+     37
+    ],
+    [
+     12729,
+     14
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:12:42+08:00",
+   "job": "readFit1",
+   "last": "2026-12-15T23:50:22+08:00",
+   "launch": "R08/core/contextbank8.py cuda 0 1536",
+   "log": {
+    "path": "logs/readFit1.log",
+    "sha256": "b43864b2bac37a18eb625a258e5612573ad9d5affeff23bfa8705b028fde9c75",
+    "size": 1529
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2260
+  },
+  {
+   "device_bookends": [
+    [
+     18070,
+     90
+    ],
+    [
+     12729,
+     33
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:12:43+08:00",
+   "job": "sslRaw1",
+   "last": "2026-12-15T23:51:08+08:00",
+   "launch": "R08/core/ssltape8.py question 0 4",
+   "log": {
+    "path": "logs/sslRaw1.log",
+    "sha256": "1e978a3dc12bded375a269c4819534508d1f23858c6f5ae397c94496d20358f2",
+    "size": 714
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2305
+  },
+  {
+   "device_bookends": [
+    [
+     18070,
+     53
+    ],
+    [
+     18070,
+     96
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:14:32+08:00",
+   "job": "releasePrep1",
+   "last": "2026-12-15T23:14:54+08:00",
+   "launch": "cpu R08/core/freeze8.py history",
+   "log": {
+    "path": "logs/releasePrep1.log",
+    "sha256": "924774d0d332fa150315392c4db6686130bf52c109de71d5bc3bf5163b02dd9c",
+    "size": 1524
+   },
+   "rc": 0,
+   "wall_including_queue_s": 22
+  },
+  {
+   "device_bookends": [
+    [
+     18070,
+     94
+    ],
+    [
+     18070,
+     82
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:15:11+08:00",
+   "job": "senseDev1",
+   "last": "2026-12-15T23:15:12+08:00",
+   "launch": "cpu R08/meaning/score.py --out replay0 A=R08/training/daily/rebefore.meaning.manual0.0.jsonl B=R08/training/daily/rebefore.meaning.prior1.45.jsonl C=R08/training/daily/rebefore.meaning.manual-0.5.jsonl",
+   "log": {
+    "path": "logs/senseDev1.log",
+    "sha256": "4f5d680d2787caf1f210ac4f411c15e2b5894cca29a4d1f5f5cdc5db577e1bcc",
+    "size": 2230
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1
+  },
+  {
+   "device_bookends": [
+    [
+     16278,
+     0
+    ],
+    [
+     17052,
+     31
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:15:42+08:00",
+   "job": "fitGate1",
+   "last": "2026-12-15T23:15:45+08:00",
+   "launch": "cpu R08/core/fitforest8.py editA 1536",
+   "log": {
+    "path": "logs/fitGate1.log",
+    "sha256": "e88e4346a8ccd5df478fec9bcdc6c8379eee36fc45ce1433071c0366dcf135a9",
+    "size": 1105
+   },
+   "rc": 0,
+   "wall_including_queue_s": 3
+  },
+  {
+   "device_bookends": [
+    [
+     16810,
+     0
+    ],
+    [
+     16656,
+     17
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:16:10+08:00",
+   "job": "actualDecide1",
+   "last": "2026-12-15T23:16:28+08:00",
+   "launch": "cpu R08/core/replaydev8.py policyA cold proxy meaning --gate editA --keep learned0.0 mixed0.0 tied0.0 union0.0 manual0.0",
+   "log": {
+    "path": "logs/actualDecide1.log",
+    "sha256": "469d529e6ffa0e1bba38e9107a0a940ae12c4248da61fac19de51ce06b6b203b",
+    "size": 6632
+   },
+   "rc": 0,
+   "wall_including_queue_s": 18
+  },
+  {
+   "device_bookends": [
+    [
+     16810,
+     0
+    ],
+    [
+     12729,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:16:11+08:00",
+   "job": "teachGate3",
+   "last": "2026-12-15T23:59:17+08:00",
+   "launch": "R08/core/examples8.py 1536 4096",
+   "log": {
+    "path": "logs/teachGate3.log",
+    "sha256": "13b76bc28c0e06cf3274c0a01a7ebd86abc3a46c61ee4532d75f37c8ba479d35",
+    "size": 2928
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2586
+  },
+  {
+   "device_bookends": [
+    [
+     14030,
+     0
+    ],
+    [
+     24148,
+     74
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:22:22+08:00",
+   "job": "sslBuild1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "bash R08/core/sslchain8.sh full",
+   "log": {
+    "path": "logs/sslBuild1.log",
+    "sha256": "3f109838eda19c0265db8396d7cbe6c27fc14aad5e181133736e3cf27aad1a41",
+    "size": 3347
+   },
+   "rc": 143,
+   "wall_including_queue_s": 7353
+  },
+  {
+   "device_bookends": [
+    [
+     14030,
+     60
+    ],
+    [
+     12729,
+     16
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:22:22+08:00",
+   "job": "sslStock1",
+   "last": "2026-12-16T00:05:29+08:00",
+   "launch": "R08/core/sslecho8.py teach factory proxy cold core cut wideA wideB meaning",
+   "log": {
+    "path": "logs/sslStock1.log",
+    "sha256": "4380eae5ed3494c3f383ee060f91deccc2c97a599edaf72ba99114d9edd2cd83",
+    "size": 1164
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2587
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     17322,
+     29
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:23:28+08:00",
+   "job": "fitBlind1",
+   "last": "2026-12-15T23:23:55+08:00",
+   "launch": "cpu R08/core/calibrate8.py compact soundBlind 216 noctc",
+   "log": {
+    "path": "logs/fitBlind1.log",
+    "sha256": "a1a8048e81ac72bee8a6e5279a4970a96f7cefed084438ee716b464301a90a3e",
+    "size": 681
+   },
+   "rc": 0,
+   "wall_including_queue_s": 27
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     12990,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:23:28+08:00",
+   "job": "fitThin1",
+   "last": "2026-12-15T23:24:02+08:00",
+   "launch": "cpu R08/core/calibrate8.py compact soundThin 216",
+   "log": {
+    "path": "logs/fitThin1.log",
+    "sha256": "39b8b39236409782885ca21c0443d1917fdfb98c23ef06be3507214f2a566d53",
+    "size": 677
+   },
+   "rc": 0,
+   "wall_including_queue_s": 34
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     17236,
+     34
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:23:29+08:00",
+   "job": "fitSize1",
+   "last": "2026-12-15T23:23:37+08:00",
+   "launch": "cpu R08/core/calibrate8.py compact soundSize 216 sizeonly",
+   "log": {
+    "path": "logs/fitSize1.log",
+    "sha256": "b1e87093aa17dfc98d593c185d518cb8d5158aac8c0a8cea01530661b1d49936",
+    "size": 648
+   },
+   "rc": 0,
+   "wall_including_queue_s": 8
+  },
+  {
+   "device_bookends": [
+    [
+     16350,
+     17
+    ],
+    [
+     12729,
+     7
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:24:07+08:00",
+   "job": "sonar1",
+   "last": "2026-12-16T00:07:10+08:00",
+   "launch": "R08/core/sonar8.py devThin soundThin,soundBlind",
+   "log": {
+    "path": "logs/sonar1.log",
+    "sha256": "e56d00f9406ecc75026f0c8aac447fdaa5d2069158b0b9131dfe2541fe041d2b",
+    "size": 1997
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2583
+  },
+  {
+   "device_bookends": [
+    [
+     20512,
+     0
+    ],
+    [
+     12982,
+     0
+    ]
+   ],
+   "failures": [
+    "ValueError"
+   ],
+   "first": "2026-12-15T23:33:04+08:00",
+   "job": "calAudit1",
+   "last": "2026-12-15T23:33:12+08:00",
+   "launch": "cpu R08/core/overlapfit8.py compact 216",
+   "log": {
+    "path": "logs/calAudit1.log",
+    "sha256": "6a04af08897674d4cc52812242113575d4cd3b946ae90f410d63abf9ef17b11f",
+    "size": 955
+   },
+   "rc": 1,
+   "wall_including_queue_s": 8
+  },
+  {
+   "device_bookends": [
+    [
+     24256,
+     71
+    ],
+    [
+     24256,
+     86
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:33:59+08:00",
+   "job": "calAudit2",
+   "last": "2026-12-15T23:34:52+08:00",
+   "launch": "cpu R08/core/overlapfit8.py compact 216",
+   "log": {
+    "path": "logs/calAudit2.log",
+    "sha256": "455f682ddd0ccd60af5e94627ee8a6b0be7f080d84fabb13951cb59bb31a5b04",
+    "size": 1767
+   },
+   "rc": 0,
+   "wall_including_queue_s": 53
+  },
+  {
+   "device_bookends": [
+    [
+     24256,
+     61
+    ],
+    [
+     24256,
+     91
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:35:40+08:00",
+   "job": "fitLong1",
+   "last": "2026-12-15T23:36:09+08:00",
+   "launch": "cpu R08/core/multifit8.py compact soundLong 216",
+   "log": {
+    "path": "logs/fitLong1.log",
+    "sha256": "36c6274d968b97df17675fc2dfbba7835e103ce22edd47ba945fa2d6b4c10977",
+    "size": 965
+   },
+   "rc": 0,
+   "wall_including_queue_s": 29
+  },
+  {
+   "device_bookends": [
+    [
+     24256,
+     76
+    ],
+    [
+     24256,
+     91
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:36:43+08:00",
+   "job": "policyDemo1",
+   "last": "2026-12-15T23:36:49+08:00",
+   "launch": "cpu R08/core/comdev8.py blendCheck editA heard01 gridB",
+   "log": {
+    "path": "logs/policyDemo1.log",
+    "sha256": "1114c1b5c98e5c11f1b4a16a6138081b9a3d8683fae567a901f05f32b42d054d",
+    "size": 1438
+   },
+   "rc": 0,
+   "wall_including_queue_s": 6
+  },
+  {
+   "device_bookends": [
+    [
+     24256,
+     75
+    ],
+    [
+     12729,
+     62
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:36:46+08:00",
+   "job": "sonarLong1",
+   "last": "2026-12-16T00:12:57+08:00",
+   "launch": "R08/core/sonar8.py devLong soundLong",
+   "log": {
+    "path": "logs/sonarLong1.log",
+    "sha256": "87d26a7f4948da586200b82d30b94df8d9b1264f664a87f516e6aba8f28a1bb6",
+    "size": 1553
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2171
+  },
+  {
+   "device_bookends": [
+    [
+     24256,
+     87
+    ],
+    [
+     12729,
+     9
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:36:47+08:00",
+   "job": "hiTeach1",
+   "last": "2026-12-16T00:13:12+08:00",
+   "launch": "R08/core/microscan8.py teach factory proxy cold core cut wideA wideB meaning",
+   "log": {
+    "path": "logs/hiTeach1.log",
+    "sha256": "1b0330a4e6ec544b39d0d93720999ba73b4f5c312193e52a3915f6d11f891c6d",
+    "size": 1163
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2185
+  },
+  {
+   "device_bookends": [
+    [
+     24256,
+     89
+    ],
+    [
+     12729,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:39:15+08:00",
+   "job": "reweight1",
+   "last": "2026-12-15T23:41:57+08:00",
+   "launch": "cpu R08/core/checkweight8.py compact 216",
+   "log": {
+    "path": "logs/reweight1.log",
+    "sha256": "430bed70bbc8c0fafba774eb7649517038986f84accc158b9d06803890c0c949",
+    "size": 2916
+   },
+   "rc": 0,
+   "wall_including_queue_s": 162
+  },
+  {
+   "device_bookends": [
+    [
+     24256,
+     79
+    ],
+    [
+     12729,
+     16
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:41:10+08:00",
+   "job": "flowDev1",
+   "last": "2026-12-16T00:14:40+08:00",
+   "launch": "R08/core/flowcheck8.py R08/core/testpolicy8.json",
+   "log": {
+    "path": "logs/flowDev1.log",
+    "sha256": "89e4f6566103cc815fce84cd1d7c365c44b9ff263be80f0ec509469e789b2498",
+    "size": 1235
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2010
+  },
+  {
+   "device_bookends": [
+    [
+     14072,
+     46
+    ],
+    [
+     12729,
+     33
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:45:37+08:00",
+   "job": "seedNat1",
+   "last": "2026-12-16T00:20:51+08:00",
+   "launch": "R08/core/natteach8.py natural 70e2b37d600d48552f9323e4d05a484a031a7d9dd547b65f0e40162e34a30be0",
+   "log": {
+    "path": "logs/seedNat1.log",
+    "sha256": "85649c521bba2695970002998dca93fdcd95fed14e81f135af24d620c07ec50a",
+    "size": 1383
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2114
+  },
+  {
+   "device_bookends": [
+    [
+     14072,
+     40
+    ],
+    [
+     12729,
+     82
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:45:37+08:00",
+   "job": "seedRare1",
+   "last": "2026-12-16T00:21:14+08:00",
+   "launch": "R08/core/natteach8.py scarce c2e15a5ff65b3b5ef0e9ed1e81bcfdcb91969d308f5179a777758b9c4ef63677",
+   "log": {
+    "path": "logs/seedRare1.log",
+    "sha256": "b5974e12e08622247eb42e571a0fc88317e7d6ff90398c45516f818bb54811f5",
+    "size": 1379
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2137
+  },
+  {
+   "device_bookends": [
+    [
+     16200,
+     0
+    ],
+    [
+     16640,
+     14
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:46:49+08:00",
+   "job": "fitCup1",
+   "last": "2026-12-15T23:47:33+08:00",
+   "launch": "cpu R08/core/calibrate8.py cup soundCup 216",
+   "log": {
+    "path": "logs/fitCup1.log",
+    "sha256": "528a6a871e3a1c10185d72dfbe6e92f7859bb6c9a64d52c65dc5bcbecda448cd",
+    "size": 672
+   },
+   "rc": 0,
+   "wall_including_queue_s": 44
+  },
+  {
+   "device_bookends": [
+    [
+     16200,
+     0
+    ],
+    [
+     16640,
+     16
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:46:50+08:00",
+   "job": "fitCupBlind1",
+   "last": "2026-12-15T23:47:27+08:00",
+   "launch": "cpu R08/core/calibrate8.py cup soundMute 216 noctc",
+   "log": {
+    "path": "logs/fitCupBlind1.log",
+    "sha256": "12c4c4f9143223620eb93fa3dd272726395164ffa5ee5d5bea311ca989aa1079",
+    "size": 682
+   },
+   "rc": 0,
+   "wall_including_queue_s": 37
+  },
+  {
+   "device_bookends": [
+    [
+     16200,
+     0
+    ],
+    [
+     16640,
+     14
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:46:50+08:00",
+   "job": "fitCupLong1",
+   "last": "2026-12-15T23:47:31+08:00",
+   "launch": "cpu R08/core/multifit8.py cup soundMug 216",
+   "log": {
+    "path": "logs/fitCupLong1.log",
+    "sha256": "c7ee33bb3ec442263ab264afc3195d4f48003613d9276ad97da36419506b1c86",
+    "size": 966
+   },
+   "rc": 0,
+   "wall_including_queue_s": 41
+  },
+  {
+   "device_bookends": [
+    [
+     16640,
+     14
+    ],
+    [
+     12729,
+     16
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:46:54+08:00",
+   "job": "reframe1",
+   "last": "2026-12-16T00:22:20+08:00",
+   "launch": "R08/core/repeat8.py devRepeat soundThin soundLong",
+   "log": {
+    "path": "logs/reframe1.log",
+    "sha256": "5899ed09304784970e976e7b113ada6824851faa48d734df1667b4c3db8f0e64",
+    "size": 10261
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2126
+  },
+  {
+   "device_bookends": [
+    [
+     16640,
+     16
+    ],
+    [
+     12729,
+     47
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:48:13+08:00",
+   "job": "sonarCup1",
+   "last": "2026-12-16T00:23:08+08:00",
+   "launch": "R08/core/sonar8.py devCup soundCup,soundMug,soundMute",
+   "log": {
+    "path": "logs/sonarCup1.log",
+    "sha256": "b0ab3ad4e42e3934f6ba33f41e289e7ff79073e7a98344f3e18e50b0514ca300",
+    "size": 2446
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2095
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     14802,
+     30
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:50:26+08:00",
+   "job": "gateReader1",
+   "last": "2026-12-15T23:50:53+08:00",
+   "launch": "bash R08/core/newedit8.sh Reader 1536",
+   "log": {
+    "path": "logs/gateReader1.log",
+    "sha256": "85230bf49c97758c5785e2536b2212e235191a75f2e543a36c8363e0d7b27f9d",
+    "size": 7239
+   },
+   "rc": 0,
+   "wall_including_queue_s": 27
+  },
+  {
+   "device_bookends": [
+    [
+     18070,
+     43
+    ],
+    [
+     12729,
+     21
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:53:44+08:00",
+   "job": "focusTape1",
+   "last": "2026-12-16T00:24:17+08:00",
+   "launch": "R08/core/focustape8.py",
+   "log": {
+    "path": "logs/focusTape1.log",
+    "sha256": "b3521c793186a7e61bfa478b407be96ae3b49998434ec4eafa9f5a7b5af0b089",
+    "size": 1561
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1833
+  },
+  {
+   "device_bookends": [
+    [
+     12729,
+     0
+    ],
+    [
+     12729,
+     14
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:59:18+08:00",
+   "job": "readFit2",
+   "last": "2026-12-16T00:25:10+08:00",
+   "launch": "R08/core/contextbank8.py cuda 1536 4096",
+   "log": {
+    "path": "logs/readFit2.log",
+    "sha256": "c6bed403ebdd60ac2e3017e276bb5b7d83c5f9b5344d75db400b1ec56ad5a2b7",
+    "size": 1790
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1552
+  },
+  {
+   "device_bookends": [
+    [
+     12729,
+     0
+    ],
+    [
+     12982,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-15T23:59:18+08:00",
+   "job": "trainEditB1",
+   "last": "2026-12-15T23:59:40+08:00",
+   "launch": "bash R08/core/newedit8.sh B 4096",
+   "log": {
+    "path": "logs/trainEditB1.log",
+    "sha256": "c570ebd6728203f2bea9e85f3af11b0b40213304e580b2681f48639274466070",
+    "size": 7336
+   },
+   "rc": 0,
+   "wall_including_queue_s": 22
+  },
+  {
+   "device_bookends": [
+    [
+     18154,
+     37
+    ],
+    [
+     18154,
+     35
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:00:49+08:00",
+   "job": "devBudget1",
+   "last": "2026-12-16T00:00:53+08:00",
+   "launch": "cpu R08/core/breakdown8.py",
+   "log": {
+    "path": "logs/devBudget1.log",
+    "sha256": "e7fd4e39ce0a0ad05f1ceddb0d39f4bdaae289c737771d6085ab8856a226e66e",
+    "size": 2412
+   },
+   "rc": 0,
+   "wall_including_queue_s": 4
+  },
+  {
+   "device_bookends": [
+    [
+     18312,
+     5
+    ],
+    [
+     18202,
+     21
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:04:38+08:00",
+   "job": "getContext1",
+   "last": "2026-12-16T00:17:20+08:00",
+   "launch": "cpu R08/core/fetchcontext8.py",
+   "log": {
+    "path": "logs/getContext1.log",
+    "sha256": "179aa9459cc2a4961031237d6abfa0e76ab32f411f6b71840b9f8e7ccb514448",
+    "size": 1513
+   },
+   "rc": 0,
+   "wall_including_queue_s": 762
+  },
+  {
+   "device_bookends": [
+    [
+     18312,
+     37
+    ],
+    [
+     24148,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:05:12+08:00",
+   "job": "diversity1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "bash R08/diversity/run8.sh",
+   "log": {
+    "path": "logs/diversity1.log",
+    "sha256": "a0cf5d08d0cfa9371a81d9b7c8955ac14b758506b4ec2c00d0ec8200d2100078",
+    "size": 2573
+   },
+   "rc": 143,
+   "wall_including_queue_s": 4783
+  },
+  {
+   "device_bookends": [
+    [
+     17348,
+     32
+    ],
+    [
+     17470,
+     24
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:07:25+08:00",
+   "job": "mixBL1",
+   "last": "2026-12-16T00:07:33+08:00",
+   "launch": "cpu R08/core/comdev8.py blendBlindB editB devThin soundBlind",
+   "log": {
+    "path": "logs/mixBL1.log",
+    "sha256": "d9f5c89092ff6a1ec6e0228c7ec33748c3190166fbf14b10f7f8582cc793df56",
+    "size": 1428
+   },
+   "rc": 0,
+   "wall_including_queue_s": 8
+  },
+  {
+   "device_bookends": [
+    [
+     17330,
+     28
+    ],
+    [
+     17470,
+     30
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:07:25+08:00",
+   "job": "mixTH1",
+   "last": "2026-12-16T00:07:31+08:00",
+   "launch": "cpu R08/core/comdev8.py blendThinB editB devThin soundThin",
+   "log": {
+    "path": "logs/mixTH1.log",
+    "sha256": "64f69f6494355c4b0bb3091afb56ef168c62f1df8220aefa8eba9c8eedbfcfd5",
+    "size": 1423
+   },
+   "rc": 0,
+   "wall_including_queue_s": 6
+  },
+  {
+   "device_bookends": [
+    [
+     17348,
+     30
+    ],
+    [
+     17470,
+     34
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:07:25+08:00",
+   "job": "mixTR1",
+   "last": "2026-12-16T00:07:32+08:00",
+   "launch": "cpu R08/core/comdev8.py blendReader editReader devThin soundThin",
+   "log": {
+    "path": "logs/mixTR1.log",
+    "sha256": "d0f26f689d6d9937bfa904d955c9ec71889392f11c986f6f65792f18fb6bd8e6",
+    "size": 1432
+   },
+   "rc": 0,
+   "wall_including_queue_s": 7
+  },
+  {
+   "device_bookends": [
+    [
+     18156,
+     39
+    ],
+    [
+     12729,
+     71
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:08:37+08:00",
+   "job": "judgeContext1",
+   "last": "2026-12-16T00:30:29+08:00",
+   "launch": "R08/core/judgecontext8.py",
+   "log": {
+    "path": "logs/judgeContext1.log",
+    "sha256": "7f856f749ccd2350cc23e2751383dfb3c607854f0611cf8f307cb992843a1c1a",
+    "size": 1547
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1312
+  },
+  {
+   "device_bookends": [
+    [
+     18156,
+     31
+    ],
+    [
+     12729,
+     43
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:08:54+08:00",
+   "job": "teachGate4",
+   "last": "2026-12-16T00:42:40+08:00",
+   "launch": "R08/core/examples8.py 4096 8192",
+   "log": {
+    "path": "logs/teachGate4.log",
+    "sha256": "a26696ea2d7da734d0ed9b7864eb45a53a3d42dfad758ca0af2dbb515069ca5a",
+    "size": 4430
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2026
+  },
+  {
+   "device_bookends": [
+    [
+     18156,
+     36
+    ],
+    [
+     12729,
+     80
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:08:55+08:00",
+   "job": "devSalt1",
+   "last": "2026-12-16T01:10:40+08:00",
+   "launch": "R08/core/daily8.py v51 salt anchor cold proxy meaning",
+   "log": {
+    "path": "logs/devSalt1.log",
+    "sha256": "4a868a8271fda0d561482c767b4f1ef13dca4bd03b6fba3ba1ae679e25fac679",
+    "size": 2062
+   },
+   "rc": 0,
+   "wall_including_queue_s": 3705
+  },
+  {
+   "device_bookends": [
+    [
+     18156,
+     34
+    ],
+    [
+     12729,
+     74
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:08:55+08:00",
+   "job": "devScript1",
+   "last": "2026-12-16T00:56:48+08:00",
+   "launch": "R08/core/daily8.py v51 script anchor cold proxy meaning",
+   "log": {
+    "path": "logs/devScript1.log",
+    "sha256": "e3ce212dafd98c661937995d2101c1de6a74d3314c3f3f9a183a7e33be409719",
+    "size": 2127
+   },
+   "rc": 0,
+   "wall_including_queue_s": 2873
+  },
+  {
+   "device_bookends": [
+    [
+     18232,
+     34
+    ],
+    [
+     18232,
+     35
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:10:54+08:00",
+   "job": "bridgeTH1",
+   "last": "2026-12-16T00:10:59+08:00",
+   "launch": "cpu R08/core/bridgecal8.py devThin soundThin soundBlind",
+   "log": {
+    "path": "logs/bridgeTH1.log",
+    "sha256": "190df2b634429e203c583b30db40d86752f5423d9807dbac65c6120f82542f47",
+    "size": 1797
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5
+  },
+  {
+   "device_bookends": [
+    [
+     18310,
+     33
+    ],
+    [
+     12729,
+     53
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:11:34+08:00",
+   "job": "sonarTrace1",
+   "last": "2026-12-16T01:11:23+08:00",
+   "launch": "R08/core/sonar8.py devLink soundTrace,soundReach",
+   "log": {
+    "path": "logs/sonarTrace1.log",
+    "sha256": "63aefb46f8dd801854f77adeec026182c17f345a5fed2a23a3559960b97c4364",
+    "size": 2009
+   },
+   "rc": 0,
+   "wall_including_queue_s": 3589
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     12982,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:13:15+08:00",
+   "job": "bridgeLG1",
+   "last": "2026-12-16T00:13:20+08:00",
+   "launch": "cpu R08/core/bridgecal8.py devLong soundLong",
+   "log": {
+    "path": "logs/bridgeLG1.log",
+    "sha256": "094b3432fe5f995fac7a3a6c5d2d9d76cbb370badceb8c01a56a5432b3c8bdfd",
+    "size": 1127
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     16482,
+     42
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:13:15+08:00",
+   "job": "mixLG1",
+   "last": "2026-12-16T00:13:22+08:00",
+   "launch": "cpu R08/core/comdev8.py blendLongB editB devLong soundLong",
+   "log": {
+    "path": "logs/mixLG1.log",
+    "sha256": "40566b46b0b835b2cf3896e91831de8f1b6bd43fc61d7ae7707d9accf7185244",
+    "size": 1422
+   },
+   "rc": 0,
+   "wall_including_queue_s": 7
+  },
+  {
+   "device_bookends": [
+    [
+     18200,
+     35
+    ],
+    [
+     24148,
+     74
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:16:00+08:00",
+   "job": "smokeCold1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "bash R08/core/smoke8.sh R08/core/pilot8.json wiring01 V51 R06 R07 F1 Clean Memory NameWrong Name",
+   "log": {
+    "path": "logs/smokeCold1.log",
+    "sha256": "15779eaf1a1b1e0a195bd2a63ff31e7b0024f1701105ba5cf18a289bf07da030",
+    "size": 692
+   },
+   "rc": 143,
+   "wall_including_queue_s": 4135
+  },
+  {
+   "device_bookends": [
+    [
+     18200,
+     38
+    ],
+    [
+     12729,
+     50
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:16:20+08:00",
+   "job": "pairCrop1",
+   "last": "2026-12-16T01:12:05+08:00",
+   "launch": "R08/paircheck/pcclip8.py gpu",
+   "log": {
+    "path": "logs/pairCrop1.log",
+    "sha256": "e656a6c38ad0cc0a3de8c726d11d45565425af95ba1d05def8dd80db5f3025fc",
+    "size": 1313
+   },
+   "rc": 0,
+   "wall_including_queue_s": 3345
+  },
+  {
+   "device_bookends": [
+    [
+     18204,
+     35
+    ],
+    [
+     18204,
+     35
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:18:23+08:00",
+   "job": "controlPC1",
+   "last": "2026-12-16T00:18:28+08:00",
+   "launch": "cpu R08/core/contrastnorm8.py",
+   "log": {
+    "path": "logs/controlPC1.log",
+    "sha256": "a6bb28d99c6429aa8427359924d25e4d705f9123cc5c3ac589740103c5828c5c",
+    "size": 577
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5
+  },
+  {
+   "device_bookends": [
+    [
+     18204,
+     32
+    ],
+    [
+     12729,
+     14
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:19:20+08:00",
+   "job": "joinedCourt1",
+   "last": "2026-12-16T01:12:53+08:00",
+   "launch": "R08/core/court8.py devCourt",
+   "log": {
+    "path": "logs/joinedCourt1.log",
+    "sha256": "03bc8e58a384c0036a0a97cd2a96440167f268212d00e43cd2886a5f8d753f69",
+    "size": 5301
+   },
+   "rc": 0,
+   "wall_including_queue_s": 3213
+  },
+  {
+   "device_bookends": [
+    [
+     18204,
+     34
+    ],
+    [
+     12982,
+     0
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:20:22+08:00",
+   "job": "memoryCheck1",
+   "last": "2026-12-16T00:20:30+08:00",
+   "launch": "cpu R08/core/memreview8.py",
+   "log": {
+    "path": "logs/memoryCheck1.log",
+    "sha256": "e47c23962a207623e4b992cef8092765ce3b5adf9e6dcc35974c133e588b8a30",
+    "size": 2478
+   },
+   "rc": 0,
+   "wall_including_queue_s": 8
+  },
+  {
+   "device_bookends": [
+    [
+     16350,
+     18
+    ],
+    [
+     12729,
+     93
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:21:31+08:00",
+   "job": "concept1",
+   "last": "2026-12-16T01:15:35+08:00",
+   "launch": "R08/concept/probe.py run 559a9c2122f71c96965849168bd5db793be97f6e618b02b582fdb21e518e8dbb",
+   "log": {
+    "path": "logs/concept1.log",
+    "sha256": "6af6204c07add7ec01237329543eb60ecdaf65ad22cf0fa0d9ed7410d10046d3",
+    "size": 2849
+   },
+   "rc": 0,
+   "wall_including_queue_s": 3244
+  },
+  {
+   "device_bookends": [
+    [
+     16358,
+     18
+    ],
+    [
+     12729,
+     37
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:21:49+08:00",
+   "job": "pcExtra1",
+   "last": "2026-12-16T01:15:52+08:00",
+   "launch": "R08/core/auxrefs8.py gloss gloss.rival natural scarce",
+   "log": {
+    "path": "logs/pcExtra1.log",
+    "sha256": "dde25a3d419321761c1100f74cbacdb166c6422c817201f200d16eb4315ca9a1",
+    "size": 1203
+   },
+   "rc": 0,
+   "wall_including_queue_s": 3243
+  },
+  {
+   "device_bookends": [
+    [
+     21968,
+     51
+    ],
+    [
+     12729,
+     32
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:23:19+08:00",
+   "job": "secondA1",
+   "last": "2026-12-16T01:22:03+08:00",
+   "launch": "R08/core/exam8.py mentorReal normal free shift",
+   "log": {
+    "path": "logs/secondA1.log",
+    "sha256": "6c1affdcfda4f503baec845b8a98a8e718d597c7edeab552e8f5db94359b91e9",
+    "size": 5125
+   },
+   "rc": 0,
+   "wall_including_queue_s": 3524
+  },
+  {
+   "device_bookends": [
+    [
+     13948,
+     27
+    ],
+    [
+     13948,
+     26
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:23:46+08:00",
+   "job": "bridgeCup1",
+   "last": "2026-12-16T00:23:51+08:00",
+   "launch": "cpu R08/core/bridgecal8.py devCup soundCup soundMug soundMute",
+   "log": {
+    "path": "logs/bridgeCup1.log",
+    "sha256": "a87cf130a4656848a5254c2ec658805ddcdfd2473b2fc3fcbadd1effed35038c",
+    "size": 2230
+   },
+   "rc": 0,
+   "wall_including_queue_s": 5
+  },
+  {
+   "device_bookends": [
+    [
+     13948,
+     13
+    ],
+    [
+     13948,
+     50
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:23:46+08:00",
+   "job": "mixCup1",
+   "last": "2026-12-16T00:23:53+08:00",
+   "launch": "cpu R08/core/comdev8.py blendCupB editB devCup soundCup",
+   "log": {
+    "path": "logs/mixCup1.log",
+    "sha256": "8a11a2ce13fd3bb9b7897210dbeeaa8e66edf085b54284055dc5dd98ff170df7",
+    "size": 1424
+   },
+   "rc": 0,
+   "wall_including_queue_s": 7
+  },
+  {
+   "device_bookends": [
+    [
+     13948,
+     48
+    ],
+    [
+     13948,
+     49
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:23:46+08:00",
+   "job": "mixMug1",
+   "last": "2026-12-16T00:23:52+08:00",
+   "launch": "cpu R08/core/comdev8.py blendMugB editB devCup soundMug",
+   "log": {
+    "path": "logs/mixMug1.log",
+    "sha256": "5578fa8bd5c84a21f59f85f260204f352b638868bd383ab1da4b417dc0a59654",
+    "size": 1422
+   },
+   "rc": 0,
+   "wall_including_queue_s": 6
+  },
+  {
+   "device_bookends": [
+    [
+     13522,
+     42
+    ],
+    [
+     12729,
+     45
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:24:24+08:00",
+   "job": "focusMain1",
+   "last": "2026-12-16T01:35:12+08:00",
+   "launch": "bash R08/core/focuschain8.sh train",
+   "log": {
+    "path": "logs/focusMain1.log",
+    "sha256": "59f93a1f8945f7f76d67af34518925b35b5e943d613571204588d3a26157486a",
+    "size": 16578
+   },
+   "rc": 0,
+   "wall_including_queue_s": 4248
+  },
+  {
+   "device_bookends": [
+    [
+     13522,
+     37
+    ],
+    [
+     24148,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:24:25+08:00",
+   "job": "sonarHead1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/sonar8.py devHead soundTide,soundRange",
+   "log": {
+    "path": "logs/sonarHead1.log",
+    "sha256": "54aae8aedcc883fc83553b446217f04d5ffcdc7fcfd5749d11431cb1413f3887",
+    "size": 475
+   },
+   "rc": 143,
+   "wall_including_queue_s": 3630
+  },
+  {
+   "device_bookends": [
+    [
+     13522,
+     45
+    ],
+    [
+     24148,
+     74
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:25:09+08:00",
+   "job": "flowHigh1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/flowcheck8.py R08/core/testheavy8.json",
+   "log": {
+    "path": "logs/flowHigh1.log",
+    "sha256": "515a3cacb46e7d9f0ab58605c31de9b0dfffad8e26fdf10f4b51bf030353cb48",
+    "size": 474
+   },
+   "rc": 143,
+   "wall_including_queue_s": 3586
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     17276,
+     15
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:25:18+08:00",
+   "job": "gateReader2",
+   "last": "2026-12-16T00:25:49+08:00",
+   "launch": "bash R08/core/newedit8.sh ReadB 4096",
+   "log": {
+    "path": "logs/gateReader2.log",
+    "sha256": "b3f27b4ff6b824fc801bc1b068fb615367a560b6bfa7b24dfe30eff609943ad4",
+    "size": 7312
+   },
+   "rc": 0,
+   "wall_including_queue_s": 31
+  },
+  {
+   "device_bookends": [
+    [
+     17276,
+     16
+    ],
+    [
+     17276,
+     16
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:26:57+08:00",
+   "job": "studyFrame1",
+   "last": "2026-12-16T00:27:03+08:00",
+   "launch": "cpu R08/core/priorview8.py",
+   "log": {
+    "path": "logs/studyFrame1.log",
+    "sha256": "c1b36454221cb2db3529f79a90a67238a0f38d12109ff04b29ae98f97ac126a3",
+    "size": 2657
+   },
+   "rc": 0,
+   "wall_including_queue_s": 6
+  },
+  {
+   "device_bookends": [
+    [
+     15064,
+     82
+    ],
+    [
+     24148,
+     74
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:28:50+08:00",
+   "job": "anchorFrame1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/frametrial8.py",
+   "log": {
+    "path": "logs/anchorFrame1.log",
+    "sha256": "93bd16e69fc7af161834ba833313b2d5185fd975fd65f6d2154ccfd974e0084e",
+    "size": 453
+   },
+   "rc": 143,
+   "wall_including_queue_s": 3365
+  },
+  {
+   "device_bookends": [
+    [
+     15118,
+     86
+    ],
+    [
+     15504,
+     86
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:29:02+08:00",
+   "job": "mixROB1",
+   "last": "2026-12-16T00:29:09+08:00",
+   "launch": "cpu R08/core/comdev8.py blendReadB editReadB devThin soundThin",
+   "log": {
+    "path": "logs/mixROB1.log",
+    "sha256": "6f87b2cc918c3aeaeada1c71b0661bf5642214fd8f87ddbadbd18f013f5e186b",
+    "size": 1428
+   },
+   "rc": 0,
+   "wall_including_queue_s": 7
+  },
+  {
+   "device_bookends": [
+    [
+     18064,
+     95
+    ],
+    [
+     18068,
+     94
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:30:55+08:00",
+   "job": "lingoCheck1",
+   "last": "2026-12-16T00:31:17+08:00",
+   "launch": "cpu R08/core/lingotest8.py",
+   "log": {
+    "path": "logs/lingoCheck1.log",
+    "sha256": "9eaec4f68ad342f4bdfc7cc6f38702186a29a6e0d75274e271c0b7524a4ae0f5",
+    "size": 4516
+   },
+   "rc": 0,
+   "wall_including_queue_s": 22
+  },
+  {
+   "device_bookends": [
+    [
+     18070,
+     100
+    ],
+    [
+     20318,
+     32
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:32:16+08:00",
+   "job": "getLarge1",
+   "last": "2026-12-16T01:05:25+08:00",
+   "launch": "cpu R08/core/fetchlarge8.py",
+   "log": {
+    "path": "logs/getLarge1.log",
+    "sha256": "5ba75e722e109a6a6633d59223e63ec8e22e5fd86bb552dbc5a90d51a8b99be2",
+    "size": 2303
+   },
+   "rc": 0,
+   "wall_including_queue_s": 1989
+  },
+  {
+   "device_bookends": [
+    [
+     18070,
+     97
+    ],
+    [
+     24148,
+     74
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:35:57+08:00",
+   "job": "largeOne1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/large8.py 1",
+   "log": {
+    "path": "logs/largeOne1.log",
+    "sha256": "f52becbe5a49117c4de1ab33c3623fae845a9b2ddf4581cf8869ad18eb23e128",
+    "size": 447
+   },
+   "rc": 143,
+   "wall_including_queue_s": 2938
+  },
+  {
+   "device_bookends": [
+    [
+     18072,
+     95
+    ],
+    [
+     24148,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:40:55+08:00",
+   "job": "trainOrder1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/trainorder8.py orderGrid joined",
+   "log": {
+    "path": "logs/trainOrder1.log",
+    "sha256": "41385c8931121b9d8c0932dd16c99d89b594e97070110a6c466629eeded45f2d",
+    "size": 469
+   },
+   "rc": 143,
+   "wall_including_queue_s": 2640
+  },
+  {
+   "device_bookends": [
+    [
+     16278,
+     38
+    ],
+    [
+     20302,
+     30
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:42:48+08:00",
+   "job": "fitC1",
+   "last": "2026-12-16T00:43:14+08:00",
+   "launch": "bash R08/core/newedit8.sh C 8192",
+   "log": {
+    "path": "logs/fitC1.log",
+    "sha256": "0b585701710b208f1a0b63609f659b06fcac6b49244db4c0bcafdb99a22c083d",
+    "size": 7323
+   },
+   "rc": 0,
+   "wall_including_queue_s": 26
+  },
+  {
+   "device_bookends": [
+    [
+     16890,
+     26
+    ],
+    [
+     24148,
+     74
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:42:49+08:00",
+   "job": "orderedDev1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/orderdev8.py devOrder",
+   "log": {
+    "path": "logs/orderedDev1.log",
+    "sha256": "147524fadc47dab68fe470fb40c159b5662a956b2fde937ee05e01dea4aee49e",
+    "size": 459
+   },
+   "rc": 143,
+   "wall_including_queue_s": 2526
+  },
+  {
+   "device_bookends": [
+    [
+     16278,
+     35
+    ],
+    [
+     24148,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:42:49+08:00",
+   "job": "readerC1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/contextbank8.py cuda 4096 8192",
+   "log": {
+    "path": "logs/readerC1.log",
+    "sha256": "6ded3e3ea31fe4ee32d69666d355f1dd6fe182b14d153baa45ee1f9af6e19fd5",
+    "size": 465
+   },
+   "rc": 143,
+   "wall_including_queue_s": 2526
+  },
+  {
+   "device_bookends": [
+    [
+     20302,
+     48
+    ],
+    [
+     20302,
+     94
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:43:41+08:00",
+   "job": "mixCB1",
+   "last": "2026-12-16T00:43:48+08:00",
+   "launch": "cpu R08/core/comdev8.py blendThinC editC devThin soundThin",
+   "log": {
+    "path": "logs/mixCB1.log",
+    "sha256": "0f42612430d33cce76cd2b346527b3fcb3ebeee4d73d15fc6a693f9470c86883",
+    "size": 1420
+   },
+   "rc": 0,
+   "wall_including_queue_s": 7
+  },
+  {
+   "device_bookends": [
+    [
+     20302,
+     28
+    ],
+    [
+     20306,
+     59
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:43:42+08:00",
+   "job": "mixCDold1",
+   "last": "2026-12-16T00:43:49+08:00",
+   "launch": "cpu R08/core/comdev8.py blendCupC editC devCup soundCup",
+   "log": {
+    "path": "logs/mixCDold1.log",
+    "sha256": "00c613098e9b4e5bd726e7a5cbbce7b57f6fa4fb8075901040dbba7c7a979e3c",
+    "size": 1425
+   },
+   "rc": 0,
+   "wall_including_queue_s": 7
+  },
+  {
+   "device_bookends": [
+    [
+     20318,
+     23
+    ],
+    [
+     20318,
+     27
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:46:26+08:00",
+   "job": "lessoncheck1",
+   "last": "2026-12-16T00:46:49+08:00",
+   "launch": "cpu R08/core/lessoncheck8.py",
+   "log": {
+    "path": "logs/lessoncheck1.log",
+    "sha256": "d0dd9aabbcc03f9071f2908dbb559969802334b3367fea62aba2a8f892938649",
+    "size": 1734
+   },
+   "rc": 0,
+   "wall_including_queue_s": 23
+  },
+  {
+   "device_bookends": [
+    [
+     20318,
+     24
+    ],
+    [
+     20318,
+     32
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:48:06+08:00",
+   "job": "lessonpurge1",
+   "last": "2026-12-16T00:48:28+08:00",
+   "launch": "cpu R08/core/lessonpurge8.py",
+   "log": {
+    "path": "logs/lessonpurge1.log",
+    "sha256": "df511afcc3d8ed2e18c7625758ba9d8cb6d51caa566fec327479f24d084cb94f",
+    "size": 1355
+   },
+   "rc": 0,
+   "wall_including_queue_s": 22
+  },
+  {
+   "device_bookends": [
+    [
+     20318,
+     30
+    ],
+    [
+     20318,
+     34
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:51:18+08:00",
+   "job": "pcmVerify1",
+   "last": "2026-12-16T00:51:32+08:00",
+   "launch": "cpu R08/core/pcmcheck8.py",
+   "log": {
+    "path": "logs/pcmVerify1.log",
+    "sha256": "ba132f653cbe7164d70e243b2f45dfb122d88aded57f2865c6727aaab0cad6f4",
+    "size": 2049
+   },
+   "rc": 0,
+   "wall_including_queue_s": 14
+  },
+  {
+   "device_bookends": [
+    [
+     20318,
+     33
+    ],
+    [
+     24148,
+     74
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:55:21+08:00",
+   "job": "widen1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/echotest8.py",
+   "log": {
+    "path": "logs/widen1.log",
+    "sha256": "646c1eb40eaecbb55351ab1fc9dd189d11fa52b18fee60ec12aa91de5b196f62",
+    "size": 445
+   },
+   "rc": 143,
+   "wall_including_queue_s": 1774
+  },
+  {
+   "device_bookends": [
+    [
+     16278,
+     38
+    ],
+    [
+     20302,
+     66
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:56:56+08:00",
+   "job": "ablateScript1",
+   "last": "2026-12-16T00:57:13+08:00",
+   "launch": "cpu R08/core/replaydev8.py ablateScript cold proxy --tag anchor --mode script --gate editB",
+   "log": {
+    "path": "logs/ablateScript1.log",
+    "sha256": "fe3de32e3464eb66476518835186b4d59f3b5025d9bf443ecf2dcadab3e37293",
+    "size": 6408
+   },
+   "rc": 0,
+   "wall_including_queue_s": 17
+  },
+  {
+   "device_bookends": [
+    [
+     20316,
+     34
+    ],
+    [
+     24148,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:59:05+08:00",
+   "job": "edgeKeep1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/contrastpair8.py keepGrid",
+   "log": {
+    "path": "logs/edgeKeep1.log",
+    "sha256": "70ea8e8aa39b44dbdff4e4774177201f0cdd5500a9d7ba45ecce3d5ec95f8062",
+    "size": 461
+   },
+   "rc": 143,
+   "wall_including_queue_s": 1550
+  },
+  {
+   "device_bookends": [
+    [
+     20316,
+     31
+    ],
+    [
+     24148,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:59:05+08:00",
+   "job": "edgeTraining1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/contrastpair8.py edgeGrid",
+   "log": {
+    "path": "logs/edgeTraining1.log",
+    "sha256": "05f556c65beb19a7d4c4b747d7510bf4fc9dd6ed3ebaf7af984be1a4a756a6cd",
+    "size": 465
+   },
+   "rc": 143,
+   "wall_including_queue_s": 1550
+  },
+  {
+   "device_bookends": [
+    [
+     20316,
+     70
+    ],
+    [
+     24148,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T00:59:06+08:00",
+   "job": "edgeTest1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/edgetest8.py",
+   "log": {
+    "path": "logs/edgeTest1.log",
+    "sha256": "d274d44e693b631c561f600a8026e5ae59f4e36bb478b11a3d723334861f78df",
+    "size": 448
+   },
+   "rc": 143,
+   "wall_including_queue_s": 1549
+  },
+  {
+   "device_bookends": [
+    [
+     20318,
+     31
+    ],
+    [
+     24148,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T01:05:27+08:00",
+   "job": "largeFour1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/large8.py 4",
+   "log": {
+    "path": "logs/largeFour1.log",
+    "sha256": "c859ffec988cac29654344d02a21346cdcfaf8a2d8c36560de1e3bb53a9bcab8",
+    "size": 448
+   },
+   "rc": 143,
+   "wall_including_queue_s": 1168
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     16358,
+     12
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T01:10:47+08:00",
+   "job": "ablateSalt1",
+   "last": "2026-12-16T01:11:01+08:00",
+   "launch": "cpu R08/core/replaydev8.py ablateSalt cold proxy --tag anchor --mode salt --gate editB",
+   "log": {
+    "path": "logs/ablateSalt1.log",
+    "sha256": "4f39370889844f03fdaf2bfab864f3dba46094bab5cb9183231d84ceb62455bb",
+    "size": 5316
+   },
+   "rc": 0,
+   "wall_including_queue_s": 14
+  },
+  {
+   "device_bookends": [
+    [
+     12982,
+     0
+    ],
+    [
+     24148,
+     74
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T01:11:51+08:00",
+   "job": "gatedName1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/gatedname8.py mentorQuiet",
+   "log": {
+    "path": "logs/gatedName1.log",
+    "sha256": "0a040fe8d5d2d23dea97a6f95b7a38229950d14e43e0106ff66db5650d92acb5",
+    "size": 461
+   },
+   "rc": 143,
+   "wall_including_queue_s": 784
+  },
+  {
+   "device_bookends": [
+    [
+     20260,
+     93
+    ],
+    [
+     20260,
+     54
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T01:17:17+08:00",
+   "job": "fusionPair1",
+   "last": "2026-12-16T01:17:24+08:00",
+   "launch": "cpu R08/core/complement8.py fusionPair devCourt Pair 4.25",
+   "log": {
+    "path": "logs/fusionPair1.log",
+    "sha256": "d626f1385f5476ce5779e3ac7583be907c6c8d41b485371088b8b9f01efae808",
+    "size": 2448
+   },
+   "rc": 0,
+   "wall_including_queue_s": 7
+  },
+  {
+   "device_bookends": [
+    [
+     20260,
+     90
+    ],
+    [
+     24148,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T01:21:04+08:00",
+   "job": "floorRefs1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/floorrefs8.py train",
+   "log": {
+    "path": "logs/floorRefs1.log",
+    "sha256": "9e0f49e9e6a0379986ace00ae52671720c3119b100fcaaa054c8fe63e688a9e8",
+    "size": 456
+   },
+   "rc": 143,
+   "wall_including_queue_s": 231
+  },
+  {
+   "device_bookends": [
+    [
+     20262,
+     90
+    ],
+    [
+     24148,
+     70
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T01:21:54+08:00",
+   "job": "floorTrain1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/floortrain8.py",
+   "log": {
+    "path": "logs/floorTrain1.log",
+    "sha256": "66ba09dd3223af886332aa767c5716f655e90680d52ea6892e40636631c520ce",
+    "size": 452
+   },
+   "rc": 143,
+   "wall_including_queue_s": 181
+  },
+  {
+   "device_bookends": [
+    [
+     20262,
+     0
+    ],
+    [
+     24148,
+     74
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T01:21:58+08:00",
+   "job": "floorEval1",
+   "last": "2026-12-16T01:24:55+08:00",
+   "launch": "R08/core/flooreval8.py",
+   "log": {
+    "path": "logs/floorEval1.log",
+    "sha256": "c5c84b06f7a299bd8c15d1b3aface5a76463568ab666fdf88dd60a4f990e901f",
+    "size": 449
+   },
+   "rc": 143,
+   "wall_including_queue_s": 177
+  },
+  {
+   "device_bookends": [
+    [
+     24148,
+     61
+    ],
+    [
+     24148,
+     76
+    ]
+   ],
+   "failures": [],
+   "first": "2026-12-16T01:23:58+08:00",
+   "job": "checkAssist1",
+   "last": "2026-12-16T01:24:07+08:00",
+   "launch": "cpu R08/core/verdictdev8.py checkAssist devCourt Pair 4.25 editB",
+   "log": {
+    "path": "logs/checkAssist1.log",
+    "sha256": "f63c40eb8e3b1633decaa5e42b27a5f6e1257ae361ecc7b02fc65ca543fe04b4",
+    "size": 1610
+   },
+   "rc": 0,
+   "wall_including_queue_s": 9
+  }
+ ],
+ "packages": [
+  {
+   "members": {
+    "core/cache8.py": "7cfb7a55f1acb3ee4c776ffd7a9c53eaa7f57e569f03dc9a4c302beabf6628b8",
+    "core/task8.sh": "c853247b6133889e495afa6f3ed71ea638a09f60902571578a6879df122e996e"
+   },
+   "path": "src/r08src1797338289351.zip",
+   "sha256": "a2e5b1c7d675b8743dcb6c701ed018ae8eb16425e87cef1b7ca9dfbf55c08b8e",
+   "size": 3708
+  },
+  {
+   "members": {
+    "core/native8.py": "3e93394463699b69484d6898931b258f6d16798138f4255b704bb4e2726b885b"
+   },
+   "path": "src/r08src1797338502539.zip",
+   "sha256": "32adb0d6e10df8a3238014bf28fe11fcce52efb0a1c6ab2d8031fcb796ab9995",
+   "size": 1866
+  },
+  {
+   "members": {
+    "core/listener8.py": "241fc495370220b82ace4a467f94a4aaf1ac2f6f50429ba0f3fcbd01b7117277",
+    "core/trainctc8.py": "80a5864ef4eb7c2e170b67d3b72a103d32133132aa73eeaaeca1e0961b1d5481"
+   },
+   "path": "src/r08src1797338581481.zip",
+   "sha256": "5b7753edc0c7eeaaa61e4ca699814c8566b7333e609bf7fcc8f19405bf71009e",
+   "size": 3569
+  },
+  {
+   "members": {
+    "core/tapes8.py": "da758bbf33c431a882c7a2ddc5eaf43028420926cc50cba717c06096a89e1034"
+   },
+   "path": "src/r08src1797338764218.zip",
+   "sha256": "348f86ae6c811626ae107bfc922ef09232f5e4f0c78d756504e27b2aab699514",
+   "size": 1904
+  },
+  {
+   "members": {
+    "core/episode8.py": "f5e3a03bf42e255b456b4c6a16cfb0ffd89dcc037f1782667d84a109868ccdae",
+    "core/terms8.py": "08190f1180d1f5f1d03db8630f2991699ad140120251a84e23c0c2dee4a43bba"
+   },
+   "path": "src/r08src1797338946176.zip",
+   "sha256": "3594b1da2fedea159748a52c6f5c4ac348e4b44388fd00602adcb8ec754f01b6",
+   "size": 3962
+  },
+  {
+   "members": {
+    "core/crop8.py": "1c0864f25cc4d3b3508f4574934c165461baef82ce3f58a828e747c6655652c3"
+   },
+   "path": "src/r08src1797338996471.zip",
+   "sha256": "bd45b50768238e1fa5971cb2519f6e09b5ec78ca84a8d32c9d9c24f2a091e0aa",
+   "size": 1784
+  },
+  {
+   "members": {
+    "core/gauges8.py": "baf0f915994e7ef99617f113b79cd75ccb9bc727fb3c64211b67ec7dc3a88ab3"
+   },
+   "path": "src/r08src1797339103189.zip",
+   "sha256": "204d3f881a5bbcc3f04bde74d02bbcd4d3ef6e4ffc3d7bc7ea0355698be8075a",
+   "size": 2502
+  },
+  {
+   "members": {
+    "core/tidy8.py": "3f99ebc1202c500958085e8306a8d6153dd7bb515310979845c8edceb4b90cc2"
+   },
+   "path": "src/r08src1797339303211.zip",
+   "sha256": "3e541fdd2f2b70b061155f9d18610f37755a70553a54355bcd4f24f0c0dc22ae",
+   "size": 1015
+  },
+  {
+   "members": {
+    "core/practice8.py": "6a4801e8c21efe531233ea8d4c0a262b6153a900307405ca21685ad5287e1dfe"
+   },
+   "path": "src/r08src1797339483746.zip",
+   "sha256": "8c0fefc1280d74cf2ead99a72fef15df91179d8a73e16ec832d8bd4bc3c37f0a",
+   "size": 2511
+  },
+  {
+   "members": {
+    "core/sequence8.sh": "8ab65b70eb54ace3d889ea7275604e5bca67895ee98b975e8e5d83c3338c413b"
+   },
+   "path": "src/r08src1797339522789.zip",
+   "sha256": "b160d324c6f140b117e48ae56f17d68aee04f05f5df9fb0e4885503ee0db8bc7",
+   "size": 576
+  },
+  {
+   "members": {
+    "core/proxy8.py": "c2dc166e03e6442bd24ce6a22af3593ab4e957f026eb16631e1cd4dac6331e79"
+   },
+   "path": "src/r08src1797339643215.zip",
+   "sha256": "88d47c2f714d35bbbb088d48cd6531f94a4a1ed639acf43bd9c6a1910cb2097f",
+   "size": 1619
+  },
+  {
+   "members": {
+    "core/cropset8.py": "90755ebde72597f7685763c2c659a5cefd9feed01a8a1f2c66fda92e4404acdd"
+   },
+   "path": "src/r08src1797339713462.zip",
+   "sha256": "8566c380f3bc406ac6d6e1c2abb977cc6f8517318c21db61ba5410c94e1a6f70",
+   "size": 2077
+  },
+  {
+   "members": {
+    "core/metatrain8.py": "90b8ca118e8ab923505ee494bacc051eae48047ce054908a22c2c7ec0265e57e",
+    "core/patch8.py": "39f7cfb81eccff69ca7b1b2815ad896658fbdff4380d48d7b4ef5d8a6fc1f441"
+   },
+   "path": "src/r08src1797339923232.zip",
+   "sha256": "0d9b46ea44922966f1f4cc5a56331cb3f61d987a8742a594687ee0d3b8bf9158",
+   "size": 4563
+  },
+  {
+   "members": {
+    "core/inspectmeta8.py": "fe2725918f673628c1aeb1e6a50d52cb05ed15b44d67efa7fef7bc2c032f1a72"
+   },
+   "path": "src/r08src1797339977602.zip",
+   "sha256": "97fe8b9326206eb554020006e2d1f095f9a8516efe667879e363ba6f4300edb2",
+   "size": 1713
+  },
+  {
+   "members": {
+    "core/outline8.py": "dd35d790f75f75d52e3cf8399bd57f5dece228d3b9e719804761cc2a6d5e2666"
+   },
+   "path": "src/r08src1797340057851.zip",
+   "sha256": "1652398b89c23eb118442a722dd89212e39240b97d2e913e5b7c38f62aa3e575",
+   "size": 1256
+  },
+  {
+   "members": {
+    "core/cleantrain8.py": "00f4903317e7375aaae32169a94b7189ab74a47bb804177ea44f133ed6ae0080"
+   },
+   "path": "src/r08src1797340157075.zip",
+   "sha256": "0c03292661b70340c69395e04beffb0f81c9d19c07c15742590e14492884ff6a",
+   "size": 1023
+  },
+  {
+   "members": {
+    "core/ear8.py": "bd6b7b7e366d79e834db4d5c8842b81cc6eddfdf3fb46ad4f5c7ec1cae95d699"
+   },
+   "path": "src/r08src1797340591437.zip",
+   "sha256": "29768615f92b98ad2f6495c82a48f17cdae72497873b33a33489d3c7b611018f",
+   "size": 40762
+  },
+  {
+   "members": {
+    "core/factory8.py": "d58728c326e7797e24e1461e254a3bd094643370d159958558109ee2f9c70f83",
+    "register8.py": "764d81254a4b97ac43105b248660989f8746311d2fd40fc6590d8bec9c4940a9"
+   },
+   "path": "src/r08src1797340691447.zip",
+   "sha256": "820d0dfc7d92606c5291fc2ed5bf39e815ae1d8285adedb47057c08c7fac34b5",
+   "size": 1776
+  },
+  {
+   "members": {
+    "core/dialogue8.py": "b0c98cfdeef41e1c71506842f46ee1481e9816fabba7e2f03f53f8242cae2da0"
+   },
+   "path": "src/r08src1797340797595.zip",
+   "sha256": "aa5f7756c958bfb0bb46e26deb5aec0473a994f0bba4739c6735f3c1ec2edf35",
+   "size": 1722
+  },
+  {
+   "members": {
+    "core/dynamic8.py": "e0e411484b393a56277e8d8af364d9839f6a5472a4b38bfbef9ce82cf7bca437"
+   },
+   "path": "src/r08src1797340934741.zip",
+   "sha256": "6982fabe158c9f3cbc91fd113e2c8933f9f6f36ba964ecbe2c68bdab4d3d4591",
+   "size": 2972
+  },
+  {
+   "members": {
+    "core/trial8.py": "09eb6f7973e0cff12f9f9c8350b98e19d725155c43cb77bea94fa15c0b0b2449",
+    "core/voice8.py": "daeb02b584b4cd0faba9f9d06a5fb844e866607e4412e33194f19a9e7ac201a9"
+   },
+   "path": "src/r08src1797341155469.zip",
+   "sha256": "374741f132324e4e4455f8dff80c98b5c832685787ab0ce85a6f8fad2f74345e",
+   "size": 5103
+  },
+  {
+   "members": {
+    "core/scale8.py": "a62516d358f16da756040104240bac127abc870ca414163a74920673aa5281d0"
+   },
+   "path": "src/r08src1797341244371.zip",
+   "sha256": "321bf4a349ae86723ea75927bf942fc889e723683f6dd3caa7bb4afa8eae7061",
+   "size": 1063
+  },
+  {
+   "members": {
+    "core/near8.py": "e3e3069a7c936cb3081b75fabb4d13c5ccf6c59ed2cfb46aed6552ac9a8c5998"
+   },
+   "path": "src/r08src1797341455119.zip",
+   "sha256": "a5d488210dfb52d85e4d8d25bc8057d7f9703b50d3dfcc78e12731c758620e33",
+   "size": 1374
+  },
+  {
+   "members": {
+    "core/curves8.py": "cc78ab10a80914035fcb9953fd5a5dbda3f3561a534130ccc237420869a102dd",
+    "core/null8.py": "e6a7bd9fbc2d4d5782db46cf4a1c3f1c230113bb0d4bd1d0372a2a8dc7cc475e",
+    "core/word8.py": "8da86689c2fe4c7b009289c22775332de9bb65656f91a7bdb161fb058056aaf2"
+   },
+   "path": "src/r08src1797341724337.zip",
+   "sha256": "9abf3638fa5e779d8ccec5c65929526e80990af8b182f8eb1f709647e1498723",
+   "size": 4784
+  },
+  {
+   "members": {
+    "core/choice8.py": "52f7f3df91d84de8a154f9ad3f96d9c3224d5bd4a7ca19ec20b9716d0039d341",
+    "core/evidence8.py": "516e4f2a4b069e5ed263e4f4054936570d12ad3fe0359697c0b451a7c0c02274",
+    "core/probe8.py": "6d1173c1da626486de611893aae31554d7210d3484fb256a9279426f627a89e1",
+    "core/rescore8.py": "2f1932c877d09def30987401e2a3cfdd4d51c94b801ef688c2c85a94a34c09d2"
+   },
+   "path": "src/r08src1797341928002.zip",
+   "sha256": "2f2538f49cba72289c2694c38f48abd0a174168527f1b2803d61124e1f101dd7",
+   "size": 7879
+  },
+  {
+   "members": {
+    "core/ticket8.py": "8f432aa1fab1878fd856777280573ec98ad840ecd1ee42de43f2582564c0587f"
+   },
+   "path": "src/r08src1797342167175.zip",
+   "sha256": "fcf6854720f5376e843ace59d8fc58f682112500f8ce0384baf84337fbdc4685",
+   "size": 1730
+  },
+  {
+   "members": {
+    "core/pack8.py": "6385f62dd497675eb90bb86264b7b45cc1309fae5f0e034b47520473520fc8cb"
+   },
+   "path": "src/r08src1797342306385.zip",
+   "sha256": "89b9cc1e522f74ae3a231d6064b1352d7d34bd39f5e6ca69f0e45f62f0320c95",
+   "size": 2347
+  },
+  {
+   "members": {
+    "core/mem8.py": "f0f6163b3ef0328eef88df5f4f4717803159708c17b44ed8a33910a49d5505cb",
+    "core/pack8.py": "b2b66d2c3df3800dfa4c188e2387ba71a8ebb7c7fbb3080fec0e70b10f3255cb"
+   },
+   "path": "src/r08src1797342399757.zip",
+   "sha256": "6b887f0f6fb614c10db28826a9a2efdfb4cde4553fb7c1aaaf60da70d9db4db7",
+   "size": 4687
+  },
+  {
+   "members": {
+    "core/trainmem8.py": "82a7d75be81bc4054d344693f7c3454b128a9f8a2d23bad9aae43addbf2bc83c",
+    "core/widecrop8.py": "ca3a30c03b075298ced585578ffe3167c7d70bdbbaa464351350611d6fccdc7f"
+   },
+   "path": "src/r08src1797342477689.zip",
+   "sha256": "d8b26407f2905dcf4d051e1d0698511dc66680b17ddc59e0b4fddcc916f9b3ca",
+   "size": 4405
+  },
+  {
+   "members": {
+    "core/mem8.py": "cd5cfd0008edb678926e53e4ebb9b511087a884ede610acaf79abf833a0925fa",
+    "core/trymem8.py": "20801b80bb6672a55756d593dea848ec09f8439f414a26534975ba7533c58814"
+   },
+   "path": "src/r08src1797342682795.zip",
+   "sha256": "b072a176ef91e94a034cba3079b1bb80da911fca832d5cdc325a8a5201c43e78",
+   "size": 4771
+  },
+  {
+   "members": {
+    "core/evaluate_edits8.py": "1ee667e9d00f257176239fa69aeb008edcdaf7414368e89a10056eede1176ac9",
+    "core/vote8.py": "91154c3ededfda3e66bb8e6f4a0e032393f592a5bbda49cb331cd3c1ac4e44ee"
+   },
+   "path": "src/r08src1797342790129.zip",
+   "sha256": "c8ddb6bd272b0a317eeb5bd1c7109138f7b07049c2ac180b1e3f0f2587e1f5d5",
+   "size": 2505
+  },
+  {
+   "members": {
+    "core/filter8.py": "bbaf677c0b3b1ea3bf9cb63c5f658bae9c5a6002ee8413cf3257f85a14a1b29c",
+    "core/trainmem8.py": "98290555b61a16bddae01a8e6b91c3960327432c0a4a193bae944295171029ec"
+   },
+   "path": "src/r08src1797342913016.zip",
+   "sha256": "b2064c671e3ed3d6ac767d577c4798140b5ca1b5444eb54af0de1843037e62b4",
+   "size": 3916
+  },
+  {
+   "members": {
+    "core/filter8.py": "d5055f3f9f377967aa91e5f4f42e24af4b7f43facecc1962d5cdf9409732aed2"
+   },
+   "path": "src/r08src1797342928319.zip",
+   "sha256": "ae3fe543b96912d3f0dd3888c992ff90b378b3b9dca4ae2a4a493839094d97d7",
+   "size": 713
+  },
+  {
+   "members": {
+    "core/pack8.py": "3a7b801dc3bc08c5b82f2dc9dddf2fb445641b088a4403fbf9ee25be137d5e53",
+    "core/trainsequence8.sh": "c970d5219f1a24ff90f117458c0cb549021d2e6a51f6e8c9f362ab84b2460601"
+   },
+   "path": "src/r08src1797342994671.zip",
+   "sha256": "d7f19549fcc054e915185acdef85cbaf93bfbae89a0629cd61db30c1e8e25916",
+   "size": 2989
+  },
+  {
+   "members": {
+    "core/banks8.py": "71e1847bd145fb21dd6b9e31c1f73818ff0ac0874955bc9491f24c3b95f309de",
+    "core/sound8.py": "a09102233413a3c962a8ee24bf09e058ea296300672264a8da33d855ebff35d3"
+   },
+   "path": "src/r08src1797343136808.zip",
+   "sha256": "928e85589de9f51fc555ae3621890f9aa6078d02d59cb02cd9ff3e6b16089c73",
+   "size": 3887
+  },
+  {
+   "members": {
+    "compare8.py": "9fe67b5943d581f9aaf3ea20d3696a5e00dbefe7c29b21069a504c638571b922",
+    "core/choice8.py": "f5a27566949d6a0dc2e9f73e85776cd2229e6a36752e6beda68ea4cc8ae7bba3",
+    "core/judgment8.py": "187b25fce8d19b82fcaedb5668d83d8bef1476cd446e9359e26d299d2dc7dc2d",
+    "core/listen8.py": "88fbebf7e56ec98d1b7aa8ea6cc499975876b750cd84db6e52abf2f72b033656",
+    "core/sanity8.py": "cceb4787c22f36a81825e0cfdad69a688fbd49a8592e5f084344717cc6763ea6"
+   },
+   "path": "src/r08src1797343533983.zip",
+   "sha256": "513db7b8689b29f915cd40eb8d15dcfb47aeebe91ae7f9244a9c2bb37280d4b3",
+   "size": 10499
+  },
+  {
+   "members": {
+    "core/review8.py": "31b4882f9efd1b92d7bc26c61c6ebcfb2a62597bd10a05a21cc612adad240ab2"
+   },
+   "path": "src/r08src1797343599569.zip",
+   "sha256": "9c250c5adc36229bacdc8e00ecea7a3dd3653293bfb63ca2f0c1a6084e770ae3",
+   "size": 1226
+  },
+  {
+   "members": {
+    "core/hearddev8.py": "ab9f218dc494b3b8aba035f3cb22d74a9fd92c9715e019f12507bd7caa1a99e2",
+    "core/strictmem8.py": "31f3a5d7f345e03c8af91a62d59ccf1fdc0e89fe0d9660b937644f69fbcfc4f4"
+   },
+   "path": "src/r08src1797343704497.zip",
+   "sha256": "f034da9c2b69a83c88f7259fc66c118dedf6abbf8691360da91680c80ea8595c",
+   "size": 4798
+  },
+  {
+   "members": {
+    "core/unit8.py": "0c3b6184cfcbfc37ded263bfc45482fe58cf0f900775fb8e0b306d8a6f17d92d"
+   },
+   "path": "src/r08src1797343857348.zip",
+   "sha256": "be9c7f9327dfb85da7491fe82e39d3b02f28da134e479a7a51e5e05229a87d7c",
+   "size": 1545
+  },
+  {
+   "members": {
+    "core/unitcache8.py": "97f133e5e0690c33a556df6fd5d0c5e0094ac3a8b11fe4ed7e16c7ac6d7d3a37"
+   },
+   "path": "src/r08src1797343903624.zip",
+   "sha256": "4eebd19ec89ebff5a23d1ea5d9c6736b805bdc4de0e0586a856d82165855fe89",
+   "size": 1805
+  },
+  {
+   "members": {
+    "core/unitchain8.sh": "dcbfe47a7b5c9284543e5d47e3832f129260f6ec4e7bae405ba324e780f31029",
+    "core/uniteval8.py": "34f5ee6e77527937c9945e5851fb1401a73f305193e9b8ac2c25b42bac152782",
+    "core/unittrain8.py": "5e7298be568051f262a3314af091963239776ce1ddc2b10acf828c5f4a99e36b"
+   },
+   "path": "src/r08src1797344046192.zip",
+   "sha256": "b366279710f99088d6c65a9167f5ac0010010802c290910dbdf3907136e782ca",
+   "size": 4002
+  },
+  {
+   "members": {
+    "core/examples8.py": "2e6f567fc9265a85a2cf9334b14f137be0e2efe8a51d436a79005518053ce8a6",
+    "core/repair8.py": "8c876c97a32d643efc5c896a85eb1534f094d1b0472c7049efc3815a314941e7"
+   },
+   "path": "src/r08src1797344262184.zip",
+   "sha256": "e2e84c57061c0d9c7d95a1f545948166a052d73466923cd6940e2da03c4fcbab",
+   "size": 4453
+  },
+  {
+   "members": {
+    "core/background8.py": "f21df4e311c44841acbb9efa7de15c394d4c5930d0666a6cba15bb1d761e9f2c"
+   },
+   "path": "src/r08src1797344456872.zip",
+   "sha256": "cf097504f255ef17496e2b5c98cbb44f5905ca865cf8e9104412d6305fe0a414",
+   "size": 1940
+  },
+  {
+   "members": {
+    "core/fitforest8.py": "e0ef71abfee56fe2c3faab2a0629d30ccf82da196b6536af35b41e0a505c7139",
+    "core/forest8.py": "d5303612df30f68042c58fda8086e2a146f4cd1919a1fed54ec250ece06f2730",
+    "core/quietmem8.py": "efb41e37a8bbc1dddf687e1d2a94c1a1a4e44c802de3ac7580de83cdf4d55769"
+   },
+   "path": "src/r08src1797344615870.zip",
+   "sha256": "8bad0eac559b115860583e8286c2c067c2be89b572b9a28d781df59a84ec076b",
+   "size": 5313
+  },
+  {
+   "members": {
+    "core/intake8.py": "fcf3f814ed603ce95f5d52ce523a178980b0c14d2cb75cbb0b76c40278741b26"
+   },
+   "path": "src/r08src1797344767125.zip",
+   "sha256": "aa4761ec5baa7ec0e247edd643a8309348f9f742c072a5ce180a283e1d47686f",
+   "size": 1478
+  },
+  {
+   "members": {
+    "core/daily8.py": "6524e4a0aead8138868246cf6641abdfbba9d6d375f1c19ad03960befba44638",
+    "core/decision8.py": "496276be4234290330a60d2a1c0ad087e648914ba6224d854d071e3bed939e8c"
+   },
+   "path": "src/r08src1797344977361.zip",
+   "sha256": "edf91f0923c55aad599674b69054af72775b6097c8640fe55c6887144848dac2",
+   "size": 3954
+  },
+  {
+   "members": {
+    "core/transfer8.py": "17824db3f1153f88541f2240f55997c2f9d2c21c814415adf1f4a6f371d8d849"
+   },
+   "path": "src/r08src1797345089188.zip",
+   "sha256": "59205c410d73a76d71eb6858e340561b09edf7d4d40029e8d0b10e2dd50f65af",
+   "size": 2289
+  },
+  {
+   "members": {
+    "core/transfercache8.py": "cd9284d25677ab1e2516a497bba004a9794ab5297870e8e536a082b7deda42f3"
+   },
+   "path": "src/r08src1797345138218.zip",
+   "sha256": "00a60f6af216cb5b17eb4354693c06e4066ddfdd509473d38afc0a043b436995",
+   "size": 1322
+  },
+  {
+   "members": {
+    "core/calibset8.py": "17d19c7dd694433e9b067518a864266dc73ac8422eef9b26ccb4c59bcc14296e",
+    "core/sensors8.py": "36d626e7c4219864779499ade18702a0c15addf119c5d03e519d533d5158930c",
+    "core/sensortest8.py": "542aa56ff4e937ba2f242e457162115ca10e723a97ceb24d3c8c2e1f247bfd1c"
+   },
+   "path": "src/r08src1797345371854.zip",
+   "sha256": "cba5e969280887510cfd7ca76cf2d1b4704a61b7d47c0a62c175f672646e3188",
+   "size": 5579
+  },
+  {
+   "members": {
+    "core/calibrate8.py": "d6e7995dae2612ee80e4ed50a78d361a530b74df68b410dd12962a75107f4f6f"
+   },
+   "path": "src/r08src1797345493923.zip",
+   "sha256": "ea1f1ce4041cdcd1830ea2f589f0a0087257d4859bdfe0b3f0c245113802eff8",
+   "size": 2056
+  },
+  {
+   "members": {
+    "core/examples8.py": "718f0abd536b11d0e8feafcf28c9af8244dd8b1ab2328a6cb2c0257682316a99",
+    "core/replaydev8.py": "5eb6df9e6a0dc66e34c3936faa94334f011de1612e0ad74eb55e7ecf8360131c"
+   },
+   "path": "src/r08src1797345629131.zip",
+   "sha256": "a95cd8c8903b93bfd0c9eaa9f99a46f1da0fcf89f602f205481176bc56591fc8",
+   "size": 4512
+  },
+  {
+   "members": {
+    "core/run8.py": "db3c9dba188086b5a9254dde62ca5cf71184631f4e005728ae9f530f43651d45"
+   },
+   "path": "src/r08src1797345966411.zip",
+   "sha256": "9defe61e8c313be5ee2b8542f010b79df11bb6962bc30edd60bab2e871141608",
+   "size": 3349
+  },
+  {
+   "members": {
+    "core/audgrid8.py": "756f5377f6cedb025be669696de8cb7b2d4f86a04ea93e0d362e0d3a2cd3b2e6",
+    "core/auxrefs8.py": "100c0b7be693c2ec544f3dff12ee0e0491dccae9e8b739032723af720c20e0b0",
+    "core/sensors8.py": "d4e5608ffe8549e677cdc39b51c6f6cd104b1523d74a0978f8acff978a4ed92d"
+   },
+   "path": "src/r08src1797346076983.zip",
+   "sha256": "b34f556bb3aeb9b4fb1db6e1b3d5574d9b86d794e72c31318c69c95cc5e626bf",
+   "size": 5123
+  },
+  {
+   "members": {
+    "core/quietchain8.sh": "7f112294210c47b75cd04782e2553e0c6ec5a81d1831f4dc353e86692cd6f3f5",
+    "core/sonar8.py": "fea061a530062c4a3a99a884a6fc7a1095d26be01c3605d646d0b27d20d44793"
+   },
+   "path": "src/r08src1797346178236.zip",
+   "sha256": "d0e4f9ac21250884cf54fb5b3943a59dcda246184fac1ddbb00d6c07027d7cf3",
+   "size": 3189
+  },
+  {
+   "members": {
+    "core/calibset8.py": "011b32af778f1dcb5bdf46c1644ca62e21d747cbcd14540b4cdb1c773af21005",
+    "core/checkcal8.py": "ba0417ed5fa29d14a748cd875cfbf81fe5716e08f3793c8133654bba308b969a",
+    "core/fetchchunks8.py": "ebdf25265fabc1df60c9548b49b6dbccff67d8a57ee3fc0dbc009a5f10a3142f",
+    "core/fetchssl8.py": "7627705b41cb2927e520cee0bdefb573b68794c292b80fa96766779604c0ad21",
+    "core/lesson8.py": "d6fb0ad2f8304009bffab3b0f29ce8fe7adf5e17f6fc894a1d24d7f54ee6034f",
+    "core/run8.py": "279990abb684db3539e542819d9506159a5036f80bb1b1e04547443f692c27ce",
+    "core/talk8.py": "38873ac0a08ff3723d67cc55c828e6bdd6a6978a50ff4950bdd5b66106973abf"
+   },
+   "path": "src/r08src1797346668941.zip",
+   "sha256": "5f4945e8006d4a6f1486f7c83d8d2abfe51648ff4f14a22cbcf3a99411a81730",
+   "size": 11451
+  },
+  {
+   "members": {
+    "core/choice8.py": "df35c75327d2b098a27d33ccfb235f046cc0f1ae46ebfba24f7af84602e35073",
+    "core/repair8.py": "6ac3e2bfb89b56769f420726417dd81fbd061cc5898a6d5df6f9a473aa71d4ad",
+    "core/replaydev8.py": "d6cc54b5096929d86d398939ce6bf33a24cd3b25f96a50a4b6098f7354451ae6",
+    "core/sound8.py": "8f35f010c10dcfff5e736a6bd4721cc6750e70f833d8224c4d78c4f001c255fb",
+    "core/sslfit8.py": "ab498b21053fb343076b29cd9374a17591a2b37e01ea3c1b6cd18809e67fcc79",
+    "core/syllable8.py": "3a8e6e3b651d02d14c359db12825bba83a2d10fbc882106547f57b5f658c301f"
+   },
+   "path": "src/r08src1797346893110.zip",
+   "sha256": "d5d72eb69c6111c3acd5ca31f1e67bb517cb20a50dbcb5f4c7f9833bac33db35",
+   "size": 13643
+  },
+  {
+   "members": {
+    "core/fetchbert8.py": "d728e33b89aeda4555d0d8cc8a18ef56c098d2905c7450b7650739e2281b0df6"
+   },
+   "path": "src/r08src1797347038293.zip",
+   "sha256": "f3d2b2104f79ff6c275e246a80324951a0a768de9ae327814ccb6e1d280c6b03",
+   "size": 1237
+  },
+  {
+   "members": {
+    "core/reader8.py": "92b49a03408f2525ef021e606c11634865aaabf4f92148b248f91778865d763e"
+   },
+   "path": "src/r08src1797347098389.zip",
+   "sha256": "aa66eb8d0561fa855f4292ea761a88ee80e4f980b693b4850cffba5960f16e27",
+   "size": 2278
+  },
+  {
+   "members": {
+    "core/calibrate8.py": "6c83eccafaa5d0d62cf94f69d7831d8c72bd0d2699eef9d2bf9681844e30a468",
+    "core/reader8.py": "413dabf1ed60cdb3d8171d810c8cb10a577c81b1e0a714556cd6e314348a996a",
+    "core/sonar8.py": "2b496bbe35687f117978a7005e712ccfab8bec688ba526ed31a6d0c40aee4db5",
+    "core/sound8.py": "e07a0eb25641313abcfc2724e0502c6f3c6fb844e7bc64a18e23746c261354ca",
+    "core/textdev8.py": "07b94a6603e4198804a6e702057b38b99ba5ec7c0eae12e3690fbe7d46d73256"
+   },
+   "path": "src/r08src1797347263872.zip",
+   "sha256": "c0c3e58b18465a1491ee4ac539825a1885f043541e1597781ced10e700c4c49e",
+   "size": 11201
+  },
+  {
+   "members": {
+    "core/fetchhalf8.py": "1ad98fd4d749484b3f03114d5ddbc76f28c855221bf5ba678065119c6747f24c",
+    "core/syllable8.py": "faed95e784d84a2499e25c6b85ed179c322b4ac3e0200f46a85ef31f4e84755e"
+   },
+   "path": "src/r08src1797347309145.zip",
+   "sha256": "42b10fb89cd96fab9c4ec3e63d479e21cac468bfb1359f7c793f2588a1f35792",
+   "size": 3196
+  },
+  {
+   "members": {
+    "core/examples8.py": "6f8922dde8b88d4220558edb0dea48b7b3ca77f51a256a0dba96362884b247c0"
+   },
+   "path": "src/r08src1797347366742.zip",
+   "sha256": "2c769cd5b0028fdc34b419bbac6e00c016899d56122fc977303af4ecdc4ebbaf",
+   "size": 2454
+  },
+  {
+   "members": {
+    "core/sslfit8.py": "ca1980493ab9411970dd56be22e8efb16f3bc67edfe01a53c28f123b4ccf52da"
+   },
+   "path": "src/r08src1797347381100.zip",
+   "sha256": "639470024098c33dfda24d5817b7dcc0ef28134c4963720f52886337a7b80861",
+   "size": 1656
+  },
+  {
+   "members": {
+    "core/augment8.py": "aa298558a474ea215acbdacbab90b428494853bd5a019f6d4fe68e4613d478e5",
+    "core/contextbank8.py": "828461b59f9ec4b22e003faa7fc475da67c05ececf40ac97109c1d7301235fae",
+    "core/fitforest8.py": "281de3cd7ea810c56cb326b556497f53b4fc423a63582508a440c0aa32de724f",
+    "core/replaydev8.py": "5b1544831ebcff1ec7ead2d77147d1ae384c9bb656ae7cc3515d8f6a7cb5f7f8",
+    "core/ssldev8.py": "fff1ed2586c35e67412f6ec5cd30be5094eb89475ac4656c26fe817ce7c08c5c",
+    "core/ssltape8.py": "cf1098052a53e6c4053e869ee75223e53a98d801071922302cead6c2eb97e75d"
+   },
+   "path": "src/r08src1797347558363.zip",
+   "sha256": "f0db41a2e8e119139c1627b6255762f12086246b12c2bf98f3e852bb2bc2b75b",
+   "size": 10111
+  },
+  {
+   "members": {
+    "core/freeze8.py": "d285cd1caf2e321f53ecac274e51f7bd1e08cf27197d48f3198e244fcb3335e8"
+   },
+   "path": "src/r08src1797347669406.zip",
+   "sha256": "dbe759a262a6cadc12cf4de8dfcf9c92089f9ea25257f1eecf72c189a82539a0",
+   "size": 3452
+  },
+  {
+   "members": {
+    "core/calibrate8.py": "907016705367ba9ff06bc73e0d15d4d0b050fab435f2c8a3d2efa2c12ca388b8",
+    "core/hearddev8.py": "383d4c105560b5335a8096a5605efcd00ee7dcf6fdcd2f006a3f66f3cb030c11"
+   },
+   "path": "src/r08src1797347809363.zip",
+   "sha256": "1e88dbc7b68b52b149fbe4ceee8c1fd9b4dae33313412b0ef902f14c26581145",
+   "size": 3451
+  },
+  {
+   "members": {
+    "core/sslchain8.sh": "5f4cd953b9c8dad8ceab58d230504c4735afac14dbffae130b0e97d878c4e7c3",
+    "core/sslecho8.py": "4be003cc4f5beceea47ca2b00e8894be3fb0047c7c4b620fb0ea828a601f72cf",
+    "core/ssltrain8.py": "669a6deee8ed681779867b9cce020d6ad3b4e3d59cd1b8bd3cbc5caec89f43ac"
+   },
+   "path": "src/r08src1797348097938.zip",
+   "sha256": "4884053b35fb2f2f924735512bac17d364b83b50a0f683f8bc94dbe3162d8b52",
+   "size": 3923
+  },
+  {
+   "members": {
+    "core/fine8.py": "3ce06c51b1e49cb1e1f101da0fe88c27d4fd0be7d2f960599eb85e12e8db485b",
+    "core/ssltape8.py": "c65de43d6d4040893c701069eb0fda5f3ecf6dc081216d15e989daa2ec3b23a7"
+   },
+   "path": "src/r08src1797348341313.zip",
+   "sha256": "f072b2e956239fefbfaa13d484310bb7fe6c0042650bd6744e6f8581cc3350ef",
+   "size": 2614
+  },
+  {
+   "members": {
+    "core/micro8.py": "a58f6108b782efef2c3792c4734fa9b7591d9cdced65ddb34400c3cd5a9e3ce7",
+    "core/microscan8.py": "b5df22937c0af40fe5c9bb00eba3c0e0f8a9fce2eeca892711935da6448ec072"
+   },
+   "path": "src/r08src1797348481089.zip",
+   "sha256": "cb51f54187ca49c0b552501857c0e3c5d16f3771fec24de7690152ccf17b44aa",
+   "size": 5579
+  },
+  {
+   "members": {
+    "core/aliasjudge8.py": "ac5dad3b57a3dba4332e5476db8d6eeef0c7c52cba7dd28bda30ee7a56fece1a",
+    "core/heartrial8.py": "6a02bfe740529d16e669ff1724c7fd2584d22abda382c9a028bc91d53fb6ec46"
+   },
+   "path": "src/r08src1797348701187.zip",
+   "sha256": "49635c5f0f27e052453428a370b405d9dc4b95e3160dbda2c636de7b81f7ff17",
+   "size": 4101
+  },
+  {
+   "members": {
+    "core/overlapfit8.py": "9ce0f950dda4e32ec3b7ff962c0615be9bcd76dd8e270fa29a0288b5a21e4072"
+   },
+   "path": "src/r08src1797348781134.zip",
+   "sha256": "9c32f662de659cfc5824756636ed23e6bc8803d0ffd1a67644afe6da0f2415bc",
+   "size": 1871
+  },
+  {
+   "members": {
+    "core/overlapfit8.py": "411454b66ba3c60bca52aabff388bb5889863a2af752c92cdb9016413d11ec71"
+   },
+   "path": "src/r08src1797348836099.zip",
+   "sha256": "11b8385ebd1daf1eafb193267785d7b0d7b14a395657b272fafdec5ab083095a",
+   "size": 1871
+  },
+  {
+   "members": {
+    "core/combine8.py": "c0f35a87a2d66cc92c18e9ac954253aea2901eb5415fb8787c26e81d16334b44",
+    "core/decision8.py": "a9b1cca0d62e3832b1766c7c1c931bedbf565d47223d2cdefab0bca1ca5ddb02",
+    "core/multifit8.py": "b3fb9c9a05d3d76115d807c1bb3059c5bd00ba689e39267cbe310bfea71210c5",
+    "core/release8.py": "87fa7bdb98936842804a532f53d14b900e3f4f9f6d25ced81afed7493e1dc752",
+    "core/testpolicy8.json": "ca9450fbca7690599a19fb0da54f9f2de1505a5e39abf2e1c656d310ef23ec7c"
+   },
+   "path": "src/r08src1797348937950.zip",
+   "sha256": "b0df9bd84f766c17303f27c89d745882875dbe05bb1947678ac5ecc1aeae2ab2",
+   "size": 6372
+  },
+  {
+   "members": {
+    "core/comdev8.py": "0f1283490a4eea5af3cc5e3e888a2c538ae8a081bd284311a75da6ee4b40cb97"
+   },
+   "path": "src/r08src1797349000041.zip",
+   "sha256": "f82859c7b3e7ed86e2c03e9d6f6d9e4caa3b95ce389764f46b48574a7cf68a53",
+   "size": 2032
+  },
+  {
+   "members": {
+    "core/checkweight8.py": "11f26c649d4fceb37111187e5d06f09db3107c05bec16a4db492afc8eed9b88e"
+   },
+   "path": "src/r08src1797349152321.zip",
+   "sha256": "baa6bde3515c46f4c1d2982aba69a642bbec4b37aa12c20cbe938baa65fd6d62",
+   "size": 1830
+  },
+  {
+   "members": {
+    "core/flowcheck8.py": "5cc2c1145fe907cf7dc29a81a48a3c45c008f1256e57cc474b85da0cdc7ebba5"
+   },
+   "path": "src/r08src1797349266999.zip",
+   "sha256": "3d27765f00103d002d6f3dfc23d94eee6549348bbbc3d798848f5b8972fc8e35",
+   "size": 9498
+  },
+  {
+   "members": {
+    "core/banks8.py": "92a80985461bd41a60ec12970ba811ea1fea33bf913c1e60c299f99744ca324c",
+    "core/freeze8.py": "e4a387452d22df7fbacb5cc2adf640c7f6ad637cae0efa1f9240148e7f6bbea5",
+    "core/intake8.py": "aa0147a4abf5f7ea70df1a6bbadd70789cb02c62d9570ea046d7a7c437bfd9a5",
+    "core/natteach8.py": "2a49fccee2518d52ebff4c75c05e4820085aeb53d87dfa230eb7fc53e3fc9e49",
+    "core/run8.py": "32d512d35e4b1cc87bea0c6e0426c41504643aa42dfc6850e95361c8b1cfd100",
+    "core/scorejob8.py": "c6fe052797b9cab812ba2f3485c28c480d1e2e18154a8ea3c0227c64ebbe1760",
+    "core/sound8.py": "3b3c532c094b651e397685af33487e6aa1392809c00909b2fcc4e362e7511a27"
+   },
+   "path": "src/r08src1797349474292.zip",
+   "sha256": "be97b2ce1b7baccc36c315ff9b1907702146ec563f5bd468e5727e398cf675d6",
+   "size": 16414
+  },
+  {
+   "members": {
+    "core/repeat8.py": "e1cf4e3188eca2239b9debd362134bce08e29d1b07e7c315491bc6de3aecc4c6"
+   },
+   "path": "src/r08src1797349611911.zip",
+   "sha256": "c0b650bcda05f49082a935e5a99511a441c1544df5196ba591fd1ab0049b46bb",
+   "size": 2252
+  },
+  {
+   "members": {
+    "core/newedit8.sh": "73086593999b4422fb1790a345f6165e25a6178b8bf3bf1a3b8d6c3e3528c488"
+   },
+   "path": "src/r08src1797349823624.zip",
+   "sha256": "1a2248a8b48ab5e75b4b4782cbc440684f84af7111a696d3b67b0566d7d5b3d1",
+   "size": 471
+  },
+  {
+   "members": {
+    "core/focus8.py": "862d55a211293dd076913faeba2f6fff55bf75d8f11d8180eba219d6be2edfcf",
+    "core/focustape8.py": "37ba43306fb6974be331bb1203844cd52dbe53851c3fe0c04e15db34378536e5"
+   },
+   "path": "src/r08src1797350016526.zip",
+   "sha256": "eccddaf1c8d35fef2b0e51720c245a50741a6dc255d848b88e0870677e023e79",
+   "size": 2532
+  },
+  {
+   "members": {
+    "core/focuschain8.sh": "6828b02cd0e9cf6d7d90ea54fc6f037eaa351432336afbf7fc5d0c2fbe077e1a",
+    "core/focusdecode8.py": "772d36d510169ab96281464cf05a7820ed7fb8583b2c041b9de718e339590ddf",
+    "core/focusdev8.py": "8f314bc8b0a25225adf48ce0f396e1bdfbca872e679312736427b8ee77e6f40a",
+    "core/focustrain8.py": "c701e1b7dd1b705c0a7305db221f8ae553db1af67b5906799674ca732fcbba96",
+    "core/run8.py": "02a55bc21578e66f13ec13a639c29a1974180f417f024a1371bdf5e91c004224"
+   },
+   "path": "src/r08src1797350151917.zip",
+   "sha256": "5478389f0e635657371e7f5895a5a11a1cae808e5ad21960579c4b38b4830c43",
+   "size": 10034
+  },
+  {
+   "members": {
+    "core/breakdown8.py": "264a7eeb5d2efcb9643ccd9c920fe920da2ca6f14708bc53e50ddd1ab53ec41d",
+    "core/freeze8.py": "ec05efc332b9553fecdac59f7b6a958a25c6a9827a00fca404c44d1176138e0c",
+    "core/orchestrate8.py": "7f08f2cc4266ff53a13fa138d14d506a0aa408cd04dc3752ce8308ebf3dd60c3",
+    "core/startjobs8.sh": "e5c9443ad39f0034d7ed43ab3563ad75f23f7917fcf8e9fb4b587e5e1a0e44c0"
+   },
+   "path": "src/r08src1797350446301.zip",
+   "sha256": "d538bfbc3bbe26b4c49189eb86abb4b37ca4b67b506c8c52c63f90677316199b",
+   "size": 8171
+  },
+  {
+   "members": {
+    "core/fetchcontext8.py": "f2700101e95b47d1d39796603f5fbc74ada91eb99b3c1bdf5aa2f526e38f8471"
+   },
+   "path": "src/r08src1797350675923.zip",
+   "sha256": "155952f3d7c43f784b9ce68be54e7984f8b39e674ccfd63351e68de0cf97c85e",
+   "size": 1780
+  },
+  {
+   "members": {
+    "core/judgecontext8.py": "7a767a7663d27158a16af083f6e4f15b66cdd7edb3c402d39cfeabf18ec98773"
+   },
+   "path": "src/r08src1797350914322.zip",
+   "sha256": "f9af3cc5d3ac1a830319dd4fd7324aeb62139f367a0dc1627fe4f996f3dac113",
+   "size": 3113
+  },
+  {
+   "members": {
+    "core/bridgecal8.py": "2db34dede631d31568feb329d96a793c8796dfac2b955bbf4f93c03bca5d61d5"
+   },
+   "path": "src/r08src1797351051530.zip",
+   "sha256": "af611eb4d6c366bf0c526e8737fafcdd9a307e259b34e21b84e60cb995a2a37a",
+   "size": 1656
+  },
+  {
+   "members": {
+    "core/sonar8.py": "b94544dc24fc3666b5b98d134be5ccd0b3d43e595e6e3c17e405037d01016692"
+   },
+   "path": "src/r08src1797351091410.zip",
+   "sha256": "0c4cda05ad22c76bff4ec01f8b25d0a1025ef29efd483a293e5d6423f8e1a6a4",
+   "size": 3089
+  },
+  {
+   "members": {
+    "core/draft8.json": "1d83e61fdd7c2288d8ada33f4f3cf36eb033e2c4a98823c8b29900dbf40eea06",
+    "core/pilot8.json": "aeb5f1dde62780ca3f7879a5b7ad6ce5316066428f149447356c609b3497e6a8",
+    "core/policy8.py": "77fafed92e1fdc8fe43c19d3974dd6831502c85610d5e58a1a17575045fdf5bc",
+    "core/scorejob8.py": "a7ece1f363b3c8c1be6f2869b72751942a64ebac6d90c5f83e225f9acb288e75",
+    "core/smoke8.sh": "86275cbf7150cb8232757575905910efaf48e36343393ce9a8533b8212e21029"
+   },
+   "path": "src/r08src1797351354467.zip",
+   "sha256": "3d7f1e849b3e84104ea6ee45a6220d120c7a48c4ba633c1aefcffd4fde55e8cb",
+   "size": 10820
+  },
+  {
+   "members": {
+    "core/auxrefs8.py": "b9b614c15c455a46547a6fa88e00f5d6c4db030f9eab4544b8a38cb49964a1ab",
+    "core/contrastnorm8.py": "232f380546b7f533951bff625c463c307bf7f88637d6ae8e7fe9fa092d171fe6",
+    "core/lingotest8.py": "e0a9b4b117873bb558e1ba8d05b1b9ca2643b7929037f6196b7e91ebde580078"
+   },
+   "path": "src/r08src1797351500079.zip",
+   "sha256": "0a14f9cdf12597121798202cb012cd938806a6a6b99a398d9cd7ec057a652e44",
+   "size": 4579
+  },
+  {
+   "members": {
+    "core/court8.py": "d8d52fc21d7caed9097b6fd1ebb0c042810f95274fc4cfe33c61c58a737cd12c"
+   },
+   "path": "src/r08src1797351557646.zip",
+   "sha256": "ab234f5d4dc0e43fee0649e085c2aaf7fa6de25505f745cbf7fb3298c72193cd",
+   "size": 2444
+  },
+  {
+   "members": {
+    "core/memreview8.py": "186d0cd6ae16042d1e50e2732de4b83d0f115bf1a18af4c69c8a68cd541ed528"
+   },
+   "path": "src/r08src1797351619303.zip",
+   "sha256": "20a21defe5ea607b30502bf0fbec32ba67c3122ad1efdb62b047424ae6740733",
+   "size": 1562
+  },
+  {
+   "members": {
+    "core/exam8.py": "b8c78cf2d9037d0620803d2d479b4dd34b6965ce1d9af9de431b91799275c73f",
+    "core/heartrial8.py": "7c980cef7d729e1e1f86c60eed8fb61853f1960b9f7fcdd356eb6aa8d4c713db",
+    "core/policy8.py": "9919182b9e8757a9c3f367ddecde72c2dd2956f0ee0b1e662b4a2d6e0f6ff00d",
+    "core/second8.py": "44a342ceed55ff912b9119a95e6ef1bb764cb71e6590704030965142bf8c41df"
+   },
+   "path": "src/r08src1797351796725.zip",
+   "sha256": "9ca038c15ee3dc2adea17eeda2e3d9e5fa75565cabd0ef24609535a0fcef83f0",
+   "size": 19103
+  },
+  {
+   "members": {
+    "core/earside8.py": "a46c238388f65a61aaaa61b3c2de7635ffcd46def9827ad7998b20feee65364d",
+    "core/flowcheck8.py": "da0981c412e08c42ba894b5e15f0961e8a6a24b0e6b0316b5a340cb208a53eff",
+    "core/listen8.py": "f4ead5731d7f8b221f381a796274b47d686e55aaaab38b52ed666dc70119c160",
+    "core/policy8.py": "02d123e3412443ac36234e4414d8a3a1b5ef9d2429790fd213da3cd743e1a8cc",
+    "core/release8.py": "7b2c5dd80f06dfff00ea9ca6ff592499b23f0e8a769fe4ff11e269a04df8eeda",
+    "core/run8.py": "c59b7d87e55a5d6e104b59c97da03adf3deedcbc7902072b08bd96c76d83c030",
+    "core/testheavy8.json": "4d542cd8803313c456e236159d2300c4cb3856af565632531956205e2ec04b39",
+    "register8.py": "9556359c389e875596d01de40e087ca661cad8070b77f1b1415b7aaafd5875dd"
+   },
+   "path": "src/r08src1797351906178.zip",
+   "sha256": "870844385cea6161c73d238e3846282b6a8919067b8f0bcd1ce665b178740112",
+   "size": 15055
+  },
+  {
+   "members": {
+    "core/priorview8.py": "b097370f207bf2201ad268409de991fb51ba28bc0de0d9f7f9ac24e42dc2b8be"
+   },
+   "path": "src/r08src1797352013926.zip",
+   "sha256": "8e47fa03665cb73dde1165c1de355b05245b7eae9e106ab1c4552c57cd9dd02e",
+   "size": 1522
+  },
+  {
+   "members": {
+    "core/fixedvoice8.py": "afe83b8a0989e86196df25e9537f9dbfefb5c64267b4c25d7a62a63adc31e0dd",
+    "core/frametrial8.py": "d002488fc7b10a839d31d0a94ea48cf2019db8c50c7f8b5614b0dfbb06fd1890"
+   },
+   "path": "src/r08src1797352126966.zip",
+   "sha256": "919126f7b145a4498e7ff722534a5647d5de726dcdb7b031033b563be16e17b9",
+   "size": 3551
+  },
+  {
+   "members": {
+    "core/fetchlarge8.py": "a3e7ee7fa848500bfe8a01495fcb82ed77e4c020b52df817fd804d6b2ad4bb3a"
+   },
+   "path": "src/r08src1797352333181.zip",
+   "sha256": "7ce89a472d2728c72dd0b744d12b0a9506fa334c4cee3bd8f3ba441ac3f87d9b",
+   "size": 1958
+  },
+  {
+   "members": {
+    "core/large8.py": "352648425c16b2373a99b3478549e934f7f3d67a2be49447779a6eda5a15ed09"
+   },
+   "path": "src/r08src1797352552272.zip",
+   "sha256": "41cf557837afb76b449b21f47a8cc6903edaec42e67b07dfc96b0e5db5d5373f",
+   "size": 3169
+  },
+  {
+   "members": {
+    "core/largetest8.py": "e978457b6246e4127d1e782ae2cf3eb5686801fc19d50c993e00d202a3bf748e",
+    "core/order8.py": "288a0f8bf6a5f82afc0883bc04711c7cd9ac35132483f25392d0506866235130",
+    "core/trainorder8.py": "7cc29b80d5543aa810f8dc35db50add2b933d83131513b4a3b257a465b5f3b7b"
+   },
+   "path": "src/r08src1797352838978.zip",
+   "sha256": "43c38dbbe055fc9d4a7336e3806ecd6908a015b5701eadb9b345d7b8bf0700e9",
+   "size": 5342
+  },
+  {
+   "members": {
+    "core/freeze8.py": "6e923cf97c4e26887459757b97fa4c90cf107ff1ffa6731353793b1f62f034d2",
+    "core/heartrial8.py": "2de02f183693b6af461a362524a107d5b7d7595c63d6e6397da7db384526b06d",
+    "core/orderdev8.py": "0dc5c133e1d7a5df529594f6368ef157b83a6eb44b25567461daf9badc056972",
+    "core/policy8.py": "67c90437c35fa7f7d92d66acf6a46a2712f2f210a337018c87e503d7900c86df",
+    "core/release8.py": "9b9beb96fbecb5c11f7908a56a31aceb567f71347ccb910d2fa6f1c6b6de7a47"
+   },
+   "path": "src/r08src1797352946574.zip",
+   "sha256": "aab7f2b879066b9a77527d6f945afa5d4230df6c39b009fa31d4d060b7888429",
+   "size": 13050
+  },
+  {
+   "members": {
+    "core/large8.py": "2402e6592cf42e7a1b0ede97128ea5de8bc7d8d87a6fe5bd6bfc85f8ec719abd",
+    "core/largetest8.py": "997e940b1f0a187e5bb3a9a749b811b8b0c01a9fc83feee16b7656ea646ed726"
+   },
+   "path": "src/r08src1797353045512.zip",
+   "sha256": "da7f8cf4c72732a5e1ff70a105c7576cc1c3d865add6584c6e861e97a0d6c5e4",
+   "size": 5817
+  },
+  {
+   "members": {
+    "core/lessoncheck8.py": "3b3c9cb95cf0fd0b02dcabd61f0bebfd19602d23c29d09921053006bd761e4c1"
+   },
+   "path": "src/r08src1797353183529.zip",
+   "sha256": "0e01aa1786fc3767ec25a60859d5a366d8f810b5f8e3cabe00d55a5f2242fc9b",
+   "size": 2516
+  },
+  {
+   "members": {
+    "core/lessonpurge8.py": "80d1a251bad4fd83f335aab4fdcbfff3d9d384b965777ec8f8bdf6c7b98aad4c"
+   },
+   "path": "src/r08src1797353282438.zip",
+   "sha256": "bd976e508fbbdddc6c8dd4c38f4cfb0f9be22cdf3a5199da968b42e2ecea29ec",
+   "size": 3104
+  },
+  {
+   "members": {
+    "core/pcmcheck8.py": "fce5fd7c46f78cc62a54cc36faee3e43c5d1f1bd71a1d57a62d54d253b879ed6"
+   },
+   "path": "src/r08src1797353475395.zip",
+   "sha256": "613f1e87aa4e2e7e52971b4fd77982933450aa6a7b9b05c04af35ec93bb7a78d",
+   "size": 1521
+  },
+  {
+   "members": {
+    "core/equiv8.sh": "4b2420c79b7d5a3677bae9a48302e922e6f9d792614064bc77e3bcde481134a0",
+    "core/equivalent8.py": "20a5e547d2ffc8d474acddb8d9911c6a1fed46636c0b4b9c4377d8b829375bd0",
+    "core/freeze8.py": "932670f70e60c5d61fcf8c4040d1e220277953bc3913183ee575c70ef8b5e7e4",
+    "core/run8.py": "b41eb19a0cf51d0faad75151b74b3739b6f34c00e14486c39309890179578784"
+   },
+   "path": "src/r08src1797353560309.zip",
+   "sha256": "9c5cb7fee278d44a1fe22981f15a287e51181662562bb126c7f212873ed45525",
+   "size": 9976
+  },
+  {
+   "members": {
+    "core/echo8.py": "baf67ec7792a182ced105ff0648ce225ac50cb16316c5f123cf992b639cc3e95",
+    "core/echotest8.py": "1bc0cc3e65ded1b7932ec5df878e247ffc8be62855189d35f92525746a85443b"
+   },
+   "path": "src/r08src1797353716748.zip",
+   "sha256": "254f1edcf46c161485c1fb05e4da44ec070620f1b71f595e9504f95f8a9cf66c",
+   "size": 3462
+  },
+  {
+   "members": {
+    "core/freeze8.py": "c805eb9afcf0fe4e702f7b41227bfa4c1ee911a4926f43c1df5980c6b9697a1c",
+    "core/integrity8.py": "1d51c79c4dbe0fd9b106f408f0023dfd7e538e8a65a62c68936267e6f2554276",
+    "core/orchestrate8.py": "ff3c652388bf65f6294e796db8da91a9204a0d7d9eda01dc0cbcc640bd46fea7",
+    "core/policy8.py": "e8792836123455c39f9fdb47edf21ce3c35518cb925ba78e5d83ebc279684096",
+    "core/scorejob8.py": "782151cf3a24890822705a5d4a4ea2b89d07e7a23c68d2fe04694415580f409e"
+   },
+   "path": "src/r08src1797353817434.zip",
+   "sha256": "fcdd298f7f5ac6e17408f5668ac370b6a8b486b465dabfe417b395ea06d7e4d4",
+   "size": 15757
+  },
+  {
+   "members": {
+    "core/contrastpair8.py": "46fda472a10e6df35750d7fd2d424a1c431d98b175672a3d4ca5479a19478aab"
+   },
+   "path": "src/r08src1797353911054.zip",
+   "sha256": "6bdc4a53d84ffac11df71409371bdd0157a225e5b9be4903dcb264e4aaeb8843",
+   "size": 3648
+  },
+  {
+   "members": {
+    "core/edgetest8.py": "696fea254424e4334a69686686383844ae17c3b6041dc21503b70fcf7eb61771"
+   },
+   "path": "src/r08src1797353940205.zip",
+   "sha256": "ad304e4d9a82dffa93f859b4610c174d7799452f8430417e3889c5f6eb926054",
+   "size": 1255
+  },
+  {
+   "members": {
+    "core/integrity8.py": "14593a0dc2939622af4198a87570f92c838deaf574fd7c6919812c09d7a3b458",
+    "core/pick8.py": "fc6ca573db7cb3d8765666887df4e277a9040a253cca4572f2602e94fafb2fcc",
+    "core/scorejob8.py": "48e9a229f53715e714718f508898789466ef2c182ce992d4cd252395fbf95467"
+   },
+   "path": "src/r08src1797354060102.zip",
+   "sha256": "3144e026d9862261e134f84f87fd9ed8f4e90f57aabd83ff6b1d9e869168469e",
+   "size": 6715
+  },
+  {
+   "members": {
+    "core/heartrial8.py": "ba1881db26ae20b79fac672a821ff296bb06636fa75118ba697a9dbe9b425f49",
+    "core/localdemo8.py": "422a689a67d4610d058d84ea7bc7ceffd4ce2a30f9f9cbf953da3ca5181e6296",
+    "core/policy8.py": "d927e39f43ff495b879a84e99121054d6c309c84c26b20c27add72b08700a269",
+    "core/release8.py": "20fa883a7d1b6fa45694b57c6d80650ff4982cc53b821af4a70bf345d291b189"
+   },
+   "path": "src/r08src1797354238030.zip",
+   "sha256": "4522340230f525eeaa0f883a1094892667e4ed2f99003052cc8d02af43790c18",
+   "size": 8671
+  },
+  {
+   "members": {
+    "core/orchestrate8.py": "bca413fef36836b9a2099c1321b926291f23d5718b71a07f85ba783dff3633bc",
+    "core/policy8.py": "e4ec54cc63e0063080683c388e30f0388b1eef840ad827421c56702e8602f3c3",
+    "core/scorejob8.py": "dc8f812abf9a10f1d79d5bdbba6de765f0defc5208a3ef1ee1656b48d9e1a251",
+    "core/slip8.py": "b86821835c620e840218504c2c1172e4557a21aeb697d75e567992a7fe3673e7"
+   },
+   "path": "src/r08src1797354455266.zip",
+   "sha256": "38b248e4476e503be74defe725d12d9598721b0a74bf5894af23dcf5b2118c44",
+   "size": 12658
+  },
+  {
+   "members": {
+    "core/gatedname8.py": "611e3ff2aa4d6a42326fec16ca2ce4c176e1be32e8128dbf13a70f115dc29adf"
+   },
+   "path": "src/r08src1797354708872.zip",
+   "sha256": "d1ed743dc4f3d653e240c15ff75d6c74a3f0752fbcbfb4a5a1c46ebf25d2859f",
+   "size": 1719
+  },
+  {
+   "members": {
+    "core/archive8.py": "9a63c2511fdaffa2b0b5bdd8e0c4084cfc6aeb039f83e14e6cd94de4da0693e7"
+   },
+   "path": "src/r08src1797354935894.zip",
+   "sha256": "618220ce0f48ec26084391fcd0bf8660d2ec82d9e18aff2d3d748ca766737fc4",
+   "size": 1920
+  },
+  {
+   "members": {
+    "core/complement8.py": "317d15bc3ea41dd3e866b8a46f09f84eb0c14d8d46fecfce9bd2a09e91bcb9fa"
+   },
+   "path": "src/r08src1797355033586.zip",
+   "sha256": "5fc1fdb8c7115e1b538bd9baefe3dec3aa90f3aaf32d68da8d9117219edb33dd",
+   "size": 2562
+  },
+  {
+   "members": {
+    "core/floorrefs8.py": "69e7a0a3c2732205cd26645b134c42f460923f364739651334849ad3415da0ae"
+   },
+   "path": "src/r08src1797355246562.zip",
+   "sha256": "405701f6d3ba89609d597f8e4e8c4bd8ff79b24f453f7ff40171be95fa27f1cb",
+   "size": 3616
+  },
+  {
+   "members": {
+    "core/flooreval8.py": "0955c072e6fd7fe1887ecc1e7d3f159cdd4b2e9ecd386221c53989716cba9659",
+    "core/floortrain8.py": "5c8dfa7b787d7c67be6e6a7b0e24a369fb8a763b5b27fc41f0c2a283a647dec0",
+    "core/pick8.py": "62903dc0a0436fca486e94a2513144448bb77ff7b5ecab95315e848bd2dc4194"
+   },
+   "path": "src/r08src1797355310819.zip",
+   "sha256": "5eb8ac6c70c0d5b2d830b9d9f495c522e74a2b2c834b0877a6acd1371f191146",
+   "size": 4823
+  },
+  {
+   "members": {
+    "core/verdict8.py": "33ab965391cba733333326e8094745fd5e7a59465673815874d571a1b1118dd0",
+    "core/verdictdev8.py": "1819e605197f126fcdd3c902cb6d3280e786e8696b83bbad7be184fd8b50ed53"
+   },
+   "path": "src/r08src1797355434935.zip",
+   "sha256": "2266c42b5698dca1bfaca051bd8cc2059c94622f504c795769f040d81c4d5080",
+   "size": 2752
+  }
+ ],
+ "source": {
+  "path": "core/archive8.py",
+  "sha256": "9a63c2511fdaffa2b0b5bdd8e0c4084cfc6aeb039f83e14e6cd94de4da0693e7",
+  "size": 3451
+ },
+ "weights": [
+  {
+   "path": "models/acoustics8.pt",
+   "sha256": "ec03459e7a88e3661e03bf1e20883eca9fa534214f6480d99c9a437a27f50ab2",
+   "size": 3178356
+  },
+  {
+   "path": "models/editA.json",
+   "sha256": "559cf0bd09af9e08b7bc9ed853da6b410bb7bd24d5b27297b01aa2f6ebaf1192",
+   "size": 128929
+  },
+  {
+   "path": "models/editB.json",
+   "sha256": "3f92b718d2f512861b8595e1547d36ed143d42b29fca63afdbe03400b48160cc",
+   "size": 129610
+  },
+  {
+   "path": "models/editC.json",
+   "sha256": "fbacc23753ba2ef7e4efefed11604ee147a9f408835089e8606e0d3a45de67bd",
+   "size": 131891
+  },
+  {
+   "path": "models/editReadB.json",
+   "sha256": "1bfa5144eaa53d01178ccaaa8817b2acf9bfad7f46250846e58779437946dc49",
+   "size": 133989
+  },
+  {
+   "path": "models/editReader.json",
+   "sha256": "4b45232b60202c12b1466f9065280d056c55f9b166fc74fef06703ccf70792b0",
+   "size": 132430
+  },
+  {
+   "path": "models/factory8.json",
+   "sha256": "7bbe1dd1c8ca045c4f860a170e63330e1c073c2aabbc83caf9f54162f62319d5",
+   "size": 1592624
+  },
+  {
+   "path": "models/focusA-100.pt",
+   "sha256": "1d152c9ff7cfeea775cc01817d5c359c5fcffe7851da1b761eb7c43e37ded8b4",
+   "size": 12947563
+  },
+  {
+   "path": "models/focusA-1400.pt",
+   "sha256": "09517b848ce2f73ab9e167a2aed53fc8fc0931a3b7d0c415d52e34eb07b5b5c8",
+   "size": 12947715
+  },
+  {
+   "path": "models/focusA-2800.pt",
+   "sha256": "2bcda7f87ac812ffb3ba2c2ddc2ff7705f3216290ef4a555ec43cb0e12329e8a",
+   "size": 12947715
+  },
+  {
+   "path": "models/focusA-400.pt",
+   "sha256": "3eb30ec8a8abf048e312de33274c29cc2f29bf12b8d20856b588f7985f5f3c48",
+   "size": 12947563
+  },
+  {
+   "path": "models/focusA.pt",
+   "sha256": "e160ad5619c466cc1c95c87871328677edda3dfa1cc9ea845327221041847593",
+   "size": 12946891
+  },
+  {
+   "path": "models/focusA.resume",
+   "sha256": "4da78ef4065bb5b7b4021d59afce0cb1b774d816a7c7e7a37d01e929e008673d",
+   "size": 38854723
+  },
+  {
+   "path": "models/hearA-e10.pt",
+   "sha256": "fcc6da58ff49572c2826a6e181867b3e095cc68b55c0496cc6251d93dc0d79d2",
+   "size": 16812649
+  },
+  {
+   "path": "models/hearA-e2.pt",
+   "sha256": "472d0f7f6067d5573c3f9de921c372e6e5d7424ae4e5589df72b2aa9830aec5b",
+   "size": 16812623
+  },
+  {
+   "path": "models/hearA-e5.pt",
+   "sha256": "26fecb0362d97045c24191440fabb95308ac43f41f0b5f8bad08cafa532ecc98",
+   "size": 16812623
+  },
+  {
+   "path": "models/hearA.pt",
+   "sha256": "f9aaaa5b99c70ed78a07bee7f8d0ca042463ad9dabc76154b5d8efaa10330ea3",
+   "size": 16812545
+  },
+  {
+   "path": "models/hearA.resume",
+   "sha256": "a55abe0dec724d1932b43b441aa70a3f4be05bf2a9aec9e69f323df3314046d8",
+   "size": 50420513
+  },
+  {
+   "path": "models/hearB-e10.pt",
+   "sha256": "bc343995cf21f2e90a0ed4d88133ed4926b9d0e5f1af430cc88d3adc8867e513",
+   "size": 19593085
+  },
+  {
+   "path": "models/hearB-e2.pt",
+   "sha256": "ce6c2ddd7f66b77257dcce1b81f887ddd9ac5461a7704f930e5f12622c546f2a",
+   "size": 19593049
+  },
+  {
+   "path": "models/hearB-e5.pt",
+   "sha256": "776f89337d54fa593e7d126aa0906e227643931a8849d8bd667c69395ecb8b9f",
+   "size": 19593049
+  },
+  {
+   "path": "models/hearB.pt",
+   "sha256": "9c73aee85c6b44f42085162a7f02aa62cdf788f470ff1955ba060b6146b381dc",
+   "size": 19592941
+  },
+  {
+   "path": "models/hearB.resume",
+   "sha256": "462e7d566deccbad09a31a0404fa7df9f7101b6d81cd5763f36caef78ed5b9d3",
+   "size": 58759749
+  },
+  {
+   "path": "models/hearB_confusions.json",
+   "sha256": "fb2bc27b103a8637c913ae16d3ce046c9a82a58a1193a53e4194e103e984e83d",
+   "size": 573662
+  },
+  {
+   "path": "models/manyA-1150.pt",
+   "sha256": "13241e5df85075da448e72e558eaa5ca9ce1e59d16c38abb99674505ada79242",
+   "size": 11133543
+  },
+  {
+   "path": "models/manyA-500.pt",
+   "sha256": "1bd128dd6902f33758ab9b9bdca1f64ef8606e4f40d098a42538ada4fc02c886",
+   "size": 11133505
+  },
+  {
+   "path": "models/manyA.pt",
+   "sha256": "60efd1daa849bb968ba099dd125a31abeb052082ff5f6faf5e42f8ff38310ad7",
+   "size": 11133353
+  },
+  {
+   "path": "models/manyA.resume",
+   "sha256": "038b5bd6416027076ad1840542ff50da4e5a548abff08c8384109ed779da351e",
+   "size": 33404637
+  },
+  {
+   "path": "models/mentorA-100.pt",
+   "sha256": "85c2b46330c03f1bf20b307183b14d7ee94a2d46b157d7229145f6a4301d39ec",
+   "size": 12937859
+  },
+  {
+   "path": "models/mentorA-400.pt",
+   "sha256": "75f346cb8993167b4795ee1b3122a948b63469e354e96a48e5c55a336e74ddd5",
+   "size": 12937859
+  },
+  {
+   "path": "models/mentorA.resume",
+   "sha256": "36632bcab2a6c6b4f5721ce61de7d25b2952ab8b1b060fa23f5232695a01d2c1",
+   "size": 38845457
+  },
+  {
+   "path": "models/mentorB-100.pt",
+   "sha256": "e0253393abf0244bf8de967f2b2199f092778d74b80d5be7afdc9541d1b538a4",
+   "size": 12937923
+  },
+  {
+   "path": "models/mentorB-1600.pt",
+   "sha256": "6118ac5e35d478c14e887a06d9097a21db28cd2eb1dc9bca19dfc8652db762cb",
+   "size": 12938075
+  },
+  {
+   "path": "models/mentorB-400.pt",
+   "sha256": "afae0824531c5bb88a7411a1e7f7e4ad75a0f25b58f6a76888cb50c2beed17c2",
+   "size": 12937923
+  },
+  {
+   "path": "models/mentorB-800.pt",
+   "sha256": "f2e2a6d4ed577a37a02bc9f2860c430a93a53dce8dd5062b478d9c4fd5df9c90",
+   "size": 12937923
+  },
+  {
+   "path": "models/mentorB.pt",
+   "sha256": "218d23e04dd8bbc5867e48dcf4015340785729a1de794815c7882d99ad5d18c6",
+   "size": 12937315
+  },
+  {
+   "path": "models/mentorB.resume",
+   "sha256": "9d2958a25b4853f2b112887af629b302b1a3b1e6736d67b07aa72f49f16aab4f",
+   "size": 38845585
+  },
+  {
+   "path": "models/mentorQuiet-100.pt",
+   "sha256": "76d54065d6d5a374fd67318dcab421aaf67bdbff12926028b13fb08f9f2d86fd",
+   "size": 12939107
+  },
+  {
+   "path": "models/mentorQuiet-1600.pt",
+   "sha256": "9b249f2cd6c776d103c5a0f81c03c2307a494f41ab6830b73a4ce529e57b8194",
+   "size": 12939259
+  },
+  {
+   "path": "models/mentorQuiet-3200.pt",
+   "sha256": "aa6a3d60972e2fa681e1532b926195d3341e15475840dbd647a1838d01a30924",
+   "size": 12939259
+  },
+  {
+   "path": "models/mentorQuiet-400.pt",
+   "sha256": "d319c5a7dbdab1f0e7cd68542bc369a36c5be99e04ad07403d90ba4d843d9cec",
+   "size": 12939107
+  },
+  {
+   "path": "models/mentorQuiet.pt",
+   "sha256": "e459e87aa6f483732d6cafec8a69d9899c467c0dc609e0d4ac40310b4132f1bf",
+   "size": 12938499
+  },
+  {
+   "path": "models/mentorQuiet.resume",
+   "sha256": "ec27e8d56220675b35b2f93e3374fd25205d4dffbfb48f021595e70a57a62a9e",
+   "size": 38848457
+  },
+  {
+   "path": "models/mentorReal-100.pt",
+   "sha256": "1a51874180856ca77ebc746bc8359170486e9b7fcc7757aeaa9017883440a273",
+   "size": 12938379
+  },
+  {
+   "path": "models/mentorReal-1600.pt",
+   "sha256": "54e45249790c03c2a888628d779ae9fc6fd2697fe32fb611013397a8bb62cce9",
+   "size": 12938531
+  },
+  {
+   "path": "models/mentorReal-400.pt",
+   "sha256": "a9e8d88234c0627158eb449de6383893c18bad8e44c865a409469093615e979c",
+   "size": 12938379
+  },
+  {
+   "path": "models/mentorReal-800.pt",
+   "sha256": "20a63998f51817ff27a1a9a831787e433992451f560b3e8ebfe696a5fe25bd81",
+   "size": 12938379
+  },
+  {
+   "path": "models/mentorReal.pt",
+   "sha256": "02cb8bfbbd4c00c7b12b00848bb29a38113301171dce3ac23d3482b169aed7d0",
+   "size": 12937771
+  },
+  {
+   "path": "models/mentorReal.resume",
+   "sha256": "c99b3076b5cfe4d6c3e5d052cae68414d5def1d796123debea3ef8202434ec87",
+   "size": 38847291
+  },
+  {
+   "path": "models/null8_640.pt",
+   "sha256": "df321842ad7ea9ea41d5c6884529c4a900b17dbe1bb4a293590009c256e6bf51",
+   "size": 29397580
+  },
+  {
+   "path": "models/null8_unit.pt",
+   "sha256": "c3b9612781aa69b4d9697c2fc5644a25419eefcc24edc40ef493497bcfa8d0a0",
+   "size": 24497171
+  },
+  {
+   "path": "models/outline8.json",
+   "sha256": "5617f5c0b02b1a708bd8015dfc80e830a85173b7e9671f21b336b69df7701ed4",
+   "size": 252710
+  },
+  {
+   "path": "models/pairA-1500.pt",
+   "sha256": "fec4480947ba34b26b5386477ec23d8f8423bc8ac74da2bd4a1a24f2e41d3e07",
+   "size": 1785774
+  },
+  {
+   "path": "models/pairA-3000.pt",
+   "sha256": "6d481768d958f1568f22a507bc725a1d7cd437d9fb9d2c5a6c206e78910b93ef",
+   "size": 1785774
+  },
+  {
+   "path": "models/pairA-500.pt",
+   "sha256": "7ac122e5081bab95b58ee73ee4602504ebd72a9ae8bdf15c35057641f39dd866",
+   "size": 1785755
+  },
+  {
+   "path": "models/pairA.pt",
+   "sha256": "ba5a8628160987b3c050a7d33747380f1c7cbe1b254841898aeac93bfc0f064d",
+   "size": 1785679
+  },
+  {
+   "path": "models/pairA.resume",
+   "sha256": "373d19a1861c16f6295a28d0d27462b2e8b2f99103af50ec010f109ceed224c4",
+   "size": 5357417
+  },
+  {
+   "path": "models/pairB-2000.pt",
+   "sha256": "b3890d18e35c4e745dc1a93516b98f5db1a3e2a5ad98e4e299cc63d392ad104d",
+   "size": 1785774
+  },
+  {
+   "path": "models/pairB-4000.pt",
+   "sha256": "fcdab65cdea37fd05e027b902c276b1955cc8e91e497b87a0d41f0ba45cd982d",
+   "size": 1785774
+  },
+  {
+   "path": "models/pairB-500.pt",
+   "sha256": "c2df4ad8933ce708d793e7ab4145699f8ecf273c4337ed2f9b5c8fddab1e1b13",
+   "size": 1785755
+  },
+  {
+   "path": "models/pairB.pt",
+   "sha256": "6a2ebd22b0276017ede9ba0131233e0bfb76fc0320c1bd1cbd89c05df709a9f8",
+   "size": 1785679
+  },
+  {
+   "path": "models/pairB.resume",
+   "sha256": "5cc2fcd3b4d5d243cf030ceb5f82c0039fd56d9cf11667b34022fb4bbd55c635",
+   "size": 5357417
+  },
+  {
+   "path": "models/patchA-2400.pt",
+   "sha256": "1f4d48dc8ab42dc8b047ef10b1cb95db60460bd86d5b1b209e899c54db3eb4c4",
+   "size": 11133517
+  },
+  {
+   "path": "models/patchA-4800.pt",
+   "sha256": "b2edda369a6e86cd7fdd4c64c2c08cc208408905f3ef8ef60024b36a15010705",
+   "size": 11133517
+  },
+  {
+   "path": "models/patchA-500.pt",
+   "sha256": "85a77cbb314afb195ee22b2a073524067c8e5b3582ca2388d3769bf2ee3dd0b4",
+   "size": 11133479
+  },
+  {
+   "path": "models/patchA.pt",
+   "sha256": "271f3bdd0b8b31bff6b5c318ff67f434a7e2ab9528795c9ddd0c4dd8e05c5c7a",
+   "size": 11133327
+  },
+  {
+   "path": "models/patchA.resume",
+   "sha256": "bfc1b11bb173620539da3156bb1f52670a52255b0ea8be12b9c3ef8d19c0da3f",
+   "size": 33404643
+  },
+  {
+   "path": "models/patchSound-2400.pt",
+   "sha256": "6d584378261cbbbf8fa0672450eb6c9ec63cccae432673e2b187bf46762947ee",
+   "size": 11133669
+  },
+  {
+   "path": "models/patchSound-4800.pt",
+   "sha256": "58b58b4da02174f686751e344e30b1868efaee1f52c29d828b97057aaeede4d1",
+   "size": 11133669
+  },
+  {
+   "path": "models/patchSound-500.pt",
+   "sha256": "674ebe2fdb7302684005859b47ec7c471ac66241eeb4d2e8feee9512c3d98157",
+   "size": 11133631
+  },
+  {
+   "path": "models/patchSound.pt",
+   "sha256": "7d534bacafbaa0574ed1e5746036391d660fc3617f678b04fd3f5539181e9b01",
+   "size": 11133479
+  },
+  {
+   "path": "models/patchSound.resume",
+   "sha256": "fefa4b77210acfd264e219f440edadd4f653788a6302c64292e69a8d7ebba55c",
+   "size": 18448659
+  },
+  {
+   "path": "models/soundBlind.json",
+   "sha256": "a240700dd46696a56013608965e4cc6fb0b4ed6458a43d8ef29d758c4e6ab090",
+   "size": 76910
+  },
+  {
+   "path": "models/soundCup.json",
+   "sha256": "f2ab24b041614de73af2d621a57b6a43929e84d53f39ca82a247bbc306819eba",
+   "size": 77860
+  },
+  {
+   "path": "models/soundLong.json",
+   "sha256": "72d02f6e9d8bee88ef1ed7f53d610be7d40a0bf67de340d12a34ad562c58a2f9",
+   "size": 77395
+  },
+  {
+   "path": "models/soundMug.json",
+   "sha256": "37494337e14a5b9e1f12d0f53da0331715136b3c258e09a082734bb5e6e09e78",
+   "size": 77634
+  },
+  {
+   "path": "models/soundMute.json",
+   "sha256": "f330e3890ba92b8f0f0cfcd3ad03db7785943f65443341f2358a07a60491b1f4",
+   "size": 77379
+  },
+  {
+   "path": "models/soundRange.json",
+   "sha256": "234becf25b9630d28aeeba22e1d59b4b0cd15c6559eaa611e7fc1f8a0629a473",
+   "size": 78089
+  },
+  {
+   "path": "models/soundReach.json",
+   "sha256": "64f5a95e8a3076e9c7fd18efbfd7e0e11c5aa7308b986344256ffd74440bf07f",
+   "size": 77626
+  },
+  {
+   "path": "models/soundSize.json",
+   "sha256": "3c6fd18aa38a359cb4754b9702fd89dba14ec8789b82bbadd0b123cb9f3adf6c",
+   "size": 66657
+  },
+  {
+   "path": "models/soundThin.json",
+   "sha256": "eedec387619daa269fbbd716a6d8e85246d4da1161202b1e5849d6858404bf76",
+   "size": 77460
+  },
+  {
+   "path": "models/soundTide.json",
+   "sha256": "25e58c85f4cef3adec8a0308e9bf8a6be67ad6316f2081e86924106b86a3b28d",
+   "size": 78089
+  },
+  {
+   "path": "models/soundTrace.json",
+   "sha256": "6f94ef6fb5fc1981685b5c3fc713722be1ccdb390d7f82abd9e0ea24b894d6e9",
+   "size": 77691
+  },
+  {
+   "path": "models/sslwhite8.pt",
+   "sha256": "d9f73ca7aaa487ed3ef3a430fa1904b31cca18d784f76594f3d72544488b30ed",
+   "size": 1740117
+  },
+  {
+   "path": "models/unitall-2000.pt",
+   "sha256": "018e61e5cdb82dfe61d3c02ef44b970301c80663d9e12a63bb8f714077f6e416",
+   "size": 2966762
+  },
+  {
+   "path": "models/unitall-4000.pt",
+   "sha256": "81552e3de97011f9c4531791663bb53591af57f2e9ef6d673dfacb4d9622f18f",
+   "size": 2966762
+  },
+  {
+   "path": "models/unitall-500.pt",
+   "sha256": "feadcdbd9843f319dd0c866d2ed9b2dfbb0ed1643202f48bb6d9af3f9e94d515",
+   "size": 2966713
+  },
+  {
+   "path": "models/unitall.pt",
+   "sha256": "752f3ffd107065ef8fea9976f436a07e27ba64aa4489cdfd81c551cc0b3031fe",
+   "size": 2966517
+  },
+  {
+   "path": "models/unitall.resume",
+   "sha256": "bb47b107b02e004569fa3e980c74329dfe7d2bf67b3729e2808c5b27e4d128c9",
+   "size": 8905989
+  },
+  {
+   "path": "models/unitearly-2000.pt",
+   "sha256": "03ef5ffbef6554f94a54786d727f5041566942e6980ba51364b688b6874017f3",
+   "size": 2506060
+  },
+  {
+   "path": "models/unitearly-4000.pt",
+   "sha256": "ca08caeed0249be3d470bd9f0b95cc899179069b0b85d6f7b2709573d98b9ab2",
+   "size": 2506060
+  },
+  {
+   "path": "models/unitearly-500.pt",
+   "sha256": "485f5fb2c7e59eec9c0f23619e62b88a9aae6424ed214b49d373653032fc7649",
+   "size": 2506011
+  },
+  {
+   "path": "models/unitearly.pt",
+   "sha256": "72bf5abf2051fd6455d06a32b937267b293e0e14e7747d3e5772214e6337743e",
+   "size": 2505815
+  },
+  {
+   "path": "models/unitearly.resume",
+   "sha256": "6f0feeb0c027ec19bde552b0fa2bc2af6d6a6bc0ea720488e0047d688bad097d",
+   "size": 7523945
+  },
+  {
+   "path": "models/unitjoined-2000.pt",
+   "sha256": "ffdb4c0cba7449550f0671b876b7b401707acc861ef0c08bfbacb4f5d7d98848",
+   "size": 3658173
+  },
+  {
+   "path": "models/unitjoined-4000.pt",
+   "sha256": "d8437f75915de911a19b05731a1ad1fd5964120540ae4970ff5583805ae616a8",
+   "size": 3658173
+  },
+  {
+   "path": "models/unitjoined-500.pt",
+   "sha256": "6c18c007379c4901278097d93ac162b8351c258f8e04bc436a857e820d8e824d",
+   "size": 3658060
+  },
+  {
+   "path": "models/unitjoined.pt",
+   "sha256": "6827318578004fd95a21c61faff721dc078904ba5e1a8995e2851f21089c0285",
+   "size": 3657864
+  },
+  {
+   "path": "models/unitjoined.resume",
+   "sha256": "92256b169c10fb1b292e3846a1ad7798f73d4bc27e26ee9560b780dd3ea19b6e",
+   "size": 10980123
+  },
+  {
+   "path": "models/unitlate-2000.pt",
+   "sha256": "f55f0ba695085ed95725d627553afa36ac481002a2ab82f67225e5776922ba8c",
+   "size": 2506011
+  },
+  {
+   "path": "models/unitlate-4000.pt",
+   "sha256": "349ea502a1c31807de410088d6ec24c972cca75905cc5e9600ca502278e32a1b",
+   "size": 2506011
+  },
+  {
+   "path": "models/unitlate-500.pt",
+   "sha256": "ac07b3ef6ed98c3cc994481bf772afe8e376677e61d5e05af2e3a1c6258804c2",
+   "size": 2505962
+  },
+  {
+   "path": "models/unitlate.pt",
+   "sha256": "b7987fcd764559fae1f557f682fb527f037fdfd84af83a09bbae47fa179d412f",
+   "size": 2505766
+  },
+  {
+   "path": "models/unitlate.resume",
+   "sha256": "7fd1a796644f8773827e26e916984cae1751c64a045618c0c9ec671689525871",
+   "size": 7523767
+  },
+  {
+   "path": "voice/checkpoints/step-00000000/adapter.safetensors",
+   "sha256": "ce54fd3aa843f6995ad8f534118feea4771752b57094c29d80525481d00b2001",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00000000/state.pt",
+   "sha256": "bb825f97f12152eba0cd6f980d168ba1aa2cfac52e77e2fe835425728098bc99",
+   "size": 15701
+  },
+  {
+   "path": "voice/checkpoints/step-00000275/adapter.safetensors",
+   "sha256": "20af13f5a19dcc900a93a7bbf93032b19a7321d84828101c1f5e2b4d59017165",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00000275/state.pt",
+   "sha256": "df12e2d6f4cdf26a7cb71be0e95307788ab2dc3ab12a89856de01dcf02f20353",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00000550/adapter.safetensors",
+   "sha256": "57c6e41cc9a9c3ea10b96e66d13f201abb4963e6916929a15f8a0376658a38a6",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00000550/state.pt",
+   "sha256": "47b3ff8554510adadd558af18f325c8f71ff45255b9f7a3ce2d7e05c6715c0e2",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00000825/adapter.safetensors",
+   "sha256": "16fc39419df5a4dfc6278ac2bb3ca4512516c273392750193d17209f4dd4d70d",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00000825/state.pt",
+   "sha256": "f319a54f3f47c0357a6786b6f439fcb86493ddb2a1355f96d2bd0f00639fe924",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00001100/adapter.safetensors",
+   "sha256": "5700016649c466844987d2056223eef5e50f9307a587dde69ec6d3badf47663e",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00001100/state.pt",
+   "sha256": "d83fca894ae2fc80ddad6fdc04fa125ff2570392ce1a258c997b0fe44776cdad",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00001375/adapter.safetensors",
+   "sha256": "92ab1554d84e6dcea258c6940bac950a7228d078cb023fc5ee97cc868cd601eb",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00001375/state.pt",
+   "sha256": "2e9ee9d4f38176462778dfbc81e884b678faa275c2e59e2ecd5561ef20b8ecd8",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00001650/adapter.safetensors",
+   "sha256": "9c0e3370cf6349e608c458bd56e58c8bcbb2a05b2eb133f3f8bc687065d2a4c4",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00001650/state.pt",
+   "sha256": "e087deeed9ae8d8bdc4ae604675d7209ad2cec4d9919a71ff04761ea02f858a3",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00001925/adapter.safetensors",
+   "sha256": "49fbfa6cf8a5e1aa0c6447b6334bee148d897318d8892df43e0866cfbed441d4",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00001925/state.pt",
+   "sha256": "8b0435307039ed9607073f2582ca6485536494d02665f58983e9fda543ea14ff",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00002200/adapter.safetensors",
+   "sha256": "77c90c82dd5d1729c838ebbf5126bcbe1e4e54ab445ae86c76a5fb7b3650b01d",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00002200/state.pt",
+   "sha256": "996322097bec0fd3ce1e96b052e06bb06a24876e39aaadfa35e4579968d8d560",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00002475/adapter.safetensors",
+   "sha256": "7cabce96794a1d21904977ef4b48bbc9f6e36f0e20380607afd3632112efe0cb",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00002475/state.pt",
+   "sha256": "d400b7e0b8b35d790d9df145d999ae210bebab529d2b3ea7161d82e065c3117d",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00002750/adapter.safetensors",
+   "sha256": "652037455abd8dd0be089c0c38575a5f286d4c3724554724d49ff297eb8efb49",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00002750/state.pt",
+   "sha256": "40cfc8c19f3158b3502c8440c193080cba96a67678643eb0b1adaedf9ae9d6e9",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00003025/adapter.safetensors",
+   "sha256": "7b0810544acbf83030ec1ef624b098d70521a6219a42022e83ea5c6d584b95cb",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00003025/state.pt",
+   "sha256": "b7ed5f2d20c9bf7987525aa37001e94ea7ae145a565ceb1a8b0bf223b0ceadf8",
+   "size": 47488155
+  },
+  {
+   "path": "voice/checkpoints/step-00003300/adapter.safetensors",
+   "sha256": "05779cd159c6636de93debb78aedf17d834d7a2b3a46fb0721799def374fa1c2",
+   "size": 23683800
+  },
+  {
+   "path": "voice/checkpoints/step-00003300/state.pt",
+   "sha256": "2fbef71acbcf2de4d3303ee8115025508157110696f4f1ddf2bb3fa9f4326b30",
+   "size": 47488155
+  },
+  {
+   "path": "rival/grid8/gridA-2000.pt",
+   "sha256": "f9f01ce05ab1d39727eb1d25586c7e239a4fd01f28d4687429fdec00bf6566fa",
+   "size": 2505736
+  },
+  {
+   "path": "rival/grid8/gridA-4000.pt",
+   "sha256": "2794b30cf48924b97209445be3d4aaae7aed14b6c7300717e3ae4538282a0edb",
+   "size": 2505736
+  },
+  {
+   "path": "rival/grid8/gridA-500.pt",
+   "sha256": "53656bc88e67d778d0852c0b06defb169bfb53e4f900e1fe68599ddc33cb0064",
+   "size": 2505687
+  },
+  {
+   "path": "rival/grid8/gridA.pt",
+   "sha256": "17d103897bed8a06e086b9b241c49312bcb6b2381ddb64d631d411e146f01a86",
+   "size": 2505491
+  },
+  {
+   "path": "rival/grid8/gridA.resume",
+   "sha256": "4cbd7336dc2e14442e07d87b90960cd6c49eba2f3afe7357a3df195fbf58d04a",
+   "size": 7523105
+  },
+  {
+   "path": "rival/grid8/gridB-2000.pt",
+   "sha256": "a28912d138eac14769b0b72290a41ab9d92943fa7cd2c90ad67baf4e8a079870",
+   "size": 2505736
+  },
+  {
+   "path": "rival/grid8/gridB-4000.pt",
+   "sha256": "48aa5e697d644e6e92bf86933f05a96cd77e828e154df7ba3b259dae6784c7e1",
+   "size": 2505736
+  },
+  {
+   "path": "rival/grid8/gridB-500.pt",
+   "sha256": "8627f79bbde742415e4a44d382aee9f550020c7b9fc8703d4215c8de5de3bf06",
+   "size": 2505687
+  },
+  {
+   "path": "rival/grid8/gridB.pt",
+   "sha256": "7524cf61df00c7accee6ef88a4ee50d9397a05fe191280a5bf2ea7c9c75a65dc",
+   "size": 2505491
+  },
+  {
+   "path": "rival/grid8/gridB.resume",
+   "sha256": "f6786ca4ebab3a8c5e95dd7f761b8c1ef7415e80ca5bd8ba20679f62204768e8",
+   "size": 7523105
+  },
+  {
+   "path": "rival/gridc/confusers.pt",
+   "sha256": "f579d793fe3b1d3f33153dc3c969ab4a2de198a7422b91206c475944cf578449",
+   "size": 11133069
+  },
+  {
+   "path": "rival/gridc/demonstrations.pt",
+   "sha256": "d7ec4153d3820b967bd864afeb9c92e78f86444f58cb2aa0b1c417f254927ae6",
+   "size": 22887915
+  },
+  {
+   "path": "rival/gridc/donors.pt",
+   "sha256": "5074e3c0376ffcb925a744e86f550812753cadadc2a27df50206d0722b12b46e",
+   "size": 732087
+  },
+  {
+   "path": "rival/gridc/gridC-1000.pt",
+   "sha256": "fbf94464f976936722fcaecfd3f6f6c5b3d23bf31c59e05f4708a4501768d6c8",
+   "size": 2506056
+  },
+  {
+   "path": "rival/gridc/gridC-2000.pt",
+   "sha256": "f0eec86a89886e68fdd92c3fc1176793fc5b847ae5ee043ba9100ea13e244f8d",
+   "size": 2506056
+  },
+  {
+   "path": "rival/gridc/gridC.pt",
+   "sha256": "e8261aaeb2cddfcbad7ae8b56ca874ecbe3ac2970cae942dfb93eabad73481bd",
+   "size": 2505747
+  },
+  {
+   "path": "rival/gridc/gridC.resume",
+   "sha256": "effdf6edd0fa89cc968a8afae6a5c0ec088cd0cf21f55f9ffed709799954f64d",
+   "size": 7523361
+  },
+  {
+   "path": "external/chubert16/pytorch_model.bin",
+   "sha256": "24164f129c66499d1346e2aa55f183250c223161ec2770c0da3d3b08cf432d3c",
+   "size": 188811417
+  }
+ ]
+}

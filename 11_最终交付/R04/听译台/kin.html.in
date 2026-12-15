@@ -1,0 +1,81 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>天台话 · 听记四段</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f3;color:#183734;font:16px/1.7 "Microsoft YaHei UI",sans-serif}
+main{margin:26px auto 80px;width:min(800px,94vw)}header,nav,.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header{color:#126559;font-weight:bold}small,footer{font-size:14px;color:#55696b}header small{margin-left:auto;font-weight:normal}
+h1{font-size:26px;margin:12px 0 3px}p{margin:5px 0}article,nav{border:1px solid #dce5df;background:white;padding:16px 22px;border-radius:14px;margin:14px 0}
+audio{flex:auto;max-width:100%;min-width:150px;height:42px}textarea,button{font:inherit;border-radius:9px;border:1px solid #c5d6d0;background:white;color:inherit}
+textarea{display:block;width:100%;padding:9px;resize:vertical;margin:6px 0}textarea:read-only{background:#f8faf9;color:#365552}
+button{font-size:15px;padding:7px 13px;cursor:pointer}button:hover{border-color:#126559}button.primary{background:#126559;color:white}
+button:disabled{background:#edf1ef;cursor:default;color:#647675}nav{position:sticky;bottom:5px;box-shadow:0 2px 12px #18372e11}
+section{background:#eef6f2;border-radius:10px;padding:12px 15px;margin-top:10px}label{display:block;font-size:15px;margin-top:8px}
+label textarea{font-size:16px}#status{color:#126559}footer{margin-top:20px}
+</style></head><body><main>
+<header>天台话听译台　R04 <small>本机私有 · 离线听辨</small></header>
+<h1>四段原声，你听到了什么？</h1>
+<p id="intro">每段来自不同录音。先用自己的话记下听到的说法和意思，不确定可以写近音或留空。四段都播放过后，再一起看两版提示。</p>
+<small id="status"></small>
+<div id="clips"></div>
+<nav><button class="primary" id="show" disabled>查看提示</button><button id="save">下载听记</button><small id="count"></small></nav>
+<footer>本页含原声，仅供个人核听。听记暂存在当前浏览器中，请下载备份。可用“汇总听记”收集多份记录。曾经听过或看过提示会影响判断，请在听记中注明。</footer>
+</main>
+<script>
+'use strict';
+const [meta,items]=/*CLIPS*/;
+const $=id=>document.getElementById(id),key='tt04:'+meta.run;
+const el=(tag,text='')=>{const n=document.createElement(tag);n.textContent=text;return n};
+let records=items.map(()=>({heard:'',meaning:''})),seen=false,views=[],played=new Set();
+try{
+ const state=JSON.parse(localStorage.getItem(key));
+ if(state?.records?.length===items.length){records=state.records;seen=!!state.seen}
+}catch{}
+function store(){
+ try{localStorage.setItem(key,JSON.stringify({records,seen}));$('status').textContent='已在本机暂存，可随时下载。'}
+ catch{$('status').textContent='此浏览器无法暂存，请在关闭前下载听记。'}
+}
+function count(){
+ $('count').textContent='已播放 '+played.size+' / '+items.length+' 段';
+ $('show').disabled=!seen&&played.size<items.length;
+}
+function reveal(){
+ if(!seen){records.forEach(r=>r.before=r.heard);seen=true;store()}
+ $('intro').textContent='以下为两版称呼摘录与待核问题。近音是听感记录，两份稿子都可能错。请根据说话者的语境判断，无法确定时可以明确保留歧义。';
+ views.forEach((v,i)=>{
+  const item=items[i],r=records[i];
+  v.heard.readOnly=true;v.heard.placeholder='首听未记录';
+  const info=el('section');
+  info.append(el('strong',item.clue),el('p','V5.1　'+item.old+'　　 R03 F1　'+item.f1),
+    el('p',item.question),el('small',item.source+'　原声 '+item.source_start+'–'+item.source_end+' 秒'));
+  const label=el('label','核听后的判断和理由'),t=el('textarea');t.rows=2;t.value=r.meaning;
+  t.oninput=()=>{r.meaning=t.value;store()};label.append(t);v.card.append(info,label)
+ });
+ $('show').hidden=true;views[0].card.scrollIntoView({block:'start'})
+}
+items.forEach((item,i)=>{
+ const r=records[i],card=el('article'),bar=el('div');bar.className='row';
+ const a=el('audio');a.src='data:audio/wav;base64,'+item.wav;a.controls=true;a.preload='metadata';
+ a.onplay=()=>views.forEach(v=>{if(v.a!==a)v.a.pause()});
+ a.onended=()=>{played.add(i);count()};
+ const slow=el('button','慢放 0.8×');slow.onclick=()=>{a.playbackRate=a.playbackRate===1?.8:1;slow.textContent=a.playbackRate===1?'慢放 0.8×':'恢复原速'};
+ bar.append(el('strong','0'+(i+1)),a,slow);
+ const label=el('label','第一遍听记'),heard=el('textarea');heard.rows=2;
+ heard.placeholder='原话、近音或意思';heard.value=r.heard;heard.readOnly=seen;
+ heard.oninput=()=>{r.heard=heard.value;store()};label.append(heard);
+ card.append(bar,label);$('clips').append(card);views.push({card,a,heard})
+});
+if(seen){$('show').textContent='再看提示';$('status').textContent='当前浏览器已显示过提示，原始听记已保留。'}
+$('show').onclick=reveal;
+$('save').onclick=()=>{
+ const rows=records.map((r,i)=>{
+   const {source,source_sha256,source_start,source_end,start,end,clip_sha256}=items[i];
+   return {source,source_sha256,source_start,source_end,start,end,clip_sha256,...r,seen:seen?'已看提示':'本页尚未揭示'}
+ });
+ const url=URL.createObjectURL(new Blob([JSON.stringify({version:1,meta,items:rows},null,2)],{type:'application/json'}));
+ const a=el('a');a.download='天台话_四段听记.json';a.href=url;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)
+};
+count();
+</script></body></html>

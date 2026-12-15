@@ -1,0 +1,154 @@
+{
+ "姐姐positive": {
+  "V51": 87,
+  "paired": 107,
+  "wrong_audio": 87,
+  "wrong_meaning": 71,
+  "empty": 87,
+  "R07": 95,
+  "swap": 87,
+  "n": 155,
+  "voices": 46,
+  "gain": [
+   65068,
+   72657,
+   82548,
+   86331,
+   102972,
+   5168,
+   119380,
+   127988
+  ],
+  "loss": []
+ },
+ "姐姐new": {
+  "V51": 18,
+  "paired": 24,
+  "wrong_audio": 17,
+  "wrong_meaning": 13,
+  "empty": 18,
+  "R07": 21,
+  "swap": 18,
+  "n": 30,
+  "voices": 14,
+  "gain": [
+   82548,
+   102972,
+   119380
+  ],
+  "loss": []
+ },
+ "姐姐foils": {
+  "V51": 1,
+  "paired": 1,
+  "wrong_audio": 1,
+  "wrong_meaning": 1,
+  "empty": 1,
+  "R07": 1,
+  "swap": 1,
+  "n": 96,
+  "voices": 32,
+  "gain": [],
+  "loss": []
+ },
+ "姐姐毛头": {
+  "V51": 0,
+  "paired": 0,
+  "wrong_audio": 0,
+  "wrong_meaning": 0,
+  "empty": 0,
+  "R07": 0,
+  "swap": 0,
+  "n": 0,
+  "voices": 0,
+  "gain": [],
+  "loss": []
+ },
+ "姐姐nonmagic": {
+  "V51": 1,
+  "paired": 1,
+  "wrong_audio": 1,
+  "wrong_meaning": 1,
+  "empty": 1,
+  "R07": 1,
+  "swap": 1,
+  "n": 1,
+  "voices": 0,
+  "gain": [],
+  "loss": []
+ },
+ "帽子positive": {
+  "V51": 25,
+  "paired": 27,
+  "wrong_audio": 25,
+  "wrong_meaning": 25,
+  "empty": 25,
+  "R07": 28,
+  "swap": 25,
+  "n": 30,
+  "voices": 12,
+  "gain": [
+   72081,
+   75937,
+   76216
+  ],
+  "loss": []
+ },
+ "帽子new": {
+  "V51": 14,
+  "paired": 16,
+  "wrong_audio": 14,
+  "wrong_meaning": 14,
+  "empty": 14,
+  "R07": 16,
+  "swap": 14,
+  "n": 17,
+  "voices": 4,
+  "gain": [
+   72081,
+   75937
+  ],
+  "loss": []
+ },
+ "帽子foils": {
+  "V51": 0,
+  "paired": 0,
+  "wrong_audio": 0,
+  "wrong_meaning": 0,
+  "empty": 0,
+  "R07": 1,
+  "swap": 0,
+  "n": 96,
+  "voices": 29,
+  "gain": [
+   1005111
+  ],
+  "loss": []
+ },
+ "帽子毛头": {
+  "V51": 0,
+  "paired": 0,
+  "wrong_audio": 0,
+  "wrong_meaning": 0,
+  "empty": 0,
+  "R07": 0,
+  "swap": 0,
+  "n": 2,
+  "voices": 0,
+  "gain": [],
+  "loss": []
+ },
+ "帽子nonmagic": {
+  "V51": 1,
+  "paired": 1,
+  "wrong_audio": 1,
+  "wrong_meaning": 1,
+  "empty": 1,
+  "R07": 1,
+  "swap": 1,
+  "n": 1,
+  "voices": 0,
+  "gain": [],
+  "loss": []
+ }
+}

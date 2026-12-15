@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' blob: file:; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Crect width='32' height='32' fill='%23125548' rx='8'/%3E%3Cpath d='M6 14v4m5-10v16m5-13v10m5-14v18m5-11v4' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>天台话听译 · R08</title>
+<style>/*THEME*/</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="logo"><svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="currentColor"/><path d="M7 18v4m6-11v18m7-15v12m7-18v24m6-15v6" stroke="#e3f4dc" stroke-width="2.8" stroke-linecap="round"/></svg>
+    <span>天台话听译</span><span class="edition">R08</span></div>
+  <nav class="online" id="nav">
+    <button id="homeTab" data-nav="home" aria-current="page">听录音</button>
+    <button id="book" data-nav="words">教新词</button>
+    <button id="library" data-nav="history">回听记录</button>
+  </nav>
+  <div class="group support"><span id="local"><i></i>本机服务</span><button class="plain" id="help"><span class="helpIcon">?</span>使用说明</button></div>
+</div></header>
+<main class="wrap">
+  <aside id="alert" class="warn" role="alert" hidden></aside>
+  <aside id="progress" class="panel online" aria-live="polite" hidden>
+    <div class="spread"><h2 id="task">准备接收录音</h2><span id="taskClock"></span></div>
+    <progress id="meter" max="100" aria-label="处理进度"></progress>
+    <p id="stage" class="note"></p>
+    <div id="pending"></div>
+  </aside>
+  <aside id="finished" class="online" aria-live="polite" hidden></aside>
+  <section id="home" class="online">
+    <div class="spread heading">
+      <div><h1>听一段天台话</h1>
+        <p class="lede">上传一份录音，比较 V5.1、R07 和 R08。后两版会自动找词，无需指定要听什么。</p>
+      </div>
+      <label class="switch" title="打开报告时隐藏译文，听原声后再逐句揭晓"><input id="first" type="checkbox" checked><span></span>先听后看</label>
+    </div>
+    <div class="workgrid">
+      <section class="panel" id="selectPanel">
+        <div id="drop" role="button" tabindex="0" aria-label="选择录音或拖放一份录音">
+          <svg class="landscape" id="terrain" viewBox="0 0 760 300" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <svg class="uploadIcon" width="50" height="46" viewBox="0 0 50 46" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M25 4v26M15 14 25 4l10 10M6 27v10q0 4 5 4h28q5 0 5-4V27"/></svg>
+          <h2 id="filename">把录音拖到这里</h2>
+          <span id="formats">WAV、MP3、M4A、FLAC 等 · 30 分钟内 · 最多 256 MiB</span>
+          <span id="choose">选择本机录音</span>
+        </div>
+        <input type="file" id="file" accept="audio/*,.wav,.mp3,.flac,.aac,.m4a,.ogg,.amr,.aiff,.wma,.webm" hidden>
+        <audio id="localPlayer" controls preload="metadata" hidden></audio>
+        <p class="note" id="previewStatus" hidden></p>
+        <div class="spread" id="wordPath">
+          <div><strong id="bankTitle">自动找词</strong><p class="note" id="bankSummary">正在读取词库…</p></div>
+          <button id="manage" class="textBtn">管理词库&nbsp; →</button>
+        </div>
+        <div class="group"><button id="start" class="primary" disabled>开始三版识别</button><button id="clear" hidden>移除</button></div>
+        <p class="subtle privacyline">只提交获准使用的录音。点击开始后，转换后的声音与生效词库参数会传到项目 AutoDL。文件名、备注和个人词音原件留在本机。</p>
+      </section>
+      <section class="panel" id="samples">
+        <div class="spread"><h2>用实录试一试</h2><span class="chip">本机样例</span></div>
+        <div class="toggle" id="sampleMode">
+          <button data-kind="listen" aria-pressed="true">只听声音</button><button data-kind="scene" aria-pressed="false">按题意识别</button>
+        </div>
+        <p class="note" id="previewHelp">点选后先在本机预听。以下旧例只供回听。</p>
+        <div id="sampleList" class="demoList"></div>
+        <div id="oneClick" class="demoList" hidden></div>
+      </section>
+    </div>
+    <section id="recent" hidden>
+      <div class="spread secTitle"><h2>最近回听</h2><button id="more" class="textBtn">查看全部 →</button></div>
+      <div class="panel compact" id="recentList"></div>
+    </section>
+  </section>
+
+  <section id="history" class="online" hidden>
+    <div class="spread heading">
+      <div><h1>回听记录</h1><p class="lede">每份报告保留本次音频、三版译文和当时生效的词库。可打开后换词库复测。</p></div>
+      <button id="reload">刷新记录</button>
+    </div>
+    <div class="spread gap">
+      <div class="group"><input type="search" id="findHistory" placeholder="文件名、日期或发布版本" aria-label="搜索回听记录">
+      <label class="switch"><input id="blindHistory" type="checkbox" checked><span></span>先听后看</label></div>
+      <span class="note" id="historyCount"></span>
+    </div>
+    <div class="panel compact gap" id="historyList"></div>
+  </section>
+
+  <section id="words" class="online" hidden>
+    <div class="spread heading">
+      <div><h1>教一个词</h1><p class="lede" id="modeInfo"></p></div>
+      <button id="goHome">去识别新录音 →</button>
+    </div>
+    <aside id="wordNotice" role="status" hidden></aside>
+    <aside id="retestBar" class="spread" hidden>
+      <div class="grow">
+        <strong id="retestName"></strong>
+        <p class="note" id="retestSettings"></p>
+        <p class="note">点复测会将原对话和当前生效的词库参数提交到项目 AutoDL。仅调整设置不会上传。</p>
+      </div>
+      <div class="group"><button id="retestNow" class="primary">用当前词库复测</button><button id="skipRetest" class="plain">取消关联</button></div>
+    </aside>
+    <div class="workgrid">
+      <section class="panel" id="teaching">
+        <h2>给出一声示范</h2>
+        <p class="note">用天台话只说一遍这个词。选择已有录音，或直接用麦克风录下。</p>
+        <label class="field">希望写出的词或普通话意思
+          <input id="spelling" maxlength="8" autocomplete="off" placeholder="输入 1 至 8 个汉字、字母或数字"></label>
+        <p id="replaceNote" class="accentNote" hidden></p>
+        <div id="refArea">
+          <div class="group">
+            <input type="file" id="refFile" accept="audio/*,.wav,.mp3,.flac,.aac,.m4a,.ogg,.amr,.aiff,.wma,.webm" hidden>
+            <button id="pickRef">选择单词录音</button><button id="mic"><span aria-hidden="true">●</span> 用麦克风录一遍</button>
+            <button id="dropRef" class="plain" hidden>移除</button>
+          </div>
+          <p class="note">也可以把文件拖到这里。时长 0.2 至 10 秒，上限 16 MiB。麦克风录制 9 秒自动停。</p>
+          <select id="demoRef" aria-label="试用示范录音" hidden></select>
+          <p id="refLabel" role="status"></p>
+          <audio id="previewRef" controls preload="metadata" hidden></audio>
+          <p id="clipWarn" class="accentNote" hidden>这段声音截自一份已有报告。用同一份原声再测，只能检查登记效果。</p>
+        </div>
+        <label class="field">本机登记释义或备注（可选）<input id="noteRef" maxlength="100" placeholder="实际意思、方言写法、相近读音或易错场景"></label>
+        <button class="primary fullwidth" id="teach" disabled>登记并启用</button>
+        <p class="subtle privacyline">点击登记后，词音和期望写法传到已绑定的 AutoDL。备注只留本机，不参与识别。个人词进入候选时，备注会保存在该份档案及离线回听页中。</p>
+      </section>
+      <section class="panel" id="prefs">
+        <h2>哪些词参与识别</h2>
+        <p class="note">设置同时用于 R07、R08。V5.1 沿用保护版。</p>
+        <div id="modeRow">
+          <button data-mode="mixed"><b>出厂词与我的词</b><small>同名时优先采用启用的个人版本。</small></button>
+          <button data-mode="personal"><b>仅我的词</b><small>暂停出厂词，方便单独试用个人版本。</small></button>
+          <button data-mode="factory"><b>仅出厂 64 词</b><small>使用完整出厂词表，暂时不发个人参数。</small></button>
+        </div>
+        <p class="note gap">设置即时保存，下一段录音生效。仅出厂时教词会自动切回混合模式。</p>
+        <div class="tip"><strong>怎么知道学会了没有？</strong>
+          <p>换一个人说，找一句新话，再找一段只有近音的对话。保持录音不变，分别在教词前后识别，核对词义和整句话。</p>
+        </div>
+      </section>
+    </div>
+    <section class="panel gap" id="mine">
+      <div class="spread"><h2>我的词 <small id="myCount"></small></h2><div class="group">
+        <input type="search" id="findWord" aria-label="查找已教词" placeholder="搜索词语或备注"><button id="bookRefresh">刷新</button></div></div>
+      <div class="gap" id="sampleBox" hidden><strong id="playing"></strong><audio id="listenRef" controls aria-label="复听已教原声"></audio></div>
+      <div id="entries"></div>
+    </section>
+    <details id="viewBank" class="panel gap">
+      <summary>出厂词表与停用设置</summary>
+      <p class="note" id="factoryHint"></p>
+      <div id="factoryWords"></div>
+      <div class="group gap"><button id="factoryReset">重置出厂词并暂停个人词</button><span class="note">清空出厂停用表，保留所有个人版本。</span></div>
+    </details>
+    <details id="ledger" class="panel gap">
+      <summary>我的词义核对记录</summary>
+      <div class="ledgerGuide">
+        <div><b>本机核对</b><p>按识别时的词条归档。个人示范和录音采样相同，或示范截自该录音，标为同源。</p></div>
+        <div><b>用户自报</b><p>人物、场景和词义来自你的听记。空项保留，未标注不算错误。</p></div>
+        <div><b>独立实证</b><p>本页没有独立复核。不同录音也可能来自同一人，不能据此认定学会。</p></div>
+      </div>
+      <div class="spread gap">
+        <div class="group ledgerTools">
+          <input id="ledgerSearch" type="search" aria-label="筛选目标词" placeholder="查找目标词" autocomplete="off">
+          <select id="ledgerKind" aria-label="按当次词条来源筛选">
+            <option value="">全部版本</option><option value="personal">个人版本</option>
+            <option value="factory">出厂词</option><option value="off">当时未启用</option>
+          </select>
+          <label class="switch"><input type="checkbox" id="ledgerMerge"><span></span>同词合看</label>
+          <button class="plain" id="ledgerReset">清除筛选</button>
+        </div>
+        <button id="saveLedger">导出全部记录</button>
+      </div>
+      <p id="ledgerCounts" role="status"></p>
+      <p class="note" id="ledgerLegend">点彩色格查看对应句。每格按录音去重，各项可重叠。示范同源、自报复放单列，不计入场景和词义统计。</p>
+      <p class="note" id="ledgerScope" hidden>合并当前筛选内的各版。任一版与示范同源或自报复放，合看时整份录音只计入来源与标注。展开听记可查看当时版本。</p>
+      <div id="ledgerRows"></div>
+    </details>
+  </section>
+
+  <section id="detail" hidden>
+    <div class="spread heading compactHead">
+      <div class="reportName"><p class="eyebrow" id="date"></p><h1 id="title"></h1></div>
+      <div class="group">
+        <button class="online" id="back">返回</button><button class="online" id="reuse">用这份录音再试</button>
+        <button class="online" id="changeAndTry">调词库再测</button>
+        <button id="hide" class="primary">揭晓全部</button>
+      </div>
+    </div>
+    <div class="spread reportInfo"><span id="reportSummary"></span><button class="plain" id="showStats" aria-expanded="false">本次运行详情 ▾</button></div>
+    <div id="stats" class="note" hidden></div>
+    <p id="warning" class="warn" hidden></p>
+    <section id="player" aria-label="原声播放器">
+      <audio id="audio" preload="metadata"></audio>
+      <div class="playerline">
+        <button id="play" aria-label="播放或暂停">▶</button>
+        <canvas id="wave" role="slider" tabindex="0" aria-label="定位原声" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></canvas>
+        <span id="position"></span>
+        <button id="locate">当前句</button>
+        <button id="loopShow" aria-expanded="false" aria-controls="loopbar">复读与截取</button>
+        <select id="speed" aria-label="播放速度"><option value=".65">0.65×</option><option value=".8">0.8×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option></select>
+      </div>
+      <div id="loopbar" class="group" hidden>
+        <button id="markA">设起点</button><button id="markB">设终点</button>
+        <button id="repeat" aria-pressed="false">循环播放</button><button id="clearRange">清除</button>
+        <button id="clip" class="online" title="截取 0.2 至 10 秒作为待教词音，提交前可试听">用选段教词</button>
+        <span id="limits"></span>
+      </div>
+    </section>
+    <details id="matches" class="panel gap">
+      <summary id="matchTitle">自动找词记录</summary>
+      <div class="spread evidenceTop">
+        <div id="hitVersion" class="toggle"><button data-engine="R08" aria-pressed="true">R08</button><button data-engine="R07" aria-pressed="false">R07</button></div>
+        <label class="switch"><input type="checkbox" id="listenFirstHits" checked><span></span>先听候选片段</label>
+      </div>
+      <div id="hitControls">
+        <div class="spread">
+          <div class="group" id="hitBank" role="group" aria-label="筛选词库">
+            <button data-bank="all" aria-pressed="true">全部词</button>
+            <button data-bank="recent" id="recentWord" aria-pressed="false">刚教的词</button>
+            <button data-bank="personal" id="allPersonal" aria-pressed="false">全部个人词</button>
+          </div>
+          <input id="hitSearch" type="search" placeholder="搜索候选或另一说法" aria-label="查找候选词">
+        </div>
+        <div class="group" id="hitBasis" role="group" aria-label="筛选依据">
+          <button data-basis="all" aria-pressed="true">全部依据</button>
+          <button data-basis="audio" id="audioOnly" aria-pressed="false">纯声音提醒</button>
+          <button data-basis="conflict" id="onlyConflict" aria-pressed="false">有分歧</button>
+          <button data-basis="written" id="writtenOnly" aria-pressed="false">已写入</button>
+        </div>
+      </div>
+      <div class="spread" id="hitSummary">
+        <p id="term" class="note" aria-live="polite"></p>
+        <button id="resetHits" class="plain tiny" hidden>清除筛选</button>
+      </div>
+      <p id="hitExplain" class="note"></p>
+      <p class="scoreNote">声音支持看每条的说明。排序分随依据而变，不能当成正确率。</p>
+      <div id="matchList"></div>
+      <p id="hitsEmpty" class="note" hidden></p>
+      <div class="online tip" id="matchVoice" hidden>
+        <strong id="matchVoiceTitle"></strong>
+        <audio id="trainingClip" controls preload="metadata" aria-label="对听本次个人登记原声"></audio>
+      </div>
+      <details class="snap"><summary>本次词库快照</summary><p class="note" id="snapshot"></p></details>
+      <details class="snap"><summary>这些线索怎么读</summary>
+        <p class="note">刚教的词取本次识别时启用的个人版本中登记时间最近的一条。纯声音提醒只根据示范音找相近片段，不据此改稿。有分歧表示模型给了相近说法或明确报告分歧，仍需听上下文。</p>
+        <p class="note">写入、原稿已有和仅供回听分别标记。时间窗可能包含相邻音节。句中有字样只说明同段出现了连续文字。排序分只能辅助比较同一模型中同词同类线索，强度很高也可能听错。</p>
+      </details>
+    </details>
+    <details id="repeatCompare" class="panel gap online" hidden>
+      <summary>同一录音的其他结果</summary>
+      <p class="note">下列录音的单声道采样逐字节一致。先查看词库变化，再比较两次 R08 的原稿。运行环境和模型版本也可能影响结果。</p>
+      <div class="group gap">
+        <select id="repeatChoice" aria-label="选择另一份报告"></select>
+        <button id="previousRun" class="tiny">与上次比较</button>
+      </div>
+      <p id="releaseDiff" hidden></p>
+      <p id="bankDiff"></p>
+      <div class="spread" id="repeatControls" hidden>
+        <label>聚焦一个词　<select id="repeatWord" aria-label="对照一个词"></select></label>
+        <label class="switch"><input id="repeatChanged" type="checkbox"><span></span>只看变化</label>
+      </div>
+      <p id="repeatSummary" class="note" hidden></p>
+      <div id="repeatRows"></div>
+    </details>
+    <div class="spread controls">
+      <div class="toggle" id="filter">
+        <button data-filter="all" aria-pressed="true">全部</button>
+        <button data-filter="diff" aria-pressed="false">有分歧</button>
+        <button data-filter="important" aria-pressed="false">数字与否定</button>
+        <button data-filter="hits" aria-pressed="false">有候选</button>
+        <button data-filter="notes" aria-pressed="false">有听记</button>
+      </div>
+      <div class="group"><input id="q" type="search" placeholder="搜索三版文字…" aria-label="搜索三版文字">
+        <button id="next">下一处分歧 ↓</button></div>
+    </div>
+    <div class="spread note"><span id="counts"></span><span class="keys">空格 播放或暂停　← → 前后 3 秒</span></div>
+    <details id="transcript" class="panel gap">
+      <summary>查看与下载全文</summary>
+      <div class="group gap">
+        <select id="which" aria-label="查看版本"><option value="hyp">R08</option><option value="r07_hyp">R07</option><option value="old_hyp">V5.1</option></select>
+        <button id="txt">下载 TXT</button><button id="srt">下载 SRT</button><button id="copy">复制全文</button>
+      </div>
+      <p id="fullText"></p>
+    </details>
+    <div id="cards"></div>
+    <p id="empty" class="warn" hidden>没有符合条件的句段。请清空搜索或选择“全部”。</p>
+    <div class="spread gap noteTools">
+      <span id="reviewNote" role="status"></span>
+      <div class="group">
+        <input id="notesIn" type="file" accept=".json" hidden>
+        <button id="raw" class="plain">下载结果</button><button id="loadNotes">导入听记</button>
+        <button id="export">导出听记</button><button id="storeReview" class="primary online">保存听记到本机</button>
+      </div>
+    </div>
+  </section>
+  <footer class="spread subtle">
+    <span id="privacy">本机档案　%LOCALAPPDATA%\Tailect\R08</span>
+    <span>三版都可能听错，关键信息请回听原声。</span>
+  </footer>
+</main>
+
+<dialog id="guide">
+  <div class="spread"><h2>使用说明</h2><button id="close">关闭</button></div>
+  <section class="online"><h3>上传与等待</h3>
+    <p>选择你有权处理的录音后点击开始。文件先在本机转成单声道，再和生效词库参数一起发往现有 AutoDL。每次只处理一份，另可在本机排队三份。排队中的任务可以取消。保留启动窗口，完成后会自动存档。</p>
+    <h3>教词和复测</h3>
+    <p>填希望写出的短词或普通话说法，选一次孤词录音并登记。备注只在本机。个人词出现在候选时，揭晓后可点登记释义，查看当时原话。离线回听页也会保存。重教保留旧版。回到报告，切换词库复测，再换人、换新对话，用一条只有近音干扰的录音检验。</p>
+  </section>
+  <h3>先听后看</h3>
+  <p>逐句点时间听原声，再点“写听记”，记录原意。打开找词记录，可先听候选片段再逐条揭晓。查看全文、同音频对照或词库快照会显示答案。分歧和数字提示只比较文字，听起来相近的词可能含义完全不同。</p>
+  <h3>定位和复读</h3>
+  <p>点候选的时间听周边片段，点“听前后文”多听两侧各 1.5 秒。拖动波形可定位。复读可以直接使用刚选的句段，也可自定起点、终点。<span class="online">清晰的单词片段可以拿来教词。用这份录音复测不构成独立证据。</span></p>
+  <h3>留下听记</h3>
+  <p>导出听记 JSON，或在联机服务中另存到本机。听记不改原稿、不自动重训。离线回听请保留同目录的 audio.wav、result.json、record.json、回听.html。可以另导入同一报告的听记。请勿外发私有录音、词库和听记。</p>
+</dialog>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

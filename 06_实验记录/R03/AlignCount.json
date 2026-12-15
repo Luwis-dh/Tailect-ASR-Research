@@ -1,0 +1,266 @@
+{
+  "acoustic_probe_run": false,
+  "after_isolation": {
+    "query": {
+      "by_width": {
+        "1": 0,
+        "2": 244,
+        "3": 11,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 0,
+      "short_rows": 258,
+      "types": 258
+    },
+    "three_contexts": {
+      "by_width": {
+        "1": 0,
+        "2": 226,
+        "3": 9,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 0,
+      "short_rows": 238,
+      "types": 238
+    },
+    "three_joint": {
+      "by_width": {
+        "1": 0,
+        "2": 221,
+        "3": 8,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 0,
+      "short_rows": 232,
+      "types": 232
+    },
+    "with_donors": {
+      "by_width": {
+        "1": 0,
+        "2": 218,
+        "3": 8,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 0,
+      "short_rows": 229,
+      "types": 229
+    }
+  },
+  "allowlist_sha256": "97b52e82d7115cf6f258309c6d1c9f3bd7ac49bf5f3a5cf6bd1e612ab5e4842e",
+  "before_reservation": {
+    "query": {
+      "by_width": {
+        "1": 0,
+        "2": 307,
+        "3": 15,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 17,
+      "short_rows": 325,
+      "types": 325
+    },
+    "three_contexts": {
+      "by_width": {
+        "1": 0,
+        "2": 307,
+        "3": 15,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 17,
+      "short_rows": 325,
+      "types": 325
+    },
+    "three_joint": {
+      "by_width": {
+        "1": 0,
+        "2": 307,
+        "3": 15,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 17,
+      "short_rows": 325,
+      "types": 325
+    },
+    "with_donors": {
+      "by_width": {
+        "1": 0,
+        "2": 304,
+        "3": 15,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 16,
+      "short_rows": 322,
+      "types": 322
+    }
+  },
+  "caveats": "No-prior concerns complete yubao short readings only. Unknown short speakers. Counts test feasibility only. Within-split reuse possible. No audio or model.",
+  "code_sha256": "9309892b16d1f35edc27d796642803319960a1817a67fab14543c27ab283616a",
+  "count_gate_pass": false,
+  "exposure": {
+    "diagnostic_slots": 448,
+    "distinct_diagnostic_rows": 445,
+    "distinct_diagnostic_scripts": 445,
+    "distinct_diagnostic_waves": 445,
+    "distinct_fit_rows": 1555,
+    "eligible_update_rows": 101854,
+    "max_diagnostic_uses": 2,
+    "script_exclusions": 534,
+    "term_exclusions": 23587,
+    "union_exclusions": 23755,
+    "wave_exclusions": 445
+  },
+  "held": {
+    "by_width": {
+      "1": 0,
+      "2": 60,
+      "3": 4,
+      "4": 0,
+      "5": 0
+    },
+    "no_prior": 16,
+    "short_rows": 64,
+    "types": 64
+  },
+  "inputs": {
+    "lineage.json": "3762b8a1434219bce41529f4790c38c18dc1dc7913f1322233918290ae21bdfa",
+    "train.ids": "0e1e6944b1f43d0d339120bf07cdd98d461dec66ccdf91815b502d0ce018f188",
+    "train.jsonl": "f7f17b8dbd9d6bde56fce9294465f64a1a40738e2ba361c5a174c7566771b66b",
+    "train_private.json": "92356e0be1507cf2cdee99f74437f6b73b57f52af6046189bdc63d58ee4c2ca8"
+  },
+  "may_run_frozen_probe": false,
+  "measured": {
+    "fit": 229,
+    "held": 64,
+    "held_no_prior": 16
+  },
+  "minimum": {
+    "fit": 256,
+    "held": 64,
+    "held_no_prior": 24
+  },
+  "o01_c": {
+    "by_width": {
+      "1": 995,
+      "2": 307,
+      "3": 15,
+      "4": 3,
+      "5": 0
+    },
+    "no_prior": 54,
+    "short_rows": 1490,
+    "types": 1320
+  },
+  "o01_c_multichar": {
+    "by_width": {
+      "1": 0,
+      "2": 307,
+      "3": 15,
+      "4": 3,
+      "5": 0
+    },
+    "no_prior": 17,
+    "short_rows": 325,
+    "types": 325
+  },
+  "o01_funnel": {
+    "internal_unique": {
+      "by_width": {
+        "1": 1033,
+        "2": 438,
+        "3": 37,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 65,
+      "short_rows": 1685,
+      "types": 1511
+    },
+    "three_readers": {
+      "by_width": {
+        "1": 995,
+        "2": 307,
+        "3": 15,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 54,
+      "short_rows": 1490,
+      "types": 1320
+    },
+    "three_scripts": {
+      "by_width": {
+        "1": 1003,
+        "2": 323,
+        "3": 16,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 56,
+      "short_rows": 1517,
+      "types": 1345
+    },
+    "two_contexts": {
+      "by_width": {
+        "1": 995,
+        "2": 307,
+        "3": 15,
+        "4": 3,
+        "5": 0
+      },
+      "no_prior": 54,
+      "short_rows": 1490,
+      "types": 1320
+    }
+  },
+  "o01_sha256": "80aada8999697886c52d12d5b45d29aa8643c154c653257cb2e80d3317c127df",
+  "peak_MiB": 228.0,
+  "plan_sha256": "b6d584103f44f9e91776f7c856245a61ed0dfa9c833d5f3abb9bf5fc2241f74d",
+  "population": {
+    "known_magic_rows": 85905,
+    "known_magic_speakers": 322,
+    "long_scripts": 59869,
+    "permitted": 125609,
+    "prior": 116656
+  },
+  "python": "3.12.3",
+  "query": {
+    "by_width": {
+      "1": 1061,
+      "2": 560,
+      "3": 72,
+      "4": 5,
+      "5": 0
+    },
+    "no_prior": 72,
+    "short_rows": 1873,
+    "types": 1698
+  },
+  "remaining_before_isolation": {
+    "by_width": {
+      "1": 0,
+      "2": 244,
+      "3": 11,
+      "4": 3,
+      "5": 0
+    },
+    "no_prior": 0,
+    "short_rows": 258,
+    "types": 258
+  },
+  "rule": "O01 C then 2-5 Han, three joint distinct contexts/readers. One same-reader target-free control per support, duration and normalized length both within 15% of positive. Hash-order holdout with first 24 no-prior slots. All sources exclude held scripts, wave hashes and any normalized occurrence of held terms.",
+  "schema": "R03-AlignCount-v1",
+  "seconds": 20.117,
+  "stop_reasons": [
+    "held_no_prior",
+    "fit"
+  ],
+  "unicode": "15.0.0"
+}

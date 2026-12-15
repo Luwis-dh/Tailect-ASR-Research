@@ -1,0 +1,214 @@
+{
+ "code": "95cf074956a30ab1e1624a6003f3582aed0b7193fc0d566cb2260cb3fa631af7",
+ "max_length": {
+  "after": {
+   "at": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "audio": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "ct": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "frames": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "loc": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "local": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "moves": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "remote": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   }
+  },
+  "before": {
+   "at": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "audio": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "ct": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "frames": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "loc": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "local": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "moves": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "remote": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   }
+  },
+  "n": 8
+ },
+ "right_padded": {
+  "after": {
+   "at": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "audio": {
+    "events": 0,
+    "maximum": 5.960464477539062e-07,
+    "median": 2.384185791015625e-07,
+    "total": 1.9550323486328125e-05
+   },
+   "ct": {
+    "events": 0,
+    "maximum": 1.9073486328125e-06,
+    "median": 0.0,
+    "total": 3.0517578125e-05
+   },
+   "frames": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "loc": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "local": {
+    "events": 0,
+    "maximum": 7.152557373046875e-07,
+    "median": 4.023313522338867e-07,
+    "total": 5.1140785217285156e-05
+   },
+   "moves": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "remote": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   }
+  },
+  "before": {
+   "at": {
+    "events": 98,
+    "maximum": 163.0,
+    "median": 30.5,
+    "total": 5101.0
+   },
+   "audio": {
+    "events": 107,
+    "maximum": 0.6225248575210571,
+    "median": 0.15720880031585693,
+    "total": 20.427526116371155
+   },
+   "ct": {
+    "events": 120,
+    "maximum": 1.3677797317504883,
+    "median": 0.09691286087036133,
+    "total": 22.13144826889038
+   },
+   "frames": {
+    "events": 120,
+    "maximum": 7.0,
+    "median": 7.0,
+    "total": 840.0
+   },
+   "loc": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   },
+   "local": {
+    "events": 120,
+    "maximum": 0.8424105644226074,
+    "median": 0.5818879902362823,
+    "total": 69.49323451519012
+   },
+   "moves": {
+    "events": 98,
+    "maximum": 18.0,
+    "median": 2.0,
+    "total": 318.0
+   },
+   "remote": {
+    "events": 0,
+    "maximum": 0.0,
+    "median": 0.0,
+    "total": 0.0
+   }
+  },
+  "n": 120
+ },
+ "weights": {
+  "duet2000.pt": "dde22e9ec03024a520263f0c22de5d6bd3696aae1c1451aae4f2727fa06b4c36",
+  "loc1500.pt": "6722c5b588b6d7e13c975414b1f4e5696e9dd86ada2027dccbe1b69ac87e622f",
+  "relate900.pt": "237d73ade92e5945f980a12903a7ef18935f18b5755b0cc695cac4f7ab7e0d01"
+ }
+}

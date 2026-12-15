@@ -1,0 +1,443 @@
+{
+ "compare": {
+  "all": {
+   "adapt_norm_mismatch": 0,
+   "aggressive_mismatch": 0,
+   "body_mismatch": 0,
+   "body_ref_mismatch": 52418,
+   "has_markup": 0,
+   "has_outer_space": 0,
+   "n": 55801,
+   "nfkc_changed": 39982,
+   "normalized_mismatch": 0,
+   "path_mismatch": 0,
+   "posttag_mismatch": 0,
+   "raw_chars": 1119806,
+   "ref_chars": 983103,
+   "source_mismatch": 0,
+   "trimmed_mismatch": 0
+  },
+  "augment": {
+   "adapt_norm_mismatch": 0,
+   "aggressive_mismatch": 0,
+   "body_mismatch": 0,
+   "body_ref_mismatch": 40662,
+   "has_markup": 0,
+   "has_outer_space": 0,
+   "n": 40670,
+   "nfkc_changed": 30883,
+   "normalized_mismatch": 0,
+   "path_mismatch": 0,
+   "posttag_mismatch": 0,
+   "raw_chars": 864807,
+   "ref_chars": 757306,
+   "source_mismatch": 0,
+   "trimmed_mismatch": 0
+  },
+  "legacy": {
+   "adapt_norm_mismatch": 0,
+   "aggressive_mismatch": 0,
+   "body_mismatch": 0,
+   "body_ref_mismatch": 11756,
+   "has_markup": 0,
+   "has_outer_space": 0,
+   "n": 15131,
+   "nfkc_changed": 9099,
+   "normalized_mismatch": 0,
+   "path_mismatch": 0,
+   "posttag_mismatch": 0,
+   "raw_chars": 254999,
+   "ref_chars": 225797,
+   "source_mismatch": 0,
+   "trimmed_mismatch": 0
+  }
+ },
+ "dev": {
+  "n": 615,
+  "path_mismatch": 0,
+  "ref_mismatch": 0
+ },
+ "exposure": {
+  "R06_dev": {
+   "cold": {
+    "terms": 1,
+    "times": 1
+   },
+   "coldold": {
+    "terms": 0,
+    "times": 0
+   },
+   "core": {
+    "terms": 1,
+    "times": 2
+   },
+   "cut": {
+    "terms": 5,
+    "times": 7
+   },
+   "factory": {
+    "terms": 59,
+    "times": 222
+   },
+   "reserve": {
+    "terms": 2,
+    "times": 2
+   }
+  },
+  "R08_practice_source": {
+   "cold": {
+    "terms": 1,
+    "times": 1
+   },
+   "coldold": {
+    "terms": 0,
+    "times": 0
+   },
+   "core": {
+    "terms": 0,
+    "times": 0
+   },
+   "cut": {
+    "terms": 0,
+    "times": 0
+   },
+   "factory": {
+    "terms": 15,
+    "times": 31
+   },
+   "reserve": {
+    "terms": 0,
+    "times": 0
+   }
+  },
+  "adapt_norm": {
+   "cold": {
+    "terms": 0,
+    "times": 0
+   },
+   "coldold": {
+    "terms": 0,
+    "times": 0
+   },
+   "core": {
+    "terms": 0,
+    "times": 0
+   },
+   "cut": {
+    "terms": 0,
+    "times": 0
+   },
+   "factory": {
+    "terms": 0,
+    "times": 0
+   },
+   "reserve": {
+    "terms": 0,
+    "times": 0
+   }
+  },
+  "body": {
+   "cold": {
+    "terms": 0,
+    "times": 0
+   },
+   "coldold": {
+    "terms": 0,
+    "times": 0
+   },
+   "core": {
+    "terms": 0,
+    "times": 0
+   },
+   "cut": {
+    "terms": 0,
+    "times": 0
+   },
+   "factory": {
+    "terms": 0,
+    "times": 0
+   },
+   "reserve": {
+    "terms": 0,
+    "times": 0
+   }
+  },
+  "dev": {
+   "cold": {
+    "terms": 1,
+    "times": 6
+   },
+   "coldold": {
+    "terms": 0,
+    "times": 0
+   },
+   "core": {
+    "terms": 0,
+    "times": 0
+   },
+   "cut": {
+    "terms": 0,
+    "times": 0
+   },
+   "factory": {
+    "terms": 32,
+    "times": 159
+   },
+   "reserve": {
+    "terms": 0,
+    "times": 0
+   }
+  },
+  "nfkc_punctuation": {
+   "cold": {
+    "terms": 0,
+    "times": 0
+   },
+   "coldold": {
+    "terms": 0,
+    "times": 0
+   },
+   "core": {
+    "terms": 0,
+    "times": 0
+   },
+   "cut": {
+    "terms": 0,
+    "times": 0
+   },
+   "factory": {
+    "terms": 0,
+    "times": 0
+   },
+   "reserve": {
+    "terms": 0,
+    "times": 0
+   }
+  },
+  "rawaugment": {
+   "cold": {
+    "terms": 0,
+    "times": 0
+   },
+   "coldold": {
+    "terms": 0,
+    "times": 0
+   },
+   "core": {
+    "terms": 0,
+    "times": 0
+   },
+   "cut": {
+    "terms": 0,
+    "times": 0
+   },
+   "factory": {
+    "terms": 0,
+    "times": 0
+   },
+   "reserve": {
+    "terms": 0,
+    "times": 0
+   }
+  },
+  "rawlearn": {
+   "cold": {
+    "terms": 0,
+    "times": 0
+   },
+   "coldold": {
+    "terms": 0,
+    "times": 0
+   },
+   "core": {
+    "terms": 0,
+    "times": 0
+   },
+   "cut": {
+    "terms": 0,
+    "times": 0
+   },
+   "factory": {
+    "terms": 64,
+    "times": 64
+   },
+   "reserve": {
+    "terms": 0,
+    "times": 0
+   }
+  },
+  "ref": {
+   "cold": {
+    "terms": 0,
+    "times": 0
+   },
+   "coldold": {
+    "terms": 0,
+    "times": 0
+   },
+   "core": {
+    "terms": 0,
+    "times": 0
+   },
+   "cut": {
+    "terms": 0,
+    "times": 0
+   },
+   "factory": {
+    "terms": 0,
+    "times": 0
+   },
+   "reserve": {
+    "terms": 0,
+    "times": 0
+   }
+  },
+  "score_norm": {
+   "cold": {
+    "terms": 0,
+    "times": 0
+   },
+   "coldold": {
+    "terms": 0,
+    "times": 0
+   },
+   "core": {
+    "terms": 0,
+    "times": 0
+   },
+   "cut": {
+    "terms": 0,
+    "times": 0
+   },
+   "factory": {
+    "terms": 0,
+    "times": 0
+   },
+   "reserve": {
+    "terms": 0,
+    "times": 0
+   }
+  }
+ },
+ "omit": {
+  "all_records": 15198,
+  "extended": 0,
+  "factory_only": 64,
+  "legacy": 64
+ },
+ "reread": {
+  "counts": {
+   "train": {
+    "110_audio": 1431,
+    "audio/110_audio": 469,
+    "douyin": 73,
+    "luyin": 119,
+    "magic": 51070,
+    "scene": 422,
+    "ttrjs": 360,
+    "yubao_sentence": 1847,
+    "yubao_vocabulary": 10
+   },
+   "validation": {
+    "magic": 615
+   }
+  },
+  "hashes": {
+   "train": "f7f17b8dbd9d6bde56fce9294465f64a1a40738e2ba361c5a174c7566771b66b",
+   "train_allowlist": "4a8a76e15c8c98e0c43bd6f9cdb72b64197708c9b9f525796860cb59d259aca6",
+   "train_selected": "4a8a76e15c8c98e0c43bd6f9cdb72b64197708c9b9f525796860cb59d259aca6",
+   "validation": "0969e71bf800946bea6154ad16edd5dfc49d3907d5bc2d6864c12ece53771bb1",
+   "validation_allowlist": "ed794a8d2210baac9ecdbad695873ab27ffbf3200c65b838a0adc7ff29a53337",
+   "validation_selected": "ed794a8d2210baac9ecdbad695873ab27ffbf3200c65b838a0adc7ff29a53337"
+  },
+  "removed": {}
+ },
+ "reuse": {
+  "ge10": 0,
+  "ge2": 7481,
+  "ge5": 31,
+  "isolated": 4762,
+  "isolated_kind_word": 941,
+  "max_pcm": 1,
+  "max_text": 6,
+  "pcm_unique": 55801,
+  "text_unique": 47965
+ },
+ "schedule": {
+  "550": {
+   "ids_digest": "1c7b10cc4b06b16b63df9076bda3207a32b7781b9c3707fd3b34ea5ca10d80b5",
+   "max": 1,
+   "once": 17600,
+   "samples": 17600,
+   "twice": 0,
+   "unique": 17600,
+   "unseen": 38201
+  },
+  "1100": {
+   "ids_digest": "4134bd44d9fab19444e2ec5d6f02c410173d5e4a232922b2b30338506e09f45d",
+   "max": 1,
+   "once": 35200,
+   "samples": 35200,
+   "twice": 0,
+   "unique": 35200,
+   "unseen": 20601
+  },
+  "1650": {
+   "ids_digest": "27c873736d621e854042e768785d9d6a5db6b443fa2fcfb2de257b0c464f44e3",
+   "max": 1,
+   "once": 52800,
+   "samples": 52800,
+   "twice": 0,
+   "unique": 52800,
+   "unseen": 3001
+  },
+  "1744": {
+   "ids_digest": "9b072b9744316c5604befca809eeb52d97c6f697667d5940ff540574e73b3e5b",
+   "max": 2,
+   "once": 55794,
+   "samples": 55808,
+   "twice": 7,
+   "unique": 55801,
+   "unseen": 0
+  },
+  "2200": {
+   "ids_digest": "43c559aa475aec0b093a4168844cc823c55ef21bc428aa65049aa1fec03f5670",
+   "max": 2,
+   "once": 41202,
+   "samples": 70400,
+   "twice": 14599,
+   "unique": 55801,
+   "unseen": 0
+  },
+  "2750": {
+   "ids_digest": "c3930656f36324484e2a032df39b4f3693b0afb3c6696eba9c2a8805d16dddc2",
+   "max": 2,
+   "once": 23602,
+   "samples": 88000,
+   "twice": 32199,
+   "unique": 55801,
+   "unseen": 0
+  },
+  "3300": {
+   "ids_digest": "16c6a30fecda6dc5d750dae9d75aef1193fa07abf530e8b34c8428ff2ff9b7f5",
+   "max": 2,
+   "once": 6002,
+   "samples": 105600,
+   "twice": 49799,
+   "unique": 55801,
+   "unseen": 0
+  }
+ },
+ "sizes": {
+  "extended": 40670,
+  "learn": 15195,
+  "training": 55801,
+  "validation": 615
+ },
+ "wave": {
+  "duration_diff": 0,
+  "frames": 4564803016,
+  "records": 55801,
+  "sha_difference": 0
+ }
+}

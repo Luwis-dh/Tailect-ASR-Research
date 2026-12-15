@@ -1,0 +1,22 @@
+{
+ "checks": {
+  "natural": {
+   "cols": 120,
+   "mode600": true,
+   "n": 196,
+   "rejected_drift": true,
+   "rejected_outside": true,
+   "stable": true
+  },
+  "scarce": {
+   "cols": 92,
+   "mode600": true,
+   "n": 196,
+   "rejected_drift": true,
+   "rejected_outside": true,
+   "stable": true
+  }
+ },
+ "seal": "9fa47d91291a7f7cbaa4a73bdb65390fe49ef979dd3e156df0bc8908c9fe7151",
+ "source": "f4878d3dfe1633feff02081ed5831863312a56d4319ca36bd76dc422828cddf4"
+}

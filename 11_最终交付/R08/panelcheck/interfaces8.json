@@ -1,0 +1,112 @@
+{
+ "acoustic": {
+  "core": {
+   "axes_realigned": true,
+   "cols": 117,
+   "injected_bad_cases_rejected": 6,
+   "n": 27,
+   "restart_equal": true,
+   "salt_swap_bijection": true,
+   "segment_by_score": true,
+   "sentinel": true
+  },
+  "cut": {
+   "axes_realigned": true,
+   "cols": 160,
+   "injected_bad_cases_rejected": 6,
+   "n": 27,
+   "restart_equal": true,
+   "salt_swap_bijection": true,
+   "segment_by_score": true,
+   "sentinel": true
+  },
+  "wideA": {
+   "axes_realigned": true,
+   "cols": 181,
+   "injected_bad_cases_rejected": 5,
+   "n": 27,
+   "restart_equal": true,
+   "salt_swap_bijection": true,
+   "segment_by_score": true,
+   "sentinel": false
+  },
+  "wideB": {
+   "axes_realigned": true,
+   "cols": 180,
+   "injected_bad_cases_rejected": 5,
+   "n": 27,
+   "restart_equal": true,
+   "salt_swap_bijection": true,
+   "segment_by_score": true,
+   "sentinel": false
+  }
+ },
+ "asr": {
+  "broken_tail_recovered": true,
+  "pipelines": 3,
+  "rejects": 6,
+  "rows_each": 8,
+  "states": [
+   4,
+   3,
+   0
+  ]
+ },
+ "invariants": {
+  "actual_ap": 0.5,
+  "actual_f1": 0.666667,
+  "actual_precision": 0.5,
+  "choice_right": 8,
+  "dev_bestf": 0.6667,
+  "dev_p80_threshold": null,
+  "feature_retention": [
+   {
+    "all": 73,
+    "kept": 48,
+    "kept_tail": 11
+   },
+   {
+    "all": 81,
+    "kept": 56,
+    "kept_tail": 11
+   },
+   {
+    "all": 81,
+    "kept": 56,
+    "kept_tail": 11
+   },
+   {
+    "all": 89,
+    "kept": 64,
+    "kept_tail": 11
+   }
+  ],
+  "lesson_controls": 2,
+  "nonblank_invariant": true,
+  "peaks": {
+   "cut": 4.1,
+   "gap_frames": 23,
+   "independent": 5.02,
+   "synchronized": 3.2
+  },
+  "residual_can_reorder_unlike_scores": true,
+  "suffix_gain": 0.1,
+  "train_p90_threshold": null
+ },
+ "script": "15522cff48809e07fb3886583c2d58b6ba5bcee528a73ec53e4648ae50ff019c",
+ "sources": {
+  "calibrate8": "907016705367ba9ff06bc73e0d15d4d0b050fab435f2c8a3d2efa2c12ca388b8",
+  "choice8": "df35c75327d2b098a27d33ccfb235f046cc0f1ae46ebfba24f7af84602e35073",
+  "evidence8": "516e4f2a4b069e5ed263e4f4054936570d12ad3fe0359697c0b451a7c0c02274",
+  "hearddev8": "383d4c105560b5335a8096a5605efcd00ee7dcf6fdcd2f006a3f66f3cb030c11",
+  "hearmetrics8": "3b6b9c1ba54233bbf0890493008306eb3b83888a16d20b55f97edd88b1ccbc0f",
+  "lesson8": "d6fb0ad2f8304009bffab3b0f29ce8fe7adf5e17f6fc894a1d24d7f54ee6034f",
+  "rules8": "8f6e9578bf2f983ff61233886d0f1bdb8475b9b637c023c4b1f7cb7ab941ecee",
+  "run8": "279990abb684db3539e542819d9506159a5036f80bb1b1e04547443f692c27ce",
+  "score8": "b8b16203f8a9e3d22a3e4d74c43f6bd1e0ce34af729b33c2f93117ad13ae0ba9",
+  "sensors8": "d4e5608ffe8549e677cdc39b51c6f6cd104b1523d74a0978f8acff978a4ed92d",
+  "sonar8": "2b496bbe35687f117978a7005e712ccfab8bec688ba526ed31a6d0c40aee4db5",
+  "sound8": "e07a0eb25641313abcfc2724e0502c6f3c6fb844e7bc64a18e23746c261354ca",
+  "widemetrics8": "47bf646a50e840fc15656dd9b95f917432b97d8ad5656629ae8a3fd87a3b4ec0"
+ }
+}

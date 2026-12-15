@@ -1,0 +1,149 @@
+{
+ "checks": {
+  "archive_texts": 74656,
+  "contain6": 0,
+  "crossed": 0,
+  "f1_history": 1085,
+  "near80": 0,
+  "panel_collisions": 0,
+  "records": 1085
+ },
+ "matching": {
+  "edges": 611,
+  "left": 450,
+  "matching_upper": 385,
+  "right": 495
+ },
+ "parts": {
+  "wideA": {
+   "duration_ratio": [
+    0.7135,
+    0.9404,
+    1.0,
+    1.041,
+    1.1352
+   ],
+   "episodes": {
+    "boundary_unknown": 116,
+    "contextual_change": 116,
+    "cut": 179,
+    "dictionary": 12,
+    "first": 181,
+    "length2": 37,
+    "length3": 80,
+    "length4plus": 64,
+    "matched_id": 156,
+    "more": 0,
+    "new_sent6": 179,
+    "original": 2,
+    "query_under6": 2,
+    "shared_one": 65,
+    "terms_bounded": 65,
+    "terms_ordinary": 7,
+    "terms_single": 8
+   },
+   "first": {
+    "boundary_unknown": 116,
+    "contextual_change": 116,
+    "cut": 179,
+    "dictionary": 12,
+    "first": 181,
+    "length2": 37,
+    "length3": 80,
+    "length4plus": 64,
+    "matched_id": 156,
+    "more": 0,
+    "new_sent6": 179,
+    "original": 2,
+    "query_under6": 2,
+    "shared_one": 65,
+    "terms_bounded": 65,
+    "terms_ordinary": 7,
+    "terms_single": 8
+   },
+   "length_ratio": [
+    0.6857,
+    0.8667,
+    1.0,
+    1.0741,
+    1.1875
+   ],
+   "pairs": 181,
+   "terms": 181,
+   "tokens": {
+    "multi_multi": 57,
+    "multi_partial": 17,
+    "one_one": 8,
+    "partial_multi": 6,
+    "partial_one": 2,
+    "partial_partial": 91
+   }
+  },
+  "wideB": {
+   "duration_ratio": [
+    0.7457,
+    0.9499,
+    1.0,
+    1.04,
+    1.1038
+   ],
+   "episodes": {
+    "boundary_unknown": 116,
+    "contextual_change": 110,
+    "cut": 180,
+    "dictionary": 12,
+    "first": 180,
+    "length2": 39,
+    "length3": 77,
+    "length4plus": 65,
+    "matched_id": 160,
+    "more": 1,
+    "new_sent6": 181,
+    "original": 1,
+    "query_under6": 0,
+    "shared_one": 71,
+    "terms_bounded": 65,
+    "terms_ordinary": 7,
+    "terms_single": 7
+   },
+   "first": {
+    "boundary_unknown": 116,
+    "contextual_change": 109,
+    "cut": 179,
+    "dictionary": 12,
+    "first": 180,
+    "length2": 39,
+    "length3": 77,
+    "length4plus": 64,
+    "matched_id": 159,
+    "more": 0,
+    "new_sent6": 180,
+    "original": 1,
+    "query_under6": 0,
+    "shared_one": 71,
+    "terms_bounded": 64,
+    "terms_ordinary": 7,
+    "terms_single": 7
+   },
+   "length_ratio": [
+    0.5517,
+    0.8846,
+    1.0,
+    1.0909,
+    2.0
+   ],
+   "pairs": 181,
+   "terms": 180,
+   "tokens": {
+    "multi_multi": 58,
+    "multi_partial": 15,
+    "one_one": 7,
+    "one_partial": 1,
+    "partial_multi": 9,
+    "partial_one": 2,
+    "partial_partial": 89
+   }
+  }
+ },
+ "strata": "272d5fe363a67173a53f00f2202ca31865c80f0429332e45a3e678b76cd958ff"
+}

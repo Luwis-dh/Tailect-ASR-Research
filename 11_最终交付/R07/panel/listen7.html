@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; media-src data:; script-src 'unsafe-inline'"><title>天台话 · 先听再判断</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2e9;color:#122f31;font:16px/1.62 system-ui,"Microsoft YaHei",sans-serif}main{margin:auto;max-width:846px;padding:25px clamp(14px,3.2vw,35px)}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}small{font-size:14px;color:#436260}h1{font-size:clamp(25px,5vw,35px);letter-spacing:.03em;line-height:1.35;margin:21px 0 10px}h2{font-size:18px;margin:0 0 10px}p{margin:8px 0}button,select,textarea{font:inherit;border:1px solid #b3c8bb;background:white;border-radius:10px;padding:8px 12px;color:#133d3a;max-width:100%}button:hover,button:focus,select:focus,textarea:focus{outline:2px solid #d6904b}button:disabled{opacity:.45;outline:none}button.strong{background:#14564f;color:#fff;border-color:#14564f}button{cursor:pointer}textarea{width:100%;min-height:68px;resize:vertical}article{margin:19px 0;background:#fffefa;border:1px solid #dbdfd5;border-radius:16px;padding:18px}audio{display:block;width:100%;margin:9px 0 19px}progress{width:100%;height:7px;margin:15px 0;accent-color:#287366}strong{color:#aa531a}#answer{border-left:5px solid #d39257}#reference{font-size:18px}footer{font-size:14px;color:#526a67;margin:23px auto}.sub{color:#1c665f}button,select{min-height:43px}#guess{margin:5px 0 12px}#status{color:#886039;font-weight:600}
+</style><main>
+<header><b>天台话 · R07</b><label>跳到 <select id="where"></select></label></header>
+<h1>这句话里，真说了这个词吗？</h1>
+<small>先独立听一句，再对照教词原声。尽量分清“声音像”和“意思对得上”。</small>
+<progress id="bar" value="0" max="24"></progress>
+<div class="row"><b id="num"></b><label>回放速度 <select id="rate"><option value=".7">0.7 倍</option><option value=".85">0.85 倍</option><option value="1" selected>原速</option><option value="1.2">1.2 倍</option></select></label></div>
+<article>
+<h2>① 句子原声</h2><audio id="utterance" controls preload="metadata"></audio>
+<h2>② 登记时的单条录音</h2><audio id="word" controls preload="metadata"></audio>
+<label for="guess">你的判断</label><br><select id="guess"><option>还没判断</option><option>声音和意思都相符</option><option>意思相近，读音不同</option><option>声音相似，意思不同</option><option>两者都不符合</option><option>听不清或拿不准</option></select>
+<textarea id="memo" placeholder="可记下听到的说法，或者写下不同解释" aria-label="备注"></textarea>
+<div id="vote" hidden><p class="sub">哪份识别更符合原话？</p><p id="A"></p><p id="B"></p><select id="choice" aria-label="译文判断"><option>暂不选</option><option>A 更好</option><option>B 更好</option><option>都说得通</option><option>都有问题</option><option>听不清</option></select></div>
+<div class="row"><button id="show" class="strong">揭示对照</button><span id="status" aria-live="polite"></span></div>
+</article>
+<article id="answer" hidden><h2 id="chosen"></h2><p id="reference"></p><p id="identity"></p><p id="cause"></p><p class="sub" id="review"></p><small>题稿可能是普通话转述。独立粗听是模型的主观记录，不能当作母语者定音或纠正题稿的依据。</small></article>
+<nav><button id="back">上一组</button><button id="export">导出我的判断</button><button id="forward">下一组</button></nav>
+<footer>本页离线运行，录音仅供授权自查。判断保存在当前页面中，关闭前可导出文字记录。不要公开分发本页或录音。</footer>
+</main>
+<script>
+const data=__DATA__, $=k=>document.getElementById(k), fields=['guess','memo','choice'], state=data.map(z=>({number:z.number,guess:'还没判断',memo:'',choice:'暂不选',stage:0}));let ix=0;
+const sound=['utterance','word'];
+const txt=(k,v)=>$(k).textContent=v;
+data.forEach(z=>$('where').add(new Option(z.number,z.number)));
+function remember(){fields.forEach(k=>state[ix][k]=$(k).value);txt('status','已判断 '+state.filter(s=>s.guess!=='还没判断').length+' / '+data.length)}
+fields.forEach(k=>$(k).oninput=remember);
+function rate(){sound.forEach(k=>$(k).playbackRate=Number($('rate').value))}
+sound.forEach(k=>{$(k).onplay=()=>{rate();sound.forEach(s=>{if(s!==k)$(s).pause()})}});
+$('rate').onchange=rate;
+function reveal(){const z=data[ix],step=state[ix].stage,ab=!!z.ab;
+$('vote').hidden=!ab||!step;$('answer').hidden=step<2;
+txt('show',step===2?'重新盲听':ab&&!step?'盲比两稿':'揭示对照');
+txt('A',ab&&step?'A　'+(z.ab[0].text||'（空白）'):'');txt('B',ab&&step?'B　'+(z.ab[1].text||'（空白）'):'');
+txt('identity',step===2&&ab?'A 为 '+z.ab[0].name+'，B 为 '+z.ab[1].name:'');
+txt('chosen',step===2?'登记词「'+z.term+'」 · '+z.source:'');
+txt('reference',step===2?'题稿　'+z.ref:'');txt('cause',step===2?z.note:'');txt('review',step===2?'独立粗听　'+z.ear:'')}
+function load(i){ix=i;const z=data[ix];$('where').selectedIndex=ix;txt('num','第 '+(ix+1)+' 组，共 '+data.length+' 组');$('bar').value=ix+1;$('back').disabled=ix===0;$('forward').disabled=ix===data.length-1;fields.forEach(k=>$(k).value=state[ix][k]);sound.forEach(k=>{$(k).src='data:audio/wav;base64,'+z[k]});rate();reveal();remember()}
+$('show').onclick=()=>{let s=state[ix];s.stage=s.stage===2?0:!s.stage&&data[ix].ab?1:2;reveal()};
+$('back').onclick=()=>load(ix-1);$('forward').onclick=()=>load(ix+1);$('where').onchange=()=>load($('where').selectedIndex);
+$('export').onclick=()=>{remember();const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(state.map((s,j)=>({...s,order:data[j].ab?.map(x=>x.name)})),null,2)],{type:'application/json'}));a.href=url;a.download='R07-听辨记录.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+load(0);
+</script></html>

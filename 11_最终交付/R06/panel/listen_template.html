@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';media-src data:;style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>天台话 R06｜先听，再比对</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f1ea;color:#142e2c;font:17px/1.72 system-ui,"Microsoft YaHei",sans-serif}main{max-width:780px;margin:30px auto;padding:0 18px 40px}
+header,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}header{color:#754427;font-size:14px;letter-spacing:.11em}h1{font-size:clamp(25px,4vw,38px);font-family:serif;line-height:1.3;margin:18px 0}h2{font-size:16px;color:#16554c}p{margin:12px 0}section{background:white;border:1px solid #d6dfda;border-radius:18px;margin:20px 0;padding:clamp(14px,3vw,28px)}
+button,textarea,select{font:inherit;color:inherit;background:white;border:1px solid #9db3ac;border-radius:8px;padding:8px 13px;max-width:100%}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}.main{background:#135848;color:white;border-color:#135848}
+nav{font-size:15px}audio,textarea{display:block;width:100%;margin:16px 0}audio{height:46px}textarea{resize:vertical;min-height:92px}
+small,.sub{font-size:14px;color:#4c6865}.pair{background:#f0f5f3;border-radius:10px;padding:14px 20px;margin:10px 0}.pair p{white-space:pre-line;overflow-wrap:anywhere}
+#answer{border-top:1px dashed #bdc8c1;margin-top:20px}#name{font-weight:700;color:#91572e}#ans{padding-left:14px;border-left:4px solid #c69a6d}summary{cursor:pointer}
+</style>
+<main><header>TAILECT · R06 <span>本地私用 / 原声核听</span></header>
+<h1>这句天台话里，谁把意思说对了？</h1>
+<p>先听原话，记下你听到的词和意思。再看打乱顺序的两份译文，最后核对版本与参考稿。两份译文也可能都错。</p>
+<section>
+<nav><button id="prev">上一句</button><strong id="count"></strong><button id="next">下一句</button></nav>
+<audio id="sound" controls preload="auto"></audio>
+<label for="memo">我的听记</label>
+<textarea id="memo" placeholder="例如听到的近音、前后文、人物关系和动作。"></textarea>
+<button class="main" id="compare">对照两份译文</button>
+<div id="choice" hidden>
+<div class="pair"><strong>甲</strong><p id="a"></p></div>
+<div class="pair"><strong>乙</strong><p id="b"></p></div>
+<div class="bar"><select id="decision" aria-label="哪个更贴切"><option>暂不判断</option><option>甲更贴切</option><option>乙更贴切</option><option>都合适</option><option>两份都错</option><option>听不清</option></select>
+<button id="reveal" class="main">核对原稿与版本</button></div>
+</div>
+<div id="answer" hidden><h2 id="name"></h2><p id="ans"></p><p class="sub" id="suggestion"></p><small id="tag"></small></div>
+</section>
+<div class="bar"><small id="progress"></small><button id="save">下载听记</button></div>
+<p class="sub">关闭页面前请下载。仅保存选项和手填文字，不会自动训练、发送或保存到浏览器。</p>
+<details><summary>如何选择试听片段？</summary><p>本页挑选了称谓、问法、食物与物品等短句，有些录音有混说或口头停顿。选句时没有查看候选版本输出。已有的组织朗读、录音和地方素材并不等同于陌生人的连续交谈。参考稿及近音听记也会出错，听记中的拼音只表示声音印象。每句话单独打乱甲乙位置。请勿转发私人原声。</p></details></main>
+<script>
+const cases=__PACK__, $=x=>document.getElementById(x),saved=cases.map(z=>({id:z.id,memo:'',decision:0,pair:z.names,stage:0}));let j=0;
+function update(){
+ const n=saved[j];$('choice').hidden=n.stage<1;$('answer').hidden=n.stage<2;
+ $('compare').textContent=n.stage?'收起译文':'对照两份译文';$('reveal').textContent=n.stage===2?'收起答案':'核对原稿与版本';
+ $('progress').textContent='已写听记 '+saved.filter(n=>n.memo.trim()).length+' 句　已判断 '+saved.filter(n=>n.decision).length+' 句';
+}
+function show(){
+ const z=cases[j],n=saved[j]; $('sound').pause();$('sound').src='data:audio/wav;base64,'+z.wav;
+ $('count').textContent='B'+String(j+1).padStart(2,'0')+'　'+(j+1)+' / '+cases.length; $('prev').disabled=j===0;$('next').disabled=j+1===cases.length;
+ $('memo').value=n.memo;$('decision').selectedIndex=n.decision;
+ $('a').textContent=z.text[0]||'（空稿）';$('b').textContent=z.text[1]||'（空稿）';$('name').textContent='甲 · '+z.names[0]+'　乙 · '+z.names[1];
+ $('ans').textContent='参考稿　'+z.ref; $('suggestion').textContent='重点核对“'+z.word+'”及其前后文。初次听感近 '+z.rough+'。';
+ $('tag').textContent='来源 '+z.source+'　编号 '+z.id;update()
+}
+$('memo').oninput=()=>{saved[j].memo=$('memo').value;update()};$('decision').onchange=()=>{saved[j].decision=$('decision').selectedIndex;update()};
+$('prev').onclick=()=>{j--;show()};$('next').onclick=()=>{j++;show()};
+$('compare').onclick=()=>{saved[j].stage=saved[j].stage?0:1;update()};
+$('reveal').onclick=()=>{saved[j].stage=saved[j].stage===2?1:2;update()};
+$('save').onclick=()=>{let a=document.createElement('a');const data=saved.map(n=>({...n,answer:$('decision').options[n.decision].textContent}));a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='天台话_R06_试听记录.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+show()
+</script></html>

@@ -1,0 +1,154 @@
+{
+  "header": {
+    "team": [
+      "声学 · 已见短词跨语境对齐",
+      "前文干预 · 前句出错会否让模型漏掉下一句",
+      "独立核验 · 重试来源和恢复过程",
+      "听辨 · 自愿反馈，仅用于开发"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "第一阶段见上。第二阶段开发 487 条，F1 和 V5.1 原流程分别删除 348 和 358 字。对稿差异仍须听辨。"
+  },
+  "wait": [
+    "R03_Q23",
+    "R03_A02pre",
+    "R03_AlignCount",
+    "R03_H01pre"
+  ],
+  "stages": [
+    {
+      "job": "R03_H01",
+      "run": "R03_H01",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 前句出错后的完整性干预",
+      "count": "训练内最多 1024 对，后续判据已登记",
+      "issue": "自动干预只用于诊断，合成接缝不等于真实对话",
+      "next": "核对相同前文和静音对照",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_h01.py"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "r3_censor_audit.py",
+        "r3_c6probe.py",
+        "r3_h01.py",
+        "r3_retention.py",
+        "contract.py"
+      ],
+      "needs": [
+        "R03_H01pre"
+      ],
+      "require": [
+        "runs/R03_H01/summary.json"
+      ],
+      "progress": "runs/R03_H01/progress.json"
+    },
+    {
+      "job": "R03_A02",
+      "run": "R03_A02",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 短词声音和长句对应位置",
+      "count": "已见词最多 128 种，每种三对正负长句",
+      "issue": "仅检验声音的顺序线索，不能外推到没见过的词",
+      "next": "前文和词义证据分别判读",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_align_describe.py"
+      ],
+      "scripts": [
+        "r3_order_count.py",
+        "r3_order_probe.py",
+        "r3_align_count.py",
+        "r3_align_describe.py"
+      ],
+      "needs": [
+        "R03_A02pre",
+        "R03_AlignCount"
+      ],
+      "require": [
+        "runs/R03_A02/summary.json"
+      ]
+    }
+  ],
+  "hashes": {
+    "r3_cand4.py": "bb73ccd7d09c5f4275a358fa747cd6150c0babea68a8fca01ce7cbf7e78ca837",
+    "r3_split.py": "14e07a5acd67c3cc85002c8ded2de7da514f8720a89796146f52bfcc13672e7f",
+    "r3_uncertainty.py": "71b9a5d16a18c4d6b39093cd34cd62c46565e6b6662ead5952505f8ae38f1039",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_reviewengine.py": "c4e60d35a1ce395b958c4321a8f46347cd96a2703ee2b8ad3947710afcfb691a",
+    "r3_stream.py": "ddb48754daa3353fa2800b5c6135b3a6d589f5932262a31a13aac51192f94297",
+    "r3_train.py": "aa98d4bb1be9165db89dac84f9ba9af7366dc9375cb0ece8d167e3955e7b9ef5",
+    "r3_pairs.py": "113b091e0376a64fedc5a8afb93d2e8b037e039abe4c3a433982872b8fa42846",
+    "r3_censor_audit.py": "078ae9454ec32fac92e4ad7a6fe2b66e2044aa2f13522f0ffa8a63748a47b9f3",
+    "r3_c6probe.py": "37c6e1224bf3dfec047be0f37e7266c916e20f35f50c1435560df9f932e54657",
+    "r3_h01.py": "362051420ff9283657eea59420899e7572c7dc961c5336f325c1fb2c14dfd034",
+    "r3_retention.py": "a3e855c7cbbc23f0b1ccbb32ac4c16e8656983abd969ba4b269f1a7942021690",
+    "contract.py": "0d281e2a53887ba884489f5dc85d6d716bb951f6ad26d59938551074212d092c",
+    "r3_order_count.py": "80aada8999697886c52d12d5b45d29aa8643c154c653257cb2e80d3317c127df",
+    "r3_order_probe.py": "da69116d29c28ce50da714b93bb7757b6951855be88eb5386113226f8549a946",
+    "r3_align_count.py": "9309892b16d1f35edc27d796642803319960a1817a67fab14543c27ab283616a",
+    "r3_align_describe.py": "701296ce0f35dd42ba0e705de371c9a7eb45c088fa40691aa4cfd5c591e49e3a",
+    "r3_pipeline2.py": "c4c28f55963d26833b1fdd3556529188b7f62b7b1bf183b75091bd030c68900a"
+  }
+}

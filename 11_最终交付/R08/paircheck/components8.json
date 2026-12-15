@@ -1,0 +1,213 @@
+{
+ "result": {
+  "cold": {
+   "components": [
+    2
+   ],
+   "diagnostics": {
+    "dict_both": 0,
+    "digits": 0,
+    "end": 0,
+    "samePY": 0,
+    "same_query_group_possible": 0,
+    "signed": 0,
+    "start": 1,
+    "unknownAcoustic": 1
+   },
+   "maximum": {
+    "word": {
+     "size": 1,
+     "ties": 1
+    },
+    "word_query": {
+     "size": 1,
+     "ties": 1
+    }
+   },
+   "models": {
+    "gridB": {
+     "word": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "single": 0.25
+     },
+     "word_query": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "single": 0.25
+     }
+    },
+    "r07": {
+     "word": {
+      "high": 0.25,
+      "low": 0.25,
+      "mean": 0.25,
+      "single": 0.625
+     },
+     "word_query": {
+      "high": 0.25,
+      "low": 0.25,
+      "mean": 0.25,
+      "single": 0.625
+     }
+    },
+    "soundBlind": {
+     "word": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "single": 0.25
+     },
+     "word_query": {
+      "high": 0.0,
+      "low": 0.0,
+      "mean": 0.0,
+      "single": 0.25
+     }
+    },
+    "soundThin": {
+     "word": {
+      "high": 0.5,
+      "low": 0.5,
+      "mean": 0.5,
+      "single": 0.75
+     },
+     "word_query": {
+      "high": 0.5,
+      "low": 0.5,
+      "mean": 0.5,
+      "single": 0.75
+     }
+    }
+   },
+   "n": 1
+  },
+  "proxy": {
+   "components": [
+    5,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "diagnostics": {
+    "between": 4,
+    "dict_both": 2,
+    "digits": 0,
+    "end": 2,
+    "far": 10,
+    "near": 3,
+    "samePY": 0,
+    "same_demo_group": 0,
+    "same_query_group_possible": 3,
+    "signed": 0,
+    "start": 16,
+    "unknownAcoustic": 2
+   },
+   "maximum": {
+    "word": {
+     "size": 9,
+     "ties": 45
+    },
+    "word_query": {
+     "size": 8,
+     "ties": 27
+    },
+    "word_query_voice": {
+     "size": 5,
+     "ties": 1
+    }
+   },
+   "models": {
+    "gridB": {
+     "word": {
+      "high": 0.5954415954415955,
+      "low": 0.5054945054945055,
+      "mean": 0.5644892144892144,
+      "single": 0.782244607244607
+     },
+     "word_query": {
+      "high": 0.5833333333333334,
+      "low": 0.5,
+      "mean": 0.5429766992266993,
+      "single": 0.7714883496133497
+     },
+     "word_query_voice": {
+      "high": 0.5333333333333334,
+      "low": 0.5333333333333334,
+      "mean": 0.5333333333333334,
+      "single": 0.7666666666666667
+     }
+    },
+    "r07": {
+     "word": {
+      "high": 0.432895387440842,
+      "low": 0.2940064985519531,
+      "mean": 0.34744565199110655,
+      "single": 0.6140350390350391
+     },
+     "word_query": {
+      "high": 0.4581611570247934,
+      "low": 0.29950731087094723,
+      "mean": 0.3638006564142927,
+      "single": 0.6147515678765679
+     },
+     "word_query_voice": {
+      "high": 0.4,
+      "low": 0.4,
+      "mean": 0.4,
+      "single": 0.6
+     }
+    },
+    "soundBlind": {
+     "word": {
+      "high": 0.6326081326081325,
+      "low": 0.502978502978503,
+      "mean": 0.5961001961001962,
+      "single": 0.7887908387908386
+     },
+     "word_query": {
+      "high": 0.615530303030303,
+      "low": 0.5241841491841492,
+      "mean": 0.5781117031117031,
+      "single": 0.7786391848891848
+     },
+     "word_query_voice": {
+      "high": 0.5666666666666667,
+      "low": 0.5666666666666667,
+      "mean": 0.5666666666666667,
+      "single": 0.7666666666666666
+     }
+    },
+    "soundThin": {
+     "word": {
+      "high": 0.6310541310541311,
+      "low": 0.5014245014245015,
+      "mean": 0.5769536019536019,
+      "single": 0.7792175417175417
+     },
+     "word_query": {
+      "high": 0.5863095238095238,
+      "low": 0.4583333333333333,
+      "mean": 0.5275234025234026,
+      "single": 0.7533450345950344
+     },
+     "word_query_voice": {
+      "high": 0.5666666666666667,
+      "low": 0.5666666666666667,
+      "mean": 0.5666666666666667,
+      "single": 0.7666666666666666
+     }
+    }
+   },
+   "n": 19
+  }
+ },
+ "scored": "3f399bf21c267b29e7f8ebef6898c8cd94171d582c69834f1e2518586185fd34",
+ "source": "5960b6842f8ce8117e64a6cf2a59c53d347dff5210380f5f7a25c1c456311617"
+}

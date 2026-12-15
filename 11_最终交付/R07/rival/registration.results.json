@@ -1,0 +1,2852 @@
+{
+ "field": {
+  "rows": 178,
+  "words": 7,
+  "positives": 88,
+  "absent": 1128,
+  "trap_n": 56,
+  "n_by_word": {
+   "零钱": 7,
+   "爷爷": 12,
+   "奶奶": 13,
+   "妻子": 54,
+   "婆婆": 0,
+   "公公": 0,
+   "糍粑": 2
+  },
+  "models": {
+   "V51": {
+    "missed": 33,
+    "present": 55,
+    "ranks": {
+     "raw": {
+      "top1": 33,
+      "miss_top1": 12,
+      "ap": 0.18841,
+      "apmiss": 0.09537
+     },
+     "plain": {
+      "top1": 72,
+      "miss_top1": 24,
+      "ap": 0.58411,
+      "apmiss": 0.43223
+     },
+     "anonymous": {
+      "top1": 13,
+      "miss_top1": 4,
+      "ap": 0.15744,
+      "apmiss": 0.06351
+     },
+     "joint": {
+      "top1": 35,
+      "miss_top1": 13,
+      "ap": 0.29928,
+      "apmiss": 0.25172
+     },
+     "blind": {
+      "top1": 31,
+      "miss_top1": 8,
+      "ap": 0.19597,
+      "apmiss": 0.081
+     },
+     "soft": {
+      "top1": 32,
+      "miss_top1": 8,
+      "ap": 0.19805,
+      "apmiss": 0.08302
+     },
+     "agreed": {
+      "top1": 37,
+      "miss_top1": 13,
+      "ap": 0.25293,
+      "apmiss": 0.14172
+     },
+     "guard": {
+      "top1": 39,
+      "miss_top1": 11,
+      "ap": 0.21326,
+      "apmiss": 0.12045
+     }
+    },
+    "points": {
+     "raw60": {
+      "total": 31,
+      "true": 4,
+      "false": 25,
+      "unknown": 2,
+      "new_hits": 3,
+      "new_fp": 25,
+      "rows_added_fp": 23,
+      "trap_fp": 16,
+      "new_trap_fp": 16,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 10
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 1
+       },
+       "奶奶": {
+        "added": 1,
+        "fp": 1
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 1
+       },
+       "公公": {
+        "added": 0,
+        "fp": 12
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "anonymous2": {
+      "total": 18,
+      "true": 3,
+      "false": 13,
+      "unknown": 2,
+      "new_hits": 2,
+      "new_fp": 13,
+      "rows_added_fp": 13,
+      "trap_fp": 8,
+      "new_trap_fp": 8,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 11
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 2
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "blind0": {
+      "total": 30,
+      "true": 3,
+      "false": 25,
+      "unknown": 2,
+      "new_hits": 2,
+      "new_fp": 25,
+      "rows_added_fp": 25,
+      "trap_fp": 16,
+      "new_trap_fp": 16,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 11
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 14
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "blind2": {
+      "total": 23,
+      "true": 3,
+      "false": 18,
+      "unknown": 2,
+      "new_hits": 2,
+      "new_fp": 18,
+      "rows_added_fp": 18,
+      "trap_fp": 14,
+      "new_trap_fp": 14,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 9
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 9
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "joint0": {
+      "total": 6,
+      "true": 4,
+      "false": 2,
+      "unknown": 0,
+      "new_hits": 3,
+      "new_fp": 2,
+      "rows_added_fp": 2,
+      "trap_fp": 1,
+      "new_trap_fp": 1,
+      "perword": {
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 2,
+        "fp": 2
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "joint2": {
+      "total": 0,
+      "true": 0,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "零钱": {
+        "added": 0,
+        "fp": 0
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "agreed0": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 1,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "guard0": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 1,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "soft0": {
+      "total": 30,
+      "true": 3,
+      "false": 25,
+      "unknown": 2,
+      "new_hits": 2,
+      "new_fp": 25,
+      "rows_added_fp": 25,
+      "trap_fp": 16,
+      "new_trap_fp": 16,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 11
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 14
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "soft2": {
+      "total": 23,
+      "true": 3,
+      "false": 18,
+      "unknown": 2,
+      "new_hits": 2,
+      "new_fp": 18,
+      "rows_added_fp": 18,
+      "trap_fp": 14,
+      "new_trap_fp": 14,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 9
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 9
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     }
+    }
+   },
+   "R07": {
+    "missed": 28,
+    "present": 60,
+    "ranks": {
+     "raw": {
+      "top1": 33,
+      "miss_top1": 11,
+      "ap": 0.18841,
+      "apmiss": 0.07878
+     },
+     "plain": {
+      "top1": 72,
+      "miss_top1": 21,
+      "ap": 0.58411,
+      "apmiss": 0.34182
+     },
+     "anonymous": {
+      "top1": 13,
+      "miss_top1": 4,
+      "ap": 0.15744,
+      "apmiss": 0.05946
+     },
+     "joint": {
+      "top1": 35,
+      "miss_top1": 10,
+      "ap": 0.29928,
+      "apmiss": 0.19924
+     },
+     "blind": {
+      "top1": 31,
+      "miss_top1": 7,
+      "ap": 0.19597,
+      "apmiss": 0.07173
+     },
+     "soft": {
+      "top1": 32,
+      "miss_top1": 7,
+      "ap": 0.19805,
+      "apmiss": 0.07423
+     },
+     "agreed": {
+      "top1": 37,
+      "miss_top1": 12,
+      "ap": 0.25293,
+      "apmiss": 0.1324
+     },
+     "guard": {
+      "top1": 39,
+      "miss_top1": 10,
+      "ap": 0.21326,
+      "apmiss": 0.11581
+     }
+    },
+    "points": {
+     "raw60": {
+      "total": 31,
+      "true": 4,
+      "false": 25,
+      "unknown": 2,
+      "new_hits": 3,
+      "new_fp": 24,
+      "rows_added_fp": 23,
+      "trap_fp": 16,
+      "new_trap_fp": 15,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 10
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 1
+       },
+       "奶奶": {
+        "added": 1,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 1
+       },
+       "公公": {
+        "added": 0,
+        "fp": 12
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "anonymous2": {
+      "total": 18,
+      "true": 3,
+      "false": 13,
+      "unknown": 2,
+      "new_hits": 2,
+      "new_fp": 13,
+      "rows_added_fp": 13,
+      "trap_fp": 8,
+      "new_trap_fp": 8,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 11
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 2
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "blind0": {
+      "total": 30,
+      "true": 3,
+      "false": 25,
+      "unknown": 2,
+      "new_hits": 2,
+      "new_fp": 25,
+      "rows_added_fp": 25,
+      "trap_fp": 16,
+      "new_trap_fp": 16,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 11
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 14
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "blind2": {
+      "total": 23,
+      "true": 3,
+      "false": 18,
+      "unknown": 2,
+      "new_hits": 2,
+      "new_fp": 18,
+      "rows_added_fp": 18,
+      "trap_fp": 14,
+      "new_trap_fp": 14,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 9
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 9
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "joint0": {
+      "total": 6,
+      "true": 4,
+      "false": 2,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 1,
+      "rows_added_fp": 1,
+      "trap_fp": 1,
+      "new_trap_fp": 0,
+      "perword": {
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 1,
+        "fp": 1
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "joint2": {
+      "total": 0,
+      "true": 0,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "零钱": {
+        "added": 0,
+        "fp": 0
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "agreed0": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 1,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "guard0": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 1,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "soft0": {
+      "total": 30,
+      "true": 3,
+      "false": 25,
+      "unknown": 2,
+      "new_hits": 2,
+      "new_fp": 25,
+      "rows_added_fp": 25,
+      "trap_fp": 16,
+      "new_trap_fp": 16,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 11
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 14
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "soft2": {
+      "total": 23,
+      "true": 3,
+      "false": 18,
+      "unknown": 2,
+      "new_hits": 2,
+      "new_fp": 18,
+      "rows_added_fp": 18,
+      "trap_fp": 14,
+      "new_trap_fp": 14,
+      "perword": {
+       "零钱": {
+        "added": 2,
+        "fp": 9
+       },
+       "爷爷": {
+        "added": 0,
+        "fp": 0
+       },
+       "奶奶": {
+        "added": 0,
+        "fp": 0
+       },
+       "妻子": {
+        "added": 0,
+        "fp": 0
+       },
+       "婆婆": {
+        "added": 0,
+        "fp": 0
+       },
+       "公公": {
+        "added": 0,
+        "fp": 9
+       },
+       "糍粑": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "cold": {
+  "rows": 250,
+  "words": 10,
+  "positives": 50,
+  "absent": 2450,
+  "trap_n": 150,
+  "n_by_word": {
+   "不认识": 29,
+   "乌鸦": 2,
+   "亲嘴": 1,
+   "柚子": 4,
+   "柳树": 1,
+   "棚": 6,
+   "盖子": 1,
+   "绿豆": 3,
+   "芋头": 1,
+   "衬衫": 2
+  },
+  "models": {
+   "V51": {
+    "missed": 16,
+    "present": 34,
+    "ranks": {
+     "raw": {
+      "top1": 30,
+      "miss_top1": 11,
+      "ap": 0.28168,
+      "apmiss": 0.10673
+     },
+     "plain": {
+      "top1": 11,
+      "miss_top1": 3,
+      "ap": 0.14187,
+      "apmiss": 0.02203
+     },
+     "anonymous": {
+      "top1": 10,
+      "miss_top1": 2,
+      "ap": 0.12338,
+      "apmiss": 0.01884
+     },
+     "joint": {
+      "top1": 31,
+      "miss_top1": 12,
+      "ap": 0.29379,
+      "apmiss": 0.05514
+     },
+     "blind": {
+      "top1": 24,
+      "miss_top1": 6,
+      "ap": 0.22109,
+      "apmiss": 0.08285
+     },
+     "soft": {
+      "top1": 24,
+      "miss_top1": 7,
+      "ap": 0.21929,
+      "apmiss": 0.08231
+     },
+     "agreed": {
+      "top1": 28,
+      "miss_top1": 11,
+      "ap": 0.231,
+      "apmiss": 0.03837
+     },
+     "guard": {
+      "top1": 31,
+      "miss_top1": 11,
+      "ap": 0.28143,
+      "apmiss": 0.06837
+     }
+    },
+    "points": {
+     "raw60": {
+      "total": 6,
+      "true": 6,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "anonymous2": {
+      "total": 1,
+      "true": 1,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "blind0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "blind2": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "joint0": {
+      "total": 5,
+      "true": 5,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "joint2": {
+      "total": 1,
+      "true": 1,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "agreed0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "guard0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "soft0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "soft2": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     }
+    }
+   },
+   "R07": {
+    "missed": 15,
+    "present": 35,
+    "ranks": {
+     "raw": {
+      "top1": 30,
+      "miss_top1": 10,
+      "ap": 0.28168,
+      "apmiss": 0.03637
+     },
+     "plain": {
+      "top1": 11,
+      "miss_top1": 3,
+      "ap": 0.14187,
+      "apmiss": 0.02217
+     },
+     "anonymous": {
+      "top1": 10,
+      "miss_top1": 1,
+      "ap": 0.12338,
+      "apmiss": 0.00916
+     },
+     "joint": {
+      "top1": 31,
+      "miss_top1": 11,
+      "ap": 0.29379,
+      "apmiss": 0.0462
+     },
+     "blind": {
+      "top1": 24,
+      "miss_top1": 5,
+      "ap": 0.22109,
+      "apmiss": 0.0177
+     },
+     "soft": {
+      "top1": 24,
+      "miss_top1": 6,
+      "ap": 0.21929,
+      "apmiss": 0.01729
+     },
+     "agreed": {
+      "top1": 28,
+      "miss_top1": 10,
+      "ap": 0.231,
+      "apmiss": 0.03106
+     },
+     "guard": {
+      "top1": 31,
+      "miss_top1": 10,
+      "ap": 0.28143,
+      "apmiss": 0.05346
+     }
+    },
+    "points": {
+     "raw60": {
+      "total": 6,
+      "true": 6,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "anonymous2": {
+      "total": 1,
+      "true": 1,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "blind0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "blind2": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "joint0": {
+      "total": 5,
+      "true": 5,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "joint2": {
+      "total": 1,
+      "true": 1,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "agreed0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "guard0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "soft0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "soft2": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "不认识": {
+        "added": 0,
+        "fp": 0
+       },
+       "乌鸦": {
+        "added": 0,
+        "fp": 0
+       },
+       "亲嘴": {
+        "added": 0,
+        "fp": 0
+       },
+       "柚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "柳树": {
+        "added": 0,
+        "fp": 0
+       },
+       "棚": {
+        "added": 0,
+        "fp": 0
+       },
+       "盖子": {
+        "added": 0,
+        "fp": 0
+       },
+       "绿豆": {
+        "added": 0,
+        "fp": 0
+       },
+       "芋头": {
+        "added": 0,
+        "fp": 0
+       },
+       "衬衫": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "coldold": {
+  "rows": 34,
+  "words": 4,
+  "positives": 34,
+  "absent": 102,
+  "trap_n": 0,
+  "n_by_word": {
+   "公公": 3,
+   "拉肚子": 4,
+   "肚子疼": 3,
+   "零钱": 24
+  },
+  "models": {
+   "V51": {
+    "missed": 6,
+    "present": 28,
+    "ranks": {
+     "raw": {
+      "top1": 21,
+      "miss_top1": 4,
+      "ap": 0.63114,
+      "apmiss": 0.41121
+     },
+     "plain": {
+      "top1": 32,
+      "miss_top1": 6,
+      "ap": 0.95982,
+      "apmiss": 0.74643
+     },
+     "anonymous": {
+      "top1": 28,
+      "miss_top1": 5,
+      "ap": 0.91148,
+      "apmiss": 0.79
+     },
+     "joint": {
+      "top1": 31,
+      "miss_top1": 5,
+      "ap": 0.90788,
+      "apmiss": 0.6082
+     },
+     "blind": {
+      "top1": 32,
+      "miss_top1": 5,
+      "ap": 0.85484,
+      "apmiss": 0.60098
+     },
+     "soft": {
+      "top1": 32,
+      "miss_top1": 5,
+      "ap": 0.85125,
+      "apmiss": 0.60098
+     },
+     "agreed": {
+      "top1": 30,
+      "miss_top1": 4,
+      "ap": 0.899,
+      "apmiss": 0.56251
+     },
+     "guard": {
+      "top1": 22,
+      "miss_top1": 4,
+      "ap": 0.68108,
+      "apmiss": 0.40841
+     }
+    },
+    "points": {
+     "raw60": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     },
+     "anonymous2": {
+      "total": 3,
+      "true": 3,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     },
+     "blind0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     },
+     "blind2": {
+      "total": 3,
+      "true": 3,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     },
+     "joint0": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 1,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       }
+      }
+     },
+     "joint2": {
+      "total": 0,
+      "true": 0,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "agreed0": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 1,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       }
+      }
+     },
+     "guard0": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 1,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       }
+      }
+     },
+     "soft0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     },
+     "soft2": {
+      "total": 3,
+      "true": 3,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     }
+    }
+   },
+   "R07": {
+    "missed": 6,
+    "present": 28,
+    "ranks": {
+     "raw": {
+      "top1": 21,
+      "miss_top1": 4,
+      "ap": 0.63114,
+      "apmiss": 0.41121
+     },
+     "plain": {
+      "top1": 32,
+      "miss_top1": 6,
+      "ap": 0.95982,
+      "apmiss": 0.74643
+     },
+     "anonymous": {
+      "top1": 28,
+      "miss_top1": 5,
+      "ap": 0.91148,
+      "apmiss": 0.79
+     },
+     "joint": {
+      "top1": 31,
+      "miss_top1": 5,
+      "ap": 0.90788,
+      "apmiss": 0.6082
+     },
+     "blind": {
+      "top1": 32,
+      "miss_top1": 5,
+      "ap": 0.85484,
+      "apmiss": 0.60098
+     },
+     "soft": {
+      "top1": 32,
+      "miss_top1": 5,
+      "ap": 0.85125,
+      "apmiss": 0.60098
+     },
+     "agreed": {
+      "top1": 30,
+      "miss_top1": 4,
+      "ap": 0.899,
+      "apmiss": 0.56251
+     },
+     "guard": {
+      "top1": 22,
+      "miss_top1": 4,
+      "ap": 0.68108,
+      "apmiss": 0.40841
+     }
+    },
+    "points": {
+     "raw60": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     },
+     "anonymous2": {
+      "total": 3,
+      "true": 3,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     },
+     "blind0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     },
+     "blind2": {
+      "total": 3,
+      "true": 3,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     },
+     "joint0": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 1,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       }
+      }
+     },
+     "joint2": {
+      "total": 0,
+      "true": 0,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 0,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 0,
+        "fp": 0
+       }
+      }
+     },
+     "agreed0": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 1,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       }
+      }
+     },
+     "guard0": {
+      "total": 2,
+      "true": 2,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 1,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 1,
+        "fp": 0
+       }
+      }
+     },
+     "soft0": {
+      "total": 4,
+      "true": 4,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     },
+     "soft2": {
+      "total": 3,
+      "true": 3,
+      "false": 0,
+      "unknown": 0,
+      "new_hits": 2,
+      "new_fp": 0,
+      "rows_added_fp": 0,
+      "trap_fp": 0,
+      "new_trap_fp": 0,
+      "perword": {
+       "公公": {
+        "added": 0,
+        "fp": 0
+       },
+       "拉肚子": {
+        "added": 0,
+        "fp": 0
+       },
+       "肚子疼": {
+        "added": 0,
+        "fp": 0
+       },
+       "零钱": {
+        "added": 2,
+        "fp": 0
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

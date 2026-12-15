@@ -1,0 +1,2121 @@
+{
+  "archive": "R03_repro_Single1_N11.tar.gz",
+  "sha256": "610d4d6a791a1a292c025f39c75ea493ed46937913c192515b81a6f911ae6d44",
+  "checked": 622,
+  "source_map": {
+    "r3_after.py": "05_训练代码与配置\\R03\\r3_after.py",
+    "r3_align_count.py": "05_训练代码与配置\\R03\\r3_align_count.py",
+    "r3_align_describe.py": "05_训练代码与配置\\R03\\r3_align_describe.py",
+    "r3_anchor.py": "05_训练代码与配置\\R03\\r3_anchor.py",
+    "r3_anchor2.py": "05_训练代码与配置\\R03\\r3_anchor2.py",
+    "r3_archive.py": "05_训练代码与配置\\R03\\r3_archive.py",
+    "r3_archive2.py": "05_训练代码与配置\\R03\\r3_archive2.py",
+    "r3_archive3.py": "05_训练代码与配置\\R03\\r3_archive3.py",
+    "r3_archive4.py": "05_训练代码与配置\\R03\\r3_archive4.py",
+    "r3_balance.py": "05_训练代码与配置\\R03\\r3_balance.py",
+    "r3_balance.sh": "05_训练代码与配置\\R03\\r3_balance.sh",
+    "r3_balance2.py": "05_训练代码与配置\\R03\\r3_balance2.py",
+    "r3_balance2.sh": "05_训练代码与配置\\R03\\r3_balance2.sh",
+    "r3_balresume.py": "05_训练代码与配置\\R03\\r3_balresume.py",
+    "r3_balresume.sh": "05_训练代码与配置\\R03\\r3_balresume.sh",
+    "r3_board.py": "05_训练代码与配置\\R03\\r3_board.py",
+    "r3_bpeaudit.py": "05_训练代码与配置\\R03\\r3_bpeaudit.py",
+    "r3_bundle.py": "05_训练代码与配置\\R03\\r3_bundle.py",
+    "r3_c6probe.py": "05_训练代码与配置\\R03\\r3_c6probe.py",
+    "r3_c6train.py": "05_训练代码与配置\\R03\\r3_c6train.py",
+    "r3_c6train.sh": "05_训练代码与配置\\R03\\r3_c6train.sh",
+    "r3_cand2.py": "05_训练代码与配置\\R03\\r3_cand2.py",
+    "r3_cand3.py": "05_训练代码与配置\\R03\\r3_cand3.py",
+    "r3_cand4.py": "05_训练代码与配置\\R03\\r3_cand4.py",
+    "r3_cand5.py": "05_训练代码与配置\\R03\\r3_cand5.py",
+    "r3_candidates.py": "05_训练代码与配置\\R03\\r3_candidates.py",
+    "r3_cards.py": "05_训练代码与配置\\R03\\r3_cards.py",
+    "r3_cards2.py": "05_训练代码与配置\\R03\\r3_cards2.py",
+    "r3_censor_audit.py": "05_训练代码与配置\\R03\\r3_censor_audit.py",
+    "r3_censored.py": "05_训练代码与配置\\R03\\r3_censored.py",
+    "r3_censored.sh": "05_训练代码与配置\\R03\\r3_censored.sh",
+    "r3_check_signal.py": "03_子Agent研究成果\\r3_check_signal.py",
+    "r3_compare.py": "05_训练代码与配置\\R03\\r3_compare.py",
+    "r3_complete.py": "05_训练代码与配置\\R03\\r3_complete.py",
+    "r3_consensus.py": "05_训练代码与配置\\R03\\r3_consensus.py",
+    "r3_cover.py": "05_训练代码与配置\\R03\\r3_cover.py",
+    "r3_cover.sh": "05_训练代码与配置\\R03\\r3_cover.sh",
+    "r3_coverage.py": "05_训练代码与配置\\R03\\r3_coverage.py",
+    "r3_cv02.py": "05_训练代码与配置\\R03\\r3_cv02.py",
+    "r3_dense.py": "05_训练代码与配置\\R03\\r3_dense.py",
+    "r3_dense.sh": "05_训练代码与配置\\R03\\r3_dense.sh",
+    "r3_dev.py": "05_训练代码与配置\\R03\\r3_dev.py",
+    "r3_dev_table.py": "05_训练代码与配置\\R03\\r3_dev_table.py",
+    "r3_domain.py": "05_训练代码与配置\\R03\\r3_domain.py",
+    "r3_dry.py": "05_训练代码与配置\\R03\\r3_dry.py",
+    "r3_e5close.py": "05_训练代码与配置\\R03\\r3_e5close.py",
+    "r3_epresume.py": "05_训练代码与配置\\R03\\r3_epresume.py",
+    "r3_epresume.sh": "05_训练代码与配置\\R03\\r3_epresume.sh",
+    "r3_eval2.py": "05_训练代码与配置\\R03\\r3_eval2.py",
+    "r3_eval3.py": "05_训练代码与配置\\R03\\r3_eval3.py",
+    "r3_eval4.py": "05_训练代码与配置\\R03\\r3_eval4.py",
+    "r3_eval5.py": "05_训练代码与配置\\R03\\r3_eval5.py",
+    "r3_export.py": "05_训练代码与配置\\R03\\r3_export.py",
+    "r3_export2.py": "05_训练代码与配置\\R03\\r3_export2.py",
+    "r3_export3.py": "05_训练代码与配置\\R03\\r3_export3.py",
+    "r3_export4.py": "05_训练代码与配置\\R03\\r3_export4.py",
+    "r3_export5.py": "05_训练代码与配置\\R03\\r3_export5.py",
+    "r3_export6.py": "05_训练代码与配置\\R03\\r3_export6.py",
+    "r3_exposure.py": "05_训练代码与配置\\R03\\r3_exposure.py",
+    "r3_exposure2.py": "05_训练代码与配置\\R03\\r3_exposure2.py",
+    "r3_exposure3.py": "05_训练代码与配置\\R03\\r3_exposure3.py",
+    "r3_gate.py": "05_训练代码与配置\\R03\\r3_gate.py",
+    "r3_h01.py": "05_训练代码与配置\\R03\\r3_h01.py",
+    "r3_hint.py": "05_训练代码与配置\\R03\\r3_hint.py",
+    "r3_idealcut.py": "05_训练代码与配置\\R03\\r3_idealcut.py",
+    "r3_length.py": "05_训练代码与配置\\R03\\r3_length.py",
+    "r3_lengthaudit.py": "05_训练代码与配置\\R03\\r3_lengthaudit.py",
+    "r3_lexaudit.py": "05_训练代码与配置\\R03\\r3_lexaudit.py",
+    "r3_lexproto.py": "05_训练代码与配置\\R03\\r3_lexproto.py",
+    "r3_lexproto_eval.py": "05_训练代码与配置\\R03\\r3_lexproto_eval.py",
+    "r3_lexproto_run.py": "05_训练代码与配置\\R03\\r3_lexproto_run.py",
+    "r3_listening.py": "05_训练代码与配置\\R03\\r3_listening.py",
+    "r3_local_listen3.py": "05_训练代码与配置\\R03\\r3_local_listen3.py",
+    "r3_marathon.py": "05_训练代码与配置\\R03\\r3_marathon.py",
+    "r3_marathon4.py": "05_训练代码与配置\\R03\\r3_marathon4.py",
+    "r3_marathon5.py": "05_训练代码与配置\\R03\\r3_marathon5.py",
+    "r3_marathon6.py": "05_训练代码与配置\\R03\\r3_marathon6.py",
+    "r3_marathon7.py": "05_训练代码与配置\\R03\\r3_marathon7.py",
+    "r3_n10.py": "05_训练代码与配置\\R03\\r3_n10.py",
+    "r3_n11.py": "05_训练代码与配置\\R03\\r3_n11.py",
+    "r3_negctc.py": "05_训练代码与配置\\R03\\r3_negctc.py",
+    "r3_nsupport.py": "05_训练代码与配置\\R03\\r3_nsupport.py",
+    "r3_number.py": "05_训练代码与配置\\R03\\r3_number.py",
+    "r3_number3.py": "05_训练代码与配置\\R03\\r3_number3.py",
+    "r3_number4.py": "05_训练代码与配置\\R03\\r3_number4.py",
+    "r3_number5.py": "05_训练代码与配置\\R03\\r3_number5.py",
+    "r3_number6.py": "05_训练代码与配置\\R03\\r3_number6.py",
+    "r3_numeric_audit.py": "03_子Agent研究成果\\r3_numeric_audit.py",
+    "r3_order_count.py": "05_训练代码与配置\\R03\\r3_order_count.py",
+    "r3_order_probe.py": "05_训练代码与配置\\R03\\r3_order_probe.py",
+    "r3_pairs.py": "05_训练代码与配置\\R03\\r3_pairs.py",
+    "r3_paneldata.py": "05_训练代码与配置\\R03\\r3_paneldata.py",
+    "r3_phase.py": "05_训练代码与配置\\R03\\r3_phase.py",
+    "r3_phase.sh": "05_训练代码与配置\\R03\\r3_phase.sh",
+    "r3_pipeline.py": "05_训练代码与配置\\R03\\r3_pipeline.py",
+    "r3_pipeline2.py": "05_训练代码与配置\\R03\\r3_pipeline2.py",
+    "r3_polarity.py": "05_训练代码与配置\\R03\\r3_polarity.py",
+    "r3_precheck.py": "05_训练代码与配置\\R03\\r3_precheck.py",
+    "r3_prior.py": "05_训练代码与配置\\R03\\r3_prior.py",
+    "r3_priority.py": "05_训练代码与配置\\R03\\r3_priority.py",
+    "r3_probehead.py": "05_训练代码与配置\\R03\\r3_probehead.py",
+    "r3_probehead.sh": "05_训练代码与配置\\R03\\r3_probehead.sh",
+    "r3_probehead_aux.py": "05_训练代码与配置\\R03\\r3_probehead_aux.py",
+    "r3_probehead_eval.py": "05_训练代码与配置\\R03\\r3_probehead_eval.py",
+    "r3_probehead_plan.py": "05_训练代码与配置\\R03\\r3_probehead_plan.py",
+    "r3_pulse.py": "05_训练代码与配置\\R03\\r3_pulse.py",
+    "r3_pulse5.py": "05_训练代码与配置\\R03\\r3_pulse5.py",
+    "r3_reg_pre.py": "05_训练代码与配置\\R03\\r3_reg_pre.py",
+    "r3_reg_pre2.py": "05_训练代码与配置\\R03\\r3_reg_pre2.py",
+    "r3_reg_pre3.py": "05_训练代码与配置\\R03\\r3_reg_pre3.py",
+    "r3_reg_pre4.py": "05_训练代码与配置\\R03\\r3_reg_pre4.py",
+    "r3_reg_pre5.py": "05_训练代码与配置\\R03\\r3_reg_pre5.py",
+    "r3_reg_pre6.py": "05_训练代码与配置\\R03\\r3_reg_pre6.py",
+    "r3_register.py": "05_训练代码与配置\\R03\\r3_register.py",
+    "r3_register2.py": "05_训练代码与配置\\R03\\r3_register2.py",
+    "r3_register3.py": "05_训练代码与配置\\R03\\r3_register3.py",
+    "r3_register4.py": "05_训练代码与配置\\R03\\r3_register4.py",
+    "r3_register5.py": "05_训练代码与配置\\R03\\r3_register5.py",
+    "r3_register6.py": "05_训练代码与配置\\R03\\r3_register6.py",
+    "r3_regwork.py": "05_训练代码与配置\\R03\\r3_regwork.py",
+    "r3_replay5.py": "05_训练代码与配置\\R03\\r3_replay5.py",
+    "r3_replay5b.py": "05_训练代码与配置\\R03\\r3_replay5b.py",
+    "r3_replay_e5.py": "05_训练代码与配置\\R03\\r3_replay_e5.py",
+    "r3_retention.py": "05_训练代码与配置\\R03\\r3_retention.py",
+    "r3_reviewdev.py": "05_训练代码与配置\\R03\\r3_reviewdev.py",
+    "r3_reviewengine.py": "05_训练代码与配置\\R03\\r3_reviewengine.py",
+    "r3_revisit.py": "05_训练代码与配置\\R03\\r3_revisit.py",
+    "r3_route.py": "05_训练代码与配置\\R03\\r3_route.py",
+    "r3_runtimecheck.py": "05_训练代码与配置\\R03\\r3_runtimecheck.py",
+    "r3_runtimecheck2.py": "05_训练代码与配置\\R03\\r3_runtimecheck2.py",
+    "r3_search.py": "05_训练代码与配置\\R03\\r3_search.py",
+    "r3_sem.py": "05_训练代码与配置\\R03\\r3_sem.py",
+    "r3_sem_run.py": "05_训练代码与配置\\R03\\r3_sem_run.py",
+    "r3_signal.py": "05_训练代码与配置\\R03\\r3_signal.py",
+    "r3_single5.py": "05_训练代码与配置\\R03\\r3_single5.py",
+    "r3_slices2.py": "05_训练代码与配置\\R03\\r3_slices2.py",
+    "r3_slices3.py": "05_训练代码与配置\\R03\\r3_slices3.py",
+    "r3_snapshot.py": "05_训练代码与配置\\R03\\r3_snapshot.py",
+    "r3_spikes.py": "05_训练代码与配置\\R03\\r3_spikes.py",
+    "r3_spikes3.py": "05_训练代码与配置\\R03\\r3_spikes3.py",
+    "r3_spikes5.py": "05_训练代码与配置\\R03\\r3_spikes5.py",
+    "r3_spikes6.py": "05_训练代码与配置\\R03\\r3_spikes6.py",
+    "r3_split.py": "05_训练代码与配置\\R03\\r3_split.py",
+    "r3_stability.py": "05_训练代码与配置\\R03\\r3_stability.py",
+    "r3_status.py": "05_训练代码与配置\\R03\\r3_status.py",
+    "r3_stream.py": "05_训练代码与配置\\R03\\r3_stream.py",
+    "r3_stress4.py": "05_训练代码与配置\\R03\\r3_stress4.py",
+    "r3_stress5.py": "05_训练代码与配置\\R03\\r3_stress5.py",
+    "r3_stress6.py": "05_训练代码与配置\\R03\\r3_stress6.py",
+    "r3_suffix.py": "05_训练代码与配置\\R03\\r3_suffix.py",
+    "r3_suffix_dev.py": "05_训练代码与配置\\R03\\r3_suffix_dev.py",
+    "r3_tail_extra.py": "05_训练代码与配置\\R03\\r3_tail_extra.py",
+    "r3_tail_listen.py": "05_训练代码与配置\\R03\\r3_tail_listen.py",
+    "r3_tail_review.py": "03_子Agent研究成果\\r3_tail_review.py",
+    "r3_tail_review2.py": "03_子Agent研究成果\\r3_tail_review2.py",
+    "r3_tail_review3.py": "05_训练代码与配置\\R03\\r3_tail_review3.py",
+    "r3_tail_review4.py": "05_训练代码与配置\\R03\\r3_tail_review4.py",
+    "r3_tail_review5.py": "05_训练代码与配置\\R03\\r3_tail_review5.py",
+    "r3_tail_review6.py": "05_训练代码与配置\\R03\\r3_tail_review6.py",
+    "r3_tail_review7.py": "05_训练代码与配置\\R03\\r3_tail_review7.py",
+    "r3_tail_support.py": "05_训练代码与配置\\R03\\r3_tail_support.py",
+    "r3_train.py": "05_训练代码与配置\\R03\\r3_train.py",
+    "r3_train.sh": "05_训练代码与配置\\R03\\r3_train.sh",
+    "r3_uncertainty.py": "05_训练代码与配置\\R03\\r3_uncertainty.py",
+    "r3_views.py": "05_训练代码与配置\\R03\\r3_views.py",
+    "r3_views_dev.py": "05_训练代码与配置\\R03\\r3_views_dev.py",
+    "r3_walert.py": "05_训练代码与配置\\R03\\r3_walert.py",
+    "r3_warning_probe.py": "05_训练代码与配置\\R03\\r3_warning_probe.py",
+    "r3_wide.py": "05_训练代码与配置\\R03\\r3_wide.py",
+    "r3_wide.sh": "05_训练代码与配置\\R03\\r3_wide.sh",
+    "r3_wide2.py": "05_训练代码与配置\\R03\\r3_wide2.py",
+    "r3_wide2.sh": "05_训练代码与配置\\R03\\r3_wide2.sh",
+    "r3_witness.py": "05_训练代码与配置\\R03\\r3_witness.py",
+    "r3_witness_eval.py": "05_训练代码与配置\\R03\\r3_witness_eval.py",
+    "r3_witness_run.py": "05_训练代码与配置\\R03\\r3_witness_run.py",
+    "r3_words.py": "05_训练代码与配置\\R03\\r3_words.py"
+  },
+  "unchecked_local": [],
+  "stages": [
+    {
+      "job": "R03_Audit",
+      "run": "R03_audit",
+      "command": "python -Bu r3_check_signal.py",
+      "begin": "2026-12-15T00:15:26+08:00",
+      "end": "2026-12-15T00:15:37+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "96dedd2b2506e334fd0a86c543f463d0f2b3d897644144256a3d3208838a6464",
+      "artifacts": {
+        "runs/R03_audit/signal_audit.json": "f4acf8e148c88ebc10680a938d7918ec31c0b9f7d653ef7d928f81517e5a1d2b"
+      }
+    },
+    {
+      "job": "R03_X01",
+      "run": "R03_search_a",
+      "command": "python -Bu r3_search.py --out runs/R03_search_a --n 48 --beam 3 --budget 5",
+      "begin": "2026-12-15T00:15:38+08:00",
+      "end": "2026-12-15T00:16:36+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "078dd886a21dd61637316c904f5b0092733c7be04ee9d597f625dafb4e5d8019",
+      "artifacts": {
+        "runs/R03_search_a/summary.json": "4a0ac4c0fcfbe1808f226fa6a93bd0f9c109b5e78b79a08c728dfb484fcda000"
+      }
+    },
+    {
+      "job": "R03_E0train",
+      "run": "R03_E0",
+      "command": "bash r3_train.sh E0",
+      "begin": "2026-12-15T00:16:37+08:00",
+      "end": "2026-12-15T00:33:09+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "84e0d4a237a3c9c1ee630984986d09a709a8c208a6c6f3b2adf5af3e9847e386",
+      "artifacts": {
+        "runs/R03_E0/config.json": "c39df7ee038c55e0b6d519cd0e037c6041a2f0ed76d9f52a914341a60b575931",
+        "runs/R03_E0/best_proxy.json": "bf7019dabd41e10d626242d198266c0e5be4a8c50f66af2464d4d5045fada2a0",
+        "runs/R03_E0/latest.json": "28279e30ef4d60ac17bd0d2e84c984d0e3e2ff2f6d1bbbb2b7607e38319c8871",
+        "runs/R03_E0/schedule.json": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+        "runs/R03_E0/boundary_last_session.json": "aec028b5ed672649023977a85092973a62a88c3161aa3d64c4d84f5b41120a78"
+      }
+    },
+    {
+      "job": "R03_E0dev",
+      "run": "R03_E0_dev_best",
+      "command": "python -Bu r3_dev.py R03_E0",
+      "begin": "2026-12-15T00:33:10+08:00",
+      "end": "2026-12-15T00:33:53+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "d1f89ef2e3f189ae7ee67b35fb4e6d65093b3ab35427e49d06929580dba1b0f8",
+      "artifacts": {
+        "runs/R03_E0_dev_best/summary.json": "b28a3361ea5e86b6f12f1f91351da07fcce5a8eeacca980424340e8fa52b7580"
+      }
+    },
+    {
+      "job": "R03_E1train",
+      "run": "R03_E1",
+      "command": "bash r3_train.sh E1",
+      "begin": "2026-12-15T00:33:54+08:00",
+      "end": "2026-12-15T00:50:27+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "9f887ed1ef61a508bbd64687ed718884b8f496f0c947ed230b824e561d4cccc0",
+      "artifacts": {
+        "runs/R03_E1/config.json": "8e07280f044c92468fbec7866f2f7ca6593530d788e68d18ba6116c5b6a97808",
+        "runs/R03_E1/best_proxy.json": "ed0c0f030e793f664ce9176880c28e213ba0c67363b0b37d6316ec431fc750de",
+        "runs/R03_E1/latest.json": "81afb726ad6b24e4785ebbb35b106dec4682cdc353571011bce467af7e8e3e85",
+        "runs/R03_E1/schedule.json": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+        "runs/R03_E1/boundary_last_session.json": "8b0ded7c96fba7842121455b26fe8519b1afd02bcf84c6ed611ab7221fc42e82"
+      }
+    },
+    {
+      "job": "R03_E1dev",
+      "run": "R03_E1_dev_best",
+      "command": "python -Bu r3_dev.py R03_E1",
+      "begin": "2026-12-15T00:50:28+08:00",
+      "end": "2026-12-15T00:51:09+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "cf834767024c7cc9d30312dabaa36f807429cd874efb9659aa62131965f75481",
+      "artifacts": {
+        "runs/R03_E1_dev_best/summary.json": "bc873cf23fe50e950dc736e10ed9278a6dd5c8780ed2b353a5934a524b92678b"
+      }
+    },
+    {
+      "job": "R03_W01",
+      "run": "R03_W1",
+      "command": "python -Bu r3_witness_run.py train --work runs/R03_W1",
+      "begin": "2026-12-15T00:51:10+08:00",
+      "end": "2026-12-15T00:55:20+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "90ec6c7cf4faa8b04558136224d4db996230c5e831b003e0647afc3b43890af7",
+      "artifacts": {
+        "runs/R03_W1/witness.safetensors": "b25c1d7bcd8a5fbd2845a42be080e5e8e3962bc3b5adb7b2a275cc72f8fb7e39",
+        "runs/R03_W1/witness.json": "c7ab74de41c7581d2fdb3be4bd146d2733370771af982e6556f5bb239264ea1f",
+        "runs/R03_W1/verified.json": "affe15686e374ee9e44b250b82c5a4f1106809e52ab9fe075df482925f9d785a"
+      }
+    },
+    {
+      "job": "R03_W01dev",
+      "run": "R03_W1_eval",
+      "command": "python -Bu r3_witness_run.py eval --work runs/R03_W1 --left runs/R02_lastdev/release.jsonl --right runs/R03_E1_dev_best/new.jsonl",
+      "begin": "2026-12-15T00:55:21+08:00",
+      "end": "2026-12-15T00:55:42+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "6f01a3b9df597634c65c984bea6b79a082f5cacb2c25c3e31fd51993209c33b6",
+      "artifacts": {}
+    },
+    {
+      "job": "R03_E0last",
+      "run": "R03_E0_dev_1280",
+      "command": "python -Bu r3_after.py R03_E0",
+      "begin": "2026-12-15T00:55:48+08:00",
+      "end": "2026-12-15T00:55:59+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "c4488ffd723a0bf738e36fb1a4741c7d07300d90e1d90eed653db37fc6ed986d",
+      "artifacts": {
+        "runs/R03_E0_dev_1280/summary.json": "b28a3361ea5e86b6f12f1f91351da07fcce5a8eeacca980424340e8fa52b7580"
+      }
+    },
+    {
+      "job": "R03_E1last",
+      "run": "R03_E1_dev_1280",
+      "command": "python -Bu r3_after.py R03_E1",
+      "begin": "2026-12-15T00:56:01+08:00",
+      "end": "2026-12-15T00:56:13+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "96953c2b1220d91fe6cce8fd550f09de4e5e83b86db9e1f8c9a3af3bdcf6af79",
+      "artifacts": {
+        "runs/R03_E1_dev_1280/summary.json": "bc873cf23fe50e950dc736e10ed9278a6dd5c8780ed2b353a5934a524b92678b",
+        "runs/R03_E1_dev_1280/same_step.json": "a22a3179785e20d9ce1322cc646fc6531e41b71808a27195d0a9a453d6acb493"
+      }
+    },
+    {
+      "job": "R03_R02",
+      "run": "R03_retain_last",
+      "command": "python -Bu r3_retention.py --out runs/R03_retain_last --models v51 release vguard base R03_E0_s1280 R03_E1_s1280 --factory R03_E0_s1280=r3_after:factory --factory R03_E1_s1280=r3_after:factory",
+      "begin": "2026-12-15T00:56:14+08:00",
+      "end": "2026-12-15T00:59:29+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "17245107e034d3dfc43c6d5c3c106f160a23d9802e2dc7940fe3fc76bed59f18",
+      "artifacts": {
+        "runs/R03_retain_last/summary.json": "21f08e1bd2388aaac35d76c8259bd9535f65b0539cb2c5247c44c5d22a89d55d",
+        "runs/R03_retain_last/R03_E0_s1280_private.json": "09bec6d7623dc856189f40c0d37598aee67efc0b7b66f1274c36fd67b74273ff",
+        "runs/R03_retain_last/R03_E1_s1280_private.json": "789266dfbceb55d474740fee58427a364a26b66c3a9fa34404aa29460daa65e4"
+      }
+    },
+    {
+      "job": "R03_W02dev",
+      "run": "R03_W1_last",
+      "command": "python -Bu r3_after.py w1",
+      "begin": "2026-12-15T00:59:30+08:00",
+      "end": "2026-12-15T00:59:40+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "bb97c208870397376e08c86aa3e84d654917d0081e92c96b47d3d411ca121bf3",
+      "artifacts": {
+        "runs/R03_W1/last_comparison.json": "3ecb1081f278b7cb39d7ba94ee8157d81a415a65b07dd6858dcbc77aa9915ad7"
+      }
+    },
+    {
+      "job": "R03_COV01",
+      "run": "R03_coverage_a",
+      "command": "python -Bu r3_coverage.py --out runs/R03_coverage_a --retention-dir runs/R03_retain_dev --search-dir runs/R03_search_a --tag release",
+      "begin": "2026-12-15T00:59:41+08:00",
+      "end": "2026-12-15T01:00:47+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "72e017b637d31f8249da23964128efc88406b7d72cca234ae58828292807405a",
+      "artifacts": {
+        "runs/R03_coverage_a/summary.json": "6af23287fa96095e9ef8196cb0bec1bed1cfd7f130e461f6d3a8bc43016df7ef"
+      }
+    },
+    {
+      "job": "R03_V01",
+      "run": "R03_views_r02",
+      "command": "python -Bu r3_views_dev.py",
+      "begin": "2026-12-15T01:00:48+08:00",
+      "end": "2026-12-15T01:02:34+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "f72294ba4e444736126cc7814e299992dc1c6803acbe4309046596246243a869",
+      "artifacts": {
+        "runs/R03_views_r02/summary.json": "4aa2e896ff849df908edb29de363669f09f28601dbfeed570457e418b14a3fda"
+      }
+    },
+    {
+      "job": "R03_L01",
+      "run": "R03_L1",
+      "command": "python -Bu r3_lexproto_run.py train --work runs/R03_L1 --w1 runs/R03_W1",
+      "begin": "2026-12-15T01:02:35+08:00",
+      "end": "2026-12-15T01:03:36+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "8b63f8fe6acffdc6c6dd6d095329d3fa6b1a2695bd7901f69f9586af05591782",
+      "artifacts": {
+        "runs/R03_L1/lex.safetensors": "56e21feeffa1af27d289b1dede45bc9c016f55690c90d242309109e41aeeee29",
+        "runs/R03_L1/calibration.json": "8d7bfa89ed6b63b36149dbc2eb59987b3b395f3fb0caa8c29b4485dbc3b65ae2",
+        "runs/R03_L1/verified.json": "859dd2e9279afb7529e556ac167a0ceeb19d977b06db5b7bd52adb2212deef0a"
+      }
+    },
+    {
+      "job": "R03_L01dev",
+      "run": "R03_L1_eval",
+      "command": "python -Bu r3_lexproto_run.py eval --work runs/R03_L1",
+      "begin": "2026-12-15T01:03:37+08:00",
+      "end": "2026-12-15T01:04:14+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "6d164bfd33641eaa99d62ea3299c3c0e081ac13f5771992ea4669cd543e18595",
+      "artifacts": {
+        "runs/R03_L1/dev1_lex.json": "021a46d658292e0440b1387d93fc5a3e2134f05d53863f49e6bbf95cb6e37cc5"
+      }
+    },
+    {
+      "job": "R03_F0train",
+      "run": "R03_F0",
+      "command": "bash r3_dense.sh",
+      "begin": "2026-12-15T01:04:15+08:00",
+      "end": "2026-12-15T01:21:12+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "030b021df79fda46b2ad2997718c500cd0c9088935ae32e2a0ced5ab2da72313",
+      "artifacts": {
+        "runs/R03_F0/best_proxy.json": "562f12265d5192c26363f9f2d4a6df07c7c5acc2d0c1b07c250b30b890f5f486",
+        "runs/R03_F0/latest.json": "9149714d543c9d92519ef9b96ba808274fc0ab3c60988eaea3fdfbab9b45683e",
+        "runs/R03_F0/config.json": "a031006ca89e6bce63589063a535e4011370b3cf616b8b10d12d96419bd04b66",
+        "runs/R03_F0/schedule.json": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+        "runs/R03_F0/boundary_last_session.json": "aec028b5ed672649023977a85092973a62a88c3161aa3d64c4d84f5b41120a78"
+      }
+    },
+    {
+      "job": "R03_F0initial",
+      "run": "R03_F0_init",
+      "command": "python -Bu r3_candidates.py --initial",
+      "begin": "2026-12-15T01:21:13+08:00",
+      "end": "2026-12-15T01:21:22+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "97f1d0a4ae09521144d3d40801bb7dea66533cb27434a15a1e47884709f45cbc",
+      "artifacts": {
+        "runs/R03_F0/checkpoints/step-00000000/checksums.json": "4cce90614c6728b72dda2108ceba5b00ca5e20099d41276679be9ea108be87fd"
+      }
+    },
+    {
+      "job": "R03_F0last",
+      "run": "R03_c_dev1_R03_F0_1280",
+      "command": "python -Bu r3_compare.py --scope dev1 --tag R03_F0 --step 1280 --ref R03_E0@1280 --ref R03_E1@1280 --out runs/R03_F0_dev_1280",
+      "begin": "2026-12-15T01:21:23+08:00",
+      "end": "2026-12-15T01:22:12+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "f7907f2279c07e4fb7bfc3c4c11bf7a181783632e68f01096445d6928e2953e9",
+      "artifacts": {
+        "runs/R03_F0_dev_1280/summary.json": "9fe202a63798f39cbc7cb4a545a4a8080b2d2f52f88aa8619e23c443e642e5b6"
+      }
+    },
+    {
+      "job": "R03_N01",
+      "run": "R03_N1",
+      "command": "python -Bu r3_number.py --out runs/R03_N1 --models v51 base r02 E0@1280 E1@1280 F0@1280",
+      "begin": "2026-12-15T01:22:14+08:00",
+      "end": "2026-12-15T01:26:13+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "2a18197d962892ba9cb3e06aaf0978b646c98c03405638cb8c02f64790e05bcc",
+      "artifacts": {
+        "runs/R03_N1/summary.json": "152fb36659b83b2bef769d848e1dd67bd6b5a39dee343c8916d23055a3bcc9bf"
+      }
+    },
+    {
+      "job": "R03_O02",
+      "run": "R03_O02",
+      "command": "python -Bu r3_order_probe.py --work runs/R03_O02 --batch 24 --scripts 48",
+      "begin": "2026-12-15T01:26:14+08:00",
+      "end": "2026-12-15T01:27:04+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "d34e4081929b53e0d9fc756b7ceff1250d8456ecf6dd620bdfa66e3aedc2e81f",
+      "artifacts": {
+        "runs/R03_O02/support.json": "704865508839e2f8181fb756003ea3919282207ae4cd4490fa7e715e9164f12f"
+      }
+    },
+    {
+      "job": "R03_E2train",
+      "run": "R03_E2",
+      "command": "bash r3_censored.sh",
+      "begin": "2026-12-15T01:27:10+08:00",
+      "end": "2026-12-15T01:43:57+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "adcfe01bcdd97f1d09655f8867ea3e6c5e3d75287798bce83b0169d1d719ab4a",
+      "artifacts": {
+        "runs/R03_E2/best_proxy.json": "f9d2d315e7b552ef1ab53d5f20099d257c2fa98d1bc62c2ed235cfe2695264ec",
+        "runs/R03_E2/latest.json": "eb50aa919a04e85c08102337003da4735ee01ce91f2c754e70e0fa849158b43f",
+        "runs/R03_E2/config.json": "fca9a46e7f6831c5a051b7584ba3d8fea28346875658dda84f0c78599070db90",
+        "runs/R03_E2/schedule.json": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+        "runs/R03_E2/boundary_last_session.json": "aec028b5ed672649023977a85092973a62a88c3161aa3d64c4d84f5b41120a78"
+      }
+    },
+    {
+      "job": "R03_E2dev",
+      "run": "R03_E2_dev_1280",
+      "command": "python -Bu r3_dev.py R03_E2 --step 1280",
+      "begin": "2026-12-15T01:43:58+08:00",
+      "end": "2026-12-15T01:44:41+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "257e80582e8cc0c6369320729f6388c8cd4f09a350542f15a48224a3079b2992",
+      "artifacts": {
+        "runs/R03_E2_dev_1280/summary.json": "d49726e4d607d9999aff1d8a39ddd18ed28cca37632b4e05171a3d727f39e80f"
+      }
+    },
+    {
+      "job": "R03_N02",
+      "run": "R03_N2",
+      "command": "python -Bu r3_spikes.py",
+      "begin": "2026-12-15T01:44:42+08:00",
+      "end": "2026-12-15T01:48:45+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "990fc882516aab424f60aa6720315fefa8b204387c49ba8894c0ae4009b7227b",
+      "artifacts": {
+        "runs/R03_N2/summary.json": "3593c51f3af5ce87f41a8099db6dd1e3723ae6ca0aa652d9d0a9248a56856f93"
+      }
+    },
+    {
+      "job": "R03_T02",
+      "run": "R03_T02",
+      "command": "python -Bu r3_suffix_dev.py --work runs/R03_T02 --singles 8",
+      "begin": "2026-12-15T01:48:46+08:00",
+      "end": "2026-12-15T01:51:34+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "2e9f7ed5c1f5d86b966c76b64ba3d6cfa4187695f3cd09bcd8a225875562b434",
+      "artifacts": {
+        "runs/R03_T02/summary.json": "2785f37e5f3fbe6834930d26d6eb72e35d8d49d55a739801ceb55383b49d56ab"
+      }
+    },
+    {
+      "job": "R03_RCheck",
+      "run": "R03_recheck_F0_1280",
+      "command": "python -Bu r3_reviewdev.py F0 1280",
+      "begin": "2026-12-15T01:51:35+08:00",
+      "end": "2026-12-15T01:52:21+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "2fb20cb9b1a88df6b31a0e5a875d2d819bdbb73e1e279030d8a4c09681859ce7",
+      "artifacts": {
+        "runs/R03_recheck_F0_1280/summary.json": "fd7680538495e6184f6e8f9352967ba6756a3977f46c0b7bdf8cc5d504a5bf4d"
+      }
+    },
+    {
+      "job": "R03_EP1pause",
+      "run": "R03_EP1",
+      "command": "bash r3_probehead.sh EP1 --pause-at 2",
+      "begin": "2026-12-15T01:52:22+08:00",
+      "end": "2026-12-15T01:53:12+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "93b2f83cbac0fa259ae4d8a2bdbff98afba1238faa1fc67314d49fdbfcb903ec",
+      "artifacts": {
+        "runs/R03_EP1/best_proxy.json": "5d93cfbbcf9f9814844e11a4c5d15af8a0586ba7296fd375f2276075db970c97",
+        "runs/R03_EP1/latest.json": "a029b713be2e8d7a79a24d261365530439f276e148aceca64d672c07db148f8b",
+        "runs/R03_EP1/config.json": "3406b052654e50697250b74dd91b73ef8d749ba561376a4d8e920e820a3fbaff",
+        "runs/R03_EP1/schedule.json": "439791e007ca23eea9298a101770e3e169fba13672aadb54e8679c042325948a",
+        "runs/R03_EP1/design.json": "165533544204ad92743ef61d38cbde70b1f45acf9eb243c9260adb7a9ddf0f93",
+        "runs/R03_EP1/targets.json": "e396aa1ceb7b62256ab08715dc125209d8155e21cda8acba2d61c6572b8f3e03"
+      }
+    },
+    {
+      "job": "R03_EP0train",
+      "run": "R03_EP0",
+      "command": "bash r3_probehead.sh EP0",
+      "begin": "2026-12-15T01:53:13+08:00",
+      "end": "2026-12-15T01:59:32+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "cac81eff652ecd02f0fca0a63c1ad53cf2b46dd9a3b55da99c4799cf9f9e4dc4",
+      "artifacts": {
+        "runs/R03_EP0/best_proxy.json": "8f4791f7fefe10845ebb59a04fcfa9abc74bbadcd007c26761973ea35fc5782a",
+        "runs/R03_EP0/latest.json": "49bb5cd93e26d6c7cab0b1176152f65204d5aea4ddccd497ed2aed8c346d7c00",
+        "runs/R03_EP0/config.json": "c974e18fbfe5fa9b12d26f8bbcffb30f9ab545583662e5b181e0332930dd3b8d",
+        "runs/R03_EP0/schedule.json": "439791e007ca23eea9298a101770e3e169fba13672aadb54e8679c042325948a",
+        "runs/R03_EP0/design.json": "165533544204ad92743ef61d38cbde70b1f45acf9eb243c9260adb7a9ddf0f93",
+        "runs/R03_EP0/targets.json": "e396aa1ceb7b62256ab08715dc125209d8155e21cda8acba2d61c6572b8f3e03"
+      }
+    },
+    {
+      "job": "R03_EP1train",
+      "run": "R03_EP1",
+      "command": "bash r3_probehead.sh EP1 --resume latest",
+      "begin": "2026-12-15T01:59:34+08:00",
+      "end": "2026-12-15T01:59:59+08:00",
+      "exit": 1,
+      "verified": false,
+      "log_hash": "20db39b1e200cd08f1392859d6fd348c3767ac3b8d3e358b029ce99203175787",
+      "artifacts": {
+        "runs/R03_EP1/best_proxy.json": "5d93cfbbcf9f9814844e11a4c5d15af8a0586ba7296fd375f2276075db970c97",
+        "runs/R03_EP1/latest.json": "a029b713be2e8d7a79a24d261365530439f276e148aceca64d672c07db148f8b",
+        "runs/R03_EP1/config.json": "3406b052654e50697250b74dd91b73ef8d749ba561376a4d8e920e820a3fbaff",
+        "runs/R03_EP1/schedule.json": "439791e007ca23eea9298a101770e3e169fba13672aadb54e8679c042325948a",
+        "runs/R03_EP1/design.json": "165533544204ad92743ef61d38cbde70b1f45acf9eb243c9260adb7a9ddf0f93",
+        "runs/R03_EP1/targets.json": "e396aa1ceb7b62256ab08715dc125209d8155e21cda8acba2d61c6572b8f3e03"
+      }
+    },
+    {
+      "job": "R03_EP0dev",
+      "run": "R03_EP0_dev_320",
+      "command": "python -Bu r3_dev.py R03_EP0 --step 320",
+      "begin": "2026-12-15T02:00:00+08:00",
+      "end": "2026-12-15T02:00:40+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "e567a9e4cac0ca2f376d24ff14dddd37c2c7c2ff8f8ed2b2f1e95dc9f45aba67",
+      "artifacts": {
+        "runs/R03_EP0_dev_320/summary.json": "7d9f238d9f04d90e4ec20f96fbfa53f442298cd780d6e38561be850baf8e9cbf"
+      }
+    },
+    {
+      "job": "R03_EP0probe",
+      "run": "R03_EP0_probe_320",
+      "command": "python -Bu r3_probehead_eval.py EP0 --step 320",
+      "begin": "2026-12-15T02:00:41+08:00",
+      "end": "2026-12-15T02:03:17+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "701e28dba49b099912013c363873728f3c38348d0612dd2dd99c97d31862d41d",
+      "artifacts": {
+        "runs/R03_EP0_probe_320/summary.json": "530fa2625cf5e8ab41897d36918517e1e39b82a72c577cce44dc921df200204f"
+      }
+    },
+    {
+      "job": "R03_W2cal",
+      "run": "R03_W2",
+      "command": "python -Bu r3_walert.py lock",
+      "begin": "2026-12-15T02:03:18+08:00",
+      "end": "2026-12-15T02:03:37+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "03a9ec405ea0ecf5ee34d2faccb74ca1d6d144e2ec01726d42c9b8f27c19290c",
+      "artifacts": {
+        "runs/R03_W2/locked.json": "291dc991957144e85961a8ed20375ba86da59c718282ceaa9f99aadc4c0699a3"
+      }
+    },
+    {
+      "job": "R03_W2dev",
+      "run": "R03_W2_dev",
+      "command": "python -Bu r3_walert.py dev",
+      "begin": "2026-12-15T02:03:38+08:00",
+      "end": "2026-12-15T02:04:01+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "11e267464a8e22d5db839d0742b02fb7bd6a1334d6c36bf710bdb643ac312a4e",
+      "artifacts": {
+        "runs/R03_W2/summary.json": "3490e343c53bac0bbce1544775c21cd745ac6383165fe14ebee520b7359c1ae8"
+      }
+    },
+    {
+      "job": "R03_N03",
+      "run": "R03_N3",
+      "command": "python -Bu r3_spikes3.py --models F0@1280 E0@1280 E1@1280",
+      "begin": "2026-12-15T02:04:02+08:00",
+      "end": "2026-12-15T02:05:44+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "30d965c3082e6361f256066fb89d532771a3748e1bc087c27930574cc6e798e5",
+      "artifacts": {
+        "runs/R03_N3/summary.json": "0e587615527b42fd5fa7a353f614eab372f97f5988d509da711f4edf2288efbb"
+      }
+    },
+    {
+      "job": "R03_N04",
+      "run": "R03_N4",
+      "command": "python -Bu r3_number3.py --out runs/R03_N4 --models F0@1280 E2@1280",
+      "begin": "2026-12-15T02:05:45+08:00",
+      "end": "2026-12-15T02:07:17+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "885e71d3377d34ec3340efc1dddda15aa40ed8d67f84a3a435abac31f328e86e",
+      "artifacts": {
+        "runs/R03_N4/summary.json": "54e3c8af7d161bea5dbe9e1068af2401b7ceb83cd1d434ba88bbf955c97d06d3"
+      }
+    },
+    {
+      "job": "R03_RServe",
+      "run": "R03_RServe",
+      "command": "python -Bu r3_eval3.py --scope dev1 --tag R03_F0 --step 1280 --out runs/R03_RServe",
+      "begin": "2026-12-15T02:07:19+08:00",
+      "end": "2026-12-15T02:08:09+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "40184035f24f28251ebe2bca2054173ccdb6f74ae948504e4dc81883aad9e7d8",
+      "artifacts": {
+        "runs/R03_RServe/summary.json": "3b45975e592a16f4e817a23ebe53f00851daec1938ab56835e8ab0e906f28008"
+      }
+    },
+    {
+      "job": "R03_Controls",
+      "run": "R03_Controls",
+      "command": "python -Bu r3_eval4.py --scope dev1 --tag vcontrol --ref bcontrol --out runs/R03_Controls",
+      "begin": "2026-12-15T02:08:10+08:00",
+      "end": "2026-12-15T02:09:37+08:00",
+      "exit": 1,
+      "verified": false,
+      "log_hash": "ab578f1ea004294bb228880618440f5476d38e809f0649583c14998141429b65",
+      "artifacts": {}
+    },
+    {
+      "job": "R03_EP1resume",
+      "run": "R03_EP1",
+      "command": "bash r3_epresume.sh EP1 --resume latest",
+      "begin": "2026-12-15T02:09:38+08:00",
+      "end": "2026-12-15T02:16:15+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "55f74a8f99a1630cfde6d6f061f77b623a859485efe51ff90185ac99e1a7818f",
+      "artifacts": {
+        "runs/R03_EP1/best_proxy.json": "5d93cfbbcf9f9814844e11a4c5d15af8a0586ba7296fd375f2276075db970c97",
+        "runs/R03_EP1/latest.json": "e11a67fb8765d13cf175dce09b74b2553339cd450711fbb0d6aa8392d05baac1",
+        "runs/R03_EP1/config.json": "3406b052654e50697250b74dd91b73ef8d749ba561376a4d8e920e820a3fbaff",
+        "runs/R03_EP1/schedule.json": "439791e007ca23eea9298a101770e3e169fba13672aadb54e8679c042325948a",
+        "runs/R03_EP1/design.json": "165533544204ad92743ef61d38cbde70b1f45acf9eb243c9260adb7a9ddf0f93",
+        "runs/R03_EP1/targets.json": "e396aa1ceb7b62256ab08715dc125209d8155e21cda8acba2d61c6572b8f3e03"
+      }
+    },
+    {
+      "job": "R03_EP1dev",
+      "run": "R03_EP1_dev_320",
+      "command": "python -Bu r3_dev.py R03_EP1 --step 320",
+      "begin": "2026-12-15T02:16:16+08:00",
+      "end": "2026-12-15T02:16:59+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "545b030455deb1c2a93a080c58f8bea38aa56c98190a45e65954fa4a0c8cf6c2",
+      "artifacts": {
+        "runs/R03_EP1_dev_320/summary.json": "d4c406e67b759b83081bb9a6f11c091d18814778d268a339c4929a2f35d8c264"
+      }
+    },
+    {
+      "job": "R03_EP1probe",
+      "run": "R03_EP1_probe_320",
+      "command": "python -Bu r3_probehead_eval.py EP1 --step 320",
+      "begin": "2026-12-15T02:17:00+08:00",
+      "end": "2026-12-15T02:19:39+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "bdecf8166d4e9eb14ab209dc740e25dd312f2c6a4a21c5bcd262b0c7103b5ba3",
+      "artifacts": {
+        "runs/R03_EP1_probe_320/summary.json": "63cc9a9ce15f0ee69fd87a23bd303f51192cb416ce615aae0277ef49abb82be5"
+      }
+    },
+    {
+      "job": "R03_E3train",
+      "run": "R03_E3",
+      "command": "bash r3_phase.sh",
+      "begin": "2026-12-15T02:19:40+08:00",
+      "end": "2026-12-15T02:36:53+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "3e77c8415a4a61390c1fca20646fac469fd67ee9e8c0b02f2a7fced019bc6514",
+      "artifacts": {
+        "runs/R03_E3/best_proxy.json": "5f4d3b6ad391d0c52dd06d3c615176c714c5f7dcbd6b1be9ee47f5adcd2e2d61",
+        "runs/R03_E3/latest.json": "3e4344003abf3e28f31a7043a194309fed9c5428f7fd16589ea9449899df92d1",
+        "runs/R03_E3/config.json": "097bee3ab1ddad289e0f1a133dfda954742b05f4839ad776d792b9aee9615803",
+        "runs/R03_E3/schedule.json": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+        "runs/R03_E3/boundary_last_session.json": "aec028b5ed672649023977a85092973a62a88c3161aa3d64c4d84f5b41120a78"
+      }
+    },
+    {
+      "job": "R03_E3dev",
+      "run": "R03_E3_dev_1280",
+      "command": "python -Bu r3_dev.py R03_E3 --step 1280",
+      "begin": "2026-12-15T02:36:55+08:00",
+      "end": "2026-12-15T02:37:36+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "96405e372f4de10fd52bbea42f7252ad7af5c930cd7c40db6781634b2a5ffc45",
+      "artifacts": {
+        "runs/R03_E3_dev_1280/summary.json": "0dcb84cec1d79143c4d1b7de591ee7d27e01daf9f008cbefc541d820e88caf20"
+      }
+    },
+    {
+      "job": "R03_Prior",
+      "run": "R03_Prior",
+      "command": "python -Bu r3_prior.py",
+      "begin": "2026-12-15T02:37:38+08:00",
+      "end": "2026-12-15T02:40:28+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "a72a9a411177fc7e8ebd48679156095ebd290cf9720205d60cda2aa28d1b5320",
+      "artifacts": {
+        "runs/R03_Prior/summary.json": "7f0b69c56411c97f4d658f7440e1bdf36ba85a33d5c4eedb989622ab96f4da20"
+      }
+    },
+    {
+      "job": "R03_St0",
+      "run": "R03_St_r02",
+      "command": "python -Bu r3_stability.py --tag r02 --out runs/R03_St_r02 --scope all",
+      "begin": "2026-12-15T02:40:29+08:00",
+      "end": "2026-12-15T02:44:47+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "92c6b60f9fd0f9ce89658c5b7fdb37df63e47993da00d2606ab770af8ae63525",
+      "artifacts": {
+        "runs/R03_St_r02/summary.json": "5dcef31105a9e24086117556ca878fb3f6d89306529ddffae814114ca3bf6705"
+      }
+    },
+    {
+      "job": "R03_St1",
+      "run": "R03_St_E2",
+      "command": "python -Bu r3_stability.py --tag E2@1280 --out runs/R03_St_E2 --scope all",
+      "begin": "2026-12-15T02:44:48+08:00",
+      "end": "2026-12-15T02:49:12+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "842df75ae781ac99d2acf6e079a0d40559cc24c7305d75adc807bf1125ccfe61",
+      "artifacts": {
+        "runs/R03_St_E2/summary.json": "b4fc4c737d853efee4434e8490baa7f9af5375a6d2efd1fb2c45c21987c3e35e"
+      }
+    },
+    {
+      "job": "R03_St2",
+      "run": "R03_St_E3",
+      "command": "python -Bu r3_stability.py --tag E3@1280 --out runs/R03_St_E3 --scope all",
+      "begin": "2026-12-15T02:49:13+08:00",
+      "end": "2026-12-15T02:53:36+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "ec8ba9bb9fdb47fc5431143707e868b0a300a334df808e7eb6c34371c4a406e6",
+      "artifacts": {
+        "runs/R03_St_E3/summary.json": "3cd9df0de8d4fdd8de6ba49e012c46c8f039f98c1eacf1119df0c4b9b0e34c21"
+      }
+    },
+    {
+      "job": "R03_E4train",
+      "run": "R03_E4",
+      "command": "bash r3_cover.sh",
+      "begin": "2026-12-15T02:53:38+08:00",
+      "end": "2026-12-15T03:40:17+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "843433ed5c51fb8d65ca83755e017c5c9b727182c8f9f892816021060ac1b215",
+      "artifacts": {
+        "runs/R03_E4/best_proxy.json": "e5432938a603f83ad9f17e6d7b45cc9b925410d14875d3febc36ca7eb2b89325",
+        "runs/R03_E4/latest.json": "79b1f05dca443feda21c185947c4918d1baf99a9b30b36a8c3c63e962f8fa3c9",
+        "runs/R03_E4/config.json": "7a149ea3dbb5e5487ed782bf285b5ee338013f6ada33111b3d564890f27d3611",
+        "runs/R03_E4/schedule.json": "7fc6b6adc1afc67de776581135b9868421cc843c763364977c017275628a06e7",
+        "runs/R03_E4/boundary_last_session.json": "3e58510cd76978dea392a64864ea512f65ff5e9639108504a104fe9caf0d01c3"
+      }
+    },
+    {
+      "job": "R03_E4dev",
+      "run": "R03_E4_dev_4000",
+      "command": "python -Bu r3_dev.py R03_E4 --step 4000",
+      "begin": "2026-12-15T03:40:18+08:00",
+      "end": "2026-12-15T03:41:00+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "08e8fc28ae81e1bd31208b02cfed0d9cabb5b2d44f87a19d145c97f3b8b918f8",
+      "artifacts": {
+        "runs/R03_E4_dev_4000/summary.json": "29efa01efe186b1b0d3e65a4c3edb67560d7663cf9c5c1867f5df6d9fa955ea9"
+      }
+    },
+    {
+      "job": "R03_CV01",
+      "run": "R03_CV01",
+      "command": "python -Bu r3_consensus.py",
+      "begin": "2026-12-15T03:41:01+08:00",
+      "end": "2026-12-15T03:43:24+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "37789c5a0f69a460e3cc5ca8970f565e582161cb89cbd8652a6895d225613a2a",
+      "artifacts": {
+        "runs/R03_CV01/summary.json": "04fce87c07ddc285c2908d7124e0ab286b22fcac06ef06bcb0adb9652b574810"
+      }
+    },
+    {
+      "job": "R03_F1train",
+      "run": "R03_F1",
+      "command": "bash r3_wide.sh",
+      "begin": "2026-12-15T03:43:25+08:00",
+      "end": "2026-12-15T04:30:01+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "f1d285e0e04e25436e7ab12ac05cf3cb0832cda7386de8b34eb183315a4d045c",
+      "artifacts": {
+        "runs/R03_F1/best_proxy.json": "7fd919ec96ea47526346ce683af5ac82d24adcf1927864c8a616a67692b492b4",
+        "runs/R03_F1/latest.json": "558eafb8f61fa53e63fe11c5ab481c570f79beffb62cb29e072b22f532df0dbb",
+        "runs/R03_F1/config.json": "6aff90d969565d1f19d9b42115bbf8628db2f3909213f1bfb454d9eef696ea19",
+        "runs/R03_F1/schedule.json": "7fc6b6adc1afc67de776581135b9868421cc843c763364977c017275628a06e7",
+        "runs/R03_F1/boundary_last_session.json": "3e58510cd76978dea392a64864ea512f65ff5e9639108504a104fe9caf0d01c3"
+      }
+    },
+    {
+      "job": "R03_F1initial",
+      "run": "R03_F1_initial",
+      "command": "python -Bu r3_cand2.py --initial",
+      "begin": "2026-12-15T04:30:02+08:00",
+      "end": "2026-12-15T04:30:11+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "97f1d0a4ae09521144d3d40801bb7dea66533cb27434a15a1e47884709f45cbc",
+      "artifacts": {
+        "runs/R03_F1/checkpoints/step-00000000/checksums.json": "7b1ea68a69903831d2cda4bb82b1a3e8b5c4e2737ff660043fdeb5b6139e23aa"
+      }
+    },
+    {
+      "job": "R03_F1dev",
+      "run": "R03_F1_dev_4000",
+      "command": "python -Bu r3_eval2.py --scope dev1 --tag R03_F1 --step 4000 --ref R03_E4@4000 --out runs/R03_F1_dev_4000",
+      "begin": "2026-12-15T04:30:12+08:00",
+      "end": "2026-12-15T04:31:01+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "78c60ec4cf09f7ca1a5bfb57620dd63bcbd294a83b26498be49a4ed8b4219545",
+      "artifacts": {
+        "runs/R03_F1_dev_4000/summary.json": "b64dfa9fb61b69bf2ed78f1699ed3ff6fcc9cb6da35c99cf797d8c49882caec8"
+      }
+    },
+    {
+      "job": "R03_C6probe",
+      "run": "R03_C6check",
+      "command": "python -Bu r3_c6probe.py --probe",
+      "begin": "2026-12-15T04:31:02+08:00",
+      "end": "2026-12-15T04:32:31+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "1834d8fc864e66cb25405019031c7209436b879420897c1d2118917873adb8ec",
+      "artifacts": {
+        "runs/R03_C6check/summary.json": "aa669b95fd0990d1183803a98bc9697397f0dba132aa18d68a211239ae92e516"
+      }
+    },
+    {
+      "job": "R03_N05",
+      "run": "R03_N5",
+      "command": "python -Bu r3_number4.py --out runs/R03_N5 --models vcontrol bcontrol E3@1280 F1@4000 E4@4000",
+      "begin": "2026-12-15T04:32:32+08:00",
+      "end": "2026-12-15T04:35:44+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "ab9018275e37996a3311a475da7eea8c5d0087d54b918bc126d98853ab9c187a",
+      "artifacts": {
+        "runs/R03_N5/summary.json": "216678ca1ec1c00d40bb838e400a6a17ad762f9be34b3a77349ed211dab764d0"
+      }
+    },
+    {
+      "job": "R03_R03stress",
+      "run": "R03_Retain3",
+      "command": "python -Bu r3_retention.py --out runs/R03_Retain3 --models vcontrol bcontrol R03_F0 R03_E2 R03_E3 R03_E4 R03_F1 --factory vcontrol=r3_stress4:factory --factory bcontrol=r3_stress4:factory --factory R03_F0=r3_stress4:factory --factory R03_E2=r3_stress4:factory --factory R03_E3=r3_stress4:factory --factory R03_E4=r3_stress4:factory --factory R03_F1=r3_stress4:factory",
+      "begin": "2026-12-15T04:35:45+08:00",
+      "end": "2026-12-15T04:45:59+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "71dec2175660e724429336d5ddc0e995f27d4182165a090515b3ab8876363b22",
+      "artifacts": {
+        "runs/R03_Retain3/summary.json": "beadaa8d0bef90c9bccff48b1d5af8c85b66d0548e4c84116bfe77b192607e1e"
+      }
+    },
+    {
+      "job": "R03_E5train",
+      "run": "R03_E5",
+      "command": "bash r3_balance2.sh",
+      "begin": "2026-12-15T04:46:04+08:00",
+      "end": "2026-12-15T04:57:29+08:00",
+      "exit": 1,
+      "verified": false,
+      "log_hash": "468af52d8acb83ebcd206b20a7090936df8ad400d24f3b3c68c384b2c609e50e",
+      "artifacts": {
+        "runs/R03_E5/best_proxy.json": "4a86efbb676d45965d441df63dfce8b2e8ca1a3bca7f3850adae7550348456f7",
+        "runs/R03_E5/latest.json": "f8c65dd570b11fecb0c344631d21cfc190dbf4707913cf9f7c2ee8a63fb6ec4b",
+        "runs/R03_E5/config.json": "2862355b45010ddfb036b07e859791b511f5fba661e706c29ff7768dce618645",
+        "runs/R03_E5/schedule.json": "7fc6b6adc1afc67de776581135b9868421cc843c763364977c017275628a06e7",
+        "runs/R03_E5/loss_shares.json": "fb8eed5dd5c7f0e0a71256322b4a104be3a95553acc37f2af20ea12a2883e99e"
+      }
+    },
+    {
+      "job": "R03_C6dry",
+      "run": "R03_C6dry",
+      "command": "bash r3_c6train.sh --dry",
+      "begin": "2026-12-15T04:57:31+08:00",
+      "end": "2026-12-15T04:58:10+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "69f18a7a6d08003d2611fa273ca309e052086bb18847f55090b8fc7b521d28bd",
+      "artifacts": {
+        "runs/R03_C6dry/summary.json": "c8365bd3a9aff102dfef5b6c51e684f60d4840c0fe6e626a65fca148c9f05f9e"
+      }
+    },
+    {
+      "job": "R03_EC0pause",
+      "run": "R03_EC0",
+      "command": "bash r3_c6train.sh EC0 --pause-at 2",
+      "begin": "2026-12-15T04:58:11+08:00",
+      "end": "2026-12-15T04:58:55+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "0ba0aaeea9ffa3445628171f175dd49a4e4be90dfa8427ac81886be41b7d5a50",
+      "artifacts": {
+        "runs/R03_EC0/latest.json": "6643c587947d508f05ca38f7d6cc3f6a135480aff547afe0c5d34e184f0ceac5",
+        "runs/R03_EC0/best_proxy.json": "9ef281455f0735c24be50f2447c6e0f48e0b6552ad8d24ee594307ebdacbc69f",
+        "runs/R03_EC0/config.json": "3e77fd631005cf6cba38f126b7446e94ffb2ded2a27caeb9b8febde5e07d6886",
+        "runs/R03_EC0/schedule.json": "575fe9227c1da9aac89725f29b19cd3ed54e075f5c5ec6a4856a80c8b88fc381",
+        "runs/R03_EC0/paired.json": "e84cc6b44c94320e4ab5bda52786d40defca822880543bb2cb35e9e39eb8dac3",
+        "runs/R03_EC0/objective.json": "11bc3ec6f61fa298fa360a730ad2622be4d0b24f542f71a0e20a5c959cd0781d"
+      }
+    },
+    {
+      "job": "R03_EC0train",
+      "run": "R03_EC0",
+      "command": "bash r3_c6train.sh EC0 --resume latest",
+      "begin": "2026-12-15T04:58:56+08:00",
+      "end": "2026-12-15T05:07:51+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "f405469dd11cc9199c9dfb9b5ea84f5de584dc2e753ec81fe66d86669cfe1a12",
+      "artifacts": {
+        "runs/R03_EC0/latest.json": "307085fdb5475769f63598dc5d398b808057fe61ea1fffb1bf9db62020939634",
+        "runs/R03_EC0/best_proxy.json": "9ef281455f0735c24be50f2447c6e0f48e0b6552ad8d24ee594307ebdacbc69f",
+        "runs/R03_EC0/config.json": "3e77fd631005cf6cba38f126b7446e94ffb2ded2a27caeb9b8febde5e07d6886",
+        "runs/R03_EC0/schedule.json": "575fe9227c1da9aac89725f29b19cd3ed54e075f5c5ec6a4856a80c8b88fc381",
+        "runs/R03_EC0/paired.json": "e84cc6b44c94320e4ab5bda52786d40defca822880543bb2cb35e9e39eb8dac3",
+        "runs/R03_EC0/objective.json": "3978a29673e027b1a57993a3d698d7eaf5c92a5833bebb3639261b191d48432b"
+      }
+    },
+    {
+      "job": "R03_EC0assess",
+      "run": "R03_EC0_internal",
+      "command": "bash r3_c6train.sh --assess EC0",
+      "begin": "2026-12-15T05:07:52+08:00",
+      "end": "2026-12-15T05:09:21+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "47f0583d9b9f887c6bd102fd13f6a2ac432f8c8f39e7b6e75f9e059d14994fa6",
+      "artifacts": {
+        "runs/R03_EC0_internal/summary.json": "757c175795e8737d910a6b1a686ac5b3b0f40c609c8e9f6a71443ede0433cd2a"
+      }
+    },
+    {
+      "job": "R03_EC0dev",
+      "run": "R03_EC0_dev_512",
+      "command": "python -Bu r3_dev.py R03_EC0 --step 512",
+      "begin": "2026-12-15T05:09:22+08:00",
+      "end": "2026-12-15T05:10:01+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "b5b3319130fc8b631f866a98228543a935ab4bc887822023a12ba357aaad790c",
+      "artifacts": {
+        "runs/R03_EC0_dev_512/summary.json": "62a34da4bc2aaad4ca5f06c288d5b950664c7d5bab9aa8a8b64f6f0a6bbc8948"
+      }
+    },
+    {
+      "job": "R03_EC1pause",
+      "run": "R03_EC1",
+      "command": "bash r3_c6train.sh EC1 --pause-at 2",
+      "begin": "2026-12-15T05:10:03+08:00",
+      "end": "2026-12-15T05:10:47+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "892b151445e5b458eb5dcd98ba694c5c06e28ae6a2614c23c645ccfb35e32d87",
+      "artifacts": {
+        "runs/R03_EC1/latest.json": "2a09cc0ae74e967ffa34eb79cb66200202cc9d9175b5582ad3826be7bf18501b",
+        "runs/R03_EC1/best_proxy.json": "48c2e52c6f2966393d287ac0651236eabbdfb51f18db8edd7098409ec9a37441",
+        "runs/R03_EC1/config.json": "07c9904fb9bfd1371cb28bc8333ba3d2026255130c1e0ad1ed447e9c4f3dbb57",
+        "runs/R03_EC1/schedule.json": "575fe9227c1da9aac89725f29b19cd3ed54e075f5c5ec6a4856a80c8b88fc381",
+        "runs/R03_EC1/paired.json": "e84cc6b44c94320e4ab5bda52786d40defca822880543bb2cb35e9e39eb8dac3",
+        "runs/R03_EC1/objective.json": "d7be5ab576a6a292bd43a72279fe404d5929b0bd9be4df51c3f99b318b5480e3"
+      }
+    },
+    {
+      "job": "R03_EC1train",
+      "run": "R03_EC1",
+      "command": "bash r3_c6train.sh EC1 --resume latest",
+      "begin": "2026-12-15T05:10:48+08:00",
+      "end": "2026-12-15T05:19:55+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "ceae68be5e7daa0eab7fc6afba02c4a02a9cdad2815aa7325c16c0da3fc8bd55",
+      "artifacts": {
+        "runs/R03_EC1/latest.json": "ef5f4bba6e23838cc8496680ef164c389f3eac9f67513890157a0f1381a0ebb3",
+        "runs/R03_EC1/best_proxy.json": "48c2e52c6f2966393d287ac0651236eabbdfb51f18db8edd7098409ec9a37441",
+        "runs/R03_EC1/config.json": "07c9904fb9bfd1371cb28bc8333ba3d2026255130c1e0ad1ed447e9c4f3dbb57",
+        "runs/R03_EC1/schedule.json": "575fe9227c1da9aac89725f29b19cd3ed54e075f5c5ec6a4856a80c8b88fc381",
+        "runs/R03_EC1/paired.json": "e84cc6b44c94320e4ab5bda52786d40defca822880543bb2cb35e9e39eb8dac3",
+        "runs/R03_EC1/objective.json": "1f9971c594ef0a4ff9bd569338d43fcd667ef955a7f7feb14780a41a4d7de6df"
+      }
+    },
+    {
+      "job": "R03_EC1assess",
+      "run": "R03_EC1_internal",
+      "command": "bash r3_c6train.sh --assess EC1",
+      "begin": "2026-12-15T05:19:56+08:00",
+      "end": "2026-12-15T05:21:27+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "cd14f2c5297997023e9c49b3320b9f5b476b08d2eb3ef48b2cf048c24c76ec6c",
+      "artifacts": {
+        "runs/R03_EC1_internal/summary.json": "e5d75ae42661fa633c9ffb1cc7d1e621f6a920a0e8ba3f662ac289dcd0226944"
+      }
+    },
+    {
+      "job": "R03_EC1dev",
+      "run": "R03_EC1_dev_512",
+      "command": "python -Bu r3_dev.py R03_EC1 --step 512",
+      "begin": "2026-12-15T05:21:28+08:00",
+      "end": "2026-12-15T05:22:09+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "9744669a98b86bff58590fa27a0db23d69e1d95aeeb519fc9ca8da683695a886",
+      "artifacts": {
+        "runs/R03_EC1_dev_512/summary.json": "526f808d9317daa5515a8b6a2955eafc514cb865f08461a398e6205dc948d7d9"
+      }
+    },
+    {
+      "job": "R03_StEC0",
+      "run": "R03_St_EC0",
+      "command": "python -Bu r3_stability.py --tag R03_EC0 --step 512 --scope all --out runs/R03_St_EC0",
+      "begin": "2026-12-15T05:22:10+08:00",
+      "end": "2026-12-15T05:26:20+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "6903f0c9cc6bd2e0b62d99dc779a3d6ea6ac64ee6a6e9b9e6e36d2b93680c232",
+      "artifacts": {
+        "runs/R03_St_EC0/summary.json": "38f4107f5aa0173e073d3525282183e31e7fa39f1331a69004a7e308b3a8f3bf"
+      }
+    },
+    {
+      "job": "R03_StEC1",
+      "run": "R03_St_EC1",
+      "command": "python -Bu r3_stability.py --tag R03_EC1 --step 512 --scope all --out runs/R03_St_EC1",
+      "begin": "2026-12-15T05:26:21+08:00",
+      "end": "2026-12-15T05:30:30+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "410e09c20241c6f8cbcd541439fdbecc0196c234ce905ed176d34f0e26a714a1",
+      "artifacts": {
+        "runs/R03_St_EC1/summary.json": "ba1a9eb17c00e64cf43d11b72eb7733cdab2a46864f3841cf2172619f3cc47a2"
+      }
+    },
+    {
+      "job": "R03_CV02",
+      "run": "R03_CV02",
+      "command": "python -Bu r3_cv02.py",
+      "begin": "2026-12-15T05:30:31+08:00",
+      "end": "2026-12-15T05:42:55+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "e451be00e9e1af566f9ca6d9991aa32a5e72d0df5cc3406c12ff0d5c5e22ab81",
+      "artifacts": {
+        "runs/R03_CV02/summary.json": "c4416d65d42111c80c1ce47c1945b832cf5a22f19d28dbf01c726aad90dbc62a"
+      }
+    },
+    {
+      "job": "R03_H01",
+      "run": "R03_H01",
+      "command": "python -Bu r3_h01.py",
+      "begin": "2026-12-15T05:42:56+08:00",
+      "end": "2026-12-15T05:45:07+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "5240af4c804d3cb3bc09a7547211cccba22e3f19a3ea49a69a2d1ed4b2e088d9",
+      "artifacts": {
+        "runs/R03_H01/summary.json": "1d115e8fbee5f630038155bdb75292b77d27e717ca6ef2b96fce71b756bd6c8a"
+      }
+    },
+    {
+      "job": "R03_A02",
+      "run": "R03_A02",
+      "command": "python -Bu r3_align_describe.py",
+      "begin": "2026-12-15T05:45:08+08:00",
+      "end": "2026-12-15T05:45:59+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "7b77f4c8aed1a57762e8c69a1ee131984fdaf6c697839b18b6ac00a39e127b6d",
+      "artifacts": {
+        "runs/R03_A02/summary.json": "c6d4c2f2221e58d2dd0ef99987f82e167417fd5aa83b127cf7dd984fe1d5a63d"
+      }
+    },
+    {
+      "job": "R03_E5resume",
+      "run": "R03_E5",
+      "command": "bash r3_balresume.sh --resume latest",
+      "begin": "2026-12-15T05:46:00+08:00",
+      "end": "2026-12-15T06:23:36+08:00",
+      "exit": 0,
+      "verified": false,
+      "log_hash": "9ada2d250cf21736205d9eb18b752bb2560cff4055566cc97131d9d968e61616",
+      "artifacts": {
+        "runs/R03_E5/best_proxy.json": "481dd2cbbd1e695277bbc4b9d89c609a4e7f4143fbe74e712d990eb81a719cae",
+        "runs/R03_E5/latest.json": "0c8715de9cb93c123447866e3750e1d6a3bfc9b213698676ab15eccb129fbba3",
+        "runs/R03_E5/config.json": "2862355b45010ddfb036b07e859791b511f5fba661e706c29ff7768dce618645",
+        "runs/R03_E5/schedule.json": "7fc6b6adc1afc67de776581135b9868421cc843c763364977c017275628a06e7",
+        "runs/R03_E5/loss_shares.json": "abb97a66459e7be0b4c892a61f088c23c72eca902a11c7f453dd7ce2085cf016",
+        "runs/R03_E5/correction.json": "1b86de2006cc88293068751389dc0d1511aafda03dcf2dc9929bb6e78188c7ee"
+      }
+    },
+    {
+      "job": "R03_F2train",
+      "run": "R03_F2",
+      "command": "bash r3_wide2.sh",
+      "begin": "2026-12-15T06:23:41+08:00",
+      "end": "2026-12-15T06:40:43+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "bd7262ffccd7146315c9c71616d990aeb02d40f8e80c876c287da2c7de823c45",
+      "artifacts": {
+        "runs/R03_F2/best_proxy.json": "c77bd78c7d218f3ac77e9f115248d62853684521cb469d385c7750fd7d647857",
+        "runs/R03_F2/latest.json": "09f1996d7646838ee5e5490a78d38fca5260c55bf9a804f2629f8cfed4922243",
+        "runs/R03_F2/config.json": "dc88e0711487b673f7a33f7352969718a2aa153cd332e2e5344220a42e0de7e4",
+        "runs/R03_F2/schedule.json": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+        "runs/R03_F2/boundary_last_session.json": "aec028b5ed672649023977a85092973a62a88c3161aa3d64c4d84f5b41120a78"
+      }
+    },
+    {
+      "job": "R03_F2initial",
+      "run": "R03_F2_initial",
+      "command": "python -Bu r3_cand5.py --initial",
+      "begin": "2026-12-15T06:40:45+08:00",
+      "end": "2026-12-15T06:40:53+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "97f1d0a4ae09521144d3d40801bb7dea66533cb27434a15a1e47884709f45cbc",
+      "artifacts": {
+        "runs/R03_F2/checkpoints/step-00000000/checksums.json": "de45cd73f469452ff64fc364aba4f043c619f14fe5e083aad12819571cf21311"
+      }
+    },
+    {
+      "job": "R03_F2dev",
+      "run": "R03_F2_dev_1280",
+      "command": "python -Bu r3_eval5.py --scope dev1 --tag R03_F2 --step 1280 --ref R03_E3@1280 --out runs/R03_F2_dev_1280",
+      "begin": "2026-12-15T06:40:54+08:00",
+      "end": "2026-12-15T06:41:40+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "9ad37c085296f144ecdea317885a88fc9d1060542c69060519b4e656d46c54f2",
+      "artifacts": {
+        "runs/R03_F2_dev_1280/summary.json": "452a10e5307f483bf2ea516906db18437aff822d836b5d6f3a4ee8a8f01f56ee"
+      }
+    },
+    {
+      "job": "R03_E5dev",
+      "run": "R03_E5_dev_4000",
+      "command": "python -Bu r3_dev.py R03_E5 --step 4000",
+      "begin": "2026-12-15T06:41:41+08:00",
+      "end": "2026-12-15T06:42:21+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "ed172993dd1b1446a90ce8ee7bb2c66f63c841ea8f0f5bc9a7ac0939ac35741e",
+      "artifacts": {
+        "runs/R03_E5_dev_4000/summary.json": "66cf00e51f9c479483066413f0ab3696f340e653c6914eb86a71e0ef7f9c770a"
+      }
+    },
+    {
+      "job": "R03_N06",
+      "run": "R03_N6",
+      "command": "python -Bu r3_number5.py --out runs/R03_N6 --models R03_E3@1280 R03_EC0@512 R03_EC1@512 R03_E5@4000",
+      "begin": "2026-12-15T06:42:22+08:00",
+      "end": "2026-12-15T06:44:56+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "270d93b5b979e1b439003a270282c710ae2f50dbee2d420598f2549cc985b730",
+      "artifacts": {
+        "runs/R03_N6/summary.json": "4a9db8952b9f3c61bac7e649b90a2c606e050f6290e357753cc797ce048c9b1e"
+      }
+    },
+    {
+      "job": "R03_R04stress",
+      "run": "R03_Retain4",
+      "command": "python -Bu r3_retention.py --out runs/R03_Retain4 --models R03_E3 R03_EC0 R03_EC1 R03_E5 --factory R03_E3=r3_stress5:factory --factory R03_EC0=r3_stress5:factory --factory R03_EC1=r3_stress5:factory --factory R03_E5=r3_stress5:factory",
+      "begin": "2026-12-15T06:44:57+08:00",
+      "end": "2026-12-15T06:50:40+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "5ec7444f1d4e01b612ad783412f816130ea3712771d767c6405d9a4582f3b2bb",
+      "artifacts": {
+        "runs/R03_Retain4/summary.json": "520cd9f673751329bd446f2c6f951ddb52969d8b32007c4c2217f2ebea1b66fd"
+      }
+    },
+    {
+      "job": "R03_N07",
+      "run": "R03_N07",
+      "command": "python -Bu r3_spikes5.py --models v51 base r02 vcontrol E3@1280 EC0@512 F1@4000 E5@4000",
+      "begin": "2026-12-15T06:50:41+08:00",
+      "end": "2026-12-15T06:54:02+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "075cc4fded526544ebb20377d99c2b3687f82744887fa17c45cf013e4ba4f3a6",
+      "artifacts": {
+        "runs/R03_N07/summary.json": "fac4c72a4570fb762b278f3faf0aeec7b671ca5edc2f31d565c050c657dbf13c"
+      }
+    },
+    {
+      "job": "R03_N08",
+      "run": "R03_N8",
+      "command": "python -Bu r3_number6.py --out runs/R03_N8 --models E3@1280 F2@1280",
+      "begin": "2026-12-15T06:54:03+08:00",
+      "end": "2026-12-15T06:55:27+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "e00377c902cb8ea7cfd01f48630ccd419ea81cd7be8aa857fb2dca2744c0ac2a",
+      "artifacts": {
+        "runs/R03_N8/summary.json": "981e55061fd4b270d936d4db99eaa66384fd3f23c7302106b5755f4ac2499ad0"
+      }
+    },
+    {
+      "job": "R03_R05stress",
+      "run": "R03_Retain5",
+      "command": "python -Bu r3_retention.py --out runs/R03_Retain5 --models R03_E3 R03_F2 --factory R03_E3=r3_stress6:factory --factory R03_F2=r3_stress6:factory",
+      "begin": "2026-12-15T06:55:28+08:00",
+      "end": "2026-12-15T06:58:30+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "ad03aae4d1bfbdb857abb9b747a70de3eac33ef4e6c7a183b9732d0c04796734",
+      "artifacts": {
+        "runs/R03_Retain5/summary.json": "026cd42a17ffb199a9209b3cd0aacb12fd6a54870411bc4169860bcf8a18e528"
+      }
+    },
+    {
+      "job": "R03_N09",
+      "run": "R03_N09",
+      "command": "python -Bu r3_spikes6.py --models E3@1280 F2@1280",
+      "begin": "2026-12-15T06:58:31+08:00",
+      "end": "2026-12-15T06:59:43+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "428ddff1de7daf83f631cae65f810af250fbbfdac844e173cc3b4c5d03019f9f",
+      "artifacts": {
+        "runs/R03_N09/summary.json": "b71e14515f5e3f3971b844bc4ccfc684a28cd6369dff1c51fd7b0a3203cee0ca"
+      }
+    },
+    {
+      "job": "R03_Single1b",
+      "run": "R03_Single1",
+      "command": "python -Bu r3_single5.py 1",
+      "begin": "2026-12-15T06:59:47+08:00",
+      "end": "2026-12-15T07:14:10+08:00",
+      "exit": 0,
+      "verified": true,
+      "log_hash": "499e6e731650bf11311fc1a5de2ede83fc23685152b7e75a049bd2177cd91516",
+      "artifacts": {
+        "runs/R03_Single1/summary.json": "03f0fe5ae5791592fe9e8d775349404bf1ed406db9489bdafc6d24d485b77f4b"
+      }
+    },
+    {
+      "job": "R03_W2fit",
+      "run": "R03_W2",
+      "command": "python -Bu r3_polarity.py train",
+      "begin": "2026-12-15T07:14:12+08:00",
+      "end": "2026-12-15T07:14:14+08:00",
+      "exit": 1,
+      "verified": false,
+      "log_hash": "270a716efe5f7bd541df70ace67263a1ec4a5edb46c0c9dad7402aad2f5d3f46",
+      "artifacts": {}
+    }
+  ],
+  "checkpoints": {
+    "R03_E0": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "7815e03057426e070c5e84f858f0f7b57626238071388613adb044a5f271ff95",
+          "state.pt": "deea7bb48c8f6e981b5b75f067f3f1061e2bad9ff0ab06856ac6e702d4e9c779"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "72ab776459db9c61d67a36a995ed9e90b510a5ca68deb4f9e3d79aeccb096400",
+        "step": 1280,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "7815e03057426e070c5e84f858f0f7b57626238071388613adb044a5f271ff95",
+          "state.pt": "deea7bb48c8f6e981b5b75f067f3f1061e2bad9ff0ab06856ac6e702d4e9c779"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "72ab776459db9c61d67a36a995ed9e90b510a5ca68deb4f9e3d79aeccb096400",
+        "step": 1280,
+        "val_body_loss": 1.0088969700154142,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 2,
+        "allow_110": true,
+        "batch": 16,
+        "eval_every": 320,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 6.5e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_E0",
+        "patience": 4,
+        "rank": 16,
+        "save_every": 320,
+        "seed": 3505,
+        "sources": null,
+        "steps": 1280,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 56,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_E0",
+      "parent": "R02_C1",
+      "params": 9977856,
+      "schedule": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+      "signatures": {
+        "config": "c39df7ee038c55e0b6d519cd0e037c6041a2f0ed76d9f52a914341a60b575931",
+        "latest": "28279e30ef4d60ac17bd0d2e84c984d0e3e2ff2f6d1bbbb2b7607e38319c8871",
+        "best_proxy": "bf7019dabd41e10d626242d198266c0e5be4a8c50f66af2464d4d5045fada2a0"
+      },
+      "executed": [
+        "bash r3_train.sh E0"
+      ],
+      "continue": "bash r3_train.sh E0 --resume latest"
+    },
+    "R03_E1": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "b32f0ba362b6efa8f4a6ca388fac071e0971ab5f013656ae51d903e0475e6700",
+          "state.pt": "660816de304a6879a63d92cc047916f3a416694acc762e1caf38fb4f84ba907f"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "f670dab2e1626e78aad6226a98c9be38f70fc820ea5b5dd48524386d6f48587e",
+        "step": 1280,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "b32f0ba362b6efa8f4a6ca388fac071e0971ab5f013656ae51d903e0475e6700",
+          "state.pt": "660816de304a6879a63d92cc047916f3a416694acc762e1caf38fb4f84ba907f"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "f670dab2e1626e78aad6226a98c9be38f70fc820ea5b5dd48524386d6f48587e",
+        "step": 1280,
+        "val_body_loss": 1.016326166096387,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 2,
+        "allow_110": true,
+        "batch": 16,
+        "eval_every": 320,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 6.5e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_E1",
+        "patience": 4,
+        "rank": 16,
+        "save_every": 320,
+        "seed": 3505,
+        "sources": null,
+        "steps": 1280,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 56,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_E1",
+      "parent": "R02_C1",
+      "params": 9977856,
+      "schedule": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+      "signatures": {
+        "config": "8e07280f044c92468fbec7866f2f7ca6593530d788e68d18ba6116c5b6a97808",
+        "latest": "81afb726ad6b24e4785ebbb35b106dec4682cdc353571011bce467af7e8e3e85",
+        "best_proxy": "ed0c0f030e793f664ce9176880c28e213ba0c67363b0b37d6316ec431fc750de"
+      },
+      "executed": [
+        "bash r3_train.sh E1"
+      ],
+      "continue": "bash r3_train.sh E1 --resume latest"
+    },
+    "R03_E2": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "1f24fd193bfc6d026881fc56ec3805349fc6bf62886b957d9b426e324e441b95",
+          "state.pt": "5701edb5fcd12ce6247b21c867ba0cf6dc1ed89c4eeb2fb62533c7a1ff14535f"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "f4ed00a5aa5c9fb27b3bbc71e8be49e221249641864aa3133d2e1756ac2f62ff",
+        "step": 1280,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "1f24fd193bfc6d026881fc56ec3805349fc6bf62886b957d9b426e324e441b95",
+          "state.pt": "5701edb5fcd12ce6247b21c867ba0cf6dc1ed89c4eeb2fb62533c7a1ff14535f"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "f4ed00a5aa5c9fb27b3bbc71e8be49e221249641864aa3133d2e1756ac2f62ff",
+        "step": 1280,
+        "val_body_loss": 1.0062267149327826,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 2,
+        "allow_110": true,
+        "batch": 16,
+        "eval_every": 320,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 6.5e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_E2",
+        "patience": 4,
+        "rank": 16,
+        "save_every": 320,
+        "seed": 3505,
+        "sources": null,
+        "steps": 1280,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 56,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_E2",
+      "parent": "R02_C1",
+      "params": 9977856,
+      "schedule": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+      "signatures": {
+        "config": "fca9a46e7f6831c5a051b7584ba3d8fea28346875658dda84f0c78599070db90",
+        "latest": "eb50aa919a04e85c08102337003da4735ee01ce91f2c754e70e0fa849158b43f",
+        "best_proxy": "f9d2d315e7b552ef1ab53d5f20099d257c2fa98d1bc62c2ed235cfe2695264ec"
+      },
+      "executed": [
+        "bash r3_censored.sh"
+      ],
+      "continue": "bash r3_censored.sh --resume latest"
+    },
+    "R03_E3": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "15227c5094105b10f36acb3f2f99965661c4cd7ecaed115858f8dd4c0f7c7bfb",
+          "state.pt": "2aef3114fe3d4fb49463f54afd8c572d1e41984db6a5ab8ac896aabc337f03e8"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "89f0f5606df650d849dd1d9b38051d61d3dd1eb319aaaa567c9d65d52c2a8486",
+        "step": 1280,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "15227c5094105b10f36acb3f2f99965661c4cd7ecaed115858f8dd4c0f7c7bfb",
+          "state.pt": "2aef3114fe3d4fb49463f54afd8c572d1e41984db6a5ab8ac896aabc337f03e8"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "89f0f5606df650d849dd1d9b38051d61d3dd1eb319aaaa567c9d65d52c2a8486",
+        "step": 1280,
+        "val_body_loss": 0.9997386606290368,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 2,
+        "allow_110": true,
+        "batch": 16,
+        "eval_every": 320,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 6.5e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_E3",
+        "patience": 4,
+        "rank": 16,
+        "save_every": 320,
+        "seed": 3505,
+        "sources": null,
+        "steps": 1280,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 56,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_E3",
+      "parent": "R02_C1",
+      "params": 9977856,
+      "schedule": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+      "signatures": {
+        "config": "097bee3ab1ddad289e0f1a133dfda954742b05f4839ad776d792b9aee9615803",
+        "latest": "3e4344003abf3e28f31a7043a194309fed9c5428f7fd16589ea9449899df92d1",
+        "best_proxy": "5f4d3b6ad391d0c52dd06d3c615176c714c5f7dcbd6b1be9ee47f5adcd2e2d61"
+      },
+      "executed": [
+        "bash r3_phase.sh"
+      ],
+      "continue": "bash r3_phase.sh --resume latest"
+    },
+    "R03_E4": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "a0491f0f1217321c9891a3640b3d111d85f9ac85904f95699fdca6c00bfc15b5",
+          "state.pt": "4523cb8f4ad039476ba010bdd3a85a9a9acc76fcd91efc4aedc2a7dde16d1b68"
+        },
+        "path": "checkpoints/step-00004000",
+        "signature": "fadf866420a48afedb5b80a66fd3241dc313316871f6c9f581162af8c4cc0638",
+        "step": 4000,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "a0491f0f1217321c9891a3640b3d111d85f9ac85904f95699fdca6c00bfc15b5",
+          "state.pt": "4523cb8f4ad039476ba010bdd3a85a9a9acc76fcd91efc4aedc2a7dde16d1b68"
+        },
+        "path": "checkpoints/step-00004000",
+        "signature": "fadf866420a48afedb5b80a66fd3241dc313316871f6c9f581162af8c4cc0638",
+        "step": 4000,
+        "val_body_loss": 0.9941164998374238,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 2,
+        "allow_110": true,
+        "batch": 16,
+        "eval_every": 800,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 3.4e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_E4",
+        "patience": 6,
+        "rank": 16,
+        "save_every": 800,
+        "seed": 37401,
+        "sources": null,
+        "steps": 4000,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 140,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_E4",
+      "parent": "R02_C1",
+      "params": 9977856,
+      "schedule": "7fc6b6adc1afc67de776581135b9868421cc843c763364977c017275628a06e7",
+      "signatures": {
+        "config": "7a149ea3dbb5e5487ed782bf285b5ee338013f6ada33111b3d564890f27d3611",
+        "latest": "79b1f05dca443feda21c185947c4918d1baf99a9b30b36a8c3c63e962f8fa3c9",
+        "best_proxy": "e5432938a603f83ad9f17e6d7b45cc9b925410d14875d3febc36ca7eb2b89325"
+      },
+      "executed": [
+        "bash r3_cover.sh"
+      ],
+      "continue": "bash r3_cover.sh --resume latest"
+    },
+    "R03_E5": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "1ad1d62e02997a98a8647619dbc7e74737168bb14f1491f03599eb1a623277da",
+          "state.pt": "9f31c7000f84cf9e9fb36a134faf714213be4049e19ca55bf6e8422013bfd807"
+        },
+        "path": "checkpoints/step-00004000",
+        "signature": "1bc24d7d89c43a13ebd3eacb378ca9f30f201b13e953cf0a2ff71ec34c076025",
+        "step": 4000,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "1ad1d62e02997a98a8647619dbc7e74737168bb14f1491f03599eb1a623277da",
+          "state.pt": "9f31c7000f84cf9e9fb36a134faf714213be4049e19ca55bf6e8422013bfd807"
+        },
+        "path": "checkpoints/step-00004000",
+        "signature": "1bc24d7d89c43a13ebd3eacb378ca9f30f201b13e953cf0a2ff71ec34c076025",
+        "step": 4000,
+        "val_body_loss": 0.9927818534022987,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 2,
+        "allow_110": true,
+        "batch": 16,
+        "eval_every": 800,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 3.4e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_E5",
+        "patience": 6,
+        "rank": 16,
+        "save_every": 800,
+        "seed": 37401,
+        "sources": null,
+        "steps": 4000,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 140,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_E5",
+      "parent": "R02_C1",
+      "params": 9977856,
+      "schedule": "7fc6b6adc1afc67de776581135b9868421cc843c763364977c017275628a06e7",
+      "signatures": {
+        "config": "2862355b45010ddfb036b07e859791b511f5fba661e706c29ff7768dce618645",
+        "latest": "0c8715de9cb93c123447866e3750e1d6a3bfc9b213698676ab15eccb129fbba3",
+        "best_proxy": "481dd2cbbd1e695277bbc4b9d89c609a4e7f4143fbe74e712d990eb81a719cae"
+      },
+      "executed": [
+        "bash r3_balance2.sh",
+        "bash r3_balresume.sh --resume latest"
+      ],
+      "continue": "bash r3_balresume.sh --resume latest"
+    },
+    "R03_EC0": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "133bff8980d4a83ddbf029c57d4b21cc6fcf0d4fd016229086e0a8372184642b",
+          "state.pt": "56173ce88fa4fd0d731f2c960099f105f0222d2c831de8999a8bbb38d0100779"
+        },
+        "path": "checkpoints/step-00000512",
+        "signature": "731f8a1a515e38680d0592d52ed38af50b95c5bd0404967f69a88a3644438a34",
+        "step": 512,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "153a58529bc1688d7f6b35cfe6ea4145d07e676e0c152f1c3992f3586ce697d8",
+          "state.pt": "b61a1713e3e6b76697cab29ab9b5ec3774ed828b807f6bd383d90fd9b06c9493"
+        },
+        "path": "checkpoints/step-00000000",
+        "signature": "731f8a1a515e38680d0592d52ed38af50b95c5bd0404967f69a88a3644438a34",
+        "step": 0,
+        "val_body_loss": 0.9997386606290368,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 4,
+        "allow_110": true,
+        "batch": 8,
+        "eval_every": 256,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 2e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_EC0",
+        "patience": 4,
+        "rank": 16,
+        "save_every": 256,
+        "seed": 37061,
+        "sources": null,
+        "steps": 512,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 32,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_EC0",
+      "parent": "R03_E3",
+      "params": 9977856,
+      "schedule": "575fe9227c1da9aac89725f29b19cd3ed54e075f5c5ec6a4856a80c8b88fc381",
+      "signatures": {
+        "config": "3e77fd631005cf6cba38f126b7446e94ffb2ded2a27caeb9b8febde5e07d6886",
+        "latest": "307085fdb5475769f63598dc5d398b808057fe61ea1fffb1bf9db62020939634",
+        "best_proxy": "9ef281455f0735c24be50f2447c6e0f48e0b6552ad8d24ee594307ebdacbc69f"
+      },
+      "executed": [
+        "bash r3_c6train.sh EC0 --pause-at 2",
+        "bash r3_c6train.sh EC0 --resume latest"
+      ],
+      "continue": "bash r3_c6train.sh EC0 --resume latest"
+    },
+    "R03_EC1": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "0b0be1e594ff7a2eefa022bcc49c908675594978215ff76893d977954bad5006",
+          "state.pt": "2814f9d8dd438307706565d0122a189b7350ccd717b5cb1368512516008a4172"
+        },
+        "path": "checkpoints/step-00000512",
+        "signature": "07536d6d888b4c642483bbe4ad6b2758bafacf5706185ae345fafde02df1dd8b",
+        "step": 512,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "01469bd9075f39d075b6bb6a4b06a90b543ec8be162643decb3d452e53166837",
+          "state.pt": "1e3c3c88a35cd0e7f500d4386378a8f8d52a377fdf32f9b871707bf71bdf5931"
+        },
+        "path": "checkpoints/step-00000000",
+        "signature": "07536d6d888b4c642483bbe4ad6b2758bafacf5706185ae345fafde02df1dd8b",
+        "step": 0,
+        "val_body_loss": 0.9997386606290368,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 4,
+        "allow_110": true,
+        "batch": 8,
+        "eval_every": 256,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 2e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_EC1",
+        "patience": 4,
+        "rank": 16,
+        "save_every": 256,
+        "seed": 37061,
+        "sources": null,
+        "steps": 512,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 32,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_EC1",
+      "parent": "R03_E3",
+      "params": 9977856,
+      "schedule": "575fe9227c1da9aac89725f29b19cd3ed54e075f5c5ec6a4856a80c8b88fc381",
+      "signatures": {
+        "config": "07c9904fb9bfd1371cb28bc8333ba3d2026255130c1e0ad1ed447e9c4f3dbb57",
+        "latest": "ef5f4bba6e23838cc8496680ef164c389f3eac9f67513890157a0f1381a0ebb3",
+        "best_proxy": "48c2e52c6f2966393d287ac0651236eabbdfb51f18db8edd7098409ec9a37441"
+      },
+      "executed": [
+        "bash r3_c6train.sh EC1 --pause-at 2",
+        "bash r3_c6train.sh EC1 --resume latest"
+      ],
+      "continue": "bash r3_c6train.sh EC1 --resume latest"
+    },
+    "R03_EP0": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "1795dc6d73fd9aad6637f4b5fd2325edd4048d0d6a6f72578e855527fe88e7a1",
+          "state.pt": "6280f824e71eca1c9e45ba2c80581874eda07de99e83591ffd1922348b996b3e"
+        },
+        "path": "checkpoints/step-00000320",
+        "signature": "0f65e58ddd872af4666ca989333c49cc15e51178edbf25a6fc03f7232d42be9e",
+        "step": 320,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "245d6d4e12eba5db39e67e6b5cccff97df8b1717db3cafac668efb6fc6af4536",
+          "state.pt": "9bb2d192303c270d18a4199c2a26bf660b8221ff40920990a46c20ddb28dd0a9"
+        },
+        "path": "checkpoints/step-00000000",
+        "signature": "0f65e58ddd872af4666ca989333c49cc15e51178edbf25a6fc03f7232d42be9e",
+        "step": 0,
+        "val_body_loss": 1.0088969700154142,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 4,
+        "allow_110": true,
+        "batch": 8,
+        "eval_every": 160,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 3.2e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_EP0",
+        "patience": 4,
+        "rank": 16,
+        "save_every": 80,
+        "seed": 43617,
+        "sources": null,
+        "steps": 320,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 20,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_EP0",
+      "parent": "R03_E0",
+      "params": 9977856,
+      "schedule": "439791e007ca23eea9298a101770e3e169fba13672aadb54e8679c042325948a",
+      "signatures": {
+        "config": "c974e18fbfe5fa9b12d26f8bbcffb30f9ab545583662e5b181e0332930dd3b8d",
+        "latest": "49bb5cd93e26d6c7cab0b1176152f65204d5aea4ddccd497ed2aed8c346d7c00",
+        "best_proxy": "8f4791f7fefe10845ebb59a04fcfa9abc74bbadcd007c26761973ea35fc5782a"
+      },
+      "executed": [
+        "bash r3_probehead.sh EP0"
+      ],
+      "continue": "bash r3_probehead.sh EP0 --resume latest"
+    },
+    "R03_EP1": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "a2ddc0a0e520af146abebed1603b9ad0bdd1a816672d310e609470e1e2245c80",
+          "state.pt": "d0788aa6d5bbb58b7a31d24678faa1f56f4eada0b6400575a3792df7d17241e8"
+        },
+        "path": "checkpoints/step-00000320",
+        "signature": "f77848976d25364a9284b52bb5b03a424db208dfed6382fb17833cfe735e0d8f",
+        "step": 320,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "1fff9c142c531448710977566bfab9b847d0c213601fce2174f311900a3d1380",
+          "state.pt": "7e105ac802e104fc37f33300e00ddaa42c3f7ef514fe92bdbdf06d2aaf2593d2"
+        },
+        "path": "checkpoints/step-00000000",
+        "signature": "f77848976d25364a9284b52bb5b03a424db208dfed6382fb17833cfe735e0d8f",
+        "step": 0,
+        "val_body_loss": 1.0088969700154142,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 4,
+        "allow_110": true,
+        "batch": 8,
+        "eval_every": 160,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 3.2e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_EP1",
+        "patience": 4,
+        "rank": 16,
+        "save_every": 80,
+        "seed": 43617,
+        "sources": null,
+        "steps": 320,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 20,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_EP1",
+      "parent": "R03_E0",
+      "params": 9977856,
+      "schedule": "439791e007ca23eea9298a101770e3e169fba13672aadb54e8679c042325948a",
+      "signatures": {
+        "config": "3406b052654e50697250b74dd91b73ef8d749ba561376a4d8e920e820a3fbaff",
+        "latest": "e11a67fb8765d13cf175dce09b74b2553339cd450711fbb0d6aa8392d05baac1",
+        "best_proxy": "5d93cfbbcf9f9814844e11a4c5d15af8a0586ba7296fd375f2276075db970c97"
+      },
+      "executed": [
+        "bash r3_probehead.sh EP1 --pause-at 2",
+        "bash r3_probehead.sh EP1 --resume latest",
+        "bash r3_epresume.sh EP1 --resume latest"
+      ],
+      "continue": "bash r3_epresume.sh EP1 --resume latest"
+    },
+    "R03_F0": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "2a43cf46c1d0eb1c78ebfc943c70ef6b33703751a3a92327508663e802b408f4",
+          "state.pt": "14dc29a078d0c2020bd62868483f183f1ab2639022284ef8eadd988161189171"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "8df4bd3b1f839973d851c74d1572258fa17a2fd755b267d093f3d2e599e3d952",
+        "step": 1280,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "2a43cf46c1d0eb1c78ebfc943c70ef6b33703751a3a92327508663e802b408f4",
+          "state.pt": "14dc29a078d0c2020bd62868483f183f1ab2639022284ef8eadd988161189171"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "8df4bd3b1f839973d851c74d1572258fa17a2fd755b267d093f3d2e599e3d952",
+        "step": 1280,
+        "val_body_loss": 0.9940568171992982,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 2,
+        "allow_110": true,
+        "batch": 16,
+        "eval_every": 320,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 6.5e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_F0",
+        "patience": 4,
+        "rank": 16,
+        "save_every": 320,
+        "seed": 3505,
+        "sources": null,
+        "steps": 1280,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 56,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_F0",
+      "parent": "R02_C1",
+      "params": 75776000,
+      "schedule": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+      "signatures": {
+        "config": "a031006ca89e6bce63589063a535e4011370b3cf616b8b10d12d96419bd04b66",
+        "latest": "9149714d543c9d92519ef9b96ba808274fc0ab3c60988eaea3fdfbab9b45683e",
+        "best_proxy": "562f12265d5192c26363f9f2d4a6df07c7c5acc2d0c1b07c250b30b890f5f486"
+      },
+      "executed": [
+        "bash r3_dense.sh"
+      ],
+      "continue": "bash r3_dense.sh --resume latest"
+    },
+    "R03_F1": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "f06507ae4a95a91d694a8cb2f6dc824e2b0b2d3a0105512bd726a98c436a7130",
+          "state.pt": "b125aafdcef6f264ed04532d2c3ccc9a081bde637ed1b3acf0bf4a92a9434711"
+        },
+        "path": "checkpoints/step-00004000",
+        "signature": "4c408fedb80cbd553e28b25e308824f88c356ff67e86f8037cd5cbea5fccf91f",
+        "step": 4000,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "f06507ae4a95a91d694a8cb2f6dc824e2b0b2d3a0105512bd726a98c436a7130",
+          "state.pt": "b125aafdcef6f264ed04532d2c3ccc9a081bde637ed1b3acf0bf4a92a9434711"
+        },
+        "path": "checkpoints/step-00004000",
+        "signature": "4c408fedb80cbd553e28b25e308824f88c356ff67e86f8037cd5cbea5fccf91f",
+        "step": 4000,
+        "val_body_loss": 0.9731391167814611,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 2,
+        "allow_110": true,
+        "batch": 16,
+        "eval_every": 800,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 3.4e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_F1",
+        "patience": 6,
+        "rank": 16,
+        "save_every": 800,
+        "seed": 37401,
+        "sources": null,
+        "steps": 4000,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 140,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_F1",
+      "parent": "R02_C1",
+      "params": 75776000,
+      "schedule": "7fc6b6adc1afc67de776581135b9868421cc843c763364977c017275628a06e7",
+      "signatures": {
+        "config": "6aff90d969565d1f19d9b42115bbf8628db2f3909213f1bfb454d9eef696ea19",
+        "latest": "558eafb8f61fa53e63fe11c5ab481c570f79beffb62cb29e072b22f532df0dbb",
+        "best_proxy": "7fd919ec96ea47526346ce683af5ac82d24adcf1927864c8a616a67692b492b4"
+      },
+      "executed": [
+        "bash r3_wide.sh"
+      ],
+      "continue": "bash r3_wide.sh --resume latest"
+    },
+    "R03_F2": {
+      "latest": {
+        "hashes": {
+          "adapter.safetensors": "c7b3e4c0619ce32b8cf513ea266ba043344b6a5ec627b4f2e94afcaef7f44ecb",
+          "state.pt": "6c329326737537993e467c6124533fd7fb18c7b5b19e397841ab8efea7ea9f85"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "a1e62cf2e12e2b0bd6cda3219a8acc7fb79d05a56ce81bfab877ae931d97cd95",
+        "step": 1280,
+        "verified_reload": true
+      },
+      "best": {
+        "hashes": {
+          "adapter.safetensors": "c7b3e4c0619ce32b8cf513ea266ba043344b6a5ec627b4f2e94afcaef7f44ecb",
+          "state.pt": "6c329326737537993e467c6124533fd7fb18c7b5b19e397841ab8efea7ea9f85"
+        },
+        "path": "checkpoints/step-00001280",
+        "signature": "a1e62cf2e12e2b0bd6cda3219a8acc7fb79d05a56ce81bfab877ae931d97cd95",
+        "step": 1280,
+        "val_body_loss": 0.9888766636437827,
+        "verified_reload": true
+      },
+      "args": {
+        "accum": 2,
+        "allow_110": true,
+        "batch": 16,
+        "eval_every": 320,
+        "language": "Tiantai",
+        "layers": 28,
+        "lr": 6.5e-05,
+        "min_delta": 0.005,
+        "out": "runs/R03_F2",
+        "patience": 4,
+        "rank": 16,
+        "save_every": 320,
+        "seed": 3505,
+        "sources": null,
+        "steps": 1280,
+        "text_cap": 0,
+        "train_ids": "runs/R02_audit/train.ids",
+        "val_batch": 12,
+        "val_ids": "runs/R02_audit/validation.ids",
+        "warmup": 56,
+        "weight_decay": 0.01
+      },
+      "root": "runs/R03_F2",
+      "parent": "R02_C1",
+      "params": 75776000,
+      "schedule": "b1067cbea30bcfbb911ac8fc8ee08b49bde33a7cf55278b1a558d11560de5de3",
+      "signatures": {
+        "config": "dc88e0711487b673f7a33f7352969718a2aa153cd332e2e5344220a42e0de7e4",
+        "latest": "09f1996d7646838ee5e5490a78d38fca5260c55bf9a804f2629f8cfed4922243",
+        "best_proxy": "c77bd78c7d218f3ac77e9f115248d62853684521cb469d385c7750fd7d647857"
+      },
+      "executed": [
+        "bash r3_wide2.sh"
+      ],
+      "continue": "bash r3_wide2.sh --resume latest"
+    }
+  }
+}

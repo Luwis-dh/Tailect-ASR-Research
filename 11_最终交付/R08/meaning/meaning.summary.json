@@ -1,0 +1,85 @@
+{
+  "additional": {
+    "any_train_match": 12,
+    "audio_s": 68.569,
+    "by_source": {
+      "yubao_sentence": 18
+    },
+    "embedded": 0,
+    "id_seen": 12,
+    "labeled_groups": 0,
+    "n": 18,
+    "pcm_seen": 12,
+    "same_pcm_here": 0,
+    "same_script_here": 0,
+    "script_seen": 12,
+    "similar": 0,
+    "speaker_seen": 0,
+    "speaker_unknown": 18,
+    "unique_texts": 18
+  },
+  "checks": 440,
+  "factory": {
+    "any_train_match": 0,
+    "audio_s": 246.55,
+    "by_source": {
+      "yubao_sentence": 64
+    },
+    "embedded": 0,
+    "id_seen": 0,
+    "labeled_groups": 0,
+    "n": 64,
+    "pcm_seen": 0,
+    "same_pcm_here": 0,
+    "same_script_here": 0,
+    "script_seen": 0,
+    "similar": 0,
+    "speaker_seen": 0,
+    "speaker_unknown": 64,
+    "unique_texts": 64
+  },
+  "files": {
+    "meaning.gold.jsonl": "473a57a2df2f593d6f007ffa38a27c95c50b732ee800bb1f77b9cfbb5387746d",
+    "meaning.inputs.jsonl": "4ee9e0da313ae9a051bf5b27f871e34429edefb248c8e39d4fcd3bb405fd47f7",
+    "meaning.overlap.jsonl": "b04eac3ac99e1aaa8af2dba9c7a7617ca4410fe7f68d827ef52b213a71273263",
+    "meaning.refs.jsonl": "690189ea27a0e0f2db74093adf15bb6c92ae414fc4c6d1d0f24ae6c78a0fccae"
+  },
+  "old_spans_out_of_range": [],
+  "pcm_unique": 406,
+  "queries": {
+    "any_train_match": 3,
+    "audio_s": 2280.927,
+    "by_source": {
+      "douyin": 46,
+      "luyin": 10,
+      "magic": 305,
+      "scene": 13,
+      "ttrjs": 30,
+      "yubao_sentence": 2
+    },
+    "embedded": 0,
+    "id_seen": 2,
+    "labeled_groups": 73,
+    "n": 406,
+    "pcm_seen": 2,
+    "same_pcm_here": 0,
+    "same_script_here": 14,
+    "script_seen": 3,
+    "similar": 0,
+    "speaker_seen": 127,
+    "speaker_unknown": 102,
+    "unique_texts": 399
+  },
+  "rows_for_text": 53901,
+  "rows_for_voice": 51060,
+  "sources": {
+    "../tiantai_ready_1214/train.jsonl": "f7f17b8dbd9d6bde56fce9294465f64a1a40738e2ba361c5a174c7566771b66b",
+    "../tiantai_ready_1214/validation.jsonl": "0969e71bf800946bea6154ad16edd5dfc49d3907d5bc2d6864c12ece53771bb1",
+    "R06/learn.jsonl": "d6f0bce1ff33b940e5cbbe639523e9ad914a48056ba84e6aa367efde17ed6387",
+    "R08/meaning/prepare.sha256": "dfa771fb18fed32b54859893af567eabf69cb6f612ea4d1f1410352f0ffe6ca4",
+    "R08/panel/augment.jsonl": "0bd34b38b7a22a9724d43f3279a258cfa0ba6730aec6b96ec2032b04e174577a",
+    "runs/R02_audit/train.ids": "0e1e6944b1f43d0d339120bf07cdd98d461dec66ccdf91815b502d0ce018f188"
+  },
+  "span_count": 69,
+  "training_rows": 55801
+}

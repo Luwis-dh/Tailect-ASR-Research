@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Crect width='40' height='40' rx='10' fill='%230d5147'/%3E%3Cpath d='M8 17v6m6-11v16m6-21v26m6-19v12m6-9v6' stroke='%23e8efcb' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>天台话 · 词汇掌握记录</title>
+<style>
+:root{
+  --ink:#1b3532;--sub:#536a66;--line:#d9e2df;--paper:#fff;--wash:#f4f7f5;
+  --green:#10584d;--mint:#e1f1e8;--gold:#875200;--cream:#fff3d9;--round:14px;
+  font:15px/1.6 "Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;
+  color:var(--ink);background:var(--wash);font-variant-numeric:tabular-nums;
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,h4,p{margin:0}
+body{height:100vh;height:100dvh;display:flex;flex-direction:column}
+[hidden]{display:none!important}
+button,a,input,select{color:inherit;font:inherit}
+button,input,select{border:1px solid #cbd8d4;background:var(--paper);border-radius:9px;line-height:1.5}
+button,select{cursor:pointer}
+button{padding:7px 13px;font-size:.93rem;font-weight:550}
+button:hover:not(:disabled),.picker:hover{background:#edf6f0;border-color:#9fb7ad}
+button:active:not(:disabled){transform:translateY(1px)}
+button:disabled{opacity:.45;cursor:default}
+input,select{min-height:42px;padding:8px 12px;min-width:0;width:100%}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e6a83b;outline-offset:2px}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}
+button.solid,.picker.solid{background:var(--green);color:white;border-color:var(--green)}
+button.solid:hover:not(:disabled),.picker.solid:hover{background:#073e39}
+button.bare{border-color:transparent;background:transparent;color:var(--green)}
+button.tiny{padding:4px 9px;font-size:.87rem}
+h1{font-size:1.44rem;font-weight:660;letter-spacing:.03em}
+h2{font-size:1.38rem;line-height:1.45}
+h3{font-size:1.08rem;font-weight:650;line-height:1.6}
+h4{font-size:1rem;font-weight:640}
+small,.small{font-size:.87rem;line-height:1.65;color:var(--sub)}
+strong{font-weight:650}
+.row,.spread{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.spread{justify-content:space-between}
+.frame{width:min(1480px,100%);margin-inline:auto;padding-inline:clamp(14px,3.2vw,54px)}
+header{flex:none;background:#103f38;color:#fff}
+.brand{display:flex;align-items:center;gap:14px}
+.brand svg{color:#dcedb7;flex:none}
+header .frame{min-height:78px;padding-block:12px}
+header .subhead{font-size:.85rem;color:#c6ddd6;letter-spacing:.025em}
+header button{padding:7px 14px;border-color:#547971;color:#fff;background:transparent}
+header button:hover:not(:disabled){background:#28584f;border-color:#9fc4bb}
+header button.cream{background:#edf4d6;color:#1b473c;border-color:#edf4d6}
+.toolbar{flex:none;padding-block:16px 12px}
+.search{display:grid;grid-template-columns:minmax(235px,1fr) minmax(160px,210px) minmax(170px,245px) minmax(146px,190px) auto;gap:10px;align-items:center}
+.search.noNew{grid-template-columns:minmax(240px,1fr) minmax(175px,242px) minmax(178px,256px) auto}
+.find{position:relative;display:flex;align-items:center;min-width:0}
+.find svg{position:absolute;left:14px;color:var(--sub);pointer-events:none}
+.find input{padding-left:42px}
+#reset{min-height:42px}
+.facets{margin-top:11px;column-gap:6px}
+.pill{padding:4px 11px;border-radius:100px;border-color:transparent;background:none;color:var(--sub);font-size:.9rem}
+.pill b{font-size:.83rem;padding-left:6px;font-weight:550;color:inherit}
+.pill[aria-pressed=true]{background:var(--mint);color:#074b3e;border-color:#b9d9c9}
+.pill[aria-pressed=true]:hover{background:#d6e9e0}
+.workspace{flex:1;min-height:0;display:grid;gap:16px;grid-template-columns:clamp(282px,25vw,354px) minmax(0,1fr);padding-bottom:16px}
+aside,article{border:1px solid var(--line);border-radius:var(--round);background:var(--paper);min-width:0;min-height:0;overflow:hidden}
+aside{display:flex;flex-direction:column}
+.summary,.pager{flex:none;padding:12px 16px}
+.summary{border-bottom:1px solid var(--line)}
+#list{min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:5px}
+.result{display:flex;flex-direction:column;gap:3px;text-align:left;width:100%;padding:10px 12px;word-break:break-word;border:1px solid transparent}
+.result b{font-size:1.08rem;font-weight:620;line-height:1.4}
+.result small{font-weight:400;font-size:.83rem;line-height:1.5}
+.result[aria-current=true]{background:var(--mint);color:#0d5448;border-color:#c5dfd5;box-shadow:inset 3px 0 #23725e}
+.result .head{display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%}
+.result+.result{margin-top:2px}
+.pager{border-top:1px solid var(--line);font-size:.9rem}
+article{padding:clamp(15px,2vw,27px);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;color:var(--ink);overflow-wrap:anywhere}
+article h2{font-size:1.88rem;letter-spacing:.04em}
+article .termHeader{align-items:flex-start}
+.termHeader>.row{margin-top:4px}
+.group{padding-top:18px;margin-top:18px;border-top:1px solid var(--line)}
+.group h3{display:flex;align-items:center;gap:9px;margin-bottom:10px}
+.group h3:before{display:block;content:"";width:4px;height:1.05rem;border-radius:4px;background:#478372}
+.group h4{margin:12px 0 5px}
+.group p+p,.group .small+.small,.group .sheet+.small,.group .row+.small{margin-top:6px}
+.flag{display:inline-flex;align-items:center;font-size:.83rem;font-weight:530;padding:2px 8px;border-radius:6px;background:#edf1f0;color:#4c635e;line-height:1.6}
+.flag.good{background:var(--mint);color:var(--green)}
+.flag.warn{background:var(--cream);color:var(--gold)}
+.flag.now{background:#e5eef8;color:#264e70}
+.subtle{margin-top:10px;color:var(--sub);font-size:.91rem}
+.notice{background:#f2f7f5;padding:11px 14px;border-radius:9px;line-height:1.65;font-size:.92rem;margin-top:12px}
+.caution{background:#fff6e4;color:#784600}
+.sheet{overflow:auto;margin:10px 0 5px;border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:.94rem;white-space:nowrap}
+th,td{padding:8px 12px;line-height:1.6}
+th{background:#f3f7f5;color:#49635d;font-size:.88rem;font-weight:560}
+td{border-top:1px solid #e6eeea}
+thead+tbody tr:first-child td{border-color:var(--line)}
+tr:hover td{background:#f8faf9}
+th:first-child,td:first-child{text-align:left}
+td.em,th.em{background:#eff8f3;font-weight:660;color:var(--green)}
+td.warn{color:#8c5400}
+.numbers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-block:12px}
+.numbers>div{background:#f4f8f6;border-radius:9px;padding:11px 15px;line-height:1.5}
+.numbers b{font-size:1.46rem;font-weight:640;display:block;color:var(--green)}
+.numbers .caution{background:#fff6e4}
+.numbers .caution b{color:#865308}
+.note{font-size:.9rem;color:var(--sub)}
+.slot+.slot{margin-top:18px;padding-top:16px;border-top:1px dashed #ccdbd5}
+.slot .small{margin-top:5px}
+.tile{border:1px solid var(--line);border-radius:10px;padding:12px 15px;margin-top:10px}
+.tile h4{margin:0 0 5px}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--green)}
+details>p,details>.small{margin-top:6px}
+.faint{color:#798983}
+.empty{padding:30px 18px;color:var(--sub);text-align:center}
+dialog{border:1px solid #d6e0dd;border-radius:16px;color:var(--ink);padding:0;width:min(720px,95vw);max-height:90vh;max-height:90dvh;box-shadow:0 14px 45px #0d35282c;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#132e2c66}
+.dialogTitle{position:sticky;top:0;background:white;padding:17px 22px;border-bottom:1px solid var(--line);z-index:1}
+.dialogBody{padding:16px 22px 24px;overflow-wrap:anywhere}
+.dialogBody .group{margin-top:15px;padding-top:15px}
+.dialogBody h3{font-size:1.02rem}
+.dialogBody p{margin:6px 0 9px}
+.dialogBody .tile p{font-size:.92rem}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px;margin-block:12px}
+.formgrid label{font-size:.9rem;color:var(--sub)}
+.formgrid select,.formgrid input{margin-top:3px;color:var(--ink)}
+.status{min-height:1.4em;color:var(--green);font-weight:560;font-size:.92rem}
+.status.error{color:#9b3c0d}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#123e37;color:#fff;border-radius:12px;padding:10px 17px;max-width:min(500px,95vw);z-index:8}
+#back{display:none}
+@media(max-width:1000px){
+  .search{grid-template-columns:1fr 1fr 1fr auto}
+  .search .find{grid-column:1/-1}
+  .search.noNew{grid-template-columns:1fr 1fr auto}
+  .numbers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  header button{padding:6px 9px}
+  .facets{row-gap:4px}
+  .frame{padding-inline:15px}
+  .workspace{gap:10px}
+}
+@media(max-width:760px){
+  :root{font-size:14px}
+  header .frame{min-height:0;padding-block:10px;gap:8px}
+  h1{font-size:1.21rem}
+  .brand{gap:9px}
+  .brand svg{width:31px}
+  header button{font-size:.87rem;padding:4px 9px}
+  .frame{padding-inline:11px}
+  .toolbar{padding-block:10px}
+  .workspace{display:flex;flex-direction:column;padding-bottom:9px}
+  aside,article{flex:1;border-radius:11px}
+  article{display:none}
+  #back{display:block;margin-bottom:12px}
+  body.view article{display:block}
+  body.view aside,body.view .toolbar{display:none}
+  .search,.search.noNew{grid-template-columns:1fr 1fr auto;gap:7px}
+  .search:not(.noNew) #panel{grid-row:3;grid-column:1/3}
+  .search:not(.noNew) #reset{grid-row:3;grid-column:3}
+  .search:not(.noNew) #condition{grid-column:2/4}
+  .search select,.search input,#reset{min-height:38px;padding-block:6px}
+  .search select{padding-inline:6px}
+  .find input{font-size:16px}
+  .facets{flex-wrap:nowrap;overflow:auto;margin-top:6px;scrollbar-width:thin;padding-bottom:3px}
+  .pill{white-space:nowrap;padding-inline:9px}
+  .summary,.pager{padding:10px 13px}
+  article h2{font-size:1.64rem}
+  article{scrollbar-gutter:auto}
+  .numbers>div{padding:9px 12px}
+  .dialogTitle{padding:14px}
+  .dialogBody{padding:12px 14px 20px}
+  .sheet{border-radius:7px}
+  th,td{padding:7px 10px}
+}
+@media(max-width:610px){
+  .sheet{overflow:visible}
+  .sheet table,.sheet tbody{display:block;width:100%;white-space:normal}
+  .sheet thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .sheet tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:8px}
+  .sheet tr+tr{border-top:1px solid var(--line)}
+  .sheet td{padding:5px 6px;border:0;text-align:left;overflow-wrap:anywhere;border-radius:7px}
+  .sheet td:first-child{grid-column:1/-1;font-weight:650}
+  .sheet td:not(:first-child):before{content:attr(data-title);display:block;font-size:.8rem;color:var(--sub);font-weight:400}
+}
+@media(max-height:540px){
+  body{height:auto;min-height:100dvh}
+  .workspace{height:76vh;min-height:340px;flex:none}
+  .brand svg{height:30px}
+  header .frame{min-height:0;padding-block:7px}
+  .toolbar{padding-block:8px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="spread frame">
+    <div class="brand">
+      <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="3.3" stroke-linecap="round" d="M3 18v6m6-12v18m6-24v30m6-19v8m6-15v22m6-17v12m6-8v4"/></svg>
+      <div><h1>天台话 · 词汇掌握记录</h1><p class="subhead" id="version">离线查阅</p></div>
+    </div>
+    <nav class="row" aria-label="工具">
+      <button id="helpOpen">怎么看</button>
+      <button id="listenOpen">本机听辨</button>
+      <button class="cream" id="notesOpen">个人核查</button>
+    </nav>
+  </div>
+</header>
+<section class="toolbar frame" aria-label="检索条件">
+  <div class="search" id="searchBar">
+    <div class="find">
+      <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.1" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6" stroke-linecap="round"/></svg>
+      <input type="search" id="query" placeholder="查词、旧别称或试听编号" aria-label="查词、旧别称或试听编号" maxlength="150" autocomplete="off" spellcheck="false">
+    </div>
+    <select id="source" aria-label="调查与历史来源"></select>
+    <select id="condition" aria-label="证据条件"></select>
+    <select id="panel" aria-label="本轮分组"></select>
+    <button id="reset">重置</button>
+  </div>
+  <div class="row facets" id="facets" aria-label="快速筛选"></div>
+</section>
+<main class="workspace frame">
+  <aside aria-label="检索结果">
+    <div class="spread summary"><strong id="found" aria-live="polite"></strong><small id="scope"></small></div>
+    <div id="list"></div>
+    <div class="spread pager"><button class="tiny" id="prev">上一页</button><span id="page"></span><button class="tiny" id="next">下一页</button></div>
+  </aside>
+  <article id="detail" tabindex="-1" aria-label="当前词条">
+    <button id="back" class="tiny">‹ 返回检索结果</button>
+    <div id="body"></div>
+  </article>
+</main>
+<dialog id="help">
+  <div class="spread dialogTitle"><h2>先分清这几种证据</h2><button data-close>关闭</button></div>
+  <div class="dialogBody">
+    <div class="notice" id="overview"></div>
+    <section class="group"><h3>从左边查一个词</h3>
+      <p>检索时整句也算一个题面。本轮计分、可回听、旧审和其他登记依次排列，同类按拼音排序。输入词形、历史别称、登记编号或试听编号，直接匹配的题面排在前面。别称用于找线索，含义仍需逐句核对。</p>
+      <p>上方快捷项每次选一种，可与下拉框组合。右侧会保留这个题面的不同来源。选了本轮分组或证据条件时，同一组必须同时满足这些条件。</p>
+    </section>
+    <section class="group"><h3>听到、写出和理解分别看</h3>
+      <p><b>字面命中</b>按同一段中出现目标写法计数，一个词重复说只记一次。正例分母是参考稿含这个词的段数。参考稿里没有却写出这个词，记为字面误报。同义表达和跨词边界可能影响判定。</p>
+      <p><b>纯听音</b>看声音检索器有没有报出这个词。它与最终转写可能不同。总数无法说明两种方式是否命中了同一段。</p>
+      <p><b>词义</b>需要原句和语境。预听线索用于核查材料，人工听记只代表记录人的判断。两者都不能自动证明模型理解了意思。</p>
+      <p class="notice caution">“—”表示没有可用数字。0 次要结合分母读。各分层可能交叠，不能相加，也不能把旧轮结果与本轮拼成进步曲线。</p>
+    </section>
+    <section class="group"><h3>换声音和换句子</h3>
+      <p>登记复放只能看记忆。同编号重说仍可能是同一人。换组留人要求采集组可查、与该词示范不同，且查询组未进入受控训练。编号与真人不保证一一对应。新声新稿的排查范围以该组列出的证据为准。</p>
+      <p>完整示范和自动剪词取自不同题组，不能用两者的差值推算剪词好坏。标作新词也未必对全部上游模型都陌生。</p>
+    </section>
+    <section class="group"><h3>旧调查与历史听记</h3>
+      <p>调查的题面常来自文件名。题号和语境来自同机跨地区调查表对照，不能当作天台原义或本字。单字题、词题与整句分列，调度次数只指 F1 的特定阶段。已知增益副本不能算两次独立发音。</p>
+      <p>旧题各轮选材、分词与别称规则不同。旧审“近读”表示听记中读音相近，“跨义”提示可能有不同用法。原音未重合只表示在特定清单中未匹配到。</p>
+    </section>
+    <p class="small">本页无需联网。只有你主动选择文件时才读取个人核查数据。请在关闭前另存手记，并妥善保管本机资料。</p>
+  </div>
+</dialog>
+<dialog id="listening">
+  <div class="spread dialogTitle"><h2>本机听辨入口</h2><button data-close>关闭</button></div>
+  <div class="dialogBody">
+    <div id="listenCurrent"></div>
+    <p>请在保留原项目的电脑上操作。复制下方文件夹路径，粘贴到资源管理器地址栏，按回车后双击对应的启动文件。</p>
+    <div id="paths"></div>
+    <p class="small">页面不含原声，不自动启动程序。旧听辨程序可能随机排题，无法从这里直接跳到某条音频。已见词形后再听，请按有提示的核查记录。</p>
+    <div id="listenMessage" role="status" class="status"></div>
+  </div>
+</dialog>
+<dialog id="personal">
+  <div class="spread dialogTitle"><h2>个人核查</h2><button data-close>关闭</button></div>
+  <div class="dialogBody">
+    <p class="small">仅留在当前页。不会写入研究快照、改动词库或交给模型。请只选择你有权使用的文件。</p>
+    <div class="notice" id="noteCount"></div>
+    <section class="group"><h3>从本机对比台带入</h3>
+      <p class="small">在对比台的词库页展开听记，点“导出记录”。在这里选择“天台话-本机词义核对.json”。只显示目标词与核查选项，音频指纹只用于本次去重计数。重新选择会替换本页的对比台记录。</p>
+      <div class="row">
+        <button id="importDesk">选择对比台记录</button><input type="file" accept=".json,application/json" id="deskFile" hidden>
+        <button id="clearDesk">移出本页</button>
+      </div>
+    </section>
+    <section class="group"><h3>手记一条</h3>
+      <form id="manual" autocomplete="off">
+        <div class="formgrid" id="manualGrid">
+          <label>目标词<input id="manualWord" maxlength="80" required placeholder="可以填旧表以外的新词" spellcheck="false"></label>
+        </div>
+        <div class="row"><button type="submit" class="solid">加入本页</button><button type="button" id="showPersonal">查看个人核查</button></div>
+      </form>
+    </section>
+    <section class="group"><h3>只保存或载入手记</h3>
+      <p class="small">手记与对比台记录分开保管。另存会下载一个个人 JSON 文件，请放在自己的私有目录。重新载入会替换本页手记。</p>
+      <div class="row"><button id="exportManual">另存手记</button><button id="importManual">载入手记</button>
+        <input type="file" accept=".json,application/json" id="manualFile" hidden><button id="clearManual">清空本页手记</button></div>
+    </section>
+    <p id="message" role="status" class="status"></p>
+  </div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script type="application/json" id="data">__LEDGER_JSON__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const obj=JSON.parse($("data").textContent), C=obj.counts, base=obj.terms;
+const first=(map,key)=>Object.hasOwn(map,key)?map[key]:key;
+const num=n=>n==null?"—":n.toLocaleString("zh-CN");
+const ratio=(hit,n)=>hit==null||n==null||n===0?"—":num(hit)+" / "+num(n);
+const compactRatio=(hit,n)=>hit==null||n==null||n===0?"—":num(hit)+"/"+num(n);
+const collator=new Intl.Collator("zh-CN",{numeric:true});
+const join=(...a)=>a.filter(x=>x!==""&&x!=null).join(" · ");
+function el(tag,txt,cls){
+  const n=document.createElement(tag);
+  if(cls)n.className=cls;
+  if(txt!=null)n.textContent=String(txt);
+  return n;
+}
+function button(label,fn,cls){
+  const b=el("button",label,cls);
+  b.type="button";b.addEventListener("click",fn);return b;
+}
+function option(sel,id,txt){
+  const n=el("option",txt);n.value=id;sel.append(n);
+}
+function flag(txt,cls=""){return el("span",txt,"flag "+cls)}
+function p(txt,cls="small"){return el("p",txt,cls)}
+function section(title){
+  const group=el("section",null,"group");
+  group.append(el("h3",title));return group;
+}
+function box(...items){
+  const row=el("div",null,"row");row.append(...items);return row;
+}
+function table(head,rows,em=-1,warning=-1){
+  const wrap=el("div",null,"sheet"),t=el("table");
+  const tr=t.createTHead().insertRow();
+  head.forEach((txt,i)=>{const h=el("th",txt,i===em?"em":"");h.scope="col";tr.append(h)});
+  const b=t.createTBody();
+  for(const r of rows){
+    const line=b.insertRow();
+    r.forEach((txt,i)=>{
+      const cell=el("td",txt??"—",i===em?"em":i===warning?"warn":"");
+      cell.dataset.title=head[i];line.append(cell);
+    });
+  }
+  wrap.append(t);return wrap;
+}
+const names={V51:"V5.1",R06:"R06",R07:"R07",R08:"R08",sound:"R08 纯听音",only64:"只开出厂词"};
+const groups={core:"完整示范",cut:"自动剪词",general:"通用语料",playback:"原声复放",wide:"扩展组"};
+const supports={lexical:"词汇示范",phrase:"短语示范",crop:"自动剪词",cut:"自动剪词",factory:"出厂示范",whole:"完整示范",word:"整词示范"};
+const strata={
+  same_id:"同编号重说",different:"不同采集组",unverified:"身份难核",different_held:"换组留人",
+  different_held_no_fixed_contact:"换组留人且严格查无接触",all_banks_unseen:"两套新词示范均未见该组",
+  bank_unseen:"这套新词示范未见该组",different_held_no_history:"换组留人且旧名单查无",
+  no_history:"旧名单查无",no_fixed_contact:"严格查无接触",fresh:"新声新稿",playback:"原声复放",
+  different_held_double:"换组留人双字",different_held_no_prior_R08:"换组留人且较早本轮未见"
+};
+const methods=["V51","R06","R07","R08","sound"];
+const searchIndex=new Map(), hist=new Map(base.map(t=>[t.word,t]));
+let personalMap=new Map(), manual=[], desk=[], missing=0, dirty=false;
+let all=[], selected=null, matched=[], active="all", page=0;
+const size=18, narrow=matchMedia("(max-width:760px)");
+const kind=(t,name)=>t.survey?.some(o=>o.kind===name);
+const oldNames=t=>[...new Set([...(t.r06?.aliases||[]),...(t.r07?.aliases||[])])];
+const live=t=>personalMap.get(t.word)||[];
+const panelNames=[...new Set(base.flatMap(t=>(t.tests||[]).map(r=>r.panel)))];
+const tags=[...new Set(base.flatMap(t=>(t.tests||[]).flatMap(r=>Object.keys(r.strata||{}))))];
+const sources=[
+  ["all","全部来源",()=>true],
+  ["vocab","调查词题",t=>kind(t,"词题")],
+  ["char","单字题",t=>kind(t,"单字题")],
+  ["sentence","整句题",t=>kind(t,"整句题")],
+  ["multi","同题多条登记",t=>t.survey?.length>1],
+  ["duplicate","有增益副本",t=>t.survey?.some(o=>o.copy)],
+  ["inventory","含旧测库存",t=>t.survey?.some(o=>o.inventory)],
+  ["many","多种题义候选",t=>t.survey?.some(o=>o.candidate?.includes(" / "))],
+  ["outside","调查表外写法",t=>!t.survey],
+  ["r6","R06 覆盖表",t=>t.r06],
+  ["factory","R07 出厂",t=>t.r07?.group==="出厂"],
+  ["cold","R07 当时新增",t=>t.r07?.group==="新增"],
+  ["old","R07 旧题回顾",t=>t.r07?.group==="旧题回顾"],
+  ["meaning","音义旧审",t=>t.meaning],
+  ["trained","旧审示范与训练同音频",t=>t.meaning?.pcm?.length],
+];
+const conditions=[
+  ["all","全部证据",()=>true],
+  ["oldNear","预听有近读正向",t=>t.meaning?.near],
+  ["oldFoil","预听有近音反例",t=>t.meaning?.nearFoil],
+  ["oldShared","预听涉及跨义",t=>t.meaning?.shared],
+  ["oldPending","旧审有待核项",t=>t.meaning?.pending],
+  ["oldWrong","R07 定向干扰有误写",t=>t.history?.some(h=>h.unit==="误写指定词"&&h.R07>0)],
+  ["oldMore","R07 题稿外有多写",t=>t.history?.some(h=>h.extra?.R07>0)],
+  ["noteDiff","个人核查有换人",t=>live(t).some(n=>n.person==="换人")],
+  ["noteScene","个人核查有自然对话",t=>live(t).some(n=>n.scene==="自然对话")],
+  ["noteConf","个人核查有近音异义",t=>live(t).some(n=>n.heard==="近音异义")]
+];
+const measured=[
+  ["hit","R08 字面有命中",r=>r.R08?.hit>0],
+  ["miss","R08 字面有漏记",r=>r.R08?.hit!=null&&r.R08.hit<r.n],
+  ["fp","R08 字面有误报",r=>r.R08?.fp>0],
+  ["sound","R08 纯听音有检出",r=>r.sound?.hit>0],
+  ["soundfp","R08 纯听音有误报",r=>r.sound?.fp>0],
+  ["soundmore","纯听音命中更多",r=>r.R08?.hit!=null&&r.sound?.hit>r.R08.hit],
+  ["nzero","本轮无正例的组",r=>r.n===0],
+  ...tags.map(tag=>["s/"+tag,"正例 · "+first(strata,tag),r=>r.strata?.[tag]?.n>0])
+];
+const facets=[["all","全部",()=>true]];
+if(C.panelRows){
+  facets.push(["new","本轮新词",null,r=>r.bank==="new"]);
+  if(tags.includes("different_held"))facets.push(["held","换组留人",null,r=>r.strata?.different_held?.n>0]);
+  if(tags.includes("fresh"))facets.push(["fresh","新声新稿",null,r=>r.strata?.fresh?.n>0]);
+  if(base.some(t=>t.tests?.some(r=>r.R08?.fp!=null)))facets.push(["risk","字面误报",null,r=>r.R08?.fp>0]);
+}else{
+  facets.push(["r07","R07 旧表",t=>t.r07],["m","音义旧审",t=>t.meaning],
+              ["risk","预听反例",t=>t.meaning?.foil>0]);
+}
+facets.push(["local","可回听",t=>t.meaning?.listen?.length>0],["personal","个人核查",t=>live(t).length>0]);
+sources.forEach(([id,label])=>option($("source"),id,label));
+const optgroups=(title,items)=>{
+  const g=el("optgroup");g.label=title;items.forEach(([id,label])=>option(g,id,label));$("condition").append(g)
+};
+option($("condition"),"all","全部证据");
+if(C.panelRows)optgroups("本轮逐词计数",measured);
+optgroups("旧审和个人记录",conditions.slice(1));
+option($("panel"),"","本轮所有分组");
+panelNames.sort((a,b)=>collator.compare(a,b)).forEach(v=>option($("panel"),v,first(groups,v)));
+if(!C.panelRows){$("panel").hidden=true;$("searchBar").classList.add("noNew")}
+$("version").textContent=(C.panelRows?"本轮快照 · "+num(C.evaluatedWords)+" 个计分题面":"历史快照 · 未载入本轮计分")+" · 仅在本机查阅";
+$("overview").textContent="共 "+num(C.headingCount)+" 个检索题面。早期调查有 "+num(C.vocabulary)+" 个词题、"+num(C.characters)+" 个单字题、"+num(C.sentences)+" 个整句题。不同类别有同形项。"+num(C.surveyRows)+" 条登记中有 "+num(C.inventoryRows)+" 条旧测仅列库存，已知增益副本 "+num(C.copyPairs)+" 对。";
+function refreshTerms(){
+  personalMap=new Map();
+  for(const item of [...desk,...manual]){
+    if(!personalMap.has(item.word))personalMap.set(item.word,[]);
+    personalMap.get(item.word).push(item);
+  }
+  all=base.concat([...personalMap.keys()].filter(word=>!hist.has(word)).map(word=>({word})));
+  const rank=t=>t.tests?.some(r=>r.bank==="new")?0:t.tests?.length?1:t.meaning?.listen.length?2:
+                t.meaning?3:t.history?.length?4:5;
+  all.sort((a,b)=>rank(a)-rank(b)||collator.compare(a.word,b.word));
+  searchIndex.clear();
+  for(const t of all){
+    const aliases=oldNames(t),codes=[...(t.meaning?.listen||[]),...(t.meaning?.nearCodes||[])];
+    const titles=(t.survey||[]).flatMap(o=>[o.title,o.id,o.candidate]);
+    searchIndex.set(t,[t.word,...aliases,...codes,...titles].filter(Boolean).map(x=>x.toLowerCase()));
+  }
+  $("facets").replaceChildren();
+  for(const [id,label,fn,panelFn] of facets){
+    const count=all.filter(t=>fn?fn(t):t.tests?.some(panelFn)).length;
+    const b=button(label,()=>{active=id;refresh()},"pill");b.dataset.id=id;
+    b.append(el("b",num(count)));$("facets").append(b);
+  }
+}
+function picker(){
+  const filter=sources.find(x=>x[0]===$("source").value)[2];
+  const key=$("condition").value;
+  const cond=conditions.find(x=>x[0]===key)?.[2], sub=measured.find(x=>x[0]===key)?.[2];
+  const [,,facet,test]=facets.find(x=>x[0]===active);
+  const panel=$("panel").value;
+  return {
+    general:t=>filter(t)&&(!cond||cond(t))&&(!facet||facet(t)),
+    test:panel||sub||test?r=>(!panel||r.panel===panel)&&(!sub||sub(r))&&(!test||test(r)):null
+  };
+}
+function refresh(preferred=null,run=true){
+  const {general,test}=picker();
+  const q=$("query").value.trim().toLowerCase();
+  if(run)document.body.classList.remove("view");
+  for(const b of $("facets").children)b.setAttribute("aria-pressed",b.dataset.id===active?"true":"false");
+  matched=all.filter(t=>general(t)&&(!test||t.tests?.some(test))&&(!q||searchIndex.get(t).some(s=>s.includes(q))));
+  if(q){
+    const rank=t=>t.word.toLowerCase()===q?0:t.word.toLowerCase().startsWith(q)?1:t.word.toLowerCase().includes(q)?2:3;
+    matched.sort((a,b)=>rank(a)-rank(b));
+  }
+  if(typeof preferred!=="string")preferred=null;
+  selected=matched.find(t=>t.word===preferred)||matched[0]||null;
+  page=selected?Math.floor(matched.indexOf(selected)/size):0;
+  $("found").textContent=num(matched.length)+" 个题面";
+  $("scope").textContent=q?"含旧别称和编号":C.panelRows?"本轮计分优先":"可回听优先";
+  renderList();renderDetail();
+}
+function reset(facet="all",preferred=null){
+  $("query").value="";$("source").value="all";$("condition").value="all";$("panel").value="";
+  active=facet;refresh(preferred);
+}
+function renderList(){
+  const root=$("list");root.replaceChildren();root.scrollTop=0;
+  const {test}=picker(), total=Math.ceil(matched.length/size);
+  $("page").textContent=total?(page+1)+" / "+total:"—";
+  $("prev").disabled=page<1;$("next").disabled=page>=total-1;
+  if(!matched.length){
+    root.append(el("div","没有符合条件的题面。可减少筛选，或用“个人核查”记下新词。","empty"));
+    return;
+  }
+  for(const t of matched.slice(page*size,(page+1)*size)){
+    const item=button("",()=>{
+      selected=t;
+      for(const b of root.children)b.setAttribute("aria-current",b===item?"true":"false");
+      renderDetail();
+      if(narrow.matches){document.body.classList.add("view");$("detail").focus({preventScroll:true})}
+    },"result");
+    item.setAttribute("aria-current",t===selected?"true":"false");
+    const line=el("span",null,"head");line.append(el("b",t.word));
+    if(live(t).length)line.append(flag("个人 "+live(t).length,"now"));
+    else if(t.meaning?.listen?.length)line.append(flag("可回听","good"));
+    else if(t.tests?.length)line.append(flag("本轮","now"));
+    item.append(line);
+    const r=t.tests?.find(x=>!test||test(x));
+    if(r){
+      const note=join(first(groups,r.panel),r.R08?.hit!=null&&r.n?"写 "+compactRatio(r.R08.hit,r.n):"",
+                      r.sound?.hit!=null&&r.n?"听 "+compactRatio(r.sound.hit,r.n):"",
+                      !r.n?"无正例":"",r.R08?.fp>0?"误报 "+r.R08.fp:"");
+      item.append(el("small",note));
+    }else{
+      const kinds=[...new Set((t.survey||[]).map(o=>o.kind))];
+      item.append(el("small",join(kinds.join(" / "),t.r07?"R07 "+t.r07.group:t.r06?"R06 覆盖":"",
+         t.meaning?.nearFoil?"近音反例":t.meaning?"音义旧审":"",!hist.has(t.word)?"仅本页记录":"")));
+    }
+    root.append(item);
+  }
+}
+function move(delta){
+  page+=delta;selected=matched[page*size];
+  renderList();renderDetail();
+}
+$("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);
+$("reset").onclick=()=>reset();
+$("query").addEventListener("input",()=>refresh());
+for(const key of ["source","condition","panel"])$(key).onchange=()=>refresh();
+$("back").onclick=()=>{
+  document.body.classList.remove("view");
+  $("list").querySelector('[aria-current="true"]')?.focus({preventScroll:true});
+};
+for(const b of document.querySelectorAll("[data-close]"))b.onclick=()=>b.closest("dialog").close();
+$("helpOpen").onclick=()=>$("help").showModal();
+function toast(txt){
+  $("toast").textContent=txt;$("toast").hidden=false;clearTimeout(toast.timer);
+  toast.timer=setTimeout(()=>$("toast").hidden=true,2800);
+}
+function renderDetail(){
+  const root=$("body"), t=selected;
+  root.replaceChildren();$("detail").scrollTop=0;
+  if(!t){root.append(el("div","选择一个题面查看证据。","empty"));return}
+  const title=el("div",null,"spread termHeader"), heading=el("div");
+  const badges=box();
+  for(const k of new Set((t.survey||[]).map(o=>o.kind)))badges.append(flag(k));
+  if(!t.survey)badges.append(flag(hist.has(t.word)?"调查表外":"仅个人核查"));
+  if(t.r07)badges.append(flag("R07 "+t.r07.group));
+  if(t.tests?.length)badges.append(flag("本轮 "+t.tests.length+" 组","now"));
+  if(t.survey?.some(o=>o.copy))badges.append(flag("含增益副本","warn"));
+  if(t.meaning?.nearFoil)badges.append(flag("有近音反例","warn"));
+  heading.append(el("h2",t.word),badges);
+  const actions=box(button("记一条",openNotes));
+  if(t.meaning?.listen?.length)actions.prepend(button("回听入口 · "+t.meaning.listen.length,openListening,"solid"));
+  title.append(heading,actions);root.append(title);
+  const aliases=oldNames(t);
+  if(aliases.length)root.append(p("旧表同义候选　"+aliases.join("、")+"。是否适用要看当时的意思。","subtle"));
+  if(t.tests?.length)root.append(renderResults(t));
+  else if(hist.has(t.word)&&C.panelRows)root.append(p("此题面没有本轮逐词计分。旧表和个人记录另列。","subtle"));
+  if(live(t).length)root.append(renderPersonal(t));
+  if(t.meaning)root.append(renderMeaning(t.meaning));
+  if(t.history?.length||t.r06||t.r07)root.append(renderHistorical(t));
+  if(t.survey?.length)root.append(renderSurvey(t));
+  if(!t.tests?.length&&!t.history?.length&&!t.meaning&&!live(t).length){
+    root.append(p("这份记录只能查题面和登记来源。还没有可比较的逐词验收，不能判断能否换人识别。","notice"));
+  }
+  if(!t.survey?.length&&hist.has(t.word)){
+    root.append(p("早期调查表没有同名题面。保留这项单独的历史或本轮记录，不把字面相似的题目借来当示范。","notice"));
+  }
+}
+function renderResults(t){
+  const g=section("本轮逐词计分");
+  const {test}=picker();
+  const rows=test?t.tests.filter(test):t.tests;
+  if(rows.length<t.tests.length){
+    g.append(p("只列符合筛选的 "+rows.length+" 组，共有 "+t.tests.length+" 组。"),
+      button("查看这个题面的全部组",()=>{reset("all",t.word);if(narrow.matches)document.body.classList.add("view")},"tiny"));
+  }
+  for(const r of rows){
+    const a=el("div",null,"slot");
+    const kind=r.bank==="factory"?"出厂词":"新词";
+    const title=box(el("h4",first(groups,r.panel)),flag(kind,"now"));
+    if(first(groups,r.panel)!==first(supports,r.support))title.append(flag(first(supports,r.support)));
+    a.append(title);
+    const negative=r.total==null?null:r.total-r.n;
+    a.append(p(join("正例 "+num(r.n)+" 段",negative==null?"负例总数未给":"负例 "+num(negative)+" 段",
+                    r.total==null?"":"共 "+num(r.total)+" 段")));
+    const metrics=[["正例命中",...methods.map(m=>ratio(r[m]?.hit,r.n))],
+                   ["负例误报",...methods.map(m=>{
+                     const fp=r[m]?.fp;
+                     return fp==null?"—":negative==null?num(fp)+" 次":ratio(fp,negative)
+                   })]];
+    const sub=Object.entries(r.strata||{}).filter(([,v])=>v!=null);
+    for(const [k,v] of sub)metrics.push([first(strata,k)+"  ·  "+num(v.n)+" 例",...methods.map(m=>ratio(v[m],v.n))]);
+    a.append(table(["范围",...methods.map(m=>names[m])],metrics,4));
+    a.append(p("前四列按转写字面，末列只看声音检出。分层只报正例命中，可能彼此重叠。横线表示无分母或未报告。"));
+    if(r.n===0)a.append(p("本组没有正例，只能看误报。","notice caution"));
+    if(r.evidence)a.append(p("接触排查　"+r.evidence,"notice"));
+    else if(r.strata?.fresh)a.append(p("新声新稿分层未附范围说明，暂不能排除历史接触。","notice caution"));
+    if(r.note)a.append(p("解释限制　"+r.note,"notice caution"));
+    if(r.panel==="playback")a.append(p("同一条登记录音的表现不能证明换人或在新语境里学会了这个词。","notice caution"));
+    g.append(a);
+  }
+  g.append(p("这里没有给词义理解打分。要核对说话人的意思，请结合原话、语境和具体听记。","subtle"));
+  return g;
+}
+function renderMeaning(m){
+  const g=section("旧听记里的声音和意思");
+  const meta=box(flag("旧审 · "+m.role),flag("共 "+num(m.all)+" 项判据"));
+  if(m.pcm.length)meta.append(flag("示范原音与训练重合","warn"));
+  if(m.pending)meta.append(flag("待核 "+m.pending));
+  g.append(meta);
+  if(m.all){
+    const row=el("div",null,"numbers");
+    for(const [label,value,warn] of [["预听偏向目标义",m.pos],["其中读音也近",m.near],
+                                  ["预听另一种意思",m.foil],["其中近音异义",m.nearFoil,true]]){
+      const n=el("div",null,value&&warn?"caution":"");
+      n.append(el("small",label),el("b",num(value)));row.append(n);
+    }
+    g.append(row);
+    g.append(p("另有 "+m.shared+" 项预听涉及不同用法。这些数表示材料里有什么，不能当成模型得分。预听只取旧审指定的一部分，不能加总成全部判据。"));
+    if(m.near)g.append(p("读音相近且偏向目标义的 "+m.near+" 项中，"+m.unmatched+" 项在训练声标里没匹配到，"+m.unknown+" 项声标不明。未匹配不保证是真正陌生人。"));
+  }else g.append(p("这次旧审没有为该词列出句中判据，不能按零分解读。","notice"));
+  if(m.listen.length){
+    const ids=el("div",null,"row");
+    ids.append(el("span","本机试听","small"),...m.listen.map(x=>flag(x,"good")));
+    ids.style.marginTop="12px";g.append(ids);
+    g.append(p("编号用于揭示后核对出处。试听片段是特意挑出的，个数不能代表日常出错频率。"));
+  }
+  const d=el("details");d.append(el("summary","查看示范接触与听记编号"));
+  d.append(p(m.enroll?"旧审示范　"+m.enroll:"旧审没有同名示范。"));
+  if(m.enroll)d.append(p("同音频训练登记　"+(m.pcm.join("、")||"旧审清单未匹配")),
+                       p("同全文训练登记　"+(m.text.join("、")||"旧审清单未匹配")));
+  if(m.nearCodes.length)d.append(p("预听近读且偏向目标义　"+m.nearCodes.join("、")+"。其中仅部分条目有本机试听。"));
+  d.append(p(m.note));g.append(d);return g;
+}
+function renderHistorical(t){
+  const g=section("历轮逐词记录");
+  if(t.r06){
+    const r=t.r06;
+    const labels=r.labels.map(k=>k==="本轮单例"?"R06 单例":k==="追踪121"?"121 词追踪":k);
+    g.append(p(join("R06 覆盖表",...labels,r.enroll?"语保登记 "+r.enroll:"未列语保登记",
+                    r.contact==null?"":"文字子串接触 "+num(r.contact),r.hints==null?"":"其他同义线索 "+num(r.hints))));
+  }
+  const cold=t.r07&&t.r07.group!=="出厂";
+  if(t.r07){
+    const label=t.r07.group;
+    g.append(p(join("R07 "+label,t.r07.enroll?"出厂原声编号 "+t.r07.enroll:"",
+                    label==="旧题回顾"?"只供回顾":label==="新增"?"当时增加的登记词":"指定词已参加过 R06 训练")));
+  }
+  if(t.history?.length){
+    const keys=cold?["V51","R06","only64","R07"]:["V51","R06","R07"];
+    const rows=t.history.map(h=>[h.stage+" · "+h.panel,h.unit,...keys.map(k=>ratio(h[k],h.n)),num(h.extra?.R07)]);
+    g.append(table(["旧题组","分子含义",...keys.map(k=>names[k]),"R07 额外词"],rows));
+    if(cold)g.append(p("“只开出厂词”使用旧版 64 词库。R07 的新增词或回顾词列按该组加词后计算。额外词指其他句里多写该词的次数。"));
+    if(t.history.some(h=>h.unit==="误写指定词")){
+      g.append(p("“定向干扰”一行统计误写指定词的次数，越少越好。最右列另算整组里参考未支持的登记词次数，范围不同，不能相加。","notice caution"));
+    }
+    if(t.history.some(h=>h.stage==="R06")||t.r07?.group==="出厂"){
+      g.append(p("R06 和 R07 原表部分项目允许有限别称。新句、旧句与两词专项分别沿用当时口径。空白数据用横线表示。"));
+    }
+  }else g.append(p("旧表登记过这个写法，未列出可比的计分。"));
+  return g;
+}
+function renderSurvey(t){
+  const g=section("调查题面与录音登记");
+  const n=t.survey.length, entries=t.survey.filter(o=>!o.inventory);
+  if(n>1)g.append(p("同一规范题面有 "+n+" 条登记。字音、词义与整句按来源分开，已知副本只当一次发音看。","notice"));
+  for(const o of t.survey){
+    const div=el("div",null,"tile");
+    const title=box(flag(o.kind),el("strong",o.title));
+    if(o.inventory)title.append(flag("旧测仅库存","warn"));
+    else title.append(el("small",o.id));
+    div.append(title);
+    if(!o.inventory){
+      if(o.candidate)div.append(p("跨地区调查题号候选　"+o.candidate));
+      if(o.cue)div.append(p("语境候选　"+o.cue,"subtle"));
+      if(o.copy)div.append(p("与 "+o.copy+" 为已知增益副本。","notice caution"));
+      if(o.risk&&o.risk!=="增益副本")div.append(p(o.risk,"subtle"));
+      div.append(p(join("F1 阶段调度 "+num(o.scheduled)+" 次","训练同稿 "+num(o.exact)+" 条","长稿含该字串 "+num(o.contains)+" 条")));
+    }
+    g.append(div);
+  }
+  if(entries.length)g.append(p("题面和跨地区语境只供查找。文件名不保证是天台本字，训练同稿可含自身，长稿中的连续字串也可能跨词。V5.1 接触情况未核清。","subtle"));
+  else g.append(p("只列旧调查表的题面和库存标记，不给出音频、编号或训练情况。","subtle"));
+  return g;
+}
+function renderPersonal(t){
+  const g=section("我的核查 · 仅本页");
+  const notes=live(t), linked=notes.filter(n=>n.origin==="对比台");
+  if(linked.length){
+    const pcm=new Set(linked.map(n=>n.clip));
+    g.append(p(join("对比台 "+linked.length+" 条","涉及 "+pcm.size+" 份不同音频",
+      "与示范或其来源同音频 "+linked.filter(n=>n.same).length+" 条")));
+  }
+  const view=notes.slice(-100).reverse();
+  g.append(table(["来源","声音","场合","听到的词","意思","比较判断"],view.map(r=>[
+    join(r.origin,r.same?"同音频":""),r.person||"—",r.scene||"—",r.heard||"—",r.meaning||"—",r.vote||"—"
+  ])));
+  if(view.length<notes.length)g.append(p("这里只显示最近加入的 100 条，全部记录仍在当前页。"));
+  g.append(p("同一份音频可有多条听记。不同音频也可能来自同一人。个人选择没有并入正式计分。"));
+  if(notes.some(n=>n.origin==="手记"))g.append(button("移除该词最后一条手记",()=>{
+    if(!confirm("仅从本页移除这个词最后加入的一条手记？"))return;
+    const index=manual.map(n=>n.word).lastIndexOf(t.word);
+    if(index>=0)manual.splice(index,1);
+    dirty=manual.length>0;refreshTerms();refresh(t.word,false);
+    if(!selected)document.body.classList.remove("view");
+    toast("已从本页移除一条手记。");
+  },"tiny"));
+  return g;
+}
+const paths=[
+  ["先听再对照","meaning","先听再对照.cmd","旧听记比较。揭示后在“查看材料出处与限制”中核对试听编号。"],
+  ["近音听辨","rival","打开近音听辨.cmd","对比旧题中的近音混淆，需要同一账户的本机听辨材料。"],
+  ["按意思辨音","spoken/gloss","只看意思来辨音.cmd","按给出的意思做听辨，另行判断是否用对了词。"],
+  ["上传和教词","体验服务","打开对比台.cmd","使用原有对比台。操作录音前请读对比台中的上传和保存说明。"]
+];
+function localFolder(dir){
+  const u=new URL("../../"+dir+"/",document.baseURI);
+  let value=decodeURIComponent(u.pathname);
+  if(/^\/[a-z]:\//i.test(value))value=value.slice(1).replaceAll("/","\\");
+  return u.protocol==="file:"?value:"R08/"+dir;
+}
+function openListening(){
+  $("listenMessage").textContent="";$("listenCurrent").replaceChildren();
+  if(selected&&(!narrow.matches||document.body.classList.contains("view"))){
+    const codes=selected.meaning?.listen||[];
+    $("listenCurrent").append(p("当前题面　"+selected.word+"　"+(codes.length?
+      "可在“先听再对照”中核对 "+codes.join("、"):"旧审表未列本机试听编号。"),"notice"));
+  }
+  $("paths").replaceChildren();
+  for(const [name,dir,cmd,detail] of paths){
+    const f=el("div",null,"tile");
+    const folder=localFolder(dir), d=el("details"), path=p(folder);
+    const copy=button("复制文件夹路径",async()=>{
+      try{
+        await navigator.clipboard.writeText(folder);
+        $("listenMessage").textContent="已复制文件夹路径。";
+        copy.textContent="已复制";
+      }catch{
+        d.open=true;
+        const range=document.createRange();range.selectNodeContents(path);
+        const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+        $("listenMessage").textContent="请复制已选中的文件夹路径。";
+      }
+    },"tiny");
+    const actions=box(copy);
+    f.append(el("h4",name+"　"+cmd),p(detail),actions);
+    d.append(el("summary","显示路径"),path);f.append(d);
+    if(dir==="体验服务"){
+      const link=el("a","启动后打开本机词库");link.href="http://127.0.0.1:6028/#words";
+      link.target="_blank";link.rel="noreferrer noopener";link.className="small";actions.append(link);
+    }
+    $("paths").append(f);
+  }
+  $("listening").showModal();$("listening").scrollTop=0;
+}
+$("listenOpen").onclick=openListening;
+const fields={
+  person:["声音关系","原声复放","同人重说","换人","身份不明"],
+  scene:["使用场合","孤词","新句","自然对话","熟悉的句子","来源不明"],
+  heard:["听到的词","说了这个词","同义另一说法","近音异义","没说这个词","听不清"],
+  meaning:["意思核对","意思正确","漏掉","误添","意思有误","无法判断"],
+  vote:["比较判断","V5.1 更准","R07 更准","R08 更准","三版意思都对","三版都不对","听不清"]
+};
+for(const [key,[title,...items]] of Object.entries(fields)){
+  const label=el("label",title), select=el("select");select.id="f_"+key;
+  option(select,"","暂不判断");
+  for(const value of items)option(select,value,value);
+  label.append(select);$("manualGrid").append(label);
+}
+function message(text,bad=false){
+  $("message").textContent=text;$("message").classList.toggle("error",bad);
+  if(text)$("message").scrollIntoView({block:"nearest"});
+}
+function syncControls(){
+  const clips=new Set(desk.map(x=>x.clip));
+  $("noteCount").textContent=join("对比台 "+num(desk.length)+" 条","不同音频 "+num(clips.size)+" 份",
+    missing?"对比台另有 "+num(missing)+" 份档案未核对":"",
+    "手记 "+num(manual.length)+" 条",dirty?"手记尚未另存":"");
+  $("exportManual").disabled=$("clearManual").disabled=!manual.length;
+  $("showPersonal").disabled=!(manual.length+desk.length);
+  $("clearDesk").disabled=!(desk.length+missing);
+}
+function openNotes(){
+  $("manual").reset();
+  $("manualWord").value=selected&&(!narrow.matches||document.body.classList.contains("view"))?selected.word:"";
+  message("");syncControls();
+  $("personal").showModal();$("personal").scrollTop=0;
+}
+$("notesOpen").onclick=openNotes;
+function cleanNote(row){
+  if(!row||typeof row.word!=="string"||!row.word.trim()||row.word.length>80||
+    row.word.trim()!==row.word||/[\u0000-\u001f\u007f]/.test(row.word))throw Error();
+  const n={word:row.word};
+  for(const [key,[,...items]] of Object.entries(fields)){
+    if(row[key]!==""&&!items.includes(row[key]))throw Error();
+    n[key]=row[key];
+  }
+  return n;
+}
+function asPersonal(raw,fromDesk){
+  const data=JSON.parse(raw.replace(/^\uFEFF/,""));
+  if(!data||!Array.isArray(data.rows))throw Error();
+  const clips=new Map(), rows=new Set();
+  if(fromDesk){
+    if(!Number.isSafeInteger(data.missing)||data.missing<0||data.schema)throw Error();
+  }else if(data.schema!=="r08.notes.1")throw Error();
+  const out=data.rows.map(r=>{
+    const note=cleanNote(r);
+    if(fromDesk){
+      if(typeof r.run!=="string"||!/^\d{8}_\d{6}_[a-f0-9]{12}$/.test(r.run)||
+          !Number.isSafeInteger(r.index)||r.index<0||typeof r.same!=="boolean"||
+          typeof r.pcm_sha256!=="string"||!/^[a-f0-9]{64}$/.test(r.pcm_sha256))throw Error();
+      const k=r.run+"."+r.index;
+      if(rows.has(k))throw Error();
+      rows.add(k);
+      if(!clips.has(r.pcm_sha256))clips.set(r.pcm_sha256,clips.size+1);
+      return {...note,origin:"对比台",same:r.same,clip:clips.get(r.pcm_sha256)};
+    }
+    if(!Object.keys(fields).some(k=>note[k]))throw Error();
+    return {...note,origin:"手记"};
+  });
+  return {out,missing:fromDesk?data.missing:0};
+}
+function updateNotes(text){
+  refreshTerms();refresh(selected?.word||null,false);syncControls();message(text);
+  if(!selected)document.body.classList.remove("view");
+}
+$("manual").onsubmit=e=>{
+  e.preventDefault();
+  const note={word:$("manualWord").value.trim()};
+  for(const key of Object.keys(fields))note[key]=$("f_"+key).value;
+  if(!Object.keys(fields).some(k=>note[k]))return message("请至少记录一项听辨判断。",true);
+  try{manual.push({...cleanNote(note),origin:"手记"})}catch{return message("请核对目标词，限一至八十个字符。",true)}
+  dirty=true;
+  $("manual").reset();$("manualWord").value=note.word;
+  updateNotes("已加入当前页。点“另存手记”可在下次继续。");
+};
+$("showPersonal").onclick=()=>{
+  const word=$("manualWord").value.trim();
+  $("personal").close();reset("personal",word);
+  if(narrow.matches&&selected&&selected.word===word)document.body.classList.add("view");
+};
+function attachFile(inputId,buttonId,isDesk){
+  const input=$(inputId);
+  $(buttonId).onclick=()=>input.click();
+  input.onchange=async()=>{
+    const f=input.files[0];input.value="";
+    if(!f)return;
+    const what=isDesk?"对比台记录":"手记";
+    try{
+      const next=asPersonal(await f.text(),isDesk);
+      if((isDesk?desk:manual).length&&!confirm("这会用新文件替换本页"+what+"。原文件保持不变，是否继续？"))return;
+      if(isDesk){desk=next.out;missing=next.missing}
+      else{manual=next.out;dirty=false}
+      updateNotes("已载入 "+num(next.out.length)+" 条"+what+"。点“查看个人核查”可筛选。");
+    }catch{message("文件与"+what+"格式不符或有重复编号。已有内容已保留，请核对导出来源。",true)}
+  }
+}
+attachFile("deskFile","importDesk",true);attachFile("manualFile","importManual",false);
+$("clearDesk").onclick=()=>{
+  if(!confirm("只移出本页对比台记录？已导出的文件保持不变。"))return;
+  desk=[];missing=0;updateNotes("已移出对比台记录。");
+};
+$("clearManual").onclick=()=>{
+  if(!confirm("清空本页手记？没有另存的手记将丢失。"))return;
+  manual=[];dirty=false;updateNotes("已清空本页手记。");
+};
+$("exportManual").onclick=()=>{
+  const data={schema:"r08.notes.1",rows:manual.map(cleanNote)};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json;charset=utf-8"}));
+  const a=el("a");a.href=url;a.download="天台话-个人手记-"+new Date().toISOString().replace(/\D/g,"").slice(0,17)+".json";
+  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+  dirty=false;syncControls();message("已请求下载。关闭前请确认文件已实际保存。");
+};
+window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue=""}});
+refreshTerms();
+reset();
+</script>
+</body>
+</html>

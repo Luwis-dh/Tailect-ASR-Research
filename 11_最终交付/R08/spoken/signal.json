@@ -1,0 +1,27 @@
+{
+ "flag_sha": "3daa140e6562f9fdc2f252a8325fa1712220a9b75af8348a9acdae02f4bc956d",
+ "sample_sha": "99ab8ddf5fc58963c33bc87ce8afcbd1f77d31615113e4ac8b28bc873c769a75",
+ "source_sha": "e1c948e7c8ae19f923683704988a0619d59f98c4f835aebe5d795b5087bd4bd5",
+ "summary": {
+  "anchors": 6163,
+  "comparisons": 263588,
+  "flagged": 1,
+  "hits": {
+   "sensitive_external": 1,
+   "strict_external": 1
+  },
+  "matching_pairs": 1,
+  "no_anchor": 0,
+  "peak_correlation": 0.999785,
+  "query_quality_notes": {},
+  "same_pcm": 0,
+  "targets": 478,
+  "tested": 101052,
+  "threshold": 0.97
+ },
+ "synthetic": {
+  "gain_crop": 16,
+  "noisy_crop": 16,
+  "unrelated": 0
+ }
+}

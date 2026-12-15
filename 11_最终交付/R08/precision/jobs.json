@@ -1,0 +1,29 @@
+{
+ "code": "07c104c0867a47647672a5f9a1ccd4e752c3cc519eaf78254d3b80dbe3393c37",
+ "jobs": {
+  "precision1": {
+   "calls": 154,
+   "exit": 0,
+   "finished": "2026-12-15T22:54:29+08:00",
+   "including_queue_s": 1246,
+   "log_sha256": "1c08b3e7c7b06be60ee357dc9f257f3904a9150c056bbca5ad2905f376962f12",
+   "peak_allocated_MiB": 6099,
+   "process_s": 125.09,
+   "program_sha256": "5c5d6d135479b729cd671d7b2bfb152f4d3fa1b92f1caa15caf2f46be364d751",
+   "queued": "2026-12-15T22:33:43+08:00",
+   "result_sha256": "bb71a987d6dcfe1bafd6627b51f87d700c1fd9d5ab621fd1a1be35d557dcf6f3"
+  },
+  "precision2": {
+   "calls": 64,
+   "exit": 0,
+   "finished": "2026-12-15T23:43:39+08:00",
+   "including_queue_s": 2728,
+   "log_sha256": "ca8d4458ef592973f25d8969a5403660406e59a14e351b5faaf0c1237032411c",
+   "peak_allocated_MiB": 7212,
+   "process_s": 73.46,
+   "program_sha256": "7ba524a526f562bc8b3b731c81723329e7c3c9ca3b5fbaa1a2559fc766093268",
+   "queued": "2026-12-15T22:58:11+08:00",
+   "result_sha256": "7ef1d2f6c83aab6cadc00944dbea8821a02bd76d1a092b0e91d577851d173c4f"
+  }
+ }
+}

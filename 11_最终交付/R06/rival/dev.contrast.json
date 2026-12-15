@@ -1,0 +1,234 @@
+{
+  "all": {
+    "n": 585,
+    "chars": 11199,
+    "oracle_lower_bound": 2067,
+    "V51": {
+      "errors": 2451,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "F1": {
+      "errors": 2314,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "mid50": {
+      "errors": 2312,
+      "better_than_both": 57,
+      "worse_than_both": 43,
+      "novel": 222
+    },
+    "sandwich": {
+      "errors": 2324,
+      "better_than_both": 59,
+      "worse_than_both": 57,
+      "novel": 242
+    }
+  },
+  "exact_wave": {
+    "n": 376,
+    "chars": 7235,
+    "oracle_lower_bound": 1328,
+    "V51": {
+      "errors": 1555,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "F1": {
+      "errors": 1495,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "mid50": {
+      "errors": 1484,
+      "better_than_both": 40,
+      "worse_than_both": 27,
+      "novel": 142
+    },
+    "sandwich": {
+      "errors": 1483,
+      "better_than_both": 35,
+      "worse_than_both": 33,
+      "novel": 146
+    }
+  },
+  "augmented": {
+    "n": 209,
+    "chars": 3964,
+    "oracle_lower_bound": 739,
+    "V51": {
+      "errors": 896,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "F1": {
+      "errors": 819,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "mid50": {
+      "errors": 828,
+      "better_than_both": 17,
+      "worse_than_both": 16,
+      "novel": 80
+    },
+    "sandwich": {
+      "errors": 841,
+      "better_than_both": 24,
+      "worse_than_both": 24,
+      "novel": 96
+    }
+  },
+  "agreement": {
+    "n": 203,
+    "chars": 3368,
+    "oracle_lower_bound": 386,
+    "V51": {
+      "errors": 386,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "F1": {
+      "errors": 386,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "mid50": {
+      "errors": 389,
+      "better_than_both": 8,
+      "worse_than_both": 11,
+      "novel": 24
+    },
+    "sandwich": {
+      "errors": 389,
+      "better_than_both": 10,
+      "worse_than_both": 14,
+      "novel": 26
+    }
+  },
+  "conflict": {
+    "n": 382,
+    "chars": 7831,
+    "oracle_lower_bound": 1681,
+    "V51": {
+      "errors": 2065,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "F1": {
+      "errors": 1928,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "mid50": {
+      "errors": 1923,
+      "better_than_both": 49,
+      "worse_than_both": 32,
+      "novel": 198
+    },
+    "sandwich": {
+      "errors": 1935,
+      "better_than_both": 49,
+      "worse_than_both": 43,
+      "novel": 216
+    }
+  },
+  "v_better": {
+    "n": 131,
+    "chars": 2813,
+    "oracle_lower_bound": 552,
+    "V51": {
+      "errors": 552,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "F1": {
+      "errors": 799,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "mid50": {
+      "errors": 635,
+      "better_than_both": 15,
+      "worse_than_both": 8,
+      "novel": 66
+    },
+    "sandwich": {
+      "errors": 642,
+      "better_than_both": 14,
+      "worse_than_both": 10,
+      "novel": 70
+    }
+  },
+  "f_better": {
+    "n": 171,
+    "chars": 3466,
+    "oracle_lower_bound": 709,
+    "V51": {
+      "errors": 1093,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "F1": {
+      "errors": 709,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "mid50": {
+      "errors": 888,
+      "better_than_both": 16,
+      "worse_than_both": 14,
+      "novel": 92
+    },
+    "sandwich": {
+      "errors": 883,
+      "better_than_both": 18,
+      "worse_than_both": 20,
+      "novel": 100
+    }
+  },
+  "non_magic": {
+    "n": 207,
+    "chars": 2724,
+    "oracle_lower_bound": 600,
+    "V51": {
+      "errors": 752,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "F1": {
+      "errors": 683,
+      "better_than_both": 0,
+      "worse_than_both": 0,
+      "novel": 0
+    },
+    "mid50": {
+      "errors": 705,
+      "better_than_both": 21,
+      "worse_than_both": 17,
+      "novel": 82
+    },
+    "sandwich": {
+      "errors": 725,
+      "better_than_both": 19,
+      "worse_than_both": 27,
+      "novel": 88
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "style": "manual",
+ "threshold": 0,
+ "show": -1.2,
+ "alert": 0,
+ "detector": "soundThin",
+ "gate": "editA",
+ "revision": "dev0"
+}

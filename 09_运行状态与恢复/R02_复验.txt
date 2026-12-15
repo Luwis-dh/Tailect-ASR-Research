@@ -1,0 +1,10 @@
+log=/root/autodl-tmp/tt_asr_R01/.autodl-remote/logs/exec-20261214-224611.log
+Freeze: 94
+All hashes OK: state/R02_ledger.json 128 3a16427b6b61cb2353a907a2cfd1e3f22bee5893f12ce5e5090839ec5bde23c4
+All hashes OK: state/R02_inputs.json 58 ba585b5ebacd35b232fa099d8b8b0133bebd631829b9c2e684a6f2946e74e6b1
+Best and latest J2 3600
+Best and latest C1 480
+No active experiment pids
+RECORDS_OK
+2026-12-14T22:46:42+08:00
+

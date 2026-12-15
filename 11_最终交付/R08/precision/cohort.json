@@ -1,0 +1,345 @@
+{
+ "cases": [
+  {
+   "batch_n": 16,
+   "code": "D1",
+   "early": {
+    "R07": true,
+    "V51": true,
+    "encoder": false,
+    "mel": false,
+    "padded": false,
+    "split": false
+   },
+   "mel1": 294,
+   "melN": 294,
+   "result": "both",
+   "seconds": 2.94,
+   "word": "下午"
+  },
+  {
+   "batch_n": 16,
+   "code": "C1",
+   "early": {
+    "R07": false,
+    "V51": false,
+    "encoder": false,
+    "mel": false,
+    "padded": false,
+    "split": false
+   },
+   "mel1": 300,
+   "melN": 300,
+   "result": "kept",
+   "seconds": 3.0,
+   "word": "忘记"
+  },
+  {
+   "batch_n": 16,
+   "code": "D2",
+   "early": {
+    "R07": true,
+    "V51": true,
+    "encoder": false,
+    "mel": false,
+    "padded": true,
+    "split": false
+   },
+   "mel1": 1026,
+   "melN": 1026,
+   "result": "both",
+   "seconds": 10.26,
+   "word": "苹果"
+  },
+  {
+   "batch_n": 16,
+   "code": "C2",
+   "early": {
+    "R07": false,
+    "V51": false,
+    "encoder": false,
+    "mel": false,
+    "padded": true,
+    "split": false
+   },
+   "mel1": 1068,
+   "melN": 1068,
+   "result": "kept",
+   "seconds": 10.68,
+   "word": "天气"
+  },
+  {
+   "batch_n": 16,
+   "code": "D3",
+   "early": {
+    "R07": true,
+    "V51": true,
+    "encoder": false,
+    "mel": false,
+    "padded": true,
+    "split": false
+   },
+   "mel1": 1230,
+   "melN": 1230,
+   "result": "both",
+   "seconds": 12.3,
+   "word": "父亲"
+  },
+  {
+   "batch_n": 16,
+   "code": "C3",
+   "early": {
+    "R07": false,
+    "V51": false,
+    "encoder": false,
+    "mel": false,
+    "padded": true,
+    "split": false
+   },
+   "mel1": 1230,
+   "melN": 1230,
+   "result": "kept",
+   "seconds": 12.3,
+   "word": "去年"
+  },
+  {
+   "batch_n": 16,
+   "code": "D4",
+   "early": {
+    "R07": false,
+    "V51": true,
+    "encoder": false,
+    "mel": false,
+    "padded": false,
+    "split": false
+   },
+   "mel1": 1608,
+   "melN": 1608,
+   "result": "both",
+   "seconds": 16.08,
+   "word": "对面"
+  },
+  {
+   "batch_n": 16,
+   "code": "C4",
+   "early": {
+    "R07": false,
+    "V51": false,
+    "encoder": false,
+    "mel": false,
+    "padded": true,
+    "split": false
+   },
+   "mel1": 1704,
+   "melN": 1704,
+   "result": "kept",
+   "seconds": 17.04,
+   "word": "水果"
+  },
+  {
+   "batch_n": 16,
+   "code": "D5",
+   "early": {
+    "R07": true,
+    "V51": false,
+    "encoder": false,
+    "mel": false,
+    "padded": true,
+    "split": false
+   },
+   "mel1": 252,
+   "melN": 252,
+   "result": "neither",
+   "seconds": 2.52,
+   "word": "朋友"
+  },
+  {
+   "batch_n": 16,
+   "code": "C5",
+   "early": {
+    "R07": false,
+    "V51": false,
+    "encoder": false,
+    "mel": false,
+    "padded": false,
+    "split": false
+   },
+   "mel1": 234,
+   "melN": 234,
+   "result": "kept",
+   "seconds": 2.34,
+   "word": "苹果"
+  },
+  {
+   "batch_n": 16,
+   "code": "D6",
+   "early": {
+    "R07": false,
+    "V51": true,
+    "encoder": false,
+    "mel": false,
+    "padded": true,
+    "split": false
+   },
+   "mel1": 294,
+   "melN": 294,
+   "result": "both",
+   "seconds": 2.94,
+   "word": "裤子"
+  },
+  {
+   "batch_n": 16,
+   "code": "C6",
+   "early": {
+    "R07": false,
+    "V51": false,
+    "encoder": false,
+    "mel": false,
+    "padded": false,
+    "split": false
+   },
+   "mel1": 336,
+   "melN": 336,
+   "result": "kept",
+   "seconds": 3.36,
+   "word": "学校"
+  },
+  {
+   "batch_n": 16,
+   "code": "D7",
+   "early": {
+    "R07": true,
+    "V51": false,
+    "encoder": false,
+    "mel": false,
+    "padded": false,
+    "split": false
+   },
+   "mel1": 354,
+   "melN": 354,
+   "result": "neither",
+   "seconds": 3.54,
+   "word": "女儿"
+  },
+  {
+   "batch_n": 16,
+   "code": "C7",
+   "early": {
+    "R07": false,
+    "V51": true,
+    "encoder": false,
+    "mel": false,
+    "padded": false,
+    "split": false
+   },
+   "mel1": 360,
+   "melN": 360,
+   "result": "kept",
+   "seconds": 3.6,
+   "word": "小孩"
+  },
+  {
+   "batch_n": 16,
+   "code": "D8",
+   "early": {
+    "R07": true,
+    "V51": false,
+    "encoder": false,
+    "mel": false,
+    "padded": false,
+    "split": false
+   },
+   "mel1": 744,
+   "melN": 744,
+   "result": "neither",
+   "seconds": 7.44,
+   "word": "对面"
+  },
+  {
+   "batch_n": 16,
+   "code": "C8",
+   "early": {
+    "R07": false,
+    "V51": false,
+    "encoder": false,
+    "mel": false,
+    "padded": true,
+    "split": false
+   },
+   "mel1": 678,
+   "melN": 678,
+   "result": "kept",
+   "seconds": 6.78,
+   "word": "父母"
+  }
+ ],
+ "files": {
+  "R07/auto/engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+  "R07/auto/nets.py": "0c279fe05266c0aa353818fd42d5cb209cb1a1699967ec90a6269fb37481deca",
+  "R07/auto/parser7.py": "aed8638499bb723eb5887feded8e9d991fe2e0e4653f4dd61cf1b77d288e53f8",
+  "R07/bench7.py": "f1b3388dfaf422bea58e9b7f3b2c64ac5ff60377ae16188cdfd8ab7e3a3a9c38",
+  "R07/fresh.R07.jsonl": "74c3b69df2e7cef9acd9ad6bd851219ebac1e23575974cae789999f360fc4852",
+  "R07/fresh.V51.jsonl": "698f82381d8c5ab6d72aed5195c9d335ba4398286a256e347ca256e7fbe87bfa",
+  "R07/one.R07.jsonl": "a4c0b633a132e3fded4c51d1b62236de8b73d70b97502038ae633cc630857859",
+  "R07/one.V51.jsonl": "9c1de1eff48069140a75250ab577463755fbb20e20e889b424667c7ba5a45738",
+  "R07/panel/fresh.gold.jsonl": "77f79a630412b306fa47088b796254bc9ab866db83048cf271a07fe239bec4fc",
+  "R07/panel/fresh.inputs.jsonl": "9155ceb4088f3ba7430057942c2be7d1ddac83a3cc7eb42eb7028a2932d07e71",
+  "R07/panel/score7.py": "491ca37410dbce9e40f1d3952bd12309d4431daec2e62853004d436c511f44b8"
+ },
+ "script": "3d2f83e5ad587ac5f0da1ac52100a828479b8906a683a2efa14d84fc406f8bec",
+ "table": {
+  "encoder0": {
+   "R07": 26,
+   "V51": 21,
+   "any": 32,
+   "n": 103
+  },
+  "encoder1": {
+   "R07": 0,
+   "V51": 0,
+   "any": 0,
+   "n": 0
+  },
+  "mel0": {
+   "R07": 26,
+   "V51": 21,
+   "any": 32,
+   "n": 103
+  },
+  "mel1": {
+   "R07": 0,
+   "V51": 0,
+   "any": 0,
+   "n": 0
+  },
+  "padded0": {
+   "R07": 11,
+   "V51": 7,
+   "any": 14,
+   "n": 44
+  },
+  "padded1": {
+   "R07": 15,
+   "V51": 14,
+   "any": 18,
+   "n": 59
+  },
+  "split0": {
+   "R07": 25,
+   "V51": 20,
+   "any": 31,
+   "n": 102
+  },
+  "split1": {
+   "R07": 1,
+   "V51": 1,
+   "any": 1,
+   "n": 1
+  }
+ },
+ "totals": {
+  "both": 5,
+  "kept": 27,
+  "neither": 3
+ }
+}

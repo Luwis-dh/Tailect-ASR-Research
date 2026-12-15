@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';media-src data:;style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>天台话 R06｜六句得失复听</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f1ea;color:#142e2c;font:17px/1.72 system-ui,"Microsoft YaHei",sans-serif}main{max-width:910px;margin:27px auto;padding:0 18px 44px}header,.bar{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+header{color:#754427;font-size:14px;letter-spacing:.1em}h1{font:700 clamp(26px,4vw,38px)/1.3 serif;margin:18px 0 12px}
+h2,p{margin:10px 0}h2{font-size:21px}section{background:white;border:1px solid #d6dfda;border-radius:18px;margin:18px 0;padding:clamp(13px,3vw,28px)}
+button{font:inherit;font-size:16px;color:inherit;background:white;cursor:pointer;border:1px solid #99b8ac;border-radius:8px;padding:7px 12px;max-width:100%}
+button[aria-pressed=true],.main{background:#135848;color:white;border-color:#135848}
+nav,.pair{display:grid;grid-template-columns:repeat(6,1fr);gap:9px}
+nav button{padding:10px 0}nav button small{display:block;font-size:14px}
+.pair{grid-template-columns:1fr 1fr;margin:16px 0}
+article{background:#f0f5f3;border-radius:12px;padding:14px 18px;overflow-wrap:anywhere}
+article p{margin-bottom:0}audio{width:100%;display:block;margin:15px 0}footer,.sub{font-size:14px;color:#50665f}
+#ref{border-left:4px solid #aebeb3;padding-left:14px}#remark{color:#74411d;background:#fbf5e8;padding:12px 18px;border-radius:12px}
+@media(max-width:600px){nav{grid-template-columns:repeat(3,1fr)}.pair{grid-template-columns:1fr}button{font-size:15px}}
+</style>
+<main>
+<header>TAILECT · R06<span>私用原声 / 事后复盘</span></header>
+<h1>认出了词，整句话就听对了吗？</h1>
+<p>六句话都在看到结果后挑选，只用来分析得失。前两组各有一次改善和一次退步，最后一组对照人物关系和时间顺序。不能用例子数量估计成功率。</p>
+<nav id="tabs" aria-label="选择片段"></nav>
+<section><div class="bar"><strong id="title"></strong><button id="swap">切换同组另一句</button></div>
+<h2 id="q"></h2><audio id="sound" controls preload="auto"></audio>
+<div class="bar"><button id="play">从关键处听</button><button id="slow">慢听 0.8×</button><button id="show" class="main" aria-expanded="false">查看双版与参考</button></div>
+<div id="answer" hidden>
+<div class="pair"><article><strong>V5.1</strong><p id="a"></p></article><article><strong>R06</strong><p id="b"></p></article></div>
+<div id="ref"><strong>参考稿</strong><p id="r"></p></div><p id="remark"></p>
+</div><p id="meta" class="sub"></p>
+</section>
+<footer>本页只在本机读取内嵌原声与冻结输出，不会向网络发送内容。全部来自 magic 语料，五句与 R02 原训练同稿。参考和分析也可能有误，请结合原声判断。请勿转发。</footer></main>
+<script>
+const cases=__PACK__, $=x=>document.getElementById(x), player=$('sound');
+let current=0;
+const tabs=cases.map((c,i)=>{const b=document.createElement('button');b.textContent=c.key;const s=document.createElement('small');s.textContent=c.word;b.appendChild(s);b.onclick=()=>load(i);$('tabs').appendChild(b);return b});
+function reveal(visible){$('answer').hidden=!visible;$('show').setAttribute('aria-expanded',String(visible));$('show').textContent=visible?'收起译文与参考':'查看双版与参考'}
+function load(i){
+ current=i;const c=cases[i];reveal(false);
+ tabs.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ $('title').textContent=c.key+'　'+c.pair;$('q').textContent=c.question;
+ $('a').textContent=c.text[0];$('b').textContent=c.text[1];$('r').textContent=c.ref;$('remark').textContent=c.remark;
+ $('meta').textContent=c.id+'　'+c.tags;
+ player.pause();player.src='data:audio/wav;base64,'+c.wav;player.playbackRate=1;
+}
+function listen(rate){
+ const start=()=>{player.currentTime=cases[current].start;player.playbackRate=rate;player.play()};
+ if(player.readyState>=1)start();else player.addEventListener('loadedmetadata',start,{once:true})
+}
+$('show').onclick=()=>reveal($('answer').hidden);
+$('play').onclick=()=>listen(1);$('slow').onclick=()=>listen(.8);
+$('swap').onclick=()=>load(current^1);load(0);
+</script></html>

@@ -1,0 +1,80 @@
+{
+ "bytes": 144651452,
+ "counts": {
+  "all": {
+   "accepted": 5881,
+   "bad_plans": 1,
+   "different": 418,
+   "n": 5882,
+   "samples": [
+    3691.0,
+    4923.0,
+    6154.0,
+    8615.0,
+    14769.0
+   ],
+   "tighter": 533
+  },
+  "lex": {
+   "accepted": 1312,
+   "bad_plans": 0,
+   "different": 67,
+   "n": 1312,
+   "samples": [
+    3692.0,
+    4923.0,
+    6154.0,
+    7385.0,
+    12307.0
+   ],
+   "tighter": 137
+  },
+  "mix": {
+   "accepted": 1312,
+   "bad_plans": 0,
+   "different": 208,
+   "n": 1312,
+   "samples": [
+    3691.0,
+    4922.1,
+    6154.0,
+    8000.0,
+    12307.0
+   ],
+   "tighter": 141
+  },
+  "triplet": {
+   "accepted": 3257,
+   "bad_plans": 1,
+   "different": 143,
+   "n": 3258,
+   "samples": [
+    3692.0,
+    4923.0,
+    6154.0,
+    8615.0,
+    14769.0
+   ],
+   "tighter": 255
+  }
+ },
+ "dtype": "float16",
+ "feature": "07751dc0842445fcc8ec2e7e59854b27704cad9756fbcd09cf5013d60724d7e6",
+ "generator": "7295e6dea68308226ffe21cf453c66f636859e58da41028d160deb14353cd120",
+ "input": "ce3fb033a85949aeb93cca8f2c60807a993ec245228f28e10a810002bb3c905f",
+ "program": "700956a94a1d96b3693957e3c7d1956d4114a2d2974deb8a69d059933f2e76a0",
+ "protocol": "94a6dc72a83ac909bb672be3139b342c88864ef11ce7958b63bc51ffa4d6c18c",
+ "runtime": {
+  "elapsed_seconds": 24.06,
+  "peak_torch_allocated_MiB": 4480
+ },
+ "shape": [
+  5882,
+  2,
+  16,
+  384
+ ],
+ "single_checked": 10,
+ "single_cos_mean": 0.9843392729759216,
+ "single_cos_min": 0.9063189625740051
+}

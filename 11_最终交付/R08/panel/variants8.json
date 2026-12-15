@@ -1,0 +1,612 @@
+{
+ "contact": {
+  "Simplified-Traditional": {
+   "cold": {
+    "max": 0,
+    "n": 10,
+    "terms": 0,
+    "total": 0
+   },
+   "coldold": {
+    "max": 0,
+    "n": 4,
+    "terms": 0,
+    "total": 0
+   },
+   "core": {
+    "max": 0,
+    "n": 53,
+    "terms": 0,
+    "total": 0
+   },
+   "core_lexical": {
+    "max": 0,
+    "n": 34,
+    "terms": 0,
+    "total": 0
+   },
+   "core_phrase": {
+    "max": 0,
+    "n": 19,
+    "terms": 0,
+    "total": 0
+   },
+   "core_strict": {
+    "max": 0,
+    "n": 13,
+    "terms": 0,
+    "total": 0
+   },
+   "cut": {
+    "max": 2,
+    "n": 96,
+    "terms": 1,
+    "total": 2
+   },
+   "cut_daily": {
+    "max": 0,
+    "n": 49,
+    "terms": 0,
+    "total": 0
+   },
+   "cut_other": {
+    "max": 2,
+    "n": 47,
+    "terms": 1,
+    "total": 2
+   },
+   "cut_strict": {
+    "max": 0,
+    "n": 30,
+    "terms": 0,
+    "total": 0
+   },
+   "factory": {
+    "max": 0,
+    "n": 64,
+    "terms": 0,
+    "total": 0
+   },
+   "reserve": {
+    "max": 0,
+    "n": 48,
+    "terms": 0,
+    "total": 0
+   }
+  },
+  "Traditional-Simplified": {
+   "cold": {
+    "max": 0,
+    "n": 10,
+    "terms": 0,
+    "total": 0
+   },
+   "coldold": {
+    "max": 0,
+    "n": 4,
+    "terms": 0,
+    "total": 0
+   },
+   "core": {
+    "max": 0,
+    "n": 53,
+    "terms": 0,
+    "total": 0
+   },
+   "core_lexical": {
+    "max": 0,
+    "n": 34,
+    "terms": 0,
+    "total": 0
+   },
+   "core_phrase": {
+    "max": 0,
+    "n": 19,
+    "terms": 0,
+    "total": 0
+   },
+   "core_strict": {
+    "max": 0,
+    "n": 13,
+    "terms": 0,
+    "total": 0
+   },
+   "cut": {
+    "max": 2,
+    "n": 96,
+    "terms": 1,
+    "total": 2
+   },
+   "cut_daily": {
+    "max": 0,
+    "n": 49,
+    "terms": 0,
+    "total": 0
+   },
+   "cut_other": {
+    "max": 2,
+    "n": 47,
+    "terms": 1,
+    "total": 2
+   },
+   "cut_strict": {
+    "max": 0,
+    "n": 30,
+    "terms": 0,
+    "total": 0
+   },
+   "factory": {
+    "max": 0,
+    "n": 64,
+    "terms": 0,
+    "total": 0
+   },
+   "reserve": {
+    "max": 0,
+    "n": 48,
+    "terms": 0,
+    "total": 0
+   }
+  },
+  "single_bare": {
+   "cold": {
+    "max": 219,
+    "n": 10,
+    "terms": 6,
+    "total": 400
+   },
+   "coldold": {
+    "max": 26,
+    "n": 4,
+    "terms": 2,
+    "total": 27
+   },
+   "core": {
+    "max": 89,
+    "n": 53,
+    "terms": 21,
+    "total": 233
+   },
+   "core_lexical": {
+    "max": 89,
+    "n": 34,
+    "terms": 18,
+    "total": 221
+   },
+   "core_phrase": {
+    "max": 9,
+    "n": 19,
+    "terms": 3,
+    "total": 12
+   },
+   "core_strict": {
+    "max": 2,
+    "n": 13,
+    "terms": 4,
+    "total": 7
+   },
+   "cut": {
+    "max": 717,
+    "n": 96,
+    "terms": 62,
+    "total": 2396
+   },
+   "cut_daily": {
+    "max": 717,
+    "n": 49,
+    "terms": 30,
+    "total": 1710
+   },
+   "cut_other": {
+    "max": 269,
+    "n": 47,
+    "terms": 32,
+    "total": 686
+   },
+   "cut_strict": {
+    "max": 92,
+    "n": 30,
+    "terms": 18,
+    "total": 282
+   },
+   "factory": {
+    "max": 179,
+    "n": 64,
+    "terms": 44,
+    "total": 921
+   },
+   "reserve": {
+    "max": 681,
+    "n": 48,
+    "terms": 32,
+    "total": 1497
+   }
+  },
+  "single_tonal": {
+   "cold": {
+    "max": 52,
+    "n": 10,
+    "terms": 1,
+    "total": 52
+   },
+   "coldold": {
+    "max": 3,
+    "n": 4,
+    "terms": 2,
+    "total": 4
+   },
+   "core": {
+    "max": 30,
+    "n": 53,
+    "terms": 6,
+    "total": 37
+   },
+   "core_lexical": {
+    "max": 30,
+    "n": 34,
+    "terms": 6,
+    "total": 37
+   },
+   "core_phrase": {
+    "max": 0,
+    "n": 19,
+    "terms": 0,
+    "total": 0
+   },
+   "core_strict": {
+    "max": 1,
+    "n": 13,
+    "terms": 2,
+    "total": 2
+   },
+   "cut": {
+    "max": 294,
+    "n": 96,
+    "terms": 20,
+    "total": 456
+   },
+   "cut_daily": {
+    "max": 294,
+    "n": 49,
+    "terms": 8,
+    "total": 400
+   },
+   "cut_other": {
+    "max": 19,
+    "n": 47,
+    "terms": 12,
+    "total": 56
+   },
+   "cut_strict": {
+    "max": 16,
+    "n": 30,
+    "terms": 5,
+    "total": 26
+   },
+   "factory": {
+    "max": 13,
+    "n": 64,
+    "terms": 20,
+    "total": 75
+   },
+   "reserve": {
+    "max": 252,
+    "n": 48,
+    "terms": 11,
+    "total": 432
+   }
+  }
+ },
+ "particles": {
+  "cold": {
+   "absent_chars": 2,
+   "all_bigrams": 0,
+   "all_chars": 8,
+   "any_bigram": 1,
+   "chars": 19,
+   "each_at_least_100": 2,
+   "each_at_least_20": 5,
+   "frequent_100": 9,
+   "long_substring": 1,
+   "longer": 1,
+   "median_char_rows": 75,
+   "min_char_rows": 0,
+   "n": 10
+  },
+  "coldold": {
+   "absent_chars": 0,
+   "all_bigrams": 0,
+   "all_chars": 4,
+   "any_bigram": 1,
+   "chars": 7,
+   "each_at_least_100": 2,
+   "each_at_least_20": 2,
+   "frequent_100": 5,
+   "long_substring": 1,
+   "longer": 2,
+   "median_char_rows": 308,
+   "min_char_rows": 7,
+   "n": 4
+  },
+  "core": {
+   "absent_chars": 0,
+   "all_bigrams": 20,
+   "all_chars": 53,
+   "any_bigram": 27,
+   "chars": 121,
+   "each_at_least_100": 31,
+   "each_at_least_20": 42,
+   "frequent_100": 95,
+   "long_substring": 21,
+   "longer": 27,
+   "median_char_rows": 600,
+   "min_char_rows": 1,
+   "n": 53
+  },
+  "core_lexical": {
+   "absent_chars": 0,
+   "all_bigrams": 3,
+   "all_chars": 34,
+   "any_bigram": 9,
+   "chars": 77,
+   "each_at_least_100": 13,
+   "each_at_least_20": 23,
+   "frequent_100": 51,
+   "long_substring": 4,
+   "longer": 9,
+   "median_char_rows": 249,
+   "min_char_rows": 1,
+   "n": 34
+  },
+  "core_phrase": {
+   "absent_chars": 0,
+   "all_bigrams": 17,
+   "all_chars": 19,
+   "any_bigram": 18,
+   "chars": 48,
+   "each_at_least_100": 18,
+   "each_at_least_20": 19,
+   "frequent_100": 47,
+   "long_substring": 17,
+   "longer": 18,
+   "median_char_rows": 3553,
+   "min_char_rows": 65,
+   "n": 19
+  },
+  "core_strict": {
+   "absent_chars": 0,
+   "all_bigrams": 6,
+   "all_chars": 13,
+   "any_bigram": 9,
+   "chars": 40,
+   "each_at_least_100": 7,
+   "each_at_least_20": 9,
+   "frequent_100": 32,
+   "long_substring": 6,
+   "longer": 9,
+   "median_char_rows": 1613,
+   "min_char_rows": 3,
+   "n": 13
+  },
+  "cut": {
+   "absent_chars": 0,
+   "all_bigrams": 5,
+   "all_chars": 96,
+   "any_bigram": 9,
+   "chars": 174,
+   "each_at_least_100": 61,
+   "each_at_least_20": 86,
+   "frequent_100": 132,
+   "long_substring": 5,
+   "longer": 10,
+   "median_char_rows": 377,
+   "min_char_rows": 4,
+   "n": 96
+  },
+  "cut_daily": {
+   "absent_chars": 0,
+   "all_bigrams": 1,
+   "all_chars": 49,
+   "any_bigram": 3,
+   "chars": 83,
+   "each_at_least_100": 35,
+   "each_at_least_20": 44,
+   "frequent_100": 67,
+   "long_substring": 2,
+   "longer": 4,
+   "median_char_rows": 417,
+   "min_char_rows": 8,
+   "n": 49
+  },
+  "cut_other": {
+   "absent_chars": 0,
+   "all_bigrams": 4,
+   "all_chars": 47,
+   "any_bigram": 6,
+   "chars": 96,
+   "each_at_least_100": 26,
+   "each_at_least_20": 42,
+   "frequent_100": 69,
+   "long_substring": 3,
+   "longer": 6,
+   "median_char_rows": 305,
+   "min_char_rows": 4,
+   "n": 47
+  },
+  "cut_strict": {
+   "absent_chars": 0,
+   "all_bigrams": 2,
+   "all_chars": 30,
+   "any_bigram": 4,
+   "chars": 64,
+   "each_at_least_100": 12,
+   "each_at_least_20": 24,
+   "frequent_100": 41,
+   "long_substring": 2,
+   "longer": 4,
+   "median_char_rows": 303,
+   "min_char_rows": 4,
+   "n": 30
+  },
+  "factory": {
+   "absent_chars": 5,
+   "all_bigrams": 1,
+   "all_chars": 60,
+   "any_bigram": 3,
+   "chars": 102,
+   "each_at_least_100": 39,
+   "each_at_least_20": 53,
+   "frequent_100": 77,
+   "long_substring": 3,
+   "longer": 3,
+   "median_char_rows": 354,
+   "min_char_rows": 0,
+   "n": 64
+  },
+  "reserve": {
+   "absent_chars": 0,
+   "all_bigrams": 1,
+   "all_chars": 48,
+   "any_bigram": 3,
+   "chars": 91,
+   "each_at_least_100": 37,
+   "each_at_least_20": 46,
+   "frequent_100": 80,
+   "long_substring": 2,
+   "longer": 5,
+   "median_char_rows": 354,
+   "min_char_rows": 4,
+   "n": 48
+  }
+ },
+ "swap": {
+  "core": {
+   "alphabetical": {
+    "n": 53,
+    "other_factory": 27,
+    "same_first": 6,
+    "same_last": 1,
+    "same_length": 21,
+    "shared": 9
+   },
+   "hashed": {
+    "n": 53,
+    "other_factory": 27,
+    "same_first": 0,
+    "same_last": 0,
+    "same_length": 19,
+    "shared": 0
+   }
+  },
+  "cut": {
+   "alphabetical": {
+    "n": 96,
+    "other_factory": 36,
+    "same_first": 10,
+    "same_last": 1,
+    "same_length": 78,
+    "shared": 11
+   },
+   "hashed": {
+    "n": 96,
+    "other_factory": 36,
+    "same_first": 1,
+    "same_last": 0,
+    "same_length": 77,
+    "shared": 1
+   }
+  },
+  "reserve": {
+   "alphabetical": {
+    "n": 48,
+    "other_factory": 27,
+    "same_first": 8,
+    "same_last": 0,
+    "same_length": 40,
+    "shared": 9
+   },
+   "hashed": {
+    "n": 48,
+    "other_factory": 31,
+    "same_first": 0,
+    "same_last": 0,
+    "same_length": 38,
+    "shared": 0
+   }
+  }
+ },
+ "synonyms": {
+  "cold": {
+   "listed": 1,
+   "multi_only_seen": 0,
+   "n": 10,
+   "possibly_seen": 0
+  },
+  "coldold": {
+   "listed": 3,
+   "multi_only_seen": 0,
+   "n": 4,
+   "possibly_seen": 0
+  },
+  "core": {
+   "listed": 13,
+   "multi_only_seen": 7,
+   "n": 53,
+   "possibly_seen": 7
+  },
+  "core_lexical": {
+   "listed": 5,
+   "multi_only_seen": 1,
+   "n": 34,
+   "possibly_seen": 1
+  },
+  "core_phrase": {
+   "listed": 8,
+   "multi_only_seen": 6,
+   "n": 19,
+   "possibly_seen": 6
+  },
+  "core_strict": {
+   "listed": 2,
+   "multi_only_seen": 0,
+   "n": 13,
+   "possibly_seen": 0
+  },
+  "cut": {
+   "listed": 1,
+   "multi_only_seen": 1,
+   "n": 96,
+   "possibly_seen": 1
+  },
+  "cut_daily": {
+   "listed": 1,
+   "multi_only_seen": 1,
+   "n": 49,
+   "possibly_seen": 1
+  },
+  "cut_other": {
+   "listed": 0,
+   "multi_only_seen": 0,
+   "n": 47,
+   "possibly_seen": 0
+  },
+  "cut_strict": {
+   "listed": 0,
+   "multi_only_seen": 0,
+   "n": 30,
+   "possibly_seen": 0
+  },
+  "factory": {
+   "listed": 25,
+   "multi_only_seen": 22,
+   "n": 64,
+   "possibly_seen": 23
+  },
+  "reserve": {
+   "listed": 0,
+   "multi_only_seen": 0,
+   "n": 48,
+   "possibly_seen": 0
+  }
+ }
+}

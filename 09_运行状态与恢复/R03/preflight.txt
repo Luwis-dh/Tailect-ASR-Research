@@ -1,0 +1,67 @@
+log=/root/autodl-tmp/tt_asr_R01/.autodl-remote/logs/exec-20261214-233245.log
+/root/autodl-tmp/tt_asr_R01
+autodl-container-d9d74196c3-fc583f1c
+2026-12-14T23:32:46+08:00
+index, name, memory.total [MiB], memory.used [MiB], utilization.gpu [%]
+0, NVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 0 MiB, 0 %
+pid, process_name, used_gpu_memory [MiB]
+   PID   PPID STAT COMMAND             ELAPSED
+     1      0 Ss   bash               06:07:05
+  1187      1 Sl   supervisord        06:07:02
+  1205   1187 S    sshd               06:07:02
+  1206   1187 Sl   jupyter-lab        06:07:02
+  1209   1187 Sl   tensorboard        06:07:02
+  1210   1187 Sl   autopanel          06:07:02
+  1211   1187 Sl   proxy              06:07:02
+  1212   1187 Sl   proxy              06:07:02
+  1253   1209 Sl   server             06:07:02
+  2059   1206 Ss+  bash               05:47:49
+  6934   1205 Ss   sshd               03:19:48
+  6998      1 Sl   python             03:18:38
+ 25012   1205 Ss   sshd                  00:01
+ 25023  25012 Ss   bash                  00:00
+ 25027  25023 S    bash                  00:00
+ 25028  25023 S    tee                   00:00
+ 25038  25027 R    ps                    00:00
+ 25039  25027 S    head                  00:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/md0        100G   53G   48G  53% /root/autodl-tmp
+overlay          30G  243M   30G   1% /
+drwxr-xr-x 4 root root 4096 Dec 14 20:45 ../Qwen3-ASR-1.7B
+drwxr-xr-x 3 root root 4096 Dec 14 19:27 ../Tailect_v5.1
+drwx------ 5 root root 4096 Dec 14 22:38 ../Tiantai_ASR_R02
+drwxr-xr-x 3 root root 4096 Dec 14 19:56 ../tiantai_ready_1214
+-rw-r--r-- 1 root root 32240594 Dec 14 19:55 ../tiantai_ready_1214/train.jsonl
+-rw-r--r-- 1 root root  1534253 Dec 14 19:55 ../tiantai_ready_1214/validation.jsonl
+R02_C1
+R02_J1
+R02_J2
+R02_all
+R02_archive
+R02_audit
+R02_context
+R02_dev_joint1800c0
+R02_dev_joint3600c0
+R02_dev_joint3600c160
+R02_dev_joint3600c320
+R02_dev_joint3600c480
+R02_dev_vguard3600c0
+R02_lastdev
+R02_latency
+R02_live
+R02_mid
+R02_post
+R02_pressure
+R02_pressure_final
+R02_probe
+R02_smoke
+200
+Python 3.12.3
+export PATH="/root/autodl-tmp/tt_asr_R01/venv/bin:/root/miniconda3/bin:$PATH"
+export PYTHONPATH=/root/autodl-tmp/Qwen3-ASR
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1 TOKENIZERS_PARALLELISM=false PYTHONUNBUFFERED=1
+umask 077
+f7f17b8dbd9d6bde56fce9294465f64a1a40738e2ba361c5a174c7566771b66b  ../tiantai_ready_1214/train.jsonl
+0969e71bf800946bea6154ad16edd5dfc49d3907d5bc2d6864c12ece53771bb1  ../tiantai_ready_1214/validation.jsonl
+{"hashes": {"adapter.safetensors": "381d237960c159adf89d14a66a012520c09c6bd03122b70bceb0cf6efac062ec", "state.pt": "f03879733ddf2af062780e99d08323a7a7bff5942527f38ddde2bcf3e8d04c72"}, "path": "checkpoints/step-00000480", "signature": "53c99aec9cadb78128f0e7e423b15ded5a6d404808aec3c19d42a4f955d2a3c0", "step": 480, "val_body_loss": 1.0275208769518465, "verified_reload": true}
+

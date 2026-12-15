@@ -1,0 +1,136 @@
+{
+  "code": {
+    "build.py": "dada896add6fefeb755b4876bb4e7c4645feee5a5a79c024dca0b679d12d50b1",
+    "page.html": "c45d8f8ecfed37645aac42b3a0ac976dd62b9c4271143937da0327857e3441a5"
+  },
+  "counts": {
+    "characters": 976,
+    "copyPairs": 11,
+    "evaluatedWords": 0,
+    "headingCount": 1955,
+    "inventoryRows": 115,
+    "listenableWords": 33,
+    "newWords": 0,
+    "panelRows": 0,
+    "reviewedWords": 87,
+    "sentences": 48,
+    "surveyRows": 2170,
+    "vocabulary": 1135
+  },
+  "files": {
+    "index.html": "14a1a02d61e4884a2733525f2e75ae4c3ecbe570a14d0971b70a54a5d8905f1b",
+    "历史评测.csv": "7ed19ade303f33b8bedf928af09a11b53d963b293edb2cbc82e8f1883e07696c",
+    "掌握记录.json": "21798d44f5de5df8704cf84be6df78f37865a42edb6f904645846a9b40d93123",
+    "评测.csv": "95f522f008eb5043712c607c470e704b056dece77ee6b867db8182d0783d8f99",
+    "词条.csv": "2324f3419d221b9ba98061ec48fa12d2ed19bfb5ef33b0d1aa92e4ecc53850c3",
+    "调查题面.csv": "ef535daf475306af1678a4e0239f823c6acbd6ceca695ef3ee5ab5d62e98756b"
+  },
+  "history": {
+    "R04/词证/词汇索引.csv": {
+      "fields": [
+        "规范稿"
+      ],
+      "projection_sha256": "564038babbaa839849c545625eb772df394a144ce7b3ba8abfea62202cc82cf9",
+      "rows": 1135
+    },
+    "R04/词证/语保逐条证据.csv": {
+      "fields": [
+        "类别",
+        "音频索引",
+        "原题面",
+        "规范稿",
+        "调查题号候选",
+        "题面语境候选",
+        "增益副本对应",
+        "风险",
+        "F1本阶段调度次数",
+        "F1训练同稿数",
+        "F1训练长稿包含数"
+      ],
+      "projection_sha256": "b5463363007f11eca6af92300d112baa2769c08de2a6134d0c9b7acc3f6d3980",
+      "rows": 2170
+    },
+    "R06/实测/coverage.csv": {
+      "fields": [
+        "普通话题面",
+        "语保登记编号",
+        "本轮单例",
+        "重点词",
+        "追踪121",
+        "同义验收候选",
+        "文字子串接触",
+        "其他同义接触线索",
+        "lock_V51",
+        "lock_R06",
+        "transfer_V51",
+        "transfer_R06",
+        "general_V51",
+        "general_R06"
+      ],
+      "projection_sha256": "1e297968924c273b0c716a2bbf98e26605f9a6a9181f67f0eff71c5bf96e59b2",
+      "rows": 144
+    },
+    "R07/实测/冷启动与旧题14词.csv": {
+      "fields": [
+        "登记写法",
+        "分组",
+        "V51_字面",
+        "V51_其他句多写",
+        "only64_字面",
+        "only64_其他句多写",
+        "R07_字面",
+        "R07_其他句多写"
+      ],
+      "projection_sha256": "d13daa27380c28244bdc3fb83eb25a0a0172cace11e06b806bec213787498c31",
+      "rows": 14
+    },
+    "R07/实测/出厂64词.csv": {
+      "fields": [
+        "登记写法",
+        "原声编号",
+        "同义候选",
+        "新句_额外词",
+        "干扰_额外词",
+        "旧句_额外词",
+        "新句_V51",
+        "新句_R06",
+        "新句_R07",
+        "干扰定向_V51",
+        "干扰定向_R06",
+        "干扰定向_R07",
+        "旧句_V51",
+        "旧句_R06",
+        "旧句_R07",
+        "旧两词专项_V51",
+        "旧两词专项_R07"
+      ],
+      "projection_sha256": "2ce5e0c968c69a5181639313889982bb64fbd7dbe2592049fb2b250b56ee52c9",
+      "rows": 64
+    },
+    "R08/meaning/词项接触与证据.csv": {
+      "fields": [
+        "词项",
+        "示范类型",
+        "原音编号",
+        "同PCM训练编号",
+        "同全文训练编号",
+        "说明",
+        "预听近音正向编号",
+        "本机试听编号",
+        "全部判据",
+        "预听正向",
+        "预听近音正向",
+        "其中训练未匹配声标",
+        "其中声标不明",
+        "预听反例",
+        "预听近音反例",
+        "预听跨义",
+        "全部待核"
+      ],
+      "projection_sha256": "2d54f68458a667f8b4324dcdc4c19109fa008721704e6eac22bebe8408a79a00",
+      "rows": 87
+    }
+  },
+  "increments": [],
+  "schema": "r08.ledger.manifest.1"
+}

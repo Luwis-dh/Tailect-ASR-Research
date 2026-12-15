@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>天台话听辨室</title>
+<style>
+:root{color-scheme:light;--paper:#f6f6f1;--ink:#172f30;--quiet:#52696a;--line:#d4deda;--teal:#05685f;--pale:#e6f5ef;--warm:#815128;--shadow:0 2px 4px #14292505}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+button,textarea,input{font:inherit;color:inherit}
+button,a,summary,input[type=range],label{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{border:0;border-radius:10px;padding:9px 14px;min-height:44px;background:none;cursor:pointer;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+button:disabled{opacity:.47;cursor:default}
+:focus-visible,.pick input:focus-visible+.box{outline:3px solid #c2853a;outline-offset:4px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;flex:none}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.shell{max-width:896px;margin:auto;padding:0 28px 36px}
+.nav,.topline,.rail,.between,.player,.actions,.pair,.undo-bar,.message,.meter{display:flex;align-items:center;gap:12px}
+.nav,.topline,.between,.actions,.undo-bar{justify-content:space-between}
+.nav{min-height:65px;border-bottom:1px solid var(--line);font-size:14px;color:var(--quiet)}
+.nav a{display:flex;align-items:center;gap:5px;min-height:44px}
+.nav a:hover,.link:hover{text-decoration:underline}
+.meter{font-variant-numeric:tabular-nums;gap:10px}
+progress{width:104px;height:6px;border:none;border-radius:6px;overflow:hidden;background:#dbe4df;accent-color:var(--teal);appearance:none}
+progress::-webkit-progress-bar{background:#dbe4df}
+progress::-webkit-progress-value{background:var(--teal);border-radius:6px}
+progress::-moz-progress-bar{background:var(--teal);border-radius:6px}
+.topline{margin:24px 0 17px;align-items:baseline;flex-wrap:wrap;gap:5px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(24px,4vw,32px);line-height:1.4;letter-spacing:.02em;font-weight:700}
+h2,legend{font-size:20px;font-weight:650;line-height:1.5}
+.small,.meta,.foot{font-size:14px;color:var(--quiet)}
+.meta{display:flex;align-items:center;gap:7px;overflow-wrap:anywhere}
+.meta::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#509084;flex:none}
+.undo-bar{margin:0 0 12px;min-height:44px;background:#e5eee9;padding:2px 12px;border-radius:10px;font-size:14px;flex-wrap:wrap;gap:6px}
+.link{color:var(--teal);padding:5px 4px;font-size:14px}
+.message{margin:0 0 15px;padding:10px 14px;border:1px solid #dec6a6;border-radius:10px;background:#fff7ea;color:var(--warm);font-size:14px;overflow-wrap:anywhere;flex-wrap:wrap}
+.message span{flex:1 1 210px}
+.message button{min-height:38px;border:1px solid #ddc39f}
+.hint{font-size:14px;color:var(--quiet);margin:0 0 12px;overflow-wrap:anywhere;white-space:pre-wrap}
+.stage{text-align:center;background:white;border:1px solid var(--line);border-radius:16px;padding:46px 20px}
+.stage p{margin:8px auto 0;color:var(--quiet);max-width:36em;overflow-wrap:anywhere;white-space:pre-wrap}
+.stage button{margin:20px auto 0}
+.player{background:#153e40;color:white;min-height:92px;border-radius:16px;padding:16px 18px;gap:16px}
+#play{width:52px;height:52px;border-radius:50%;background:#a3ebcf;color:#143734;padding:0;flex:none}
+#play svg{width:25px;height:25px;fill:currentColor;stroke-width:1}
+.scrub{min-width:0;flex:auto;display:grid;gap:0}
+#seek{width:100%;min-width:0;margin:0;height:30px;accent-color:#a3ebcf;cursor:pointer}
+#seek:disabled{cursor:default}
+.rail{justify-content:space-between;font-size:13px;font-variant-numeric:tabular-nums;color:#d5e6e1;line-height:1.3}
+#playerStatus{color:#e3eee9}
+.player .pair{gap:6px}
+.tone{font-size:14px;color:#fff;border:1px solid #507073;padding:8px 12px;font-weight:500}
+.tone[aria-pressed=true]{color:#c1ffe7;background:#285654;border-color:#98dbc3}
+.question{margin:22px 0 12px}
+.question p{margin-top:3px}
+fieldset{padding:0;border:0;margin:0;min-inline-size:0}
+.texts,.alternatives,.extra{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.alternatives{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:12px}
+.pick{position:relative;display:block;cursor:pointer;min-width:0}
+.pick input,.tag input,.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.box{display:flex;gap:14px;align-items:flex-start;background:white;border:1px solid var(--line);border-radius:14px;height:100%;box-shadow:var(--shadow);padding:17px}
+.texts .box{min-height:126px}
+.letter{display:grid;place-items:center;flex:none;background:#eef3f1;border-radius:8px;color:#365959;font-size:15px;font-weight:700;height:31px;width:31px}
+.sentence{white-space:pre-wrap;overflow-wrap:anywhere;font-size:18px;line-height:1.72}
+.alternatives .box{padding:11px 5px;align-items:center;justify-content:center;gap:7px;font-weight:550;min-height:50px;font-size:15px}
+.box::after{content:"";display:block;width:14px;height:14px;border-radius:50%;border:1px solid #a8bdb8;flex:none}
+.texts .box::after{margin:7px 0 0 auto}
+.pick input:checked+.box{background:var(--pale);border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.pick input:checked+.box::after{background:var(--teal);box-shadow:inset 0 0 0 3px #fff;border-color:var(--teal)}
+.pick input:checked+.box .letter{background:var(--teal);color:white}
+.actions{margin:16px 0;gap:10px;flex-wrap:wrap}
+.actions .small{flex:1}
+.primary{background:var(--teal);color:white;min-width:158px;font-weight:600;padding:12px 20px}
+.secondary{background:white;border:1px solid var(--line);padding:11px 19px}
+.extra{padding:0;gap:0 18px;border-top:1px solid var(--line)}
+details{min-width:0;font-size:14px}
+summary{display:flex;align-items:center;gap:8px;cursor:pointer;list-style:none;min-height:49px;color:#285456;font-weight:550}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:7px;height:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(-45deg);margin:0 4px}
+details[open]>summary::before{transform:rotate(45deg) translateY(-2px)}
+.extra details[open]{grid-column:1/-1}
+.extra details[open]:last-child{grid-column:1/-1}
+.detailsBody{padding:0 2px 16px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:3px 0 13px}
+.tag{position:relative;cursor:pointer}
+.tag span{display:flex;border:1px solid var(--line);background:white;border-radius:8px;padding:6px 12px;align-items:center;min-height:39px}
+.tag input:checked+span{background:var(--pale);color:var(--teal);border-color:var(--teal)}
+.tag input:checked+span::before{content:"✓ ";margin-right:5px}
+.tag input:focus-visible+span{outline:3px solid #c2853a;outline-offset:2px}
+textarea{resize:vertical;border-radius:10px;background:#fff;border:1px solid #b9cbc5;display:block;width:100%;min-height:82px;margin-top:6px;padding:10px 12px;line-height:1.65;font-size:16px}
+.ref{overflow-wrap:anywhere;white-space:pre-wrap;background:#fff;border-left:3px solid #93b8ac;border-radius:0 8px 8px 0;padding:10px 12px;margin:7px 0}
+.foot{border-top:1px solid var(--line);padding-top:15px;display:flex;align-items:flex-start;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.foot summary{min-height:24px}
+.foot details[open]{flex-basis:100%}
+kbd{display:inline-block;border-radius:5px;background:white;padding:0 5px;border:1px solid var(--line);font:13px/1.5 system-ui;min-width:19px;text-align:center}
+.shortcuts{margin-top:10px;line-height:2.2}
+@media(hover:hover){
+  button:not(:disabled):hover{filter:brightness(.94)}
+  .pick:hover .box,.tag:hover span{border-color:#74a398}
+  .tone:hover{background:#295757}
+}
+@media(max-width:660px){
+ .shell{padding:0 16px max(18px,env(safe-area-inset-bottom))}
+ .nav{min-height:54px;font-size:13px}
+ progress{width:64px}
+ .topline{margin:16px 0 13px}
+ .meta{font-size:13px}
+ .player{padding:13px;gap:11px;min-height:80px;flex-wrap:wrap}
+ #play{width:46px;height:46px}
+ .player .pair{gap:6px}
+ .tone{padding:6px 9px;font-size:13px}
+ #replay span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .scrub{min-width:98px}
+ .rail{font-size:12px;gap:3px;white-space:nowrap}
+ #playerStatus{display:none}
+ .question{margin:16px 0 10px}
+ .question h2{font-size:19px}
+ .texts,.extra{grid-template-columns:1fr;gap:9px}
+ .extra{gap:0}
+ .texts .box{min-height:77px;padding:13px 12px;gap:10px}
+ .sentence{font-size:17px}
+ .letter{width:27px;height:27px}
+ .alternatives{gap:7px;margin-top:9px}
+ .alternatives .box{padding:9px 3px;gap:4px;font-size:14px;min-height:45px;border-radius:10px}
+ .alternatives .box::after{width:12px;height:12px}
+ .actions{margin:12px 0 15px;gap:8px}
+ .actions .small{font-size:13px}
+ .actions .pair{gap:8px}
+ .actions button{padding:10px 13px}
+ .primary{min-width:132px}
+ .foot{font-size:13px}
+ textarea{min-height:96px}
+}
+@media(max-width:385px){
+ .shell{padding-inline:12px}
+ .player{gap:9px}
+ .tone{padding:5px 7px}
+ .actions .small{flex-basis:100%}
+ .actions .pair{width:100%}
+ .actions .primary{flex:auto}
+ .alternatives .box::after{display:none}
+}
+</style>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="i-back" viewBox="0 0 24 24"><path d="m10 6-6 6 6 6M4 12h16"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="m14 6 6 6-6 6M20 12H4"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.8c0-.7.7-1.1 1.3-.8L20 11.2c.6.4.6 1.2 0 1.6L8.3 20c-.6.3-1.3-.1-1.3-.8Z"/></symbol>
+ <symbol id="i-pause" viewBox="0 0 24 24"><rect x="5" y="4" width="5" height="16" rx="1"/><rect x="14" y="4" width="5" height="16" rx="1"/></symbol>
+ <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4 4v6h6M4.5 9a8 8 0 1 1 .6 7M12 8v5l3 1.5"/></symbol>
+</svg>
+<main class="shell">
+ <nav class="nav" aria-label="页面导航">
+  <a href="/"><svg aria-hidden="true"><use href="#i-back"/></svg>总看板</a>
+  <div class="meter"><span id="progressText">正在读取进度</span><progress id="progress" aria-label="听辨进度" hidden></progress></div>
+ </nav>
+ <header class="topline"><h1>天台话听辨室</h1><div id="meta" class="meta" hidden></div></header>
+ <div class="undo-bar" id="undoBar" hidden>
+  <span id="receipt" role="status"></span><button id="undo" class="link" type="button">撤回上一条</button>
+ </div>
+ <div class="message" id="confirm" hidden>
+  <span>撤回上一条会清空本题尚未提交的内容。</span>
+  <button type="button" id="stay">保留本题</button><button type="button" id="yesUndo">确认撤回</button>
+ </div>
+ <div class="message" id="error" hidden role="alert"><span id="errorText"></span><button type="button" id="retry">重新取题</button></div>
+ <p id="serverMessage" class="hint" hidden></p>
+ <section id="stage" class="stage" aria-live="polite">
+  <h2 id="stageTitle">正在取题…</h2><p id="stageText">原音由本机服务提供。</p>
+  <button id="refresh" class="secondary" type="button" hidden>再看一次</button>
+ </section>
+ <section id="work" aria-label="当前听辨题" hidden>
+  <div class="player" role="group" aria-label="原音播放">
+   <button type="button" id="play" aria-label="播放原音" title="播放原音"><svg aria-hidden="true"><use id="playIcon" href="#i-play"/></svg></button>
+   <div class="scrub">
+    <input type="range" id="seek" value="0" min="0" max="1" step="0.05" aria-label="原音进度" disabled>
+    <div class="rail"><time id="clock">0:00 / --:--</time><span id="playerStatus">点击播放原音</span></div>
+   </div>
+   <div class="pair">
+    <button type="button" id="replay" class="tone" title="从头重放" aria-label="从头重放"><svg aria-hidden="true"><use href="#i-replay"/></svg><span>重放</span></button>
+    <button type="button" id="slow" class="tone" aria-pressed="false">0.8× 慢放</button>
+   </div>
+  </div>
+  <div class="message" id="audioError" hidden role="alert"><span>原音没能播放。可以重试，也可以先跳过这题。</span><button type="button" id="retryAudio">重试播放</button></div>
+  <div class="question"><h2 id="question">哪份更完整地表达了原意？</h2><p class="small">按你听到的选。留意漏句、否定、改口和约数，换个说法也可以。</p></div>
+  <form id="answer" autocomplete="off">
+   <fieldset aria-labelledby="question">
+    <div class="texts">
+     <label class="pick"><input type="radio" name="choice" value="a"><span class="box"><span class="letter">A</span><span id="a" class="sentence" dir="auto"></span></span></label>
+     <label class="pick"><input type="radio" name="choice" value="b"><span class="box"><span class="letter">B</span><span id="b" class="sentence" dir="auto"></span></span></label>
+    </div>
+    <div class="alternatives">
+     <label class="pick"><input type="radio" name="choice" value="both"><span class="box">都对</span></label>
+     <label class="pick"><input type="radio" name="choice" value="neither"><span class="box">都不对</span></label>
+     <label class="pick"><input type="radio" name="choice" value="unsure"><span class="box">听不清</span></label>
+    </div>
+   </fieldset>
+   <div class="actions">
+    <span class="small" id="prompt" aria-live="polite">选一项，或跳过</span>
+    <div class="pair"><button type="button" class="secondary" id="skip">跳过</button>
+     <button type="submit" class="primary" id="send" disabled>提交并下一题<svg aria-hidden="true"><use href="#i-next"/></svg></button></div>
+   </div>
+   <div class="extra">
+    <details id="extras">
+     <summary>补充错因或纠正（可选）</summary>
+     <div class="detailsBody">
+      <div class="tags" role="group" id="tags" aria-label="错因，可多选"></div>
+      <div class="between"><label for="note">你听到的说法</label><span class="small" id="counter">0 / 200</span></div>
+      <textarea id="note" rows="2" maxlength="200" placeholder="只写关键几字即可，请省略姓名、号码等个人信息。" spellcheck="false"></textarea>
+      <p class="small">选择提交时会一并保存。跳过会清空本题的补充内容。</p>
+     </div>
+    </details>
+    <details id="reveal">
+     <summary>查看模型和参考原稿</summary>
+     <div class="detailsBody">
+      <p class="small">原稿可能和录音不同，请以原音为准。展开后会标记本题已看参考。</p>
+      <div class="ref" id="names"></div><p class="small">原稿，仅供参考</p><div class="ref" id="ref" dir="auto"></div>
+     </div>
+    </details>
+   </div>
+  </form>
+ </section>
+ <footer class="foot">
+  <p>有空听一题，随时可以停。反馈只用于评估，不用于训练。</p>
+  <details><summary>键盘快捷键</summary>
+   <p class="shortcuts"><kbd>空格</kbd> 或 <kbd>P</kbd> 播放 / 暂停　<kbd>R</kbd> 从头重放　<kbd>S</kbd> 切换慢放<br>
+    <kbd>A</kbd> 或 <kbd>1</kbd> 选 A　<kbd>B</kbd> 或 <kbd>2</kbd> 选 B　<kbd>3</kbd> 都对　<kbd>4</kbd> 都不对　<kbd>5</kbd> 听不清<br>
+    <kbd>Enter</kbd> 提交当前选择　<kbd>Ctrl</kbd> + <kbd>Enter</kbd> 在备注中提交。按钮和滑块保留原有的键盘操作。</p>
+  </details>
+ </footer>
+ <p id="announce" class="sr" role="status"></p>
+</main>
+<script>
+(() => {
+  'use strict';
+  const el = id => document.getElementById(id);
+  const show = (id,on) => {el(id).hidden=!on;};
+  const text = (id,value) => {el(id).textContent=value;};
+  const controls = el('answer');
+  const choice = () => controls.elements.namedItem('choice').value;
+  const labels={a:'A',b:'B',both:'都对',neither:'都不对',unsure:'听不清',skip:'跳过'};
+  const selectedTags = () => [...el('tags').querySelectorAll('input:checked')].map(n=>n.value);
+  for (const tag of ['漏句','否定','改口','数字/约数','土话','误译','重复','凭空补全']) {
+    const label=document.createElement('label'), input=document.createElement('input'), span=document.createElement('span');
+    label.className='tag';input.type='checkbox';input.value=tag;span.textContent=tag;
+    label.append(input,span);el('tags').append(label);
+  }
+  // No transcript, correction, or token is written into persistent browser storage.
+  const seenRefs=new Set();
+  let current=null, csrf='', previous=null, phase='new', lastQuery={}, generation=0;
+  let player=null, speed=1, mediaAction=0, retryDraft=null;
+  const canAnswer = () => phase==='ready' && !!current;
+  const isBusy = () => ['loading','saving','undoing'].includes(phase);
+  function updateChoice(){
+    const c=choice();
+    text('prompt',phase==='saving'?'正在提交…':phase==='undoing'?'正在撤回…':c?'已选 '+labels[c]:'选一项，或跳过');
+    el('send').disabled=!canAnswer() || !c;
+    text('counter',el('note').value.length+' / 200');
+  }
+  function setPhase(next){
+    phase=next;
+    el('work').inert=next!=='ready';
+    el('work').setAttribute('aria-busy',String(isBusy()));
+    el('undo').disabled=isBusy() || !previous || !csrf;
+    el('skip').disabled=!canAnswer();
+    show('confirm',false);
+    updateChoice();
+  }
+  function stage(title,description,finished=false){
+    show('work',false);show('meta',false);show('stage',true);
+    text('stageTitle',title);text('stageText',description);show('refresh',finished);
+  }
+  function error(message){
+    text('errorText',message);show('error',true);
+  }
+  function receipt(note){
+    show('undoBar',!!note);text('receipt',note);show('undo',!!previous);
+  }
+  function validId(id){
+    return typeof id==='string' && !!id.trim() && id!=='.' && id!=='..' && !/[/\\\x00-\x1f\x7f]/.test(id);
+  }
+  async function api(path,body){
+    const controller=new AbortController();
+    const timer=setTimeout(()=>controller.abort(),20000);
+    try{
+      const opts={mode:'same-origin',referrerPolicy:'same-origin',credentials:'same-origin',cache:'no-store',redirect:'error',signal:controller.signal};
+      if(body)Object.assign(opts,{method:'POST',headers:{'Content-Type':'application/json','X-CSRF':csrf},body:JSON.stringify(body)});
+      const r=await fetch(path,opts);
+      if(!r.ok)throw new Error('http');
+      return await r.json();
+    }finally{clearTimeout(timer);}
+  }
+  const stamp = seconds => {
+    const n=Math.max(0,Math.floor(Number.isFinite(seconds)?seconds:0));
+    return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
+  };
+  function disposeAudio(){
+    ++mediaAction;
+    const old=player;player=null;
+    if(old){old.pause();old.removeAttribute('src');old.load();}
+    show('audioError',false);
+  }
+  function drawPlay(playing){
+    const name=playing?'暂停':'播放原音';
+    el('playIcon').setAttribute('href',playing?'#i-pause':'#i-play');
+    el('play').setAttribute('aria-label',name);el('play').title=name;
+  }
+  function speedUI(){
+    const slow=speed!==1;
+    el('slow').setAttribute('aria-pressed',String(slow));
+    el('slow').title=slow?'恢复原速':'以 0.8 倍速播放';
+    if(player)player.playbackRate=speed;
+  }
+  function installAudio(q){
+    disposeAudio();
+    const audio=new Audio();player=audio;
+    const live=()=>player===audio && current===q;
+    const handle=(name,handler)=>audio.addEventListener(name,()=>{if(live())handler();});
+    function drawTime(){
+      const duration=Number.isFinite(audio.duration)&&audio.duration>0?audio.duration:q.seconds;
+      const t=audio.currentTime||0;
+      el('seek').max=String(duration);el('seek').value=String(t);
+      el('seek').disabled=audio.readyState<1;
+      el('seek').setAttribute('aria-valuetext',stamp(t)+' / '+stamp(duration));
+      text('clock',stamp(t)+' / '+stamp(duration));
+    }
+    drawPlay(false);drawTime();text('playerStatus','点击播放原音');
+    handle('loadedmetadata',drawTime);handle('durationchange',drawTime);handle('timeupdate',drawTime);
+    handle('waiting',()=>text('playerStatus','正在缓冲…'));
+    handle('playing',()=>{drawPlay(true);show('audioError',false);text('playerStatus','正在播放');});
+    handle('pause',()=>{drawPlay(false);text('playerStatus',audio.ended?'播放完毕':'已暂停');});
+    handle('ended',()=>{drawPlay(false);text('playerStatus','播放完毕');drawTime();});
+    handle('error',()=>{drawPlay(false);show('audioError',true);text('playerStatus','播放失败');});
+    audio.preload='metadata';
+    audio.src='/audio/'+encodeURIComponent(q.id)+'.wav';
+    audio.defaultPlaybackRate=speed;speedUI();
+  }
+  async function play(replay=false){
+    if(!canAnswer()||!player)return;
+    const audio=player,action=++mediaAction;
+    if(!replay && !audio.paused){audio.pause();return;}
+    try{
+      if(replay||audio.ended)audio.currentTime=0;
+      audio.playbackRate=speed;
+      await audio.play();
+      if(audio!==player)audio.pause();
+    }catch(e){
+      if(audio===player && action===mediaAction && canAnswer() && e.name!=='AbortError'){
+        drawPlay(false);show('audioError',true);text('playerStatus','播放失败');
+      }
+    }
+  }
+  el('play').onclick=()=>play();
+  el('replay').onclick=()=>play(true);
+  el('slow').onclick=()=>{if(canAnswer()){speed=speed===1 ? 0.8 : 1;speedUI();}};
+  el('retryAudio').onclick=()=>{if(canAnswer()){installAudio(current);play(true);}};
+  el('seek').oninput=()=>{if(canAnswer()&&player&&player.readyState>=1)player.currentTime=Number(el('seek').value);};
+  function openReference(){
+    if(!current||!el('reveal').open)return;
+    seenRefs.add(current.id);
+    text('names','A　'+(current.model_a||'未提供')+'\nB　'+(current.model_b||'未提供'));
+    text('ref',current.ref||'本题未提供参考原稿');
+  }
+  el('reveal').addEventListener('toggle',openReference);
+  controls.addEventListener('input',updateChoice);
+  controls.addEventListener('change',updateChoice);
+  function resetAnswer(){
+    controls.reset();el('extras').open=false;el('reveal').open=false;
+    for(const k of ['names','ref','a','b'])text(k,'');
+  }
+  function setProgress(d){
+    const n=d.done,total=d.total;
+    if(!Number.isSafeInteger(n)||n<0||!Number.isSafeInteger(total)||total<n)throw new Error('progress');
+    text('progressText','已完成 '+n+' / '+total);
+    show('progress',total>0);el('progress').max=Math.max(1,total);el('progress').value=n;
+  }
+  function render(q){
+    if(!validId(q.id)||!Number.isFinite(q.seconds)||q.seconds<=0||typeof q.a!=='string'||typeof q.b!=='string')throw new Error('item');
+    current=q;
+    text('meta',(q.source||'原音')+' · '+q.seconds.toFixed(1)+' 秒');
+    text('a',q.a.trim()?q.a:'（没有输出）');text('b',q.b.trim()?q.b:'（没有输出）');
+    // A refreshed blind pair may swap sides. Never transfer an A/B choice to a new ordering.
+    if(retryDraft && ['id','a','b','model_a','model_b'].every(k=>retryDraft.item[k]===q[k])){
+      controls.elements.namedItem('choice').value=retryDraft.choice;
+      for(const n of el('tags').querySelectorAll('input'))n.checked=retryDraft.tags.includes(n.value);
+      el('note').value=retryDraft.note;
+      el('extras').open=!!(retryDraft.note||retryDraft.tags.length);
+    }
+    retryDraft=null;
+    installAudio(q);show('stage',false);show('meta',true);show('work',true);
+    setPhase('ready');
+    text('announce','新的一题，'+q.seconds.toFixed(1)+' 秒。');
+  }
+  async function load(query={}){
+    const serial=++generation;
+    lastQuery=query;setPhase('loading');disposeAudio();current=null;resetAnswer();
+    show('error',false);show('serverMessage',false);stage('正在取题…','原音由本机服务提供。');
+    try{
+      const suffix=new URLSearchParams(query).toString();
+      const q=await api('/api/next'+(suffix?'?'+suffix:''));
+      if(serial!==generation)return;
+      if(!q||typeof q.csrf!=='string'||!q.csrf)throw new Error('response');
+      csrf=q.csrf;setProgress(q);
+      const message=typeof q.message==='string'?q.message:'';
+      if(q.finished===true){
+        retryDraft=null;setPhase('finished');stage('收工啦',message||'这批听完了，感谢你帮忙听辨。',true);
+      }else{
+        if(query.focus && q.id!==query.focus)throw new Error('focus');
+        render(q);text('serverMessage',message);show('serverMessage',!!message);
+      }
+      if(serial>1)window.scrollTo(0,0);
+    }catch{
+      if(serial!==generation)return;
+      disposeAudio();current=null;setPhase('broken');
+      stage('暂时没取到题目','请确认本机听辨服务在线，再试一次。');
+      error('这次取题未完成。已确认的反馈仍然保留。');
+    }
+  }
+  async function vote(which){
+    const undo=which==='undo',skip=which==='skip';
+    if(isBusy() || phase==='uncertain' || !csrf || (undo ? !previous : !canAnswer()) ||
+       (!undo && !Object.prototype.hasOwnProperty.call(labels,which)))return;
+    const id=undo?previous.id:current.id;
+    if(!undo && el('reveal').open)openReference();
+    const tags=undo||skip?[]:selectedTags();
+    if(!undo&&!skip&&seenRefs.has(id))tags.push('已看参考');
+    const body={id,choice:which,tags,note:undo||skip?'':el('note').value.trim()};
+    const serial=++generation;
+    if(player){++mediaAction;player.pause();}
+    show('error',false);setPhase(undo?'undoing':'saving');
+    try{
+      const result=await api('/api/vote',body);
+      if(serial!==generation)return;
+      if(!result||result.ok!==true)throw new Error('vote');
+    }catch{
+      if(serial!==generation)return;
+      // A lost response may follow a committed write. Never replay a POST automatically.
+      if(current)retryDraft={item:current,choice:choice(),tags:selectedTags(),note:el('note').value};
+      previous=null;receipt('');lastQuery={};setPhase('uncertain');
+      error('没能确认这次'+(undo?'撤回':'提交')+'的结果。请重新取题核对进度，系统不会自动重复提交。');
+      el('retry').focus();
+      return;
+    }
+    previous=undo?null:{id};
+    retryDraft=null;
+    receipt(undo?'已撤回，可以重新听。':skip?'已跳过上一条。':'上一条已提交，选择了'+labels[which]+'。');
+    await load(undo?{focus:id}:{skip:id});
+  }
+  controls.addEventListener('submit',e=>{e.preventDefault();if(canAnswer()&&choice())vote(choice());});
+  el('skip').onclick=()=>vote('skip');
+  el('undo').onclick=()=>{
+    if(!previous||isBusy())return;
+    if(current && (choice() || el('note').value || selectedTags().length)){
+      show('confirm',true);el('stay').focus();
+    }else vote('undo');
+  };
+  el('stay').onclick=()=>{show('confirm',false);el('undo').focus();};
+  el('yesUndo').onclick=()=>vote('undo');
+  el('retry').onclick=()=>{if(!isBusy())load(lastQuery);};
+  el('refresh').onclick=()=>{if(!isBusy())load();};
+  document.addEventListener('keydown',e=>{
+    if(!canAnswer()||e.isComposing||e.defaultPrevented||e.repeat||e.altKey||!el('confirm').hidden)return;
+    if(e.target===el('note')){
+      if((e.ctrlKey||e.metaKey)&&e.key==='Enter'&&choice()){e.preventDefault();vote(choice());}
+      return;
+    }
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.target.isContentEditable)return;
+    const key=e.key.toLowerCase(), native=e.target.closest('button,summary,a,input[type=range],input[type=checkbox]');
+    if((key==='enter'||key===' ')&&native)return;
+    const k=({a:'a',b:'b','1':'a','2':'b','3':'both','4':'neither','5':'unsure'})[key];
+    if(k){controls.elements.namedItem('choice').value=k;updateChoice();}
+    else if(key==='p'||key===' ')play();
+    else if(key==='r')play(true);
+    else if(key==='s')el('slow').click();
+    else if(key==='enter'&&choice())vote(choice());
+    else return;
+    e.preventDefault();
+  });
+  window.addEventListener('pagehide',()=>{++generation;disposeAudio();});
+  window.addEventListener('pageshow',e=>{if(e.persisted)load();});
+  load();
+})();
+</script>
+</body>
+</html>

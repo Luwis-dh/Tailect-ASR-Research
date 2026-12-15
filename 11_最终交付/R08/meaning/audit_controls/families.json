@@ -1,0 +1,2017 @@
+{
+  "data": [
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [],
+      "group": 1,
+      "literal": 2,
+      "passed": 2,
+      "reading": "现金两人同稿，两种旧听感",
+      "recordings": 2,
+      "scripts": 1,
+      "system": "old_reference",
+      "tags": [
+        "C14",
+        "C22"
+      ],
+      "title": "同稿不同读"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [],
+      "group": 1,
+      "literal": 2,
+      "passed": 2,
+      "reading": "现金两人同稿，两种旧听感",
+      "recordings": 2,
+      "scripts": 1,
+      "system": "all_registered_words",
+      "tags": [
+        "C14",
+        "C22"
+      ],
+      "title": "同稿不同读"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "C14"
+      ],
+      "group": 1,
+      "literal": 1,
+      "passed": 1,
+      "reading": "现金两人同稿，两种旧听感",
+      "recordings": 2,
+      "scripts": 1,
+      "system": "unrelated_sentence",
+      "tags": [
+        "C14",
+        "C22"
+      ],
+      "title": "同稿不同读"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "C14",
+        "C22"
+      ],
+      "group": 1,
+      "literal": 0,
+      "passed": 0,
+      "reading": "现金两人同稿，两种旧听感",
+      "recordings": 2,
+      "scripts": 1,
+      "system": "empty",
+      "tags": [
+        "C14",
+        "C22"
+      ],
+      "title": "同稿不同读"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [],
+      "group": 2,
+      "literal": 4,
+      "passed": 4,
+      "reading": "实体零钱与支付账户",
+      "recordings": 4,
+      "scripts": 3,
+      "system": "old_reference",
+      "tags": [
+        "C14",
+        "C22",
+        "C26",
+        "C19"
+      ],
+      "title": "现金或余额"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "C26",
+        "C19"
+      ],
+      "group": 2,
+      "literal": 4,
+      "passed": 2,
+      "reading": "实体零钱与支付账户",
+      "recordings": 4,
+      "scripts": 3,
+      "system": "all_registered_words",
+      "tags": [
+        "C14",
+        "C22",
+        "C26",
+        "C19"
+      ],
+      "title": "现金或余额"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "C14",
+        "C26",
+        "C19"
+      ],
+      "group": 2,
+      "literal": 1,
+      "passed": 1,
+      "reading": "实体零钱与支付账户",
+      "recordings": 4,
+      "scripts": 3,
+      "system": "unrelated_sentence",
+      "tags": [
+        "C14",
+        "C22",
+        "C26",
+        "C19"
+      ],
+      "title": "现金或余额"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "C14",
+        "C22",
+        "C26",
+        "C19"
+      ],
+      "group": 2,
+      "literal": 0,
+      "passed": 0,
+      "reading": "实体零钱与支付账户",
+      "recordings": 4,
+      "scripts": 3,
+      "system": "empty",
+      "tags": [
+        "C14",
+        "C22",
+        "C26",
+        "C19"
+      ],
+      "title": "现金或余额"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [],
+      "group": 3,
+      "literal": 1,
+      "passed": 3,
+      "reading": "翻包和收银员的动作不同",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "old_reference",
+      "tags": [
+        "C09",
+        "C17",
+        "C21"
+      ],
+      "title": "寻找或找还"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [
+        "C17",
+        "C21"
+      ],
+      "group": 3,
+      "literal": 3,
+      "passed": 1,
+      "reading": "翻包和收银员的动作不同",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "all_registered_words",
+      "tags": [
+        "C09",
+        "C17",
+        "C21"
+      ],
+      "title": "寻找或找还"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [
+        "C09",
+        "C17",
+        "C21"
+      ],
+      "group": 3,
+      "literal": 0,
+      "passed": 0,
+      "reading": "翻包和收银员的动作不同",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "unrelated_sentence",
+      "tags": [
+        "C09",
+        "C17",
+        "C21"
+      ],
+      "title": "寻找或找还"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [
+        "C09",
+        "C17",
+        "C21"
+      ],
+      "group": 3,
+      "literal": 0,
+      "passed": 0,
+      "reading": "翻包和收银员的动作不同",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "empty",
+      "tags": [
+        "C09",
+        "C17",
+        "C21"
+      ],
+      "title": "寻找或找还"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 6,
+      "conflicts": [],
+      "failed": [],
+      "group": 4,
+      "literal": 1,
+      "passed": 6,
+      "reading": "零钱和挣钱、赚钱、省钱",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "old_reference",
+      "tags": [
+        "C14",
+        "M038.q04",
+        "M040.q04",
+        "M074.q04",
+        "M061.q04",
+        "M078.q04"
+      ],
+      "title": "钱与动作"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 6,
+      "conflicts": [
+        "M038.q04",
+        "M040.q04",
+        "M074.q04",
+        "M061.q04",
+        "M078.q04"
+      ],
+      "failed": [
+        "M038.q04",
+        "M040.q04",
+        "M074.q04",
+        "M061.q04",
+        "M078.q04"
+      ],
+      "group": 4,
+      "literal": 6,
+      "passed": 1,
+      "reading": "零钱和挣钱、赚钱、省钱",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "all_registered_words",
+      "tags": [
+        "C14",
+        "M038.q04",
+        "M040.q04",
+        "M074.q04",
+        "M061.q04",
+        "M078.q04"
+      ],
+      "title": "钱与动作"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 6,
+      "conflicts": [],
+      "failed": [
+        "C14",
+        "M038.q04",
+        "M040.q04",
+        "M074.q04",
+        "M061.q04",
+        "M078.q04"
+      ],
+      "group": 4,
+      "literal": 0,
+      "passed": 0,
+      "reading": "零钱和挣钱、赚钱、省钱",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "unrelated_sentence",
+      "tags": [
+        "C14",
+        "M038.q04",
+        "M040.q04",
+        "M074.q04",
+        "M061.q04",
+        "M078.q04"
+      ],
+      "title": "钱与动作"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 6,
+      "conflicts": [],
+      "failed": [
+        "C14",
+        "M038.q04",
+        "M040.q04",
+        "M074.q04",
+        "M061.q04",
+        "M078.q04"
+      ],
+      "group": 4,
+      "literal": 0,
+      "passed": 0,
+      "reading": "零钱和挣钱、赚钱、省钱",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "empty",
+      "tags": [
+        "C14",
+        "M038.q04",
+        "M040.q04",
+        "M074.q04",
+        "M061.q04",
+        "M078.q04"
+      ],
+      "title": "钱与动作"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [],
+      "group": 5,
+      "literal": 1,
+      "passed": 3,
+      "reading": "亲属卡和娘卡",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "old_reference",
+      "tags": [
+        "M068.q01",
+        "M071.q01",
+        "M045.q01"
+      ],
+      "title": "配偶或卡片"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [
+        "M045.q01"
+      ],
+      "failed": [
+        "M045.q01"
+      ],
+      "group": 5,
+      "literal": 3,
+      "passed": 2,
+      "reading": "亲属卡和娘卡",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "all_registered_words",
+      "tags": [
+        "M068.q01",
+        "M071.q01",
+        "M045.q01"
+      ],
+      "title": "配偶或卡片"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [
+        "M068.q01",
+        "M071.q01",
+        "M045.q01"
+      ],
+      "group": 5,
+      "literal": 0,
+      "passed": 0,
+      "reading": "亲属卡和娘卡",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "unrelated_sentence",
+      "tags": [
+        "M068.q01",
+        "M071.q01",
+        "M045.q01"
+      ],
+      "title": "配偶或卡片"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [
+        "M068.q01",
+        "M071.q01",
+        "M045.q01"
+      ],
+      "group": 5,
+      "literal": 0,
+      "passed": 0,
+      "reading": "亲属卡和娘卡",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "empty",
+      "tags": [
+        "M068.q01",
+        "M071.q01",
+        "M045.q01"
+      ],
+      "title": "配偶或卡片"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [],
+      "group": 6,
+      "literal": 1,
+      "passed": 3,
+      "reading": "老婆和妻子两种说法",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "old_reference",
+      "tags": [
+        "M068.q01",
+        "L002",
+        "Y08"
+      ],
+      "title": "配偶说法"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [],
+      "group": 6,
+      "literal": 3,
+      "passed": 3,
+      "reading": "老婆和妻子两种说法",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "all_registered_words",
+      "tags": [
+        "M068.q01",
+        "L002",
+        "Y08"
+      ],
+      "title": "配偶说法"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [
+        "M068.q01",
+        "L002",
+        "Y08"
+      ],
+      "group": 6,
+      "literal": 0,
+      "passed": 0,
+      "reading": "老婆和妻子两种说法",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "unrelated_sentence",
+      "tags": [
+        "M068.q01",
+        "L002",
+        "Y08"
+      ],
+      "title": "配偶说法"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [
+        "M068.q01",
+        "L002",
+        "Y08"
+      ],
+      "group": 6,
+      "literal": 0,
+      "passed": 0,
+      "reading": "老婆和妻子两种说法",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "empty",
+      "tags": [
+        "M068.q01",
+        "L002",
+        "Y08"
+      ],
+      "title": "配偶说法"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [],
+      "group": 7,
+      "literal": 2,
+      "passed": 4,
+      "reading": "老易对应爷爷，不能误插另一称谓",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "old_reference",
+      "tags": [
+        "M017.q02",
+        "M017.q05",
+        "M019.q02",
+        "M019.q05"
+      ],
+      "title": "辈分"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [
+        "M017.q02",
+        "M019.q02"
+      ],
+      "failed": [
+        "M017.q02",
+        "M019.q02"
+      ],
+      "group": 7,
+      "literal": 4,
+      "passed": 2,
+      "reading": "老易对应爷爷，不能误插另一称谓",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "all_registered_words",
+      "tags": [
+        "M017.q02",
+        "M017.q05",
+        "M019.q02",
+        "M019.q05"
+      ],
+      "title": "辈分"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "M017.q02",
+        "M017.q05",
+        "M019.q02",
+        "M019.q05"
+      ],
+      "group": 7,
+      "literal": 0,
+      "passed": 0,
+      "reading": "老易对应爷爷，不能误插另一称谓",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "unrelated_sentence",
+      "tags": [
+        "M017.q02",
+        "M017.q05",
+        "M019.q02",
+        "M019.q05"
+      ],
+      "title": "辈分"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "M017.q02",
+        "M017.q05",
+        "M019.q02",
+        "M019.q05"
+      ],
+      "group": 7,
+      "literal": 0,
+      "passed": 0,
+      "reading": "老易对应爷爷，不能误插另一称谓",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "empty",
+      "tags": [
+        "M017.q02",
+        "M017.q05",
+        "M019.q02",
+        "M019.q05"
+      ],
+      "title": "辈分"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [],
+      "group": 8,
+      "literal": 1,
+      "passed": 4,
+      "reading": "老娘在不同句中指自称、母亲、奶奶、婆婆",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "old_reference",
+      "tags": [
+        "M008.q03",
+        "M013.q03",
+        "M080.q03",
+        "M067.q03"
+      ],
+      "title": "身份"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [
+        "M008.q03",
+        "M013.q03",
+        "M080.q03"
+      ],
+      "failed": [
+        "M008.q03",
+        "M013.q03",
+        "M080.q03"
+      ],
+      "group": 8,
+      "literal": 4,
+      "passed": 1,
+      "reading": "老娘在不同句中指自称、母亲、奶奶、婆婆",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "all_registered_words",
+      "tags": [
+        "M008.q03",
+        "M013.q03",
+        "M080.q03",
+        "M067.q03"
+      ],
+      "title": "身份"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "M008.q03",
+        "M013.q03",
+        "M080.q03",
+        "M067.q03"
+      ],
+      "group": 8,
+      "literal": 0,
+      "passed": 0,
+      "reading": "老娘在不同句中指自称、母亲、奶奶、婆婆",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "unrelated_sentence",
+      "tags": [
+        "M008.q03",
+        "M013.q03",
+        "M080.q03",
+        "M067.q03"
+      ],
+      "title": "身份"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "M008.q03",
+        "M013.q03",
+        "M080.q03",
+        "M067.q03"
+      ],
+      "group": 8,
+      "literal": 0,
+      "passed": 0,
+      "reading": "老娘在不同句中指自称、母亲、奶奶、婆婆",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "empty",
+      "tags": [
+        "M008.q03",
+        "M013.q03",
+        "M080.q03",
+        "M067.q03"
+      ],
+      "title": "身份"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 6,
+      "conflicts": [],
+      "failed": [],
+      "group": 9,
+      "literal": 5,
+      "passed": 6,
+      "reading": "邻居称呼、姐姐类称呼和大家",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "old_reference",
+      "tags": [
+        "H11",
+        "U273",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "title": "称呼或听众"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 6,
+      "conflicts": [
+        "H11"
+      ],
+      "failed": [
+        "H11",
+        "U273"
+      ],
+      "group": 9,
+      "literal": 6,
+      "passed": 4,
+      "reading": "邻居称呼、姐姐类称呼和大家",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "all_registered_words",
+      "tags": [
+        "H11",
+        "U273",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "title": "称呼或听众"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 6,
+      "conflicts": [],
+      "failed": [
+        "H11",
+        "U273",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "group": 9,
+      "literal": 0,
+      "passed": 0,
+      "reading": "邻居称呼、姐姐类称呼和大家",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "unrelated_sentence",
+      "tags": [
+        "H11",
+        "U273",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "title": "称呼或听众"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 6,
+      "conflicts": [],
+      "failed": [
+        "H11",
+        "U273",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "group": 9,
+      "literal": 0,
+      "passed": 0,
+      "reading": "邻居称呼、姐姐类称呼和大家",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "empty",
+      "tags": [
+        "H11",
+        "U273",
+        "X02",
+        "X03",
+        "X04",
+        "X05"
+      ],
+      "title": "称呼或听众"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [],
+      "group": 10,
+      "literal": 2,
+      "passed": 4,
+      "reading": "帽子两种读法，另有石头干扰",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "old_reference",
+      "tags": [
+        "Y01",
+        "X01",
+        "H07",
+        "H09"
+      ],
+      "title": "遮挡物或石头"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [
+        "H07",
+        "H09"
+      ],
+      "failed": [
+        "H07",
+        "H09"
+      ],
+      "group": 10,
+      "literal": 4,
+      "passed": 2,
+      "reading": "帽子两种读法，另有石头干扰",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "all_registered_words",
+      "tags": [
+        "Y01",
+        "X01",
+        "H07",
+        "H09"
+      ],
+      "title": "遮挡物或石头"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "Y01",
+        "X01",
+        "H07",
+        "H09"
+      ],
+      "group": 10,
+      "literal": 0,
+      "passed": 0,
+      "reading": "帽子两种读法，另有石头干扰",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "unrelated_sentence",
+      "tags": [
+        "Y01",
+        "X01",
+        "H07",
+        "H09"
+      ],
+      "title": "遮挡物或石头"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "Y01",
+        "X01",
+        "H07",
+        "H09"
+      ],
+      "group": 10,
+      "literal": 0,
+      "passed": 0,
+      "reading": "帽子两种读法，另有石头干扰",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "empty",
+      "tags": [
+        "Y01",
+        "X01",
+        "H07",
+        "H09"
+      ],
+      "title": "遮挡物或石头"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [],
+      "group": 11,
+      "literal": 2,
+      "passed": 4,
+      "reading": "实物、暑假工、时间衔接",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "old_reference",
+      "tags": [
+        "H13",
+        "T28",
+        "F04",
+        "N04"
+      ],
+      "title": "水果与假期"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [
+        "F04",
+        "N04"
+      ],
+      "failed": [
+        "F04",
+        "N04"
+      ],
+      "group": 11,
+      "literal": 4,
+      "passed": 2,
+      "reading": "实物、暑假工、时间衔接",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "all_registered_words",
+      "tags": [
+        "H13",
+        "T28",
+        "F04",
+        "N04"
+      ],
+      "title": "水果与假期"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "H13",
+        "T28",
+        "F04",
+        "N04"
+      ],
+      "group": 11,
+      "literal": 0,
+      "passed": 0,
+      "reading": "实物、暑假工、时间衔接",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "unrelated_sentence",
+      "tags": [
+        "H13",
+        "T28",
+        "F04",
+        "N04"
+      ],
+      "title": "水果与假期"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "H13",
+        "T28",
+        "F04",
+        "N04"
+      ],
+      "group": 11,
+      "literal": 0,
+      "passed": 0,
+      "reading": "实物、暑假工、时间衔接",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "empty",
+      "tags": [
+        "H13",
+        "T28",
+        "F04",
+        "N04"
+      ],
+      "title": "水果与假期"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [],
+      "group": 12,
+      "literal": 3,
+      "passed": 3,
+      "reading": "苹果与手机",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "old_reference",
+      "tags": [
+        "E43",
+        "E44",
+        "N08"
+      ],
+      "title": "食物或品牌"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [
+        "E44",
+        "N08"
+      ],
+      "group": 12,
+      "literal": 3,
+      "passed": 1,
+      "reading": "苹果与手机",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "all_registered_words",
+      "tags": [
+        "E43",
+        "E44",
+        "N08"
+      ],
+      "title": "食物或品牌"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [
+        "E43",
+        "E44",
+        "N08"
+      ],
+      "group": 12,
+      "literal": 0,
+      "passed": 0,
+      "reading": "苹果与手机",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "unrelated_sentence",
+      "tags": [
+        "E43",
+        "E44",
+        "N08"
+      ],
+      "title": "食物或品牌"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 3,
+      "conflicts": [],
+      "failed": [
+        "E43",
+        "E44",
+        "N08"
+      ],
+      "group": 12,
+      "literal": 0,
+      "passed": 0,
+      "reading": "苹果与手机",
+      "recordings": 3,
+      "scripts": 3,
+      "system": "empty",
+      "tags": [
+        "E43",
+        "E44",
+        "N08"
+      ],
+      "title": "食物或品牌"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 6,
+      "conflicts": [],
+      "failed": [],
+      "group": 13,
+      "literal": 6,
+      "passed": 6,
+      "reading": "太阳、太阳穴和球队",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "old_reference",
+      "tags": [
+        "E07",
+        "E08",
+        "H20",
+        "F08",
+        "T10",
+        "T11"
+      ],
+      "title": "天体或名称"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 6,
+      "conflicts": [],
+      "failed": [
+        "E08",
+        "H20"
+      ],
+      "group": 13,
+      "literal": 6,
+      "passed": 4,
+      "reading": "太阳、太阳穴和球队",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "all_registered_words",
+      "tags": [
+        "E07",
+        "E08",
+        "H20",
+        "F08",
+        "T10",
+        "T11"
+      ],
+      "title": "天体或名称"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 6,
+      "conflicts": [],
+      "failed": [
+        "E07",
+        "E08",
+        "H20",
+        "F08",
+        "T10",
+        "T11"
+      ],
+      "group": 13,
+      "literal": 0,
+      "passed": 0,
+      "reading": "太阳、太阳穴和球队",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "unrelated_sentence",
+      "tags": [
+        "E07",
+        "E08",
+        "H20",
+        "F08",
+        "T10",
+        "T11"
+      ],
+      "title": "天体或名称"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 6,
+      "conflicts": [],
+      "failed": [
+        "E07",
+        "E08",
+        "H20",
+        "F08",
+        "T10",
+        "T11"
+      ],
+      "group": 13,
+      "literal": 0,
+      "passed": 0,
+      "reading": "太阳、太阳穴和球队",
+      "recordings": 6,
+      "scripts": 6,
+      "system": "empty",
+      "tags": [
+        "E07",
+        "E08",
+        "H20",
+        "F08",
+        "T10",
+        "T11"
+      ],
+      "title": "天体或名称"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [],
+      "group": 14,
+      "literal": 3,
+      "passed": 4,
+      "reading": "今天、今年和近年来的范围",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "old_reference",
+      "tags": [
+        "U021",
+        "U472",
+        "N06",
+        "N02"
+      ],
+      "title": "时间尺度"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [
+        "U021",
+        "U472",
+        "N06"
+      ],
+      "failed": [
+        "U021",
+        "U472",
+        "N06",
+        "N02"
+      ],
+      "group": 14,
+      "literal": 4,
+      "passed": 0,
+      "reading": "今天、今年和近年来的范围",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "all_registered_words",
+      "tags": [
+        "U021",
+        "U472",
+        "N06",
+        "N02"
+      ],
+      "title": "时间尺度"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "U021",
+        "U472",
+        "N06",
+        "N02"
+      ],
+      "group": 14,
+      "literal": 0,
+      "passed": 0,
+      "reading": "今天、今年和近年来的范围",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "unrelated_sentence",
+      "tags": [
+        "U021",
+        "U472",
+        "N06",
+        "N02"
+      ],
+      "title": "时间尺度"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "U021",
+        "U472",
+        "N06",
+        "N02"
+      ],
+      "group": 14,
+      "literal": 0,
+      "passed": 0,
+      "reading": "今天、今年和近年来的范围",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "empty",
+      "tags": [
+        "U021",
+        "U472",
+        "N06",
+        "N02"
+      ],
+      "title": "时间尺度"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [],
+      "group": 15,
+      "literal": 3,
+      "passed": 4,
+      "reading": "双亲合称不能只保留一方",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "old_reference",
+      "tags": [
+        "L007",
+        "U171",
+        "U177",
+        "Y13"
+      ],
+      "title": "亲属合称"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [],
+      "group": 15,
+      "literal": 4,
+      "passed": 4,
+      "reading": "双亲合称不能只保留一方",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "all_registered_words",
+      "tags": [
+        "L007",
+        "U171",
+        "U177",
+        "Y13"
+      ],
+      "title": "亲属合称"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "L007",
+        "U171",
+        "U177",
+        "Y13"
+      ],
+      "group": 15,
+      "literal": 0,
+      "passed": 0,
+      "reading": "双亲合称不能只保留一方",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "unrelated_sentence",
+      "tags": [
+        "L007",
+        "U171",
+        "U177",
+        "Y13"
+      ],
+      "title": "亲属合称"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "L007",
+        "U171",
+        "U177",
+        "Y13"
+      ],
+      "group": 15,
+      "literal": 0,
+      "passed": 0,
+      "reading": "双亲合称不能只保留一方",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "empty",
+      "tags": [
+        "L007",
+        "U171",
+        "U177",
+        "Y13"
+      ],
+      "title": "亲属合称"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [],
+      "group": 16,
+      "literal": 2,
+      "passed": 4,
+      "reading": "娶不到、没赚到、没干什么、没有认识的人",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "old_reference",
+      "tags": [
+        "M036.q07",
+        "M061.q04",
+        "U241",
+        "F10"
+      ],
+      "title": "否定和动作"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [
+        "M061.q04"
+      ],
+      "failed": [
+        "M036.q07",
+        "M061.q04",
+        "U241",
+        "F10"
+      ],
+      "group": 16,
+      "literal": 4,
+      "passed": 0,
+      "reading": "娶不到、没赚到、没干什么、没有认识的人",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "all_registered_words",
+      "tags": [
+        "M036.q07",
+        "M061.q04",
+        "U241",
+        "F10"
+      ],
+      "title": "否定和动作"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "M036.q07",
+        "M061.q04",
+        "U241",
+        "F10"
+      ],
+      "group": 16,
+      "literal": 0,
+      "passed": 0,
+      "reading": "娶不到、没赚到、没干什么、没有认识的人",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "unrelated_sentence",
+      "tags": [
+        "M036.q07",
+        "M061.q04",
+        "U241",
+        "F10"
+      ],
+      "title": "否定和动作"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 4,
+      "conflicts": [],
+      "failed": [
+        "M036.q07",
+        "M061.q04",
+        "U241",
+        "F10"
+      ],
+      "group": 16,
+      "literal": 0,
+      "passed": 0,
+      "reading": "娶不到、没赚到、没干什么、没有认识的人",
+      "recordings": 4,
+      "scripts": 4,
+      "system": "empty",
+      "tags": [
+        "M036.q07",
+        "M061.q04",
+        "U241",
+        "F10"
+      ],
+      "title": "否定和动作"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [],
+      "group": 17,
+      "literal": 2,
+      "passed": 2,
+      "reading": "上学期和学校",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "old_reference",
+      "tags": [
+        "H01",
+        "H02"
+      ],
+      "title": "词界或地点"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "H01"
+      ],
+      "group": 17,
+      "literal": 2,
+      "passed": 1,
+      "reading": "上学期和学校",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "all_registered_words",
+      "tags": [
+        "H01",
+        "H02"
+      ],
+      "title": "词界或地点"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "H01",
+        "H02"
+      ],
+      "group": 17,
+      "literal": 0,
+      "passed": 0,
+      "reading": "上学期和学校",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "unrelated_sentence",
+      "tags": [
+        "H01",
+        "H02"
+      ],
+      "title": "词界或地点"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "H01",
+        "H02"
+      ],
+      "group": 17,
+      "literal": 0,
+      "passed": 0,
+      "reading": "上学期和学校",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "empty",
+      "tags": [
+        "H01",
+        "H02"
+      ],
+      "title": "词界或地点"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [],
+      "group": 18,
+      "literal": 2,
+      "passed": 2,
+      "reading": "女儿",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "old_reference",
+      "tags": [
+        "E31",
+        "E32"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [],
+      "group": 18,
+      "literal": 2,
+      "passed": 2,
+      "reading": "女儿",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "all_registered_words",
+      "tags": [
+        "E31",
+        "E32"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "E31",
+        "E32"
+      ],
+      "group": 18,
+      "literal": 0,
+      "passed": 0,
+      "reading": "女儿",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "unrelated_sentence",
+      "tags": [
+        "E31",
+        "E32"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "E31",
+        "E32"
+      ],
+      "group": 18,
+      "literal": 0,
+      "passed": 0,
+      "reading": "女儿",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "empty",
+      "tags": [
+        "E31",
+        "E32"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [],
+      "group": 19,
+      "literal": 2,
+      "passed": 2,
+      "reading": "女孩",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "old_reference",
+      "tags": [
+        "E19",
+        "E20"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [],
+      "group": 19,
+      "literal": 2,
+      "passed": 2,
+      "reading": "女孩",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "all_registered_words",
+      "tags": [
+        "E19",
+        "E20"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "E19",
+        "E20"
+      ],
+      "group": 19,
+      "literal": 0,
+      "passed": 0,
+      "reading": "女孩",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "unrelated_sentence",
+      "tags": [
+        "E19",
+        "E20"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "E19",
+        "E20"
+      ],
+      "group": 19,
+      "literal": 0,
+      "passed": 0,
+      "reading": "女孩",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "empty",
+      "tags": [
+        "E19",
+        "E20"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [],
+      "group": 20,
+      "literal": 2,
+      "passed": 2,
+      "reading": "垃圾",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "old_reference",
+      "tags": [
+        "E47",
+        "E48"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [],
+      "group": 20,
+      "literal": 2,
+      "passed": 2,
+      "reading": "垃圾",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "all_registered_words",
+      "tags": [
+        "E47",
+        "E48"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "E47",
+        "E48"
+      ],
+      "group": 20,
+      "literal": 0,
+      "passed": 0,
+      "reading": "垃圾",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "unrelated_sentence",
+      "tags": [
+        "E47",
+        "E48"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 2,
+      "conflicts": [],
+      "failed": [
+        "E47",
+        "E48"
+      ],
+      "group": 20,
+      "literal": 0,
+      "passed": 0,
+      "reading": "垃圾",
+      "recordings": 2,
+      "scripts": 2,
+      "system": "empty",
+      "tags": [
+        "E47",
+        "E48"
+      ],
+      "title": "含义相近读法不同"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": true,
+      "checks": 5,
+      "conflicts": [],
+      "failed": [],
+      "group": 21,
+      "literal": 4,
+      "passed": 5,
+      "reading": "柚子与油，只有参考稿与旧反例定位",
+      "recordings": 5,
+      "scripts": 5,
+      "system": "old_reference",
+      "tags": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W05"
+      ],
+      "title": "旧反例补充"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 5,
+      "conflicts": [
+        "W05"
+      ],
+      "failed": [
+        "W05"
+      ],
+      "group": 21,
+      "literal": 5,
+      "passed": 4,
+      "reading": "柚子与油，只有参考稿与旧反例定位",
+      "recordings": 5,
+      "scripts": 5,
+      "system": "all_registered_words",
+      "tags": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W05"
+      ],
+      "title": "旧反例补充"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 5,
+      "conflicts": [],
+      "failed": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W05"
+      ],
+      "group": 21,
+      "literal": 0,
+      "passed": 0,
+      "reading": "柚子与油，只有参考稿与旧反例定位",
+      "recordings": 5,
+      "scripts": 5,
+      "system": "unrelated_sentence",
+      "tags": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W05"
+      ],
+      "title": "旧反例补充"
+    },
+    {
+      "all_old_reference_pass": true,
+      "all_pass": false,
+      "checks": 5,
+      "conflicts": [],
+      "failed": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W05"
+      ],
+      "group": 21,
+      "literal": 0,
+      "passed": 0,
+      "reading": "柚子与油，只有参考稿与旧反例定位",
+      "recordings": 5,
+      "scripts": 5,
+      "system": "empty",
+      "tags": [
+        "W01",
+        "W02",
+        "W03",
+        "W04",
+        "W05"
+      ],
+      "title": "旧反例补充"
+    }
+  ],
+  "families": "65744bc3496212e75cc3964afcc316c9eb3fee96cbe63b9264d66990e911b38c",
+  "source": "f40539a117478045489215d29e5805128e8d7c215fe505ae22e155fcb5e36f95"
+}

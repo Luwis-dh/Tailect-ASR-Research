@@ -1,0 +1,56 @@
+{
+ "F1": {
+  "active": 60,
+  "ambiguous_hits": null,
+  "events": 323,
+  "excluded": 30,
+  "hash": "17719e5a60db313db45d3ded1477ded7c3874b8e85ac7b998a0e36b70bc96a40",
+  "hit": 276,
+  "macro": 0.8361507936507936
+ },
+ "R04B": {
+  "active": 60,
+  "ambiguous_hits": null,
+  "events": 323,
+  "excluded": 30,
+  "hash": "0cd91de7b391f681562e463d1752ebf67fe1569f4d56c2d74653ba545e838256",
+  "hit": 282,
+  "macro": 0.8494642857142857
+ },
+ "V51": {
+  "active": 60,
+  "ambiguous_hits": null,
+  "events": 323,
+  "excluded": 30,
+  "hash": "755ac101279572f783cfc810afaeb60182eee50405be937290fabd07bdc75858",
+  "hit": 273,
+  "macro": 0.824404761904762
+ },
+ "aligned": {
+  "active": 60,
+  "ambiguous_hits": 3,
+  "events": 323,
+  "excluded": 30,
+  "hash": "e1cbd68a6a65d20776f6d54af7c02a1ba69333b699bcafa7802d5147d955a68d",
+  "hit": 43,
+  "macro": 0.13730158730158729
+ },
+ "both": {
+  "active": 60,
+  "ambiguous_hits": 2,
+  "events": 323,
+  "excluded": 30,
+  "hash": "59d58916a594fad8f9f73421d95868e20e15ab2bef7aae1bc36a35162684829e",
+  "hit": 33,
+  "macro": 0.08662698412698414
+ },
+ "speech": {
+  "active": 60,
+  "ambiguous_hits": 0,
+  "events": 323,
+  "excluded": 30,
+  "hash": "31648f5517093f66d049060d45fa0f03bf33aea679aa847b2605919055d36d68",
+  "hit": 15,
+  "macro": 0.04265873015873015
+ }
+}

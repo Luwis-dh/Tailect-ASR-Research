@@ -1,0 +1,370 @@
+{
+ "bank_size": 74,
+ "added": 10,
+ "n": 4,
+ "absent": 246,
+ "oil_reference": 1,
+ "negatives_with_oil_in_asr": 2,
+ "traps": 15,
+ "in_ctc": {
+  "柚": false,
+  "油": true,
+  "子": true
+ },
+ "proxy": "乱",
+ "actual_code": "乱",
+ "cases": [
+  {
+   "id": "ub310074300b65c012a42",
+   "rank74": 64,
+   "raw_nearest_all": [
+    [
+     "地震",
+     0.36931
+    ],
+    [
+     "回来",
+     0.35381
+    ],
+    [
+     "肚子",
+     0.32014
+    ]
+   ],
+   "same_frame_rank": 20,
+   "same_frame_best": [
+    [
+     "母亲",
+     0.29567
+    ],
+    [
+     "哥哥",
+     0.2824
+    ],
+    [
+     "炒菜",
+     0.2333
+    ]
+   ],
+   "ranking": {
+    "raw": {
+     "score": 0.08825,
+     "rank": 8,
+     "top": [
+      [
+       "不认识",
+       0.23698
+      ],
+      [
+       "柳树",
+       0.21265
+      ],
+      [
+       "盖子",
+       0.20987
+      ]
+     ],
+     "other_absent_at_least": 201,
+     "trap_at_least": 9,
+     "true_oil_at_least": 1
+    },
+    "anonymous": {
+     "score": -8.04977,
+     "rank": 1,
+     "top": [
+      [
+       "柚子",
+       -8.04977
+      ],
+      [
+       "亲嘴",
+       -9.50785
+      ],
+      [
+       "芋头",
+       -10.62438
+      ]
+     ],
+     "other_absent_at_least": 161,
+     "trap_at_least": 6,
+     "true_oil_at_least": 1
+    },
+    "blind": {
+     "score": -10.22144,
+     "rank": 1,
+     "top": [
+      [
+       "柚子",
+       -10.22144
+      ],
+      [
+       "不认识",
+       -10.428
+      ],
+      [
+       "亲嘴",
+       -10.43893
+      ]
+     ],
+     "other_absent_at_least": 196,
+     "trap_at_least": 7,
+     "true_oil_at_least": 1
+    },
+    "joint": {
+     "score": -10.22144,
+     "rank": 1,
+     "top": [
+      [
+       "柚子",
+       -10.22144
+      ],
+      [
+       "盖子",
+       -11.48899
+      ],
+      [
+       "绿豆",
+       -12.1149
+      ]
+     ],
+     "other_absent_at_least": 196,
+     "trap_at_least": 7,
+     "true_oil_at_least": 1
+    },
+    "plain": {
+     "score": -8.491,
+     "rank": 1,
+     "top": [
+      [
+       "柚子",
+       -8.491
+      ],
+      [
+       "芋头",
+       -16.45364
+      ],
+      [
+       "盖子",
+       -16.64573
+      ]
+     ],
+     "other_absent_at_least": 144,
+     "trap_at_least": 5,
+     "true_oil_at_least": 1
+    },
+    "guard": {
+     "score": -40.60673,
+     "rank": 8,
+     "top": [
+      [
+       "不认识",
+       -38.20638
+      ],
+      [
+       "柳树",
+       -38.59892
+      ],
+      [
+       "盖子",
+       -38.64391
+      ]
+     ],
+     "other_absent_at_least": 201,
+     "trap_at_least": 9,
+     "true_oil_at_least": 1
+    }
+   }
+  },
+  {
+   "id": "u33bc5a41cddb00d2da56",
+   "rank74": 49,
+   "raw_nearest_all": [
+    [
+     "苹果",
+     0.49123
+    ],
+    [
+     "筷子",
+     0.45375
+    ],
+    [
+     "做饭",
+     0.44924
+    ]
+   ],
+   "same_frame_rank": 13,
+   "same_frame_best": [
+    [
+     "哥哥",
+     0.3038
+    ],
+    [
+     "什么时候",
+     0.29947
+    ],
+    [
+     "认识",
+     0.27181
+    ]
+   ],
+   "ranking": {
+    "raw": {
+     "score": 0.14697,
+     "rank": 9,
+     "top": [
+      [
+       "芋头",
+       0.27767
+      ],
+      [
+       "不认识",
+       0.23346
+      ],
+      [
+       "绿豆",
+       0.23172
+      ]
+     ],
+     "other_absent_at_least": 156,
+     "trap_at_least": 5,
+     "true_oil_at_least": 1
+    },
+    "anonymous": {
+     "score": -7.6202,
+     "rank": 2,
+     "top": [
+      [
+       "亲嘴",
+       -6.79496
+      ],
+      [
+       "柚子",
+       -7.6202
+      ],
+      [
+       "芋头",
+       -15.47086
+      ]
+     ],
+     "other_absent_at_least": 146,
+     "trap_at_least": 5,
+     "true_oil_at_least": 1
+    },
+    "blind": {
+     "score": -9.2198,
+     "rank": 2,
+     "top": [
+      [
+       "亲嘴",
+       -7.86583
+      ],
+      [
+       "柚子",
+       -9.2198
+      ],
+      [
+       "芋头",
+       -10.47924
+      ]
+     ],
+     "other_absent_at_least": 152,
+     "trap_at_least": 5,
+     "true_oil_at_least": 1
+    },
+    "joint": {
+     "score": -9.2198,
+     "rank": 1,
+     "top": [
+      [
+       "柚子",
+       -9.2198
+      ],
+      [
+       "芋头",
+       -10.95522
+      ],
+      [
+       "亲嘴",
+       -11.70063
+      ]
+     ],
+     "other_absent_at_least": 152,
+     "trap_at_least": 5,
+     "true_oil_at_least": 1
+    },
+    "plain": {
+     "score": -8.35507,
+     "rank": 1,
+     "top": [
+      [
+       "柚子",
+       -8.35507
+      ],
+      [
+       "衬衫",
+       -16.13692
+      ],
+      [
+       "亲嘴",
+       -17.57312
+      ]
+     ],
+     "other_absent_at_least": 140,
+     "trap_at_least": 5,
+     "true_oil_at_least": 1
+    },
+    "guard": {
+     "score": -39.65893,
+     "rank": 9,
+     "top": [
+      [
+       "亲嘴",
+       -16.73035
+      ],
+      [
+       "芋头",
+       -37.54959
+      ],
+      [
+       "不认识",
+       -38.26316
+      ]
+     ],
+     "other_absent_at_least": 156,
+     "trap_at_least": 5,
+     "true_oil_at_least": 1
+    }
+   }
+  }
+ ],
+ "compulsory_first": {
+  "raw": {
+   "true": 30,
+   "misses": 10,
+   "new_fp": 220,
+   "traps": 25,
+   "higher_scoring_absent_than_best_miss": 8
+  },
+  "joint": {
+   "true": 31,
+   "misses": 11,
+   "new_fp": 219,
+   "traps": 20,
+   "higher_scoring_absent_than_best_miss": 17
+  },
+  "blind": {
+   "true": 24,
+   "misses": 5,
+   "new_fp": 226,
+   "traps": 21,
+   "higher_scoring_absent_than_best_miss": 36
+  },
+  "guard": {
+   "true": 31,
+   "misses": 10,
+   "new_fp": 219,
+   "traps": 25,
+   "higher_scoring_absent_than_best_miss": 10
+  }
+ }
+}

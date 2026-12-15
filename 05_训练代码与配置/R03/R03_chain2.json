@@ -1,0 +1,227 @@
+{
+  "wait": [
+    "R03_Q01",
+    "R03_R01",
+    "R03_E0train",
+    "R03_E1train",
+    "R03_W01"
+  ],
+  "header": {
+    "team": [
+      "主线 · 比较训练前后在同一位置的内容保留",
+      "词义迁移 · 用长句训练词识别，保留未覆盖词",
+      "声学对照 · 录音两端静音和音量变化",
+      "本机听辨 · 127.0.0.1:6016/listen，跳过不算投票"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段测试结果。本轮先在已开发的 487 条音频与组合诊断上选型。"
+  },
+  "stages": [
+    {
+      "job": "R03_R02",
+      "run": "R03_retain_dev",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 相同录音换位置与重复后的保留",
+      "count": "24 组三元组，两版新模型各 246 请求，旧版缓存核验",
+      "issue": "使用完整录音构造。重复试验不等同自然会话",
+      "next": "区别句中丢失、数字换序与静音填词",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_retention.py",
+        "--out",
+        "runs/R03_retain_dev",
+        "--models",
+        "v51",
+        "release",
+        "vguard",
+        "base",
+        "R03_E0",
+        "R03_E1",
+        "--factory",
+        "R03_E0=r3_dev:factory",
+        "--factory",
+        "R03_E1=r3_dev:factory"
+      ],
+      "scripts": [
+        "r3_retention.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_R01",
+        "R03_E0train",
+        "R03_E1train"
+      ],
+      "require": [
+        "runs/R03_retain_dev/summary.json",
+        "runs/R03_retain_dev/R03_E0_private.json",
+        "runs/R03_retain_dev/R03_E1_private.json"
+      ],
+      "progress": "runs/R03_retain_dev/progress.json"
+    },
+    {
+      "job": "R03_V01",
+      "run": "R03_views_r02",
+      "stage": 3,
+      "status": "评估",
+      "task": "R03 · 首尾静音、幅度和组批变化的对照",
+      "count": "447 条短录音，每条 7 种处理",
+      "issue": "只做开发诊断。保留完整录音为对照",
+      "next": "短词与一般句分别检查改善和退步",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_views_dev.py"
+      ],
+      "scripts": [
+        "r3_views_dev.py",
+        "r3_views.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [],
+      "require": [
+        "runs/R03_views_r02/summary.json"
+      ],
+      "progress": "runs/R03_views_r02/progress.json"
+    },
+    {
+      "job": "R03_L01",
+      "run": "R03_L1",
+      "stage": 3,
+      "status": "运行",
+      "task": "R03 · 从长句学习独立短词声学线索",
+      "count": "复用 W1 的训练帧，独立短词只在训练内校准",
+      "issue": "一个近音可能对应多个完全不同的释义",
+      "next": "词表覆盖、候选命中和错误提示分开计数",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_lexproto_run.py",
+        "train",
+        "--work",
+        "runs/R03_L1",
+        "--w1",
+        "runs/R03_W1"
+      ],
+      "scripts": [
+        "r3_lexproto.py",
+        "r3_lexproto_run.py",
+        "r3_lexproto_eval.py",
+        "r3_witness.py",
+        "r3_witness_run.py",
+        "r3_witness_eval.py"
+      ],
+      "needs": [
+        "R03_W01"
+      ],
+      "require": [
+        "runs/R03_L1/lex.safetensors",
+        "runs/R03_L1/calibration.json",
+        "runs/R03_L1/verified.json"
+      ],
+      "progress": "runs/R03_L1/progress.json",
+      "space": 10
+    },
+    {
+      "job": "R03_L01dev",
+      "run": "R03_L1_eval",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 无短词整句示范的识别与拒绝试验",
+      "count": "开发 487 条，保留未收录词和拒绝结果",
+      "issue": "对错配录音、拍手和长句误报做负对照",
+      "next": "用独立结果判断是否足以提示候选词",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_lexproto_run.py",
+        "eval",
+        "--work",
+        "runs/R03_L1"
+      ],
+      "scripts": [
+        "r3_lexproto.py",
+        "r3_lexproto_run.py",
+        "r3_lexproto_eval.py",
+        "r3_witness.py",
+        "r3_witness_run.py",
+        "r3_witness_eval.py"
+      ],
+      "needs": [
+        "R03_L01"
+      ],
+      "require": [
+        "runs/R03_L1/dev1_lex.json"
+      ],
+      "progress": "runs/R03_L1/progress.json"
+    }
+  ],
+  "hashes": {
+    "r3_retention.py": "a3e855c7cbbc23f0b1ccbb32ac4c16e8656983abd969ba4b269f1a7942021690",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_views_dev.py": "49715036ba3b249d7e352acf111ca3bcb2820d77b944832edd49a67b2181de2d",
+    "r3_views.py": "e0ed023c54d7a589a0941c7d4c31080e218de5df2b651e1bedbfa729e42bc93f",
+    "r3_lexproto.py": "3a0dd1fc12ee04d650f5ba31bac497c2462a773fc93b1208eea03213deab986d",
+    "r3_lexproto_run.py": "a7a71e99e3814f70f24d9352464375e6a47a19b7eddeca894b0272ea20f88d60",
+    "r3_lexproto_eval.py": "ee344f6bc02a8bd6d59e55f556cb7e20405d1391496bc944118ce60edb5d3bf3",
+    "r3_witness.py": "033098c1449ed3e90be56ac5b4d27c64c7c1579941041205c0c2babbd944b666",
+    "r3_witness_run.py": "45116ad660d9fd9ee4eb5a6d277bfc3b8d9b41b88323bbe56bb99282d361251e",
+    "r3_witness_eval.py": "2531501b93a4184681c304dbb97b938a7103ec7ac442f7e7962c9f19534dcc48",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

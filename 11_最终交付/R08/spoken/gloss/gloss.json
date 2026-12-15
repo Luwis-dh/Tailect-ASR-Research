@@ -1,0 +1,429 @@
+{
+ "answers_sha": "9adddcd031329259704dce0fd826edf2d4b7b375af93b59a0ba4f279e4cfd092",
+ "cohort": {
+  "cold": 245,
+  "coldold": 9,
+  "foil": 32,
+  "fresh": 228,
+  "meaning": 406
+ },
+ "exposure": {
+  "垃圾": {
+   "label": 0,
+   "label_chars": [
+    52,
+    95,
+    631
+   ],
+   "original": 0,
+   "teacher_script": false,
+   "teacher_wave": false
+  },
+  "太阳": {
+   "label": 0,
+   "label_chars": [
+    373,
+    578
+   ],
+   "original": 0,
+   "teacher_script": false,
+   "teacher_wave": false
+  },
+  "女孩": {
+   "label": 39,
+   "label_chars": [
+    47,
+    80
+   ],
+   "original": 152,
+   "teacher_script": true,
+   "teacher_wave": true
+  },
+  "妈妈": {
+   "label": 0,
+   "label_chars": [
+    69,
+    139
+   ],
+   "original": 98,
+   "teacher_script": true,
+   "teacher_wave": true
+  },
+  "妻子": {
+   "label": 37,
+   "label_chars": [
+    1294,
+    62
+   ],
+   "original": 16,
+   "teacher_script": true,
+   "teacher_wave": true
+  },
+  "拉肚子": {
+   "label": 0,
+   "label_chars": [
+    17,
+    1
+   ],
+   "original": 0,
+   "teacher_script": false,
+   "teacher_wave": false
+  },
+  "爷爷": {
+   "label": 2,
+   "label_chars": [
+    97,
+    29
+   ],
+   "original": 42,
+   "teacher_script": true,
+   "teacher_wave": true
+  },
+  "爸爸": {
+   "label": 0,
+   "label_chars": [
+    29,
+    139
+   ],
+   "original": 0,
+   "teacher_script": false,
+   "teacher_wave": false
+  },
+  "生气": {
+   "label": 0,
+   "label_chars": [
+    20,
+    619
+   ],
+   "original": 0,
+   "teacher_script": false,
+   "teacher_wave": false
+  },
+  "肚子疼": {
+   "label": 0,
+   "label_chars": [
+    17,
+    89
+   ],
+   "original": 0,
+   "teacher_script": false,
+   "teacher_wave": false
+  },
+  "零钱": {
+   "label": 0,
+   "label_chars": [
+    2300,
+    2219,
+    59,
+    3409,
+    403
+   ],
+   "original": 0,
+   "teacher_script": false,
+   "teacher_wave": false
+  },
+  "高兴": {
+   "label": 145,
+   "label_chars": [
+    1743,
+    1348
+   ],
+   "original": 22,
+   "teacher_script": true,
+   "teacher_wave": true
+  }
+ },
+ "input_sha": "d58f11ccd6de25762da149c8bea9429c1b07278f6155bb62d642a9a34f23d8f8",
+ "metrics": {
+  "negatives": {
+   "account": {
+    "n": 15,
+    "nonmagic": 0,
+    "scripts": 15,
+    "supervised_demo": 0,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "shared": 15
+    },
+    "windows": 0
+   },
+   "all": {
+    "n": 27,
+    "nonmagic": 1,
+    "scripts": 26,
+    "supervised_demo": 5,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 5,
+    "voice": {
+     "shared": 21,
+     "unknown": 1,
+     "unmatched": 5
+    },
+    "windows": 0
+   },
+   "body": {
+    "n": 1,
+    "nonmagic": 0,
+    "scripts": 1,
+    "supervised_demo": 0,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "unmatched": 1
+    },
+    "windows": 0
+   },
+   "card": {
+    "n": 1,
+    "nonmagic": 0,
+    "scripts": 1,
+    "supervised_demo": 1,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "shared": 1
+    },
+    "windows": 0
+   },
+   "earn": {
+    "n": 4,
+    "nonmagic": 0,
+    "scripts": 4,
+    "supervised_demo": 0,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "shared": 3,
+     "unmatched": 1
+    },
+    "windows": 0
+   },
+   "elder": {
+    "n": 2,
+    "nonmagic": 1,
+    "scripts": 2,
+    "supervised_demo": 2,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 2,
+    "voice": {
+     "shared": 1,
+     "unknown": 1
+    },
+    "windows": 0
+   },
+   "relative": {
+    "n": 1,
+    "nonmagic": 0,
+    "scripts": 1,
+    "supervised_demo": 1,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "unmatched": 1
+    },
+    "windows": 0
+   },
+   "save": {
+    "n": 1,
+    "nonmagic": 0,
+    "scripts": 1,
+    "supervised_demo": 0,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "unmatched": 1
+    },
+    "windows": 0
+   },
+   "sport": {
+    "n": 1,
+    "nonmagic": 0,
+    "scripts": 1,
+    "supervised_demo": 0,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "shared": 1
+    },
+    "windows": 0
+   },
+   "title": {
+    "n": 1,
+    "nonmagic": 0,
+    "scripts": 1,
+    "supervised_demo": 1,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "unmatched": 1
+    },
+    "windows": 0
+   }
+  },
+  "positives": {
+   "all": {
+    "n": 25,
+    "nonmagic": 4,
+    "scripts": 25,
+    "supervised_demo": 18,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 9,
+    "voice": {
+     "shared": 7,
+     "unknown": 4,
+     "unmatched": 14
+    },
+    "windows": 17
+   },
+   "already": {
+    "n": 4,
+    "nonmagic": 0,
+    "scripts": 4,
+    "supervised_demo": 4,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "shared": 4
+    },
+    "windows": 4
+   },
+   "core": {
+    "n": 12,
+    "nonmagic": 0,
+    "scripts": 12,
+    "supervised_demo": 9,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 5,
+    "voice": {
+     "shared": 2,
+     "unmatched": 10
+    },
+    "windows": 8
+   },
+   "form": {
+    "n": 5,
+    "nonmagic": 1,
+    "scripts": 5,
+    "supervised_demo": 2,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 4,
+    "voice": {
+     "unknown": 1,
+     "unmatched": 4
+    },
+    "windows": 1
+   },
+   "gloss": {
+    "n": 1,
+    "nonmagic": 0,
+    "scripts": 1,
+    "supervised_demo": 0,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "shared": 1
+    },
+    "windows": 1
+   },
+   "marry": {
+    "n": 3,
+    "nonmagic": 3,
+    "scripts": 3,
+    "supervised_demo": 3,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 1,
+    "voice": {
+     "unknown": 3
+    },
+    "windows": 3
+   }
+  },
+  "screen": {
+   "all": {
+    "n": 162,
+    "nonmagic": 0,
+    "scripts": 156,
+    "supervised_demo": 38,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 11,
+    "voice": {
+     "shared": 123,
+     "unmatched": 39
+    },
+    "windows": 0
+   },
+   "surface": {
+    "n": 154,
+    "nonmagic": 0,
+    "scripts": 149,
+    "supervised_demo": 38,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 9,
+    "voice": {
+     "shared": 120,
+     "unmatched": 34
+    },
+    "windows": 0
+   },
+   "symptom": {
+    "n": 8,
+    "nonmagic": 0,
+    "scripts": 7,
+    "supervised_demo": 0,
+    "supervised_query": 0,
+    "supervised_script": 0,
+    "terms": 2,
+    "voice": {
+     "shared": 3,
+     "unmatched": 5
+    },
+    "windows": 0
+   }
+  }
+ },
+ "n": 920,
+ "no_support": 448,
+ "old_candidates": 27,
+ "query_seconds": 6437.30294,
+ "ref_sha": "7e86a84bf709fabe85353d7eab0a428d528835328a775e7dc2274c64788fa6d5",
+ "registered_chars": 25,
+ "rival_sha": "ff5d6839497339e599176c18c3ec28f9156d27aa7cacee3365b35b21a80ac56f",
+ "scripts": 907,
+ "shared_characters": 0,
+ "source": {
+  "douyin": 52,
+  "luyin": 15,
+  "magic": 797,
+  "scene": 20,
+  "ttrjs": 34,
+  "yubao_sentence": 2
+ },
+ "terms": 12,
+ "training_near": 3,
+ "training_pcm": 2,
+ "unknown": 7,
+ "voice": {
+  "shared": 387,
+  "unknown": 124,
+  "unmatched": 409
+ }
+}

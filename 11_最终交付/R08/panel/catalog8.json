@@ -1,0 +1,2037 @@
+{
+ "core": {
+  "areas": {
+   "all": {
+    "chars": 15861,
+    "factory_pairs": 6,
+    "n": 707,
+    "negative_target": 405,
+    "positive_pairs": 182,
+    "seconds": 4405.8291
+   },
+   "at_least_10s": {
+    "chars": 5583,
+    "factory_pairs": 2,
+    "n": 120,
+    "negative_target": 69,
+    "positive_pairs": 44,
+    "seconds": 1664.1
+   },
+   "bank_absent": {
+    "chars": 10909,
+    "factory_pairs": 0,
+    "n": 517,
+    "negative_target": 397,
+    "positive_pairs": 0,
+    "seconds": 3001.0701
+   },
+   "cohort/competitor": {
+    "chars": 4959,
+    "factory_pairs": 0,
+    "n": 205,
+    "negative_target": 205,
+    "positive_pairs": 0,
+    "seconds": 1324.0338
+   },
+   "cohort/control": {
+    "chars": 1736,
+    "factory_pairs": 0,
+    "n": 120,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 473.2625
+   },
+   "cohort/factory_contrast": {
+    "chars": 968,
+    "factory_pairs": 0,
+    "n": 34,
+    "negative_target": 34,
+    "positive_pairs": 0,
+    "seconds": 276.025
+   },
+   "cohort/novel": {
+    "chars": 2226,
+    "factory_pairs": 0,
+    "n": 89,
+    "negative_target": 0,
+    "positive_pairs": 89,
+    "seconds": 622.8
+   },
+   "cohort/same": {
+    "chars": 459,
+    "factory_pairs": 1,
+    "n": 24,
+    "negative_target": 0,
+    "positive_pairs": 24,
+    "seconds": 142.32
+   },
+   "cohort/shared_character": {
+    "chars": 220,
+    "factory_pairs": 0,
+    "n": 7,
+    "negative_target": 7,
+    "positive_pairs": 0,
+    "seconds": 64.68
+   },
+   "cohort/spectral": {
+    "chars": 3290,
+    "factory_pairs": 0,
+    "n": 159,
+    "negative_target": 159,
+    "positive_pairs": 0,
+    "seconds": 926.9688
+   },
+   "cohort/unknown": {
+    "chars": 57,
+    "factory_pairs": 0,
+    "n": 4,
+    "negative_target": 0,
+    "positive_pairs": 4,
+    "seconds": 14.259
+   },
+   "cohort/voice_seen": {
+    "chars": 1946,
+    "factory_pairs": 5,
+    "n": 65,
+    "negative_target": 0,
+    "positive_pairs": 65,
+    "seconds": 561.48
+   },
+   "held_voice": {
+    "chars": 12474,
+    "factory_pairs": 0,
+    "n": 529,
+    "negative_target": 380,
+    "positive_pairs": 89,
+    "seconds": 3436.2689
+   },
+   "new_absent": {
+    "chars": 11173,
+    "factory_pairs": 0,
+    "n": 525,
+    "negative_target": 405,
+    "positive_pairs": 0,
+    "seconds": 3064.9701
+   },
+   "nonmagic": {
+    "chars": 982,
+    "factory_pairs": 0,
+    "n": 89,
+    "negative_target": 25,
+    "positive_pairs": 4,
+    "seconds": 265.7602
+   },
+   "positive": {
+    "chars": 4688,
+    "factory_pairs": 6,
+    "n": 182,
+    "negative_target": 0,
+    "positive_pairs": 182,
+    "seconds": 1340.859
+   },
+   "seen_voice": {
+    "chars": 2405,
+    "factory_pairs": 6,
+    "n": 89,
+    "negative_target": 0,
+    "positive_pairs": 89,
+    "seconds": 703.8
+   },
+   "source/douyin": {
+    "chars": 149,
+    "factory_pairs": 0,
+    "n": 15,
+    "negative_target": 3,
+    "positive_pairs": 1,
+    "seconds": 30.1025
+   },
+   "source/luyin": {
+    "chars": 131,
+    "factory_pairs": 0,
+    "n": 11,
+    "negative_target": 3,
+    "positive_pairs": 0,
+    "seconds": 39.78
+   },
+   "source/magic": {
+    "chars": 14879,
+    "factory_pairs": 6,
+    "n": 618,
+    "negative_target": 380,
+    "positive_pairs": 178,
+    "seconds": 4140.0689
+   },
+   "source/scene": {
+    "chars": 294,
+    "factory_pairs": 0,
+    "n": 29,
+    "negative_target": 10,
+    "positive_pairs": 1,
+    "seconds": 94.02
+   },
+   "source/ttrjs": {
+    "chars": 408,
+    "factory_pairs": 0,
+    "n": 34,
+    "negative_target": 9,
+    "positive_pairs": 2,
+    "seconds": 101.8577
+   },
+   "target_absent": {
+    "chars": 9437,
+    "factory_pairs": 0,
+    "n": 405,
+    "negative_target": 405,
+    "positive_pairs": 0,
+    "seconds": 2591.7076
+   },
+   "unknown_voice": {
+    "chars": 982,
+    "factory_pairs": 0,
+    "n": 89,
+    "negative_target": 25,
+    "positive_pairs": 4,
+    "seconds": 265.7602
+   }
+  },
+  "bank": 117,
+  "events": {
+   "all": {
+    "known_episodes": 178,
+    "known_groups": 51,
+    "n": 182,
+    "rows": 182,
+    "speaker_or_blocks": 55,
+    "words": 53
+   },
+   "all_banks_unseen": {
+    "known_episodes": 44,
+    "known_groups": 11,
+    "n": 44,
+    "rows": 44,
+    "speaker_or_blocks": 11,
+    "words": 24
+   },
+   "bank_unseen": {
+    "known_episodes": 44,
+    "known_groups": 11,
+    "n": 44,
+    "rows": 44,
+    "speaker_or_blocks": 11,
+    "words": 24
+   },
+   "bank_unseen_no_fixed_contact": {
+    "known_episodes": 5,
+    "known_groups": 3,
+    "n": 5,
+    "rows": 5,
+    "speaker_or_blocks": 3,
+    "words": 3
+   },
+   "bank_unseen_no_history": {
+    "known_episodes": 7,
+    "known_groups": 3,
+    "n": 7,
+    "rows": 7,
+    "speaker_or_blocks": 3,
+    "words": 4
+   },
+   "bank_unseen_type/lexical": {
+    "known_episodes": 29,
+    "known_groups": 9,
+    "n": 29,
+    "rows": 29,
+    "speaker_or_blocks": 9,
+    "words": 15
+   },
+   "bank_unseen_type/phrase": {
+    "known_episodes": 15,
+    "known_groups": 7,
+    "n": 15,
+    "rows": 15,
+    "speaker_or_blocks": 7,
+    "words": 9
+   },
+   "changed_seen_voice": {
+    "known_episodes": 59,
+    "known_groups": 28,
+    "n": 59,
+    "rows": 59,
+    "speaker_or_blocks": 28,
+    "words": 31
+   },
+   "different_held": {
+    "known_episodes": 84,
+    "known_groups": 19,
+    "n": 84,
+    "rows": 84,
+    "speaker_or_blocks": 19,
+    "words": 46
+   },
+   "different_held_double": {
+    "known_episodes": 42,
+    "known_groups": 14,
+    "n": 42,
+    "rows": 42,
+    "speaker_or_blocks": 14,
+    "words": 22
+   },
+   "different_held_no_fixed_contact": {
+    "known_episodes": 13,
+    "known_groups": 8,
+    "n": 13,
+    "rows": 13,
+    "speaker_or_blocks": 8,
+    "words": 10
+   },
+   "different_held_no_history": {
+    "known_episodes": 15,
+    "known_groups": 8,
+    "n": 15,
+    "rows": 15,
+    "speaker_or_blocks": 8,
+    "words": 11
+   },
+   "different_held_no_prior_R08": {
+    "known_episodes": 84,
+    "known_groups": 19,
+    "n": 84,
+    "rows": 84,
+    "speaker_or_blocks": 19,
+    "words": 46
+   },
+   "different_held_type/lexical": {
+    "known_episodes": 56,
+    "known_groups": 15,
+    "n": 56,
+    "rows": 56,
+    "speaker_or_blocks": 15,
+    "words": 29
+   },
+   "different_held_type/phrase": {
+    "known_episodes": 28,
+    "known_groups": 12,
+    "n": 28,
+    "rows": 28,
+    "speaker_or_blocks": 12,
+    "words": 17
+   },
+   "kind/lexical": {
+    "known_episodes": 125,
+    "known_groups": 43,
+    "n": 128,
+    "rows": 128,
+    "speaker_or_blocks": 46,
+    "words": 34
+   },
+   "kind/phrase": {
+    "known_episodes": 53,
+    "known_groups": 34,
+    "n": 54,
+    "rows": 54,
+    "speaker_or_blocks": 35,
+    "words": 19
+   },
+   "length/2": {
+    "known_episodes": 98,
+    "known_groups": 39,
+    "n": 100,
+    "rows": 100,
+    "speaker_or_blocks": 41,
+    "words": 26
+   },
+   "length/3": {
+    "known_episodes": 45,
+    "known_groups": 25,
+    "n": 46,
+    "rows": 46,
+    "speaker_or_blocks": 26,
+    "words": 12
+   },
+   "length/4": {
+    "known_episodes": 34,
+    "known_groups": 24,
+    "n": 35,
+    "rows": 35,
+    "speaker_or_blocks": 25,
+    "words": 14
+   },
+   "length/5": {
+    "known_episodes": 1,
+    "known_groups": 1,
+    "n": 1,
+    "rows": 1,
+    "speaker_or_blocks": 1,
+    "words": 1
+   },
+   "listed_alternates_not_observed": {
+    "known_episodes": 6,
+    "known_groups": 5,
+    "n": 6,
+    "rows": 6,
+    "speaker_or_blocks": 5,
+    "words": 2
+   },
+   "no_fixed_contact": {
+    "known_episodes": 26,
+    "known_groups": 17,
+    "n": 28,
+    "rows": 28,
+    "speaker_or_blocks": 19,
+    "words": 13
+   },
+   "no_historical_panel": {
+    "known_episodes": 29,
+    "known_groups": 17,
+    "n": 31,
+    "rows": 31,
+    "speaker_or_blocks": 19,
+    "words": 14
+   },
+   "no_history": {
+    "known_episodes": 29,
+    "known_groups": 17,
+    "n": 31,
+    "rows": 31,
+    "speaker_or_blocks": 19,
+    "words": 14
+   },
+   "no_old_validation": {
+    "known_episodes": 96,
+    "known_groups": 35,
+    "n": 98,
+    "rows": 98,
+    "speaker_or_blocks": 37,
+    "words": 34
+   },
+   "no_prior_R08": {
+    "known_episodes": 178,
+    "known_groups": 51,
+    "n": 182,
+    "rows": 182,
+    "speaker_or_blocks": 55,
+    "words": 53
+   },
+   "nonmagic": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 4,
+    "rows": 4,
+    "speaker_or_blocks": 4,
+    "words": 4
+   },
+   "relation/different": {
+    "known_episodes": 143,
+    "known_groups": 47,
+    "n": 143,
+    "rows": 143,
+    "speaker_or_blocks": 47,
+    "words": 47
+   },
+   "relation/same_id": {
+    "known_episodes": 24,
+    "known_groups": 10,
+    "n": 24,
+    "rows": 24,
+    "speaker_or_blocks": 10,
+    "words": 12
+   },
+   "relation/unverified": {
+    "known_episodes": 11,
+    "known_groups": 10,
+    "n": 15,
+    "rows": 15,
+    "speaker_or_blocks": 14,
+    "words": 9
+   },
+   "source/douyin": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 1,
+    "rows": 1,
+    "speaker_or_blocks": 1,
+    "words": 1
+   },
+   "source/magic": {
+    "known_episodes": 178,
+    "known_groups": 51,
+    "n": 178,
+    "rows": 178,
+    "speaker_or_blocks": 51,
+    "words": 52
+   },
+   "source/scene": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 1,
+    "rows": 1,
+    "speaker_or_blocks": 1,
+    "words": 1
+   },
+   "source/ttrjs": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 2,
+    "rows": 2,
+    "speaker_or_blocks": 2,
+    "words": 2
+   }
+  },
+  "lengths": {
+   "2": 26,
+   "3": 12,
+   "4": 14,
+   "5": 1
+  },
+  "support": {
+   "held": 19,
+   "seen": 29,
+   "unverified": 5
+  },
+  "terms": 53,
+  "types": {
+   "lexical": 34,
+   "phrase": 19
+  }
+ },
+ "cut": {
+  "areas": {
+   "all": {
+    "chars": 14306,
+    "factory_pairs": 0,
+    "n": 569,
+    "negative_target": 299,
+    "positive_pairs": 140,
+    "seconds": 4007.1552
+   },
+   "at_least_10s": {
+    "chars": 5933,
+    "factory_pairs": 0,
+    "n": 123,
+    "negative_target": 82,
+    "positive_pairs": 38,
+    "seconds": 1803.72
+   },
+   "at_least_25s": {
+    "chars": 130,
+    "factory_pairs": 0,
+    "n": 2,
+    "negative_target": 0,
+    "positive_pairs": 2,
+    "seconds": 52.74
+   },
+   "bank_absent": {
+    "chars": 9815,
+    "factory_pairs": 0,
+    "n": 417,
+    "negative_target": 287,
+    "positive_pairs": 0,
+    "seconds": 2746.9924
+   },
+   "cohort/control": {
+    "chars": 1846,
+    "factory_pairs": 0,
+    "n": 130,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 511.6737
+   },
+   "cohort/factory_contrast": {
+    "chars": 324,
+    "factory_pairs": 0,
+    "n": 12,
+    "negative_target": 12,
+    "positive_pairs": 0,
+    "seconds": 90.54
+   },
+   "cohort/novel": {
+    "chars": 3566,
+    "factory_pairs": 0,
+    "n": 118,
+    "negative_target": 0,
+    "positive_pairs": 118,
+    "seconds": 998.58
+   },
+   "cohort/shared_character": {
+    "chars": 8183,
+    "factory_pairs": 0,
+    "n": 287,
+    "negative_target": 287,
+    "positive_pairs": 0,
+    "seconds": 2278.6387
+   },
+   "cohort/unknown": {
+    "chars": 387,
+    "factory_pairs": 0,
+    "n": 22,
+    "negative_target": 0,
+    "positive_pairs": 22,
+    "seconds": 127.7228
+   },
+   "held_voice": {
+    "chars": 13003,
+    "factory_pairs": 0,
+    "n": 468,
+    "negative_target": 285,
+    "positive_pairs": 118,
+    "seconds": 3609.75
+   },
+   "new_absent": {
+    "chars": 10353,
+    "factory_pairs": 0,
+    "n": 429,
+    "negative_target": 299,
+    "positive_pairs": 0,
+    "seconds": 2880.8524
+   },
+   "nonmagic": {
+    "chars": 1303,
+    "factory_pairs": 0,
+    "n": 101,
+    "negative_target": 14,
+    "positive_pairs": 22,
+    "seconds": 397.4052
+   },
+   "positive": {
+    "chars": 3953,
+    "factory_pairs": 0,
+    "n": 140,
+    "negative_target": 0,
+    "positive_pairs": 140,
+    "seconds": 1126.3028
+   },
+   "source/douyin": {
+    "chars": 112,
+    "factory_pairs": 0,
+    "n": 8,
+    "negative_target": 2,
+    "positive_pairs": 2,
+    "seconds": 27.139
+   },
+   "source/luyin": {
+    "chars": 210,
+    "factory_pairs": 0,
+    "n": 14,
+    "negative_target": 2,
+    "positive_pairs": 3,
+    "seconds": 70.26
+   },
+   "source/magic": {
+    "chars": 13003,
+    "factory_pairs": 0,
+    "n": 468,
+    "negative_target": 285,
+    "positive_pairs": 118,
+    "seconds": 3609.75
+   },
+   "source/scene": {
+    "chars": 427,
+    "factory_pairs": 0,
+    "n": 34,
+    "negative_target": 6,
+    "positive_pairs": 4,
+    "seconds": 138.3
+   },
+   "source/ttrjs": {
+    "chars": 554,
+    "factory_pairs": 0,
+    "n": 45,
+    "negative_target": 4,
+    "positive_pairs": 13,
+    "seconds": 161.7062
+   },
+   "target_absent": {
+    "chars": 8507,
+    "factory_pairs": 0,
+    "n": 299,
+    "negative_target": 299,
+    "positive_pairs": 0,
+    "seconds": 2369.1787
+   },
+   "unknown_voice": {
+    "chars": 1303,
+    "factory_pairs": 0,
+    "n": 101,
+    "negative_target": 14,
+    "positive_pairs": 22,
+    "seconds": 397.4052
+   }
+  },
+  "bank": 160,
+  "events": {
+   "all": {
+    "known_episodes": 118,
+    "known_groups": 24,
+    "n": 140,
+    "rows": 140,
+    "speaker_or_blocks": 44,
+    "words": 96
+   },
+   "all_banks_unseen": {
+    "known_episodes": 52,
+    "known_groups": 13,
+    "n": 52,
+    "rows": 52,
+    "speaker_or_blocks": 13,
+    "words": 43
+   },
+   "bank_unseen": {
+    "known_episodes": 118,
+    "known_groups": 24,
+    "n": 118,
+    "rows": 118,
+    "speaker_or_blocks": 24,
+    "words": 87
+   },
+   "bank_unseen_no_fixed_contact": {
+    "known_episodes": 31,
+    "known_groups": 16,
+    "n": 31,
+    "rows": 31,
+    "speaker_or_blocks": 16,
+    "words": 29
+   },
+   "bank_unseen_no_history": {
+    "known_episodes": 31,
+    "known_groups": 16,
+    "n": 31,
+    "rows": 31,
+    "speaker_or_blocks": 16,
+    "words": 29
+   },
+   "bank_unseen_type/daily": {
+    "known_episodes": 56,
+    "known_groups": 19,
+    "n": 56,
+    "rows": 56,
+    "speaker_or_blocks": 19,
+    "words": 45
+   },
+   "bank_unseen_type/other": {
+    "known_episodes": 62,
+    "known_groups": 20,
+    "n": 62,
+    "rows": 62,
+    "speaker_or_blocks": 20,
+    "words": 42
+   },
+   "different_held": {
+    "known_episodes": 118,
+    "known_groups": 24,
+    "n": 118,
+    "rows": 118,
+    "speaker_or_blocks": 24,
+    "words": 87
+   },
+   "different_held_double": {
+    "known_episodes": 109,
+    "known_groups": 24,
+    "n": 109,
+    "rows": 109,
+    "speaker_or_blocks": 24,
+    "words": 78
+   },
+   "different_held_no_fixed_contact": {
+    "known_episodes": 31,
+    "known_groups": 16,
+    "n": 31,
+    "rows": 31,
+    "speaker_or_blocks": 16,
+    "words": 29
+   },
+   "different_held_no_history": {
+    "known_episodes": 31,
+    "known_groups": 16,
+    "n": 31,
+    "rows": 31,
+    "speaker_or_blocks": 16,
+    "words": 29
+   },
+   "different_held_no_prior_R08": {
+    "known_episodes": 106,
+    "known_groups": 24,
+    "n": 106,
+    "rows": 106,
+    "speaker_or_blocks": 24,
+    "words": 81
+   },
+   "different_held_type/daily": {
+    "known_episodes": 56,
+    "known_groups": 19,
+    "n": 56,
+    "rows": 56,
+    "speaker_or_blocks": 19,
+    "words": 45
+   },
+   "different_held_type/other": {
+    "known_episodes": 62,
+    "known_groups": 20,
+    "n": 62,
+    "rows": 62,
+    "speaker_or_blocks": 20,
+    "words": 42
+   },
+   "kind/daily": {
+    "known_episodes": 56,
+    "known_groups": 19,
+    "n": 63,
+    "rows": 63,
+    "speaker_or_blocks": 26,
+    "words": 49
+   },
+   "kind/other": {
+    "known_episodes": 62,
+    "known_groups": 20,
+    "n": 77,
+    "rows": 77,
+    "speaker_or_blocks": 33,
+    "words": 47
+   },
+   "length/2": {
+    "known_episodes": 109,
+    "known_groups": 24,
+    "n": 130,
+    "rows": 130,
+    "speaker_or_blocks": 43,
+    "words": 86
+   },
+   "length/3": {
+    "known_episodes": 6,
+    "known_groups": 4,
+    "n": 6,
+    "rows": 6,
+    "speaker_or_blocks": 4,
+    "words": 6
+   },
+   "length/4": {
+    "known_episodes": 3,
+    "known_groups": 3,
+    "n": 4,
+    "rows": 4,
+    "speaker_or_blocks": 4,
+    "words": 4
+   },
+   "no_fixed_contact": {
+    "known_episodes": 31,
+    "known_groups": 16,
+    "n": 32,
+    "rows": 32,
+    "speaker_or_blocks": 17,
+    "words": 30
+   },
+   "no_historical_panel": {
+    "known_episodes": 31,
+    "known_groups": 16,
+    "n": 32,
+    "rows": 32,
+    "speaker_or_blocks": 17,
+    "words": 30
+   },
+   "no_history": {
+    "known_episodes": 31,
+    "known_groups": 16,
+    "n": 32,
+    "rows": 32,
+    "speaker_or_blocks": 17,
+    "words": 30
+   },
+   "no_old_validation": {
+    "known_episodes": 74,
+    "known_groups": 17,
+    "n": 87,
+    "rows": 87,
+    "speaker_or_blocks": 29,
+    "words": 67
+   },
+   "no_prior_R08": {
+    "known_episodes": 106,
+    "known_groups": 24,
+    "n": 124,
+    "rows": 124,
+    "speaker_or_blocks": 40,
+    "words": 89
+   },
+   "nonmagic": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 22,
+    "rows": 22,
+    "speaker_or_blocks": 20,
+    "words": 20
+   },
+   "relation/different": {
+    "known_episodes": 118,
+    "known_groups": 24,
+    "n": 118,
+    "rows": 118,
+    "speaker_or_blocks": 24,
+    "words": 87
+   },
+   "relation/unverified": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 22,
+    "rows": 22,
+    "speaker_or_blocks": 20,
+    "words": 20
+   },
+   "source/douyin": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 2,
+    "rows": 2,
+    "speaker_or_blocks": 2,
+    "words": 2
+   },
+   "source/luyin": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 3,
+    "rows": 3,
+    "speaker_or_blocks": 3,
+    "words": 3
+   },
+   "source/magic": {
+    "known_episodes": 118,
+    "known_groups": 24,
+    "n": 118,
+    "rows": 118,
+    "speaker_or_blocks": 24,
+    "words": 87
+   },
+   "source/scene": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 4,
+    "rows": 4,
+    "speaker_or_blocks": 3,
+    "words": 4
+   },
+   "source/ttrjs": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 13,
+    "rows": 13,
+    "speaker_or_blocks": 12,
+    "words": 11
+   }
+  },
+  "lengths": {
+   "2": 86,
+   "3": 6,
+   "4": 4
+  },
+  "support": {
+   "seen": 96
+  },
+  "terms": 96,
+  "types": {
+   "daily": 49,
+   "other": 47
+  }
+ },
+ "general": {
+  "areas": {
+   "all": {
+    "chars": 9416,
+    "factory_pairs": 0,
+    "n": 516,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 2716.7169
+   },
+   "at_least_10s": {
+    "chars": 2547,
+    "factory_pairs": 0,
+    "n": 59,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 799.4338
+   },
+   "bank_absent": {
+    "chars": 8857,
+    "factory_pairs": 0,
+    "n": 499,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 2570.7369
+   },
+   "cohort/longest": {
+    "chars": 1015,
+    "factory_pairs": 0,
+    "n": 40,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 390.0127
+   },
+   "cohort/negation": {
+    "chars": 1351,
+    "factory_pairs": 0,
+    "n": 64,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 361.8018
+   },
+   "cohort/number": {
+    "chars": 1833,
+    "factory_pairs": 0,
+    "n": 64,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 500.46
+   },
+   "cohort/random": {
+    "chars": 2955,
+    "factory_pairs": 0,
+    "n": 156,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 796.7098
+   },
+   "cohort/source": {
+    "chars": 2262,
+    "factory_pairs": 0,
+    "n": 192,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 667.7326
+   },
+   "held_voice": {
+    "chars": 6139,
+    "factory_pairs": 0,
+    "n": 284,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 1658.9716
+   },
+   "new_absent": {
+    "chars": 9416,
+    "factory_pairs": 0,
+    "n": 516,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 2716.7169
+   },
+   "nonmagic": {
+    "chars": 3277,
+    "factory_pairs": 0,
+    "n": 232,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 1057.7453
+   },
+   "source/douyin": {
+    "chars": 728,
+    "factory_pairs": 0,
+    "n": 52,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 165.3541
+   },
+   "source/luyin": {
+    "chars": 848,
+    "factory_pairs": 0,
+    "n": 61,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 328.56
+   },
+   "source/magic": {
+    "chars": 6139,
+    "factory_pairs": 0,
+    "n": 284,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 1658.9716
+   },
+   "source/scene": {
+    "chars": 926,
+    "factory_pairs": 0,
+    "n": 62,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 304.02
+   },
+   "source/ttrjs": {
+    "chars": 775,
+    "factory_pairs": 0,
+    "n": 57,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 259.8112
+   },
+   "unknown_voice": {
+    "chars": 3277,
+    "factory_pairs": 0,
+    "n": 232,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 1057.7453
+   }
+  },
+  "bank": 117,
+  "events": {},
+  "lengths": {
+   "2": 26,
+   "3": 12,
+   "4": 14,
+   "5": 1
+  },
+  "support": {
+   "held": 19,
+   "seen": 29,
+   "unverified": 5
+  },
+  "terms": 53,
+  "types": {
+   "lexical": 34,
+   "phrase": 19
+  }
+ },
+ "phone": {
+  "areas": {
+   "actor_label_seen": {
+    "chars": 1790,
+    "factory_pairs": 8,
+    "n": 20,
+    "negative_target": 0,
+    "positive_pairs": 2,
+    "seconds": 661.6812
+   },
+   "all": {
+    "chars": 8383,
+    "factory_pairs": 92,
+    "n": 196,
+    "negative_target": 0,
+    "positive_pairs": 10,
+    "seconds": 3028.5389
+   },
+   "at_least_10s": {
+    "chars": 6671,
+    "factory_pairs": 36,
+    "n": 94,
+    "negative_target": 0,
+    "positive_pairs": 3,
+    "seconds": 2566.9128
+   },
+   "at_least_25s": {
+    "chars": 4456,
+    "factory_pairs": 29,
+    "n": 45,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 1810.9276
+   },
+   "at_least_30s": {
+    "chars": 4285,
+    "factory_pairs": 29,
+    "n": 43,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 1759.5776
+   },
+   "bank_absent": {
+    "chars": 4373,
+    "factory_pairs": 0,
+    "n": 105,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 1754.8455
+   },
+   "cohort/factory": {
+    "chars": 1191,
+    "factory_pairs": 61,
+    "n": 57,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 339.9617
+   },
+   "cohort/long": {
+    "chars": 3163,
+    "factory_pairs": 20,
+    "n": 29,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 1122.1138
+   },
+   "cohort/long_near": {
+    "chars": 1117,
+    "factory_pairs": 9,
+    "n": 13,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 572.2738
+   },
+   "cohort/longer": {
+    "chars": 1885,
+    "factory_pairs": 0,
+    "n": 39,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 639.4052
+   },
+   "cohort/mixed": {
+    "chars": 776,
+    "factory_pairs": 0,
+    "n": 47,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 214.2785
+   },
+   "cohort/title": {
+    "chars": 246,
+    "factory_pairs": 2,
+    "n": 10,
+    "negative_target": 0,
+    "positive_pairs": 10,
+    "seconds": 75.3159
+   },
+   "full_restored": {
+    "chars": 1240,
+    "factory_pairs": 11,
+    "n": 16,
+    "negative_target": 0,
+    "positive_pairs": 1,
+    "seconds": 674.0403
+   },
+   "long_qualified": {
+    "chars": 3163,
+    "factory_pairs": 20,
+    "n": 29,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 1122.1138
+   },
+   "long_qualified_unlinked": {
+    "chars": 1450,
+    "factory_pairs": 12,
+    "n": 13,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 533.8432
+   },
+   "new_absent": {
+    "chars": 8137,
+    "factory_pairs": 90,
+    "n": 186,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 2953.223
+   },
+   "no_linked_source_found": {
+    "chars": 5137,
+    "factory_pairs": 71,
+    "n": 137,
+    "negative_target": 0,
+    "positive_pairs": 7,
+    "seconds": 1750.0708
+   },
+   "nonmagic": {
+    "chars": 8383,
+    "factory_pairs": 92,
+    "n": 196,
+    "negative_target": 0,
+    "positive_pairs": 10,
+    "seconds": 3028.5389
+   },
+   "phone/long_train": {
+    "chars": 4285,
+    "factory_pairs": 29,
+    "n": 43,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 1759.5776
+   },
+   "phone/train": {
+    "chars": 4098,
+    "factory_pairs": 63,
+    "n": 153,
+    "negative_target": 0,
+    "positive_pairs": 10,
+    "seconds": 1268.9613
+   },
+   "positive": {
+    "chars": 246,
+    "factory_pairs": 2,
+    "n": 10,
+    "negative_target": 0,
+    "positive_pairs": 10,
+    "seconds": 75.3159
+   },
+   "source/110_audio": {
+    "chars": 5445,
+    "factory_pairs": 51,
+    "n": 110,
+    "negative_target": 0,
+    "positive_pairs": 5,
+    "seconds": 1799.0741
+   },
+   "source/audio/110_audio": {
+    "chars": 2938,
+    "factory_pairs": 41,
+    "n": 86,
+    "negative_target": 0,
+    "positive_pairs": 5,
+    "seconds": 1229.4648
+   },
+   "source_block_seen": {
+    "chars": 2384,
+    "factory_pairs": 17,
+    "n": 46,
+    "negative_target": 0,
+    "positive_pairs": 1,
+    "seconds": 875.1269
+   },
+   "unknown_voice": {
+    "chars": 8383,
+    "factory_pairs": 92,
+    "n": 196,
+    "negative_target": 0,
+    "positive_pairs": 10,
+    "seconds": 3028.5389
+   }
+  },
+  "bank": 117,
+  "events": {
+   "all": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 10,
+    "rows": 10,
+    "speaker_or_blocks": 10,
+    "words": 5
+   },
+   "kind/phrase": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 8,
+    "rows": 8,
+    "speaker_or_blocks": 8,
+    "words": 4
+   },
+   "length/3": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 6,
+    "rows": 6,
+    "speaker_or_blocks": 6,
+    "words": 4
+   },
+   "no_prior_R08": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 10,
+    "rows": 10,
+    "speaker_or_blocks": 10,
+    "words": 5
+   },
+   "nonmagic": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 10,
+    "rows": 10,
+    "speaker_or_blocks": 10,
+    "words": 5
+   },
+   "relation/unverified": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 10,
+    "rows": 10,
+    "speaker_or_blocks": 10,
+    "words": 5
+   },
+   "source/110_audio": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 5,
+    "rows": 5,
+    "speaker_or_blocks": 5,
+    "words": 2
+   },
+   "source/audio/110_audio": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 5,
+    "rows": 5,
+    "speaker_or_blocks": 5,
+    "words": 3
+   }
+  },
+  "lengths": {
+   "2": 26,
+   "3": 12,
+   "4": 14,
+   "5": 1
+  },
+  "support": {
+   "held": 19,
+   "seen": 29,
+   "unverified": 5
+  },
+  "terms": 53,
+  "types": {
+   "lexical": 34,
+   "phrase": 19
+  }
+ },
+ "playback": {
+  "areas": {
+   "all": {
+    "chars": 149,
+    "factory_pairs": 0,
+    "n": 53,
+    "negative_target": 0,
+    "positive_pairs": 53,
+    "seconds": 74.7122
+   },
+   "cohort/playback": {
+    "chars": 149,
+    "factory_pairs": 0,
+    "n": 53,
+    "negative_target": 0,
+    "positive_pairs": 53,
+    "seconds": 74.7122
+   },
+   "nonmagic": {
+    "chars": 14,
+    "factory_pairs": 0,
+    "n": 5,
+    "negative_target": 0,
+    "positive_pairs": 5,
+    "seconds": 6.84
+   },
+   "positive": {
+    "chars": 149,
+    "factory_pairs": 0,
+    "n": 53,
+    "negative_target": 0,
+    "positive_pairs": 53,
+    "seconds": 74.7122
+   },
+   "seen_voice": {
+    "chars": 74,
+    "factory_pairs": 0,
+    "n": 29,
+    "negative_target": 0,
+    "positive_pairs": 29,
+    "seconds": 38.4
+   },
+   "source/magic": {
+    "chars": 135,
+    "factory_pairs": 0,
+    "n": 48,
+    "negative_target": 0,
+    "positive_pairs": 48,
+    "seconds": 67.8722
+   },
+   "source/scene": {
+    "chars": 8,
+    "factory_pairs": 0,
+    "n": 3,
+    "negative_target": 0,
+    "positive_pairs": 3,
+    "seconds": 4.14
+   },
+   "source/ttrjs": {
+    "chars": 6,
+    "factory_pairs": 0,
+    "n": 2,
+    "negative_target": 0,
+    "positive_pairs": 2,
+    "seconds": 2.7
+   },
+   "unknown_voice": {
+    "chars": 14,
+    "factory_pairs": 0,
+    "n": 5,
+    "negative_target": 0,
+    "positive_pairs": 5,
+    "seconds": 6.84
+   }
+  },
+  "bank": 117,
+  "events": {
+   "all": {
+    "known_episodes": 48,
+    "known_groups": 28,
+    "n": 53,
+    "rows": 53,
+    "speaker_or_blocks": 33,
+    "words": 53
+   },
+   "kind/lexical": {
+    "known_episodes": 31,
+    "known_groups": 20,
+    "n": 34,
+    "rows": 34,
+    "speaker_or_blocks": 23,
+    "words": 34
+   },
+   "kind/phrase": {
+    "known_episodes": 17,
+    "known_groups": 13,
+    "n": 19,
+    "rows": 19,
+    "speaker_or_blocks": 15,
+    "words": 19
+   },
+   "length/2": {
+    "known_episodes": 23,
+    "known_groups": 16,
+    "n": 26,
+    "rows": 26,
+    "speaker_or_blocks": 19,
+    "words": 26
+   },
+   "length/3": {
+    "known_episodes": 12,
+    "known_groups": 11,
+    "n": 12,
+    "rows": 12,
+    "speaker_or_blocks": 11,
+    "words": 12
+   },
+   "length/4": {
+    "known_episodes": 12,
+    "known_groups": 12,
+    "n": 14,
+    "rows": 14,
+    "speaker_or_blocks": 14,
+    "words": 14
+   },
+   "length/5": {
+    "known_episodes": 1,
+    "known_groups": 1,
+    "n": 1,
+    "rows": 1,
+    "speaker_or_blocks": 1,
+    "words": 1
+   },
+   "listed_alternates_not_observed": {
+    "known_episodes": 2,
+    "known_groups": 2,
+    "n": 2,
+    "rows": 2,
+    "speaker_or_blocks": 2,
+    "words": 2
+   },
+   "no_fixed_contact": {
+    "known_episodes": 12,
+    "known_groups": 9,
+    "n": 13,
+    "rows": 13,
+    "speaker_or_blocks": 10,
+    "words": 13
+   },
+   "no_historical_panel": {
+    "known_episodes": 13,
+    "known_groups": 10,
+    "n": 14,
+    "rows": 14,
+    "speaker_or_blocks": 11,
+    "words": 14
+   },
+   "no_history": {
+    "known_episodes": 13,
+    "known_groups": 10,
+    "n": 14,
+    "rows": 14,
+    "speaker_or_blocks": 11,
+    "words": 14
+   },
+   "no_old_validation": {
+    "known_episodes": 30,
+    "known_groups": 19,
+    "n": 34,
+    "rows": 34,
+    "speaker_or_blocks": 23,
+    "words": 34
+   },
+   "no_prior_R08": {
+    "known_episodes": 48,
+    "known_groups": 28,
+    "n": 53,
+    "rows": 53,
+    "speaker_or_blocks": 33,
+    "words": 53
+   },
+   "nonmagic": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 5,
+    "rows": 5,
+    "speaker_or_blocks": 5,
+    "words": 5
+   },
+   "relation/playback": {
+    "known_episodes": 48,
+    "known_groups": 28,
+    "n": 53,
+    "rows": 53,
+    "speaker_or_blocks": 33,
+    "words": 53
+   },
+   "source/magic": {
+    "known_episodes": 48,
+    "known_groups": 28,
+    "n": 48,
+    "rows": 48,
+    "speaker_or_blocks": 28,
+    "words": 48
+   },
+   "source/scene": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 3,
+    "rows": 3,
+    "speaker_or_blocks": 3,
+    "words": 3
+   },
+   "source/ttrjs": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 2,
+    "rows": 2,
+    "speaker_or_blocks": 2,
+    "words": 2
+   }
+  },
+  "lengths": {
+   "2": 26,
+   "3": 12,
+   "4": 14,
+   "5": 1
+  },
+  "support": {
+   "held": 19,
+   "seen": 29,
+   "unverified": 5
+  },
+  "terms": 53,
+  "types": {
+   "lexical": 34,
+   "phrase": 19
+  }
+ },
+ "reserve": {
+  "areas": {
+   "all": {
+    "chars": 6001,
+    "factory_pairs": 0,
+    "n": 241,
+    "negative_target": 96,
+    "positive_pairs": 76,
+    "seconds": 1665.4054
+   },
+   "at_least_10s": {
+    "chars": 2374,
+    "factory_pairs": 0,
+    "n": 47,
+    "negative_target": 22,
+    "positive_pairs": 23,
+    "seconds": 703.74
+   },
+   "at_least_25s": {
+    "chars": 92,
+    "factory_pairs": 0,
+    "n": 1,
+    "negative_target": 0,
+    "positive_pairs": 1,
+    "seconds": 25.92
+   },
+   "bank_absent": {
+    "chars": 3606,
+    "factory_pairs": 0,
+    "n": 163,
+    "negative_target": 93,
+    "positive_pairs": 0,
+    "seconds": 1016.6819
+   },
+   "cohort/control": {
+    "chars": 1034,
+    "factory_pairs": 0,
+    "n": 70,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 281.6819
+   },
+   "cohort/novel": {
+    "chars": 2159,
+    "factory_pairs": 0,
+    "n": 66,
+    "negative_target": 0,
+    "positive_pairs": 66,
+    "seconds": 593.7
+   },
+   "cohort/shared_character": {
+    "chars": 2691,
+    "factory_pairs": 0,
+    "n": 96,
+    "negative_target": 96,
+    "positive_pairs": 0,
+    "seconds": 760.8
+   },
+   "cohort/unknown": {
+    "chars": 117,
+    "factory_pairs": 0,
+    "n": 9,
+    "negative_target": 0,
+    "positive_pairs": 10,
+    "seconds": 29.2234
+   },
+   "held_voice": {
+    "chars": 5505,
+    "factory_pairs": 0,
+    "n": 197,
+    "negative_target": 96,
+    "positive_pairs": 66,
+    "seconds": 1527.4082
+   },
+   "new_absent": {
+    "chars": 3725,
+    "factory_pairs": 0,
+    "n": 166,
+    "negative_target": 96,
+    "positive_pairs": 0,
+    "seconds": 1042.4819
+   },
+   "nonmagic": {
+    "chars": 496,
+    "factory_pairs": 0,
+    "n": 44,
+    "negative_target": 0,
+    "positive_pairs": 10,
+    "seconds": 137.9971
+   },
+   "positive": {
+    "chars": 2276,
+    "factory_pairs": 0,
+    "n": 75,
+    "negative_target": 0,
+    "positive_pairs": 76,
+    "seconds": 622.9234
+   },
+   "source/douyin": {
+    "chars": 59,
+    "factory_pairs": 0,
+    "n": 5,
+    "negative_target": 0,
+    "positive_pairs": 1,
+    "seconds": 11.165
+   },
+   "source/luyin": {
+    "chars": 67,
+    "factory_pairs": 0,
+    "n": 4,
+    "negative_target": 0,
+    "positive_pairs": 2,
+    "seconds": 22.62
+   },
+   "source/magic": {
+    "chars": 5505,
+    "factory_pairs": 0,
+    "n": 197,
+    "negative_target": 96,
+    "positive_pairs": 66,
+    "seconds": 1527.4082
+   },
+   "source/scene": {
+    "chars": 132,
+    "factory_pairs": 0,
+    "n": 14,
+    "negative_target": 0,
+    "positive_pairs": 0,
+    "seconds": 40.68
+   },
+   "source/ttrjs": {
+    "chars": 238,
+    "factory_pairs": 0,
+    "n": 21,
+    "negative_target": 0,
+    "positive_pairs": 7,
+    "seconds": 63.5321
+   },
+   "target_absent": {
+    "chars": 2691,
+    "factory_pairs": 0,
+    "n": 96,
+    "negative_target": 96,
+    "positive_pairs": 0,
+    "seconds": 760.8
+   },
+   "unknown_voice": {
+    "chars": 496,
+    "factory_pairs": 0,
+    "n": 44,
+    "negative_target": 0,
+    "positive_pairs": 10,
+    "seconds": 137.9971
+   }
+  },
+  "bank": 112,
+  "events": {
+   "all": {
+    "known_episodes": 66,
+    "known_groups": 20,
+    "n": 76,
+    "rows": 75,
+    "speaker_or_blocks": 29,
+    "words": 48
+   },
+   "all_banks_unseen": {
+    "known_episodes": 26,
+    "known_groups": 10,
+    "n": 26,
+    "rows": 26,
+    "speaker_or_blocks": 10,
+    "words": 20
+   },
+   "bank_unseen": {
+    "known_episodes": 66,
+    "known_groups": 20,
+    "n": 66,
+    "rows": 66,
+    "speaker_or_blocks": 20,
+    "words": 44
+   },
+   "bank_unseen_no_fixed_contact": {
+    "known_episodes": 16,
+    "known_groups": 10,
+    "n": 16,
+    "rows": 16,
+    "speaker_or_blocks": 10,
+    "words": 14
+   },
+   "bank_unseen_no_history": {
+    "known_episodes": 16,
+    "known_groups": 10,
+    "n": 16,
+    "rows": 16,
+    "speaker_or_blocks": 10,
+    "words": 14
+   },
+   "bank_unseen_type/daily": {
+    "known_episodes": 31,
+    "known_groups": 18,
+    "n": 31,
+    "rows": 31,
+    "speaker_or_blocks": 18,
+    "words": 23
+   },
+   "bank_unseen_type/other": {
+    "known_episodes": 35,
+    "known_groups": 16,
+    "n": 35,
+    "rows": 35,
+    "speaker_or_blocks": 16,
+    "words": 21
+   },
+   "different_held": {
+    "known_episodes": 66,
+    "known_groups": 20,
+    "n": 66,
+    "rows": 66,
+    "speaker_or_blocks": 20,
+    "words": 44
+   },
+   "different_held_double": {
+    "known_episodes": 60,
+    "known_groups": 20,
+    "n": 60,
+    "rows": 60,
+    "speaker_or_blocks": 20,
+    "words": 39
+   },
+   "different_held_no_fixed_contact": {
+    "known_episodes": 16,
+    "known_groups": 10,
+    "n": 16,
+    "rows": 16,
+    "speaker_or_blocks": 10,
+    "words": 14
+   },
+   "different_held_no_history": {
+    "known_episodes": 16,
+    "known_groups": 10,
+    "n": 16,
+    "rows": 16,
+    "speaker_or_blocks": 10,
+    "words": 14
+   },
+   "different_held_no_prior_R08": {
+    "known_episodes": 57,
+    "known_groups": 19,
+    "n": 57,
+    "rows": 57,
+    "speaker_or_blocks": 19,
+    "words": 40
+   },
+   "different_held_type/daily": {
+    "known_episodes": 31,
+    "known_groups": 18,
+    "n": 31,
+    "rows": 31,
+    "speaker_or_blocks": 18,
+    "words": 23
+   },
+   "different_held_type/other": {
+    "known_episodes": 35,
+    "known_groups": 16,
+    "n": 35,
+    "rows": 35,
+    "speaker_or_blocks": 16,
+    "words": 21
+   },
+   "kind/daily": {
+    "known_episodes": 31,
+    "known_groups": 18,
+    "n": 34,
+    "rows": 34,
+    "speaker_or_blocks": 21,
+    "words": 25
+   },
+   "kind/other": {
+    "known_episodes": 35,
+    "known_groups": 16,
+    "n": 42,
+    "rows": 42,
+    "speaker_or_blocks": 23,
+    "words": 23
+   },
+   "length/2": {
+    "known_episodes": 60,
+    "known_groups": 20,
+    "n": 69,
+    "rows": 68,
+    "speaker_or_blocks": 28,
+    "words": 43
+   },
+   "length/3": {
+    "known_episodes": 4,
+    "known_groups": 3,
+    "n": 5,
+    "rows": 5,
+    "speaker_or_blocks": 4,
+    "words": 3
+   },
+   "length/4": {
+    "known_episodes": 2,
+    "known_groups": 2,
+    "n": 2,
+    "rows": 2,
+    "speaker_or_blocks": 2,
+    "words": 2
+   },
+   "no_fixed_contact": {
+    "known_episodes": 16,
+    "known_groups": 10,
+    "n": 17,
+    "rows": 17,
+    "speaker_or_blocks": 11,
+    "words": 15
+   },
+   "no_historical_panel": {
+    "known_episodes": 16,
+    "known_groups": 10,
+    "n": 17,
+    "rows": 17,
+    "speaker_or_blocks": 11,
+    "words": 15
+   },
+   "no_history": {
+    "known_episodes": 16,
+    "known_groups": 10,
+    "n": 17,
+    "rows": 17,
+    "speaker_or_blocks": 11,
+    "words": 15
+   },
+   "no_old_validation": {
+    "known_episodes": 41,
+    "known_groups": 14,
+    "n": 45,
+    "rows": 44,
+    "speaker_or_blocks": 17,
+    "words": 31
+   },
+   "no_prior_R08": {
+    "known_episodes": 57,
+    "known_groups": 19,
+    "n": 66,
+    "rows": 65,
+    "speaker_or_blocks": 27,
+    "words": 44
+   },
+   "nonmagic": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 10,
+    "rows": 9,
+    "speaker_or_blocks": 9,
+    "words": 9
+   },
+   "relation/different": {
+    "known_episodes": 66,
+    "known_groups": 20,
+    "n": 66,
+    "rows": 66,
+    "speaker_or_blocks": 20,
+    "words": 44
+   },
+   "relation/unverified": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 10,
+    "rows": 9,
+    "speaker_or_blocks": 9,
+    "words": 9
+   },
+   "source/douyin": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 1,
+    "rows": 1,
+    "speaker_or_blocks": 1,
+    "words": 1
+   },
+   "source/luyin": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 2,
+    "rows": 2,
+    "speaker_or_blocks": 2,
+    "words": 2
+   },
+   "source/magic": {
+    "known_episodes": 66,
+    "known_groups": 20,
+    "n": 66,
+    "rows": 66,
+    "speaker_or_blocks": 20,
+    "words": 44
+   },
+   "source/ttrjs": {
+    "known_episodes": 0,
+    "known_groups": 0,
+    "n": 7,
+    "rows": 6,
+    "speaker_or_blocks": 6,
+    "words": 6
+   }
+  },
+  "lengths": {
+   "2": 43,
+   "3": 3,
+   "4": 2
+  },
+  "support": {
+   "seen": 48
+  },
+  "terms": 48,
+  "types": {
+   "daily": 25,
+   "other": 23
+  }
+ }
+}

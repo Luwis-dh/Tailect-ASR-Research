@@ -1,0 +1,144 @@
+{
+  "header": {
+    "team": [
+      "反证 · 只取消特定结尾的停止信号",
+      "听辨 · 标注可能少于实际口语，逐项核对",
+      "审查 · 保留所有稿件并按潜在偏差分层",
+      "本机听辨 · 127.0.0.1:6016/listen 可切换题组"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段。E0 开发集比 V5.1 少错 18 字，单列 12 条特定长度的稿件后反而多错 22 字。开发排序不稳定。"
+  },
+  "wait": [
+    "R03_Q03",
+    "R03_E0train",
+    "R03_T02check2"
+  ],
+  "stages": [
+    {
+      "job": "R03_E2train",
+      "run": "R03_E2",
+      "stage": 4,
+      "status": "运行",
+      "task": "R03 · E2 保留可疑残稿的每个字，取消停止监督",
+      "count": "1280 次更新，保留同样的 40960 个完整单元",
+      "issue": "只改 170 次结束符权重，其他训练曝光与 E0 完全一致",
+      "next": "检查自然稿件、真实重复与无声尾部是否被错误续写",
+      "cmd": [
+        "bash",
+        "r3_censored.sh"
+      ],
+      "scripts": [
+        "r3_censored.py",
+        "r3_censored.sh",
+        "r3_train.py",
+        "r3_pairs.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_censor_audit.py"
+      ],
+      "needs": [
+        "R03_E0train",
+        "R03_T02check2"
+      ],
+      "require": [
+        "runs/R03_E2/best_proxy.json",
+        "runs/R03_E2/latest.json",
+        "runs/R03_E2/config.json",
+        "runs/R03_E2/schedule.json",
+        "runs/R03_E2/boundary_last_session.json"
+      ],
+      "space": 10,
+      "updates": 1280
+    },
+    {
+      "job": "R03_E2dev",
+      "run": "R03_E2_dev_1280",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · E2 与 E0 在相同训练步数的自然录音解码",
+      "count": "487 条原始验证录音",
+      "issue": "训练前已登记可疑稿尾，仍保留所有录音",
+      "next": "独立检查非疑似来源的插入和删字",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_dev.py",
+        "R03_E2",
+        "--step",
+        "1280"
+      ],
+      "scripts": [
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_E2train"
+      ],
+      "require": [
+        "runs/R03_E2_dev_1280/summary.json"
+      ]
+    }
+  ],
+  "hashes": {
+    "r3_censored.py": "b280d636a393a0a0d5a3965667d1fd66d834d75ca2fd3a11ff183fc6fa2001cb",
+    "r3_censored.sh": "8879b350245d82fb73c8dfb2804c8d893f79de759292747cc92da444597ed5e4",
+    "r3_train.py": "aa98d4bb1be9165db89dac84f9ba9af7366dc9375cb0ece8d167e3955e7b9ef5",
+    "r3_pairs.py": "113b091e0376a64fedc5a8afb93d2e8b037e039abe4c3a433982872b8fa42846",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_censor_audit.py": "078ae9454ec32fac92e4ad7a6fe2b66e2044aa2f13522f0ffa8a63748a47b9f3",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

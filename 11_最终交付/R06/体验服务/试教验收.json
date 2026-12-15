@@ -1,0 +1,52 @@
+[
+  {
+    "id": "20261215_182135_5dd762c7",
+    "support_sha": "5786e60095467a3ae78a9a89b0f023d7d4602913ea6101a07eca80c81470580a",
+    "test_sha": "418d90b6bbc26ddea72f5aa5ce7894ff1cfb359fc3b935f8cb9bd7ac67f8f34c",
+    "reference": "帽子",
+    "context": false,
+    "same": true,
+    "mib": 4554,
+    "elapsed": 12.184
+  },
+  {
+    "id": "20261215_182749_11a94b4c",
+    "support_sha": "a699bbef7bde2ad8c09eaeb981ee7aa44fb2c84c96e25147df987f8b779941de",
+    "test_sha": "7af004feb2e142ee9fdb857235686b82f7e10dd3e908adb1f602035353da8851",
+    "reference": "姐姐",
+    "context": true,
+    "same": false,
+    "mib": 4005,
+    "elapsed": 9.49
+  },
+  {
+    "id": "20261215_182806_870e97f7",
+    "support_sha": "a699bbef7bde2ad8c09eaeb981ee7aa44fb2c84c96e25147df987f8b779941de",
+    "test_sha": "220a95c4cc5c5f22b0abdd951d65d995d6a9fcaaf0b748e20f809abb8cc18286",
+    "reference": "姐姐",
+    "context": true,
+    "same": false,
+    "mib": 3961,
+    "elapsed": 9.9
+  },
+  {
+    "id": "20261215_183132_a00eb452",
+    "support_sha": "5786e60095467a3ae78a9a89b0f023d7d4602913ea6101a07eca80c81470580a",
+    "test_sha": "418d90b6bbc26ddea72f5aa5ce7894ff1cfb359fc3b935f8cb9bd7ac67f8f34c",
+    "reference": "帽子",
+    "context": true,
+    "same": false,
+    "mib": 3953,
+    "elapsed": 9.228
+  },
+  {
+    "id": "20261215_183530_46f6dca0",
+    "support_sha": "5786e60095467a3ae78a9a89b0f023d7d4602913ea6101a07eca80c81470580a",
+    "test_sha": "7d8c5ce5965806a2be851ebf5186f1c6febbdd3f76a0fa05cf3a0f5ae3c6e5a0",
+    "reference": "帽子",
+    "context": true,
+    "same": false,
+    "mib": 3953,
+    "elapsed": 9.338
+  }
+]

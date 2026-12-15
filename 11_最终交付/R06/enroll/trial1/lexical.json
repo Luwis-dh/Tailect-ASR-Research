@@ -1,0 +1,308 @@
+{
+  "label": "lexical",
+  "before_seconds": 0.45,
+  "after_seconds": 0.433,
+  "positive": [
+    {
+      "id": 82597,
+      "variant": "file",
+      "expected": "不认识",
+      "before": "不认识",
+      "after": "不认识",
+      "gate": [
+        0.2729,
+        0.0,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 82597,
+      "variant": "source",
+      "expected": "不认识",
+      "before": "[不确定]国学",
+      "after": "不认识",
+      "gate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "correct_before": false,
+      "correct_after": true
+    },
+    {
+      "id": 82597,
+      "variant": "speed80",
+      "expected": "不认识",
+      "before": "博学。",
+      "after": "不认识",
+      "gate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "correct_before": false,
+      "correct_after": true
+    },
+    {
+      "id": 82597,
+      "variant": "speed90",
+      "expected": "不认识",
+      "before": "[不确定]国师",
+      "after": "不认识",
+      "gate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "correct_before": false,
+      "correct_after": true
+    },
+    {
+      "id": 82597,
+      "variant": "speed110",
+      "expected": "不认识",
+      "before": "不认识",
+      "after": "不认识",
+      "gate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 82597,
+      "variant": "speed120",
+      "expected": "不认识",
+      "before": "不认识",
+      "after": "不认识",
+      "gate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 93063,
+      "variant": "file",
+      "expected": "肚子疼",
+      "before": "肚子疼",
+      "after": "肚子疼",
+      "gate": [
+        0.0,
+        0.062,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 93063,
+      "variant": "source",
+      "expected": "肚子疼",
+      "before": "肚子疼",
+      "after": "肚子疼",
+      "gate": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 93063,
+      "variant": "speed80",
+      "expected": "肚子疼",
+      "before": "肚子疼。",
+      "after": "肚子疼",
+      "gate": [
+        0.0,
+        0.7508,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 93063,
+      "variant": "speed90",
+      "expected": "肚子疼",
+      "before": "肚子疼",
+      "after": "肚子疼",
+      "gate": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 93063,
+      "variant": "speed110",
+      "expected": "肚子疼",
+      "before": "肚子疼",
+      "after": "肚子疼",
+      "gate": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 93063,
+      "variant": "speed120",
+      "expected": "肚子疼",
+      "before": "肚子疼。",
+      "after": "肚子疼",
+      "gate": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 93063,
+      "variant": "second",
+      "expected": "肚子疼",
+      "before": "肚子疼。",
+      "after": "肚子疼。",
+      "gate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 98279,
+      "variant": "file",
+      "expected": "拉肚子",
+      "before": "拉肚子",
+      "after": "拉肚子",
+      "gate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 98279,
+      "variant": "source",
+      "expected": "拉肚子",
+      "before": "拉肚子",
+      "after": "拉肚子",
+      "gate": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 98279,
+      "variant": "speed80",
+      "expected": "拉肚子",
+      "before": "拉肚子",
+      "after": "拉肚子",
+      "gate": [
+        0.0,
+        0.0,
+        0.4528
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 98279,
+      "variant": "speed90",
+      "expected": "拉肚子",
+      "before": "拉肚子",
+      "after": "拉肚子",
+      "gate": [
+        0.0,
+        0.0,
+        0.8853
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 98279,
+      "variant": "speed110",
+      "expected": "拉肚子",
+      "before": "拉肚子",
+      "after": "拉肚子",
+      "gate": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 98279,
+      "variant": "speed120",
+      "expected": "拉肚子",
+      "before": "拉肚子",
+      "after": "拉肚子",
+      "gate": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "correct_before": true,
+      "correct_after": true
+    },
+    {
+      "id": 98279,
+      "variant": "second",
+      "expected": "拉肚子",
+      "before": "哪条路？",
+      "after": "哪条路？",
+      "gate": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "correct_before": false,
+      "correct_after": false
+    }
+  ],
+  "rollback_checked": 16,
+  "file": [
+    3,
+    3,
+    3
+  ],
+  "source": [
+    2,
+    3,
+    3
+  ],
+  "speed": [
+    10,
+    12,
+    12
+  ],
+  "second": [
+    1,
+    1,
+    2
+  ]
+}

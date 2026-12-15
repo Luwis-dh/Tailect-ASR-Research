@@ -1,0 +1,65 @@
+{
+ "columns": [
+  "info",
+  "meas",
+  "width",
+  "head",
+  "center",
+  "taps"
+ ],
+ "cos_mean": 0.9999914988875389,
+ "cos_min": 0.9999901056289673,
+ "cuts": {
+  "0": {
+   "aligned": 235,
+   "both": 153,
+   "manuscript": 297,
+   "matched": 228,
+   "voiced": 187
+  },
+  "1": {
+   "aligned": 124,
+   "both": 102,
+   "manuscript": 167,
+   "matched": 122,
+   "voiced": 118
+  },
+  "2": {
+   "aligned": 299,
+   "both": 203,
+   "manuscript": 362,
+   "matched": 296,
+   "voiced": 245
+  },
+  "3": {
+   "aligned": 26,
+   "both": 19,
+   "manuscript": 48,
+   "matched": 24,
+   "voiced": 21
+  },
+  "4": {
+   "aligned": 359,
+   "both": 252,
+   "manuscript": 517,
+   "matched": 342,
+   "voiced": 309
+  }
+ },
+ "file": "c2054d3c580442464feb9f583c1103c015387953d113f4b34ad172da111c20fa",
+ "head": "9c73aee85c6b44f42085162a7f02aa62cdf788f470ff1955ba060b6146b381dc",
+ "j": 78,
+ "n": 1043,
+ "people": 93,
+ "pre": "01c67193170490947f3dd73295838f7c20647e50a2731b25784e20bbf125c392",
+ "primary": "0bd34b38b7a22a9724d43f3279a258cfa0ba6730aec6b96ec2032b04e174577a",
+ "script": {
+  "cache8.py": "7cfb7a55f1acb3ee4c776ffd7a9c53eaa7f57e569f03dc9a4c302beabf6628b8",
+  "inventory8.py": "fe1e1ce1592522c422109edf15c2143e814604c627fa7418455c3d629b5e00e4",
+  "listener8.py": "241fc495370220b82ace4a467f94a4aaf1ac2f6f50429ba0f3fcbd01b7117277",
+  "pairs8.py": "ceae5af5ad89f3cbad2dc1ddf3603c6cf65fdfce1d523c66273a8ea6e3331f03",
+  "tones8.py": "581bfbe38f1e3b1f504ff5b325dd17fa86205bd0493d6aa9d88d4801e9212877"
+ },
+ "seed": 803210,
+ "trials": 40
+}

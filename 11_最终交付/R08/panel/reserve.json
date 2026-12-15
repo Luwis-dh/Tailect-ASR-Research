@@ -1,0 +1,46 @@
+{
+ "blocks": 39,
+ "chars": 6001,
+ "cohorts": {
+  "control": 70,
+  "novel": 66,
+  "shared_character": 96,
+  "unknown": 9
+ },
+ "cross_panel": {
+  "cut": 2
+ },
+ "events": 76,
+ "factory_events": 0,
+ "files": {
+  "reserve.gold.jsonl": "2e5b7038dfc349cfcbb7c2bf371a9f60d29b8ec9d6533d1a56b0360cf9811293",
+  "reserve.inputs.jsonl": "0fa8ff79b62af5e931e838b77397bf58949d36cf0918e8ab3df16328df5b241e"
+ },
+ "groups": 30,
+ "max_seconds": 25.92,
+ "minutes": 27.7568,
+ "n": 241,
+ "novel": 197,
+ "part": "reserve",
+ "positive_row_count": 75,
+ "refbank": "reserve",
+ "relations": {
+  "different": 66,
+  "unverified": 10
+ },
+ "seen": 0,
+ "signals": {
+  "block": 44,
+  "known": 197
+ },
+ "sources": {
+  "douyin": 5,
+  "luyin": 4,
+  "magic": 197,
+  "scene": 14,
+  "ttrjs": 21
+ },
+ "targetN": 96,
+ "types": 48,
+ "words": 48
+}

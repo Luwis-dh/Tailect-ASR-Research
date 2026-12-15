@@ -1,0 +1,15 @@
+{
+  "script": "73b9dcebdf9df236f41bfe4470d2a0dca640e5d1dc5028d4bc84bea407e2de30",
+  "frozen": "e3a9b547adb797f4a17f8a4cdda2fef49d4d0a95cdeebc3125c555f871faea7d",
+  "hashes": {
+    "ancestry.py": "adf176249b110276dcdddcd229b415347aded33f912306b66e1b21a00046c5ca",
+    "ancestry.json": "d432e908b13e834aefb06eb095745c0a42919b77ea43d8c3a484a1a32a388a2f",
+    "check_templates.py": "df2da0c5c2eec9078b8fae539deab899c46eb0a09312fd376b5437c4aefbfb2e",
+    "reference_frames.json": "c9d83e845ca0b5855455aaa91ac66c7d9c1df3b63e6bc4d0c40130c6f4523986",
+    "语保逐条证据.csv": "67bd5d8b5a18550154ed08ca75c12f1496f1c09fb416ebb8efebec0074b6beb0",
+    "scores.json.gz": "9ca83dc4745d38faa6c03ed98957fec7e77a9c1ed1c88c29d64bc163154dea12",
+    "score_ledger.py": "acb6d85a63bef7c5accbd1058aae0e4b427c4353e14ab970f629efcaed360056",
+    "冻结版逐条增补.csv": "ca7b20277525e1df896958436294c9808a416c559dbb89038be4d428e6a40898",
+    "冻结版分组.csv": "c69d905375f3b829574dbe486a6a47e5b0393ef9674adf1fc6e99ebe0ca88278"
+  }
+}

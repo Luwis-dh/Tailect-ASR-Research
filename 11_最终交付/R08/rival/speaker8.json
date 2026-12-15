@@ -1,0 +1,14 @@
+{
+ "associations": 300,
+ "conditions": {
+  "different": 31605,
+  "same": 774,
+  "unknown": 57
+ },
+ "directories": 301,
+ "known_groups": 93,
+ "mapping": "e1053cf65e7543f612058f1042cff4724021f5b7b8d14bdc67182cb46ecc9894",
+ "script": "e0ae72ae5112dd87091a2e50e91dd9eb77e1399535e81cc601dd937a93b13b27",
+ "source": "39789265feb83ecd00ee5f4801d2feb3df71cceebf4443015e995e963fcda903",
+ "total_pairs": 32436
+}

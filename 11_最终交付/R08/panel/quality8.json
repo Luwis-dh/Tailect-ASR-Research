@@ -1,0 +1,721 @@
+{
+ "core": {
+  "active": 703,
+  "active_characters": 15766,
+  "active_events": {
+   "all": {
+    "pairs": 180,
+    "rows": 180,
+    "terms": 53
+   },
+   "all_banks_unseen": {
+    "pairs": 44,
+    "rows": 44,
+    "terms": 24
+   },
+   "bank_unseen": {
+    "pairs": 44,
+    "rows": 44,
+    "terms": 24
+   },
+   "bank_unseen_no_fixed_contact": {
+    "pairs": 5,
+    "rows": 5,
+    "terms": 3
+   },
+   "bank_unseen_no_history": {
+    "pairs": 7,
+    "rows": 7,
+    "terms": 4
+   },
+   "bank_unseen_type/lexical": {
+    "pairs": 29,
+    "rows": 29,
+    "terms": 15
+   },
+   "bank_unseen_type/phrase": {
+    "pairs": 15,
+    "rows": 15,
+    "terms": 9
+   },
+   "changed_seen_voice": {
+    "pairs": 59,
+    "rows": 59,
+    "terms": 31
+   },
+   "different_held": {
+    "pairs": 82,
+    "rows": 82,
+    "terms": 45
+   },
+   "different_held_double": {
+    "pairs": 41,
+    "rows": 41,
+    "terms": 21
+   },
+   "different_held_no_fixed_contact": {
+    "pairs": 13,
+    "rows": 13,
+    "terms": 10
+   },
+   "different_held_no_history": {
+    "pairs": 15,
+    "rows": 15,
+    "terms": 11
+   },
+   "different_held_no_prior_R08": {
+    "pairs": 82,
+    "rows": 82,
+    "terms": 45
+   },
+   "different_held_type/lexical": {
+    "pairs": 54,
+    "rows": 54,
+    "terms": 28
+   },
+   "different_held_type/phrase": {
+    "pairs": 28,
+    "rows": 28,
+    "terms": 17
+   },
+   "kind/lexical": {
+    "pairs": 126,
+    "rows": 126,
+    "terms": 34
+   },
+   "kind/phrase": {
+    "pairs": 54,
+    "rows": 54,
+    "terms": 19
+   },
+   "length/2": {
+    "pairs": 99,
+    "rows": 99,
+    "terms": 26
+   },
+   "length/3": {
+    "pairs": 45,
+    "rows": 45,
+    "terms": 12
+   },
+   "length/4": {
+    "pairs": 35,
+    "rows": 35,
+    "terms": 14
+   },
+   "length/5": {
+    "pairs": 1,
+    "rows": 1,
+    "terms": 1
+   },
+   "listed_alternates_not_observed": {
+    "pairs": 6,
+    "rows": 6,
+    "terms": 2
+   },
+   "no_fixed_contact": {
+    "pairs": 28,
+    "rows": 28,
+    "terms": 13
+   },
+   "no_historical_panel": {
+    "pairs": 31,
+    "rows": 31,
+    "terms": 14
+   },
+   "no_history": {
+    "pairs": 31,
+    "rows": 31,
+    "terms": 14
+   },
+   "no_old_validation": {
+    "pairs": 98,
+    "rows": 98,
+    "terms": 34
+   },
+   "no_prior_R08": {
+    "pairs": 180,
+    "rows": 180,
+    "terms": 53
+   },
+   "nonmagic": {
+    "pairs": 4,
+    "rows": 4,
+    "terms": 4
+   },
+   "relation/different": {
+    "pairs": 141,
+    "rows": 141,
+    "terms": 47
+   },
+   "relation/same_id": {
+    "pairs": 24,
+    "rows": 24,
+    "terms": 12
+   },
+   "relation/unverified": {
+    "pairs": 15,
+    "rows": 15,
+    "terms": 9
+   },
+   "source/douyin": {
+    "pairs": 1,
+    "rows": 1,
+    "terms": 1
+   },
+   "source/magic": {
+    "pairs": 176,
+    "rows": 176,
+    "terms": 52
+   },
+   "source/scene": {
+    "pairs": 1,
+    "rows": 1,
+    "terms": 1
+   },
+   "source/ttrjs": {
+    "pairs": 2,
+    "rows": 2,
+    "terms": 2
+   }
+  },
+  "active_factory": 6,
+  "active_seconds": 4380.809063,
+  "near_silent": 4,
+  "no_span": 4,
+  "quiet_cohorts": {
+   "control": 2,
+   "novel": 2
+  },
+  "quiet_factory": 0,
+  "quiet_new": 2,
+  "quiet_targets": 0,
+  "rows": 707,
+  "std_under_001": 6
+ },
+ "cut": {
+  "active": 569,
+  "active_characters": 14306,
+  "active_events": {
+   "all": {
+    "pairs": 140,
+    "rows": 140,
+    "terms": 96
+   },
+   "all_banks_unseen": {
+    "pairs": 52,
+    "rows": 52,
+    "terms": 43
+   },
+   "bank_unseen": {
+    "pairs": 118,
+    "rows": 118,
+    "terms": 87
+   },
+   "bank_unseen_no_fixed_contact": {
+    "pairs": 31,
+    "rows": 31,
+    "terms": 29
+   },
+   "bank_unseen_no_history": {
+    "pairs": 31,
+    "rows": 31,
+    "terms": 29
+   },
+   "bank_unseen_type/daily": {
+    "pairs": 56,
+    "rows": 56,
+    "terms": 45
+   },
+   "bank_unseen_type/other": {
+    "pairs": 62,
+    "rows": 62,
+    "terms": 42
+   },
+   "different_held": {
+    "pairs": 118,
+    "rows": 118,
+    "terms": 87
+   },
+   "different_held_double": {
+    "pairs": 109,
+    "rows": 109,
+    "terms": 78
+   },
+   "different_held_no_fixed_contact": {
+    "pairs": 31,
+    "rows": 31,
+    "terms": 29
+   },
+   "different_held_no_history": {
+    "pairs": 31,
+    "rows": 31,
+    "terms": 29
+   },
+   "different_held_no_prior_R08": {
+    "pairs": 106,
+    "rows": 106,
+    "terms": 81
+   },
+   "different_held_type/daily": {
+    "pairs": 56,
+    "rows": 56,
+    "terms": 45
+   },
+   "different_held_type/other": {
+    "pairs": 62,
+    "rows": 62,
+    "terms": 42
+   },
+   "kind/daily": {
+    "pairs": 63,
+    "rows": 63,
+    "terms": 49
+   },
+   "kind/other": {
+    "pairs": 77,
+    "rows": 77,
+    "terms": 47
+   },
+   "length/2": {
+    "pairs": 130,
+    "rows": 130,
+    "terms": 86
+   },
+   "length/3": {
+    "pairs": 6,
+    "rows": 6,
+    "terms": 6
+   },
+   "length/4": {
+    "pairs": 4,
+    "rows": 4,
+    "terms": 4
+   },
+   "no_fixed_contact": {
+    "pairs": 32,
+    "rows": 32,
+    "terms": 30
+   },
+   "no_historical_panel": {
+    "pairs": 32,
+    "rows": 32,
+    "terms": 30
+   },
+   "no_history": {
+    "pairs": 32,
+    "rows": 32,
+    "terms": 30
+   },
+   "no_old_validation": {
+    "pairs": 87,
+    "rows": 87,
+    "terms": 67
+   },
+   "no_prior_R08": {
+    "pairs": 124,
+    "rows": 124,
+    "terms": 89
+   },
+   "nonmagic": {
+    "pairs": 22,
+    "rows": 22,
+    "terms": 20
+   },
+   "relation/different": {
+    "pairs": 118,
+    "rows": 118,
+    "terms": 87
+   },
+   "relation/unverified": {
+    "pairs": 22,
+    "rows": 22,
+    "terms": 20
+   },
+   "source/douyin": {
+    "pairs": 2,
+    "rows": 2,
+    "terms": 2
+   },
+   "source/luyin": {
+    "pairs": 3,
+    "rows": 3,
+    "terms": 3
+   },
+   "source/magic": {
+    "pairs": 118,
+    "rows": 118,
+    "terms": 87
+   },
+   "source/scene": {
+    "pairs": 4,
+    "rows": 4,
+    "terms": 4
+   },
+   "source/ttrjs": {
+    "pairs": 13,
+    "rows": 13,
+    "terms": 11
+   }
+  },
+  "active_factory": 0,
+  "active_seconds": 4007.155188,
+  "near_silent": 0,
+  "no_span": 0,
+  "quiet_cohorts": {},
+  "quiet_factory": 0,
+  "quiet_new": 0,
+  "quiet_targets": 0,
+  "rows": 569,
+  "std_under_001": 2
+ },
+ "general": {
+  "active": 514,
+  "active_characters": 9401,
+  "active_events": {},
+  "active_factory": 0,
+  "active_seconds": 2712.036875,
+  "near_silent": 2,
+  "no_span": 2,
+  "quiet_cohorts": {
+   "number": 1,
+   "random": 1
+  },
+  "quiet_factory": 0,
+  "quiet_new": 0,
+  "quiet_targets": 0,
+  "rows": 516,
+  "std_under_001": 3
+ },
+ "phone": {
+  "active": 196,
+  "active_characters": 8383,
+  "active_events": {
+   "all": {
+    "pairs": 10,
+    "rows": 10,
+    "terms": 5
+   },
+   "kind/phrase": {
+    "pairs": 8,
+    "rows": 8,
+    "terms": 4
+   },
+   "length/3": {
+    "pairs": 6,
+    "rows": 6,
+    "terms": 4
+   },
+   "no_prior_R08": {
+    "pairs": 10,
+    "rows": 10,
+    "terms": 5
+   },
+   "nonmagic": {
+    "pairs": 10,
+    "rows": 10,
+    "terms": 5
+   },
+   "relation/unverified": {
+    "pairs": 10,
+    "rows": 10,
+    "terms": 5
+   },
+   "source/110_audio": {
+    "pairs": 5,
+    "rows": 5,
+    "terms": 2
+   },
+   "source/audio/110_audio": {
+    "pairs": 5,
+    "rows": 5,
+    "terms": 3
+   }
+  },
+  "active_factory": 92,
+  "active_seconds": 3028.538875,
+  "near_silent": 0,
+  "no_span": 0,
+  "rows": 196,
+  "std_under_001": 0
+ },
+ "playback": {
+  "active": 53,
+  "active_characters": 149,
+  "active_events": {
+   "all": {
+    "pairs": 53,
+    "rows": 53,
+    "terms": 53
+   },
+   "kind/lexical": {
+    "pairs": 34,
+    "rows": 34,
+    "terms": 34
+   },
+   "kind/phrase": {
+    "pairs": 19,
+    "rows": 19,
+    "terms": 19
+   },
+   "length/2": {
+    "pairs": 26,
+    "rows": 26,
+    "terms": 26
+   },
+   "length/3": {
+    "pairs": 12,
+    "rows": 12,
+    "terms": 12
+   },
+   "length/4": {
+    "pairs": 14,
+    "rows": 14,
+    "terms": 14
+   },
+   "length/5": {
+    "pairs": 1,
+    "rows": 1,
+    "terms": 1
+   },
+   "listed_alternates_not_observed": {
+    "pairs": 2,
+    "rows": 2,
+    "terms": 2
+   },
+   "no_fixed_contact": {
+    "pairs": 13,
+    "rows": 13,
+    "terms": 13
+   },
+   "no_historical_panel": {
+    "pairs": 14,
+    "rows": 14,
+    "terms": 14
+   },
+   "no_history": {
+    "pairs": 14,
+    "rows": 14,
+    "terms": 14
+   },
+   "no_old_validation": {
+    "pairs": 34,
+    "rows": 34,
+    "terms": 34
+   },
+   "no_prior_R08": {
+    "pairs": 53,
+    "rows": 53,
+    "terms": 53
+   },
+   "nonmagic": {
+    "pairs": 5,
+    "rows": 5,
+    "terms": 5
+   },
+   "relation/playback": {
+    "pairs": 53,
+    "rows": 53,
+    "terms": 53
+   },
+   "source/magic": {
+    "pairs": 48,
+    "rows": 48,
+    "terms": 48
+   },
+   "source/scene": {
+    "pairs": 3,
+    "rows": 3,
+    "terms": 3
+   },
+   "source/ttrjs": {
+    "pairs": 2,
+    "rows": 2,
+    "terms": 2
+   }
+  },
+  "active_factory": 0,
+  "active_seconds": 74.712187,
+  "near_silent": 0,
+  "no_span": 0,
+  "quiet_cohorts": {},
+  "quiet_factory": 0,
+  "quiet_new": 0,
+  "quiet_targets": 0,
+  "rows": 53,
+  "std_under_001": 0
+ },
+ "reserve": {
+  "active": 240,
+  "active_characters": 5996,
+  "active_events": {
+   "all": {
+    "pairs": 76,
+    "rows": 75,
+    "terms": 48
+   },
+   "all_banks_unseen": {
+    "pairs": 26,
+    "rows": 26,
+    "terms": 20
+   },
+   "bank_unseen": {
+    "pairs": 66,
+    "rows": 66,
+    "terms": 44
+   },
+   "bank_unseen_no_fixed_contact": {
+    "pairs": 16,
+    "rows": 16,
+    "terms": 14
+   },
+   "bank_unseen_no_history": {
+    "pairs": 16,
+    "rows": 16,
+    "terms": 14
+   },
+   "bank_unseen_type/daily": {
+    "pairs": 31,
+    "rows": 31,
+    "terms": 23
+   },
+   "bank_unseen_type/other": {
+    "pairs": 35,
+    "rows": 35,
+    "terms": 21
+   },
+   "different_held": {
+    "pairs": 66,
+    "rows": 66,
+    "terms": 44
+   },
+   "different_held_double": {
+    "pairs": 60,
+    "rows": 60,
+    "terms": 39
+   },
+   "different_held_no_fixed_contact": {
+    "pairs": 16,
+    "rows": 16,
+    "terms": 14
+   },
+   "different_held_no_history": {
+    "pairs": 16,
+    "rows": 16,
+    "terms": 14
+   },
+   "different_held_no_prior_R08": {
+    "pairs": 57,
+    "rows": 57,
+    "terms": 40
+   },
+   "different_held_type/daily": {
+    "pairs": 31,
+    "rows": 31,
+    "terms": 23
+   },
+   "different_held_type/other": {
+    "pairs": 35,
+    "rows": 35,
+    "terms": 21
+   },
+   "kind/daily": {
+    "pairs": 34,
+    "rows": 34,
+    "terms": 25
+   },
+   "kind/other": {
+    "pairs": 42,
+    "rows": 42,
+    "terms": 23
+   },
+   "length/2": {
+    "pairs": 69,
+    "rows": 68,
+    "terms": 43
+   },
+   "length/3": {
+    "pairs": 5,
+    "rows": 5,
+    "terms": 3
+   },
+   "length/4": {
+    "pairs": 2,
+    "rows": 2,
+    "terms": 2
+   },
+   "no_fixed_contact": {
+    "pairs": 17,
+    "rows": 17,
+    "terms": 15
+   },
+   "no_historical_panel": {
+    "pairs": 17,
+    "rows": 17,
+    "terms": 15
+   },
+   "no_history": {
+    "pairs": 17,
+    "rows": 17,
+    "terms": 15
+   },
+   "no_old_validation": {
+    "pairs": 45,
+    "rows": 44,
+    "terms": 31
+   },
+   "no_prior_R08": {
+    "pairs": 66,
+    "rows": 65,
+    "terms": 44
+   },
+   "nonmagic": {
+    "pairs": 10,
+    "rows": 9,
+    "terms": 9
+   },
+   "relation/different": {
+    "pairs": 66,
+    "rows": 66,
+    "terms": 44
+   },
+   "relation/unverified": {
+    "pairs": 10,
+    "rows": 9,
+    "terms": 9
+   },
+   "source/douyin": {
+    "pairs": 1,
+    "rows": 1,
+    "terms": 1
+   },
+   "source/luyin": {
+    "pairs": 2,
+    "rows": 2,
+    "terms": 2
+   },
+   "source/magic": {
+    "pairs": 66,
+    "rows": 66,
+    "terms": 44
+   },
+   "source/ttrjs": {
+    "pairs": 7,
+    "rows": 6,
+    "terms": 6
+   }
+  },
+  "active_factory": 0,
+  "active_seconds": 1664.025375,
+  "near_silent": 1,
+  "no_span": 1,
+  "quiet_cohorts": {
+   "shared_character": 1
+  },
+  "quiet_factory": 0,
+  "quiet_new": 0,
+  "quiet_targets": 1,
+  "rows": 241,
+  "std_under_001": 1
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "allowed.ids": "b7bcdbaff3a6523aaee7f80a6f154b5aadc45dc69babf8aca94aaa7794fc5206",
+  "banned.txt": "2835dc5fc5dac4c335b473987b6abb753a703e5e3ef6595fd0e240b4753dbdba",
+  "create.py": "c8aaf1f7f837805f56b999d49ea7ec545b333fbaea889988273ec743862bcac6",
+  "dev.gold.jsonl": "c4e1544ba4a4d3625eb437c449fe26319664440e28e3a9157dfd21f26b09f3b5",
+  "dev.inputs.jsonl": "50a3f7604f9e4b988af546f7348f8a98181bc375d822f44632b91ce93bca90fd",
+  "dev.queries.jsonl": "4225bc6217645fb09386f2255458be2ae4b5ed8c947bcddf10fa5ddd05b1d203",
+  "held.ids": "46cc2913269635c3b238aa36bc91199a8e69a22e064e5a957332dfdba57504e9",
+  "lock.gold.jsonl": "e65425401d216e388152c0ea94aa8081d84f922ad62bc478a0a9c8f1daccede2",
+  "lock.inputs.jsonl": "5e0adb62a67a8f9c88bd246941b5089d896e2cd86577d80ad44a88059096229e",
+  "lock.queries.jsonl": "a4ffa05cfdf6c7d980e1a7411e38f8e4b4a3e49343999c2cad961459dc6cc7fb",
+  "summary.json": "02e5f733539d2abcebbb4340f68cff322f3745a896482a868afc4a04d8f07df3"
+}

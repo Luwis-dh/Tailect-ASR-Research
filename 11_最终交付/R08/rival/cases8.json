@@ -1,0 +1,63 @@
+{
+  "zip_sha256": "4272df53a088a028693385e00457bfc2c066cff5dd97a4dba82582b09219462a",
+  "source": "R07/panel/cold",
+  "license": "authorized private review only",
+  "items": [
+    {
+      "file": "Pomelo1.wav",
+      "id": "ucda6fd2ec91bd03f071c",
+      "origin": "train-90540",
+      "source": "magic",
+      "voice_group": "528ca19f0a63dffd",
+      "seen_learn": false,
+      "sha256": "cbf110b626dc9c9cdfe594a97e7284c0063f52f50e4cb8c984e0d323d455cbbd",
+      "pcm": "95c8f529439bb090d78f4ae7660ec44757dd7249763ef0f23fb38369eb38e95e",
+      "sec": 5.1
+    },
+    {
+      "file": "Pomelo2.wav",
+      "id": "ub310074300b65c012a42",
+      "origin": "train-105884",
+      "source": "magic",
+      "voice_group": "528ca19f0a63dffd",
+      "seen_learn": false,
+      "sha256": "a85d8f6ac0680fa7438d8d69892216aa7b86dfae99331278431111c5e06095e7",
+      "pcm": "9a7231ab8cfe653f4bcc176531875b25897d20d0028d882dbb4cccbb9ae43a6c",
+      "sec": 7.02
+    },
+    {
+      "file": "Pomelo3.wav",
+      "id": "ub8e236263fd1f3506160",
+      "origin": "train-2712",
+      "source": "magic",
+      "voice_group": "528ca19f0a63dffd",
+      "seen_learn": false,
+      "sha256": "56712449658aee7cf736620ab5387f1c6b4850d1f72f72724dd6716afec2b264",
+      "pcm": "ccb260ef6c2313816987913094e3415c3a45a8d1804081d6ab91bc1ba70da9bc",
+      "sec": 3.42
+    },
+    {
+      "file": "Pomelo4.wav",
+      "id": "u33bc5a41cddb00d2da56",
+      "origin": "train-64714",
+      "source": "magic",
+      "voice_group": "edd4d082ebfe4737",
+      "seen_learn": true,
+      "sha256": "cb713b50b9d4b8e51f8bf3e99bd898343cf7ce7b561a5df7fb57c4d6e0e42a8e",
+      "pcm": "d0bd5c39e26f40868f073e28be5e3d433ea0ea8ed14a7a241b91e2f5ffd23500",
+      "sec": 3.0
+    },
+    {
+      "file": "Oil1.wav",
+      "id": "uf0b91852e2fbdb927273",
+      "origin": "train-123383",
+      "source": "magic",
+      "voice_group": "9329f16f711b36d7",
+      "seen_learn": false,
+      "sha256": "e6835e2cf288ce72d44b32a7e26d5eae6973eedf0e72a96f2c2f4e7445ef48ad",
+      "pcm": "61db86bea0413a991ff3a1c615abf3586a5645c635d1a131ba8731922eef4325",
+      "sec": 12.24
+    }
+  ],
+  "total_sec": 30.78
+}

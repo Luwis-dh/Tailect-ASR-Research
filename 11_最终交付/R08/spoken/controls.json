@@ -1,0 +1,27 @@
+{
+ "controls": {
+  "copy_bank": {
+   "blank": 0,
+   "old_hit": 11,
+   "rows": 451,
+   "spike": 451,
+   "unsupported": 52748
+  },
+  "empty": {
+   "blank": 451,
+   "old_hit": 0,
+   "rows": 451,
+   "spike": 0,
+   "unsupported": 0
+  },
+  "reference": {
+   "blank": 0,
+   "old_hit": 11,
+   "rows": 451,
+   "spike": 0,
+   "unsupported": 0
+  }
+ },
+ "malformed_rejected": 4,
+ "no_asr": true
+}

@@ -1,0 +1,22 @@
+{
+  "schedule": "7fc6b6adc1afc67de776581135b9868421cc843c763364977c017275628a06e7",
+  "single": 125609,
+  "dev": {
+    "n": 585,
+    "single_seen": 585,
+    "single_100_0": 376,
+    "composed": 28
+  },
+  "lock": {
+    "n": 628,
+    "single_seen": 628,
+    "single_100_0": 394,
+    "composed": 22
+  },
+  "general": {
+    "n": 600,
+    "single_seen": 0,
+    "single_100_0": 0,
+    "composed": 0
+  }
+}

@@ -1,0 +1,149 @@
+{
+ "time": "2026-12-16 01:24:55 +0800",
+ "section": "focusMain1",
+ "waiting": {
+  "sslBuild1": {
+   "spec": [
+    "bash",
+    "R08/core/sslchain8.sh",
+    "full"
+   ],
+   "waiting": 221807
+  },
+  "diversity1": {
+   "spec": [
+    "bash",
+    "R08/diversity/run8.sh"
+   ],
+   "waiting": 221425
+  },
+  "smokeCold1": {
+   "spec": [
+    "bash",
+    "R08/core/smoke8.sh",
+    "R08/core/pilot8.json",
+    "wiring01",
+    "V51",
+    "R06",
+    "R07",
+    "F1",
+    "Clean",
+    "Memory",
+    "NameWrong",
+    "Name"
+   ],
+   "waiting": 230505
+  },
+  "sonarHead1": {
+   "spec": [
+    "R08/core/sonar8.py",
+    "devHead",
+    "soundTide,soundRange"
+   ],
+   "waiting": 220456
+  },
+  "flowHigh1": {
+   "spec": [
+    "R08/core/flowcheck8.py",
+    "R08/core/testheavy8.json"
+   ],
+   "waiting": 220554
+  },
+  "anchorFrame1": {
+   "spec": [
+    "R08/core/frametrial8.py"
+   ],
+   "waiting": 221537
+  },
+  "largeOne1": {
+   "spec": [
+    "R08/core/large8.py",
+    "1"
+   ],
+   "waiting": 223461
+  },
+  "trainOrder1": {
+   "spec": [
+    "R08/core/trainorder8.py",
+    "orderGrid",
+    "joined"
+   ],
+   "waiting": 224677
+  },
+  "readerC1": {
+   "spec": [
+    "R08/core/contextbank8.py",
+    "cuda",
+    "4096",
+    "8192"
+   ],
+   "waiting": 225444
+  },
+  "orderedDev1": {
+   "spec": [
+    "R08/core/orderdev8.py",
+    "devOrder"
+   ],
+   "waiting": 225455
+  },
+  "widen1": {
+   "spec": [
+    "R08/core/echotest8.py"
+   ],
+   "waiting": 228224
+  },
+  "edgeTraining1": {
+   "spec": [
+    "R08/core/contrastpair8.py",
+    "edgeGrid"
+   ],
+   "waiting": 229118
+  },
+  "edgeKeep1": {
+   "spec": [
+    "R08/core/contrastpair8.py",
+    "keepGrid"
+   ],
+   "waiting": 229131
+  },
+  "edgeTest1": {
+   "spec": [
+    "R08/core/edgetest8.py"
+   ],
+   "waiting": 229142
+  },
+  "largeFour1": {
+   "spec": [
+    "R08/core/large8.py",
+    "4"
+   ],
+   "waiting": 229797
+  },
+  "gatedName1": {
+   "spec": [
+    "R08/core/gatedname8.py",
+    "mentorQuiet"
+   ],
+   "waiting": 230599
+  },
+  "floorRefs1": {
+   "spec": [
+    "R08/core/floorrefs8.py",
+    "train"
+   ],
+   "waiting": 233034
+  },
+  "floorTrain1": {
+   "spec": [
+    "R08/core/floortrain8.py"
+   ],
+   "waiting": 233143
+  },
+  "floorEval1": {
+   "spec": [
+    "R08/core/flooreval8.py"
+   ],
+   "waiting": 233222
+  }
+ }
+}

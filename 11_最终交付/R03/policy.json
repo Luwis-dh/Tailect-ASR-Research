@@ -1,0 +1,10 @@
+{
+  "packed": true,
+  "lang": "Tiantai",
+  "per_sec": 9,
+  "deadline": 12,
+  "weak": 0.12,
+  "critical": 0.28,
+  "sparse": 0.43,
+  "pauses": true
+}

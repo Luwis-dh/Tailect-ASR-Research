@@ -1,0 +1,414 @@
+{
+ "bf_fixed": {
+  "matches_legacy_batch": true,
+  "matches_legacy_single": false,
+  "take_steps": [
+   1
+  ],
+  "target_steps": [
+   1
+  ],
+  "term": true
+ },
+ "code": "D5",
+ "effect_of_fix_on_hi": {
+  "decoder_input": {
+   "maximum": 0.000149082,
+   "relative": 0.000266629,
+   "same": false
+  },
+  "mel": {
+   "first": 251,
+   "frames": 1,
+   "maximum": 0.017843246,
+   "relative": 0.000406795,
+   "same": false
+  },
+  "padding": [
+   1,
+   1
+  ],
+  "position": true,
+  "prefill_layers": [
+   {
+    "maximum": 2.7537e-05,
+    "relative": 8.204e-06,
+    "same": false
+   },
+   {
+    "maximum": 0.000187874,
+    "relative": 3.4452e-05,
+    "same": false
+   },
+   {
+    "maximum": 0.000398636,
+    "relative": 3.8958e-05,
+    "same": false
+   },
+   {
+    "maximum": 0.02722168,
+    "relative": 9.7533e-05,
+    "same": false
+   }
+  ],
+  "same_all_logits": false,
+  "same_first_hidden": false,
+  "same_text": true,
+  "same_tokens": true,
+  "side": {
+   "audio": {
+    "maximum": 0.067179441,
+    "relative": 0.007154388,
+    "same": false
+   },
+   "ct": {
+    "maximum": 0.001150131,
+    "relative": 2.2496e-05,
+    "same": false
+   },
+   "earlier": {
+    "maximum": 0.000546873,
+    "relative": 6.1807e-05,
+    "same": false
+   },
+   "last3": {
+    "maximum": 0.33056584,
+    "relative": 0.129861906,
+    "same": false
+   },
+   "loc": {
+    "maximum": 0.000114365,
+    "relative": 0.000122515,
+    "same": false
+   },
+   "local": {
+    "maximum": 0.33056584,
+    "relative": 0.038966864,
+    "same": false
+   },
+   "speech": {
+    "maximum": 0.005740881,
+    "relative": 0.000206534,
+    "same": false
+   }
+  },
+  "voice": {
+   "first": 0,
+   "frames": 33,
+   "maximum": 0.000149082,
+   "relative": 0.000414951,
+   "same": false
+  }
+ },
+ "effect_of_projection_on_fixed": {
+  "decoder_input": {
+   "maximum": 0.0,
+   "relative": 0.0,
+   "same": true
+  },
+  "mel": {
+   "first": null,
+   "frames": 0,
+   "maximum": 0.0,
+   "relative": 0.0,
+   "same": true
+  },
+  "padding": [
+   1,
+   1
+  ],
+  "position": true,
+  "prefill_layers": [
+   {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   },
+   {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   },
+   {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   },
+   {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   }
+  ],
+  "same_all_logits": false,
+  "same_first_hidden": true,
+  "same_text": true,
+  "same_tokens": true,
+  "side": {
+   "audio": {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   },
+   "ct": {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   },
+   "earlier": {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   },
+   "last3": {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   },
+   "loc": {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   },
+   "local": {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   },
+   "speech": {
+    "maximum": 0.0,
+    "relative": 0.0,
+    "same": true
+   }
+  },
+  "voice": {
+   "first": null,
+   "frames": 0,
+   "maximum": 0.0,
+   "relative": 0.0,
+   "same": true
+  }
+ },
+ "hi_batch": {
+  "matches_legacy_batch": true,
+  "matches_legacy_single": false,
+  "take_steps": [
+   1
+  ],
+  "target_steps": [
+   1
+  ],
+  "term": true
+ },
+ "hi_comparison": {
+  "decoder_input": {
+   "maximum": 0.000149064,
+   "relative": 0.000266679,
+   "same": false
+  },
+  "mel": {
+   "first": 251,
+   "frames": 1,
+   "maximum": 0.017843246,
+   "relative": 0.000406796,
+   "same": false
+  },
+  "padding": [
+   0,
+   1
+  ],
+  "position": true,
+  "prefill_layers": [
+   {
+    "maximum": 2.9922e-05,
+    "relative": 8.464e-06,
+    "same": false
+   },
+   {
+    "maximum": 0.000188828,
+    "relative": 3.4451e-05,
+    "same": false
+   },
+   {
+    "maximum": 0.000400543,
+    "relative": 3.8954e-05,
+    "same": false
+   },
+   {
+    "maximum": 0.027160645,
+    "relative": 9.8021e-05,
+    "same": false
+   }
+  ],
+  "same_all_logits": false,
+  "same_first_hidden": false,
+  "same_text": true,
+  "same_tokens": true,
+  "side": {
+   "audio": {
+    "maximum": 0.067179799,
+    "relative": 0.007150533,
+    "same": false
+   },
+   "ct": {
+    "maximum": 0.001149178,
+    "relative": 2.2472e-05,
+    "same": false
+   },
+   "earlier": {
+    "maximum": 0.000546753,
+    "relative": 6.1836e-05,
+    "same": false
+   },
+   "last3": {
+    "maximum": 0.33056587,
+    "relative": 0.131791756,
+    "same": false
+   },
+   "loc": {
+    "maximum": 0.000114396,
+    "relative": 0.00012254,
+    "same": false
+   },
+   "local": {
+    "maximum": 0.33056587,
+    "relative": 0.039030053,
+    "same": false
+   },
+   "speech": {
+    "maximum": 0.005741358,
+    "relative": 0.00020654,
+    "same": false
+   }
+  },
+  "voice": {
+   "first": 0,
+   "frames": 33,
+   "maximum": 0.000149064,
+   "relative": 0.000415029,
+   "same": false
+  }
+ },
+ "hi_fixed": {
+  "matches_legacy_batch": true,
+  "matches_legacy_single": false,
+  "take_steps": [
+   1
+  ],
+  "target_steps": [
+   1
+  ],
+  "term": true
+ },
+ "hi_fixed_comparison": {
+  "decoder_input": {
+   "maximum": 1.12e-07,
+   "relative": 7.31e-07,
+   "same": false
+  },
+  "mel": {
+   "first": null,
+   "frames": 0,
+   "maximum": 0.0,
+   "relative": 0.0,
+   "same": true
+  },
+  "padding": [
+   0,
+   1
+  ],
+  "position": true,
+  "prefill_layers": [
+   {
+    "maximum": 2.384e-06,
+    "relative": 6.69e-07,
+    "same": false
+   },
+   {
+    "maximum": 1.5259e-05,
+    "relative": 1.221e-06,
+    "same": false
+   },
+   {
+    "maximum": 1.5259e-05,
+    "relative": 1.005e-06,
+    "same": false
+   },
+   {
+    "maximum": 0.000366211,
+    "relative": 1.231e-06,
+    "same": false
+   }
+  ],
+  "same_all_logits": false,
+  "same_first_hidden": false,
+  "same_text": true,
+  "same_tokens": true,
+  "side": {
+   "audio": {
+    "maximum": 2.146e-06,
+    "relative": 4.47e-07,
+    "same": false
+   },
+   "ct": {
+    "maximum": 1.1444e-05,
+    "relative": 2.09e-07,
+    "same": false
+   },
+   "earlier": {
+    "maximum": 2.384e-06,
+    "relative": 6.44e-07,
+    "same": false
+   },
+   "last3": {
+    "maximum": 1.311e-06,
+    "relative": 5.86e-07,
+    "same": false
+   },
+   "loc": {
+    "maximum": 2.09e-07,
+    "relative": 5.92e-07,
+    "same": false
+   },
+   "local": {
+    "maximum": 2.384e-06,
+    "relative": 6.38e-07,
+    "same": false
+   },
+   "speech": {
+    "maximum": 1.1444e-05,
+    "relative": 7.94e-07,
+    "same": false
+   }
+  },
+  "voice": {
+   "first": 0,
+   "frames": 33,
+   "maximum": 1.12e-07,
+   "relative": 1.138e-06,
+   "same": false
+  }
+ },
+ "hi_one": {
+  "matches_legacy_batch": true,
+  "matches_legacy_single": false,
+  "take_steps": [
+   1
+  ],
+  "target_steps": [
+   1
+  ],
+  "term": true
+ },
+ "primary": "R07",
+ "provenance": {
+  "cohort.json": "bb5dfca681c28fb5cf2e57a6c6edf7ad1702efa333be851dfc718e9d8936a11f",
+  "cpu_paths8.py": "6946751cb622ba2a30bd59cf63fc85bcb9c99b50e3b9b3b90061753fd829152c",
+  "edges8.py": "95cf074956a30ab1e1624a6003f3582aed0b7193fc0d566cb2260cb3fa631af7",
+  "endpoint8.py": "4049e1601b7d0d4f94bc3655f8f553d5875e4cc62f0e87ccd9b4bcde7b69a117",
+  "mechanism.json": "bb71a987d6dcfe1bafd6627b51f87d700c1fd9d5ab621fd1a1be35d557dcf6f3",
+  "mechanism8.py": "5c5d6d135479b729cd671d7b2bfb152f4d3fa1b92f1caa15caf2f46be364d751",
+  "projection8.py": "7ba524a526f562bc8b3b731c81723329e7c3c9ca3b5fbaa1a2559fc766093268"
+ },
+ "scope": "D5 CPU hook check, two rows, FP32 eager plus artificial head rounding"
+}

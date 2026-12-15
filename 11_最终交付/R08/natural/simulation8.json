@@ -1,0 +1,33 @@
+{
+ "base": "37035975d013d68d453b7ecb3764c3699835bc8b20ee824b3df370d3b0777682",
+ "metrics": "45bdab25ccf6d4b9fac484223da877ba86ecdd47aab77e6896b5a0c79e722a97",
+ "script": "0eb6c081f683a9dae0922cd6b449acce44c18bf5486e89a7cc5b30c069c912ed",
+ "sets": {
+  "120": {
+   "acoustic": 3,
+   "asr": 6,
+   "censored_small_tests": 3,
+   "conservative_tie": true,
+   "events": 64,
+   "labels": 120,
+   "paired_intervals": true,
+   "rejects": 10,
+   "rows": 196,
+   "series": 17,
+   "verified_threshold": true
+  },
+  "92": {
+   "acoustic": 3,
+   "asr": 6,
+   "censored_small_tests": 3,
+   "conservative_tie": true,
+   "events": 53,
+   "labels": 92,
+   "paired_intervals": true,
+   "rejects": 10,
+   "rows": 196,
+   "series": 17,
+   "verified_threshold": true
+  }
+ }
+}

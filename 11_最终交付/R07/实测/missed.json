@@ -1,0 +1,130 @@
+[
+ {
+  "word": "不认识",
+  "delta": -6.875,
+  "prior": 2.875,
+  "ptr": 0.3992,
+  "audio": -0.8071,
+  "id": "u4cbfc80cfaf3c95fa489"
+ },
+ {
+  "word": "不认识",
+  "delta": -11.25,
+  "prior": 7.25,
+  "ptr": 0.2781,
+  "audio": -0.0618,
+  "id": "u5ca00dc7931b74c6fc93"
+ },
+ {
+  "word": "不认识",
+  "delta": -11.25,
+  "prior": 7.25,
+  "ptr": 0.2627,
+  "audio": -0.1921,
+  "id": "u925b26c29cc4cc6d250a"
+ },
+ {
+  "word": "柚子",
+  "delta": -5.675,
+  "prior": 0.875,
+  "ptr": 0.0023,
+  "audio": -2.3147,
+  "id": "ub310074300b65c012a42"
+ },
+ {
+  "word": "不认识",
+  "delta": -7.625,
+  "prior": 3.625,
+  "ptr": 0.265,
+  "audio": -0.4473,
+  "id": "u47d7d4f96b3a22eec785"
+ },
+ {
+  "word": "不认识",
+  "delta": -4.098,
+  "prior": 5.0,
+  "ptr": 0.4301,
+  "audio": -0.0581,
+  "id": "u01af8adb8e8660bbb79a"
+ },
+ {
+  "word": "不认识",
+  "delta": -9.375,
+  "prior": 5.375,
+  "ptr": 0.271,
+  "audio": 0.1393,
+  "id": "u1996c793bdff8e345059"
+ },
+ {
+  "word": "不认识",
+  "delta": -8.921,
+  "prior": 10.0,
+  "ptr": 0.3236,
+  "audio": 0.6152,
+  "id": "u9c7811a33abdac679c7a"
+ },
+ {
+  "word": "不认识",
+  "delta": 0.941,
+  "prior": 2.125,
+  "ptr": 0.4678,
+  "audio": 0.8774,
+  "id": "ucf7c2b7adc16cefd7051"
+ },
+ {
+  "word": "不认识",
+  "delta": -2.884,
+  "prior": 3.375,
+  "ptr": 0.3568,
+  "audio": -0.1517,
+  "id": "u3135f738de490d5f1b72"
+ },
+ {
+  "word": "棚",
+  "delta": -16.67,
+  "prior": 11.75,
+  "ptr": 0.371,
+  "audio": -1.0136,
+  "id": "ubb89a7faa270f59a9fbd"
+ },
+ {
+  "word": "盖子",
+  "delta": -0.25,
+  "prior": 0.25,
+  "ptr": 0.1979,
+  "audio": -1.3053,
+  "id": "ue6ba3817d3f2a2fcb310"
+ },
+ {
+  "word": "不认识",
+  "delta": -14.0,
+  "prior": 10.0,
+  "ptr": 0.1452,
+  "audio": -0.0433,
+  "id": "u5a71e4c0bb1facd9b546"
+ },
+ {
+  "word": "柚子",
+  "delta": -7.925,
+  "prior": 3.125,
+  "ptr": 0.1493,
+  "audio": -1.6624,
+  "id": "u33bc5a41cddb00d2da56"
+ },
+ {
+  "word": "棚",
+  "delta": -9.86,
+  "prior": 9.25,
+  "ptr": 0.3155,
+  "audio": -0.1254,
+  "id": "uaec2eddb82d4e5738cc6"
+ },
+ {
+  "word": "不认识",
+  "delta": -1.499,
+  "prior": 2.625,
+  "ptr": 0.4516,
+  "audio": 0.0026,
+  "id": "u6b5be4566503dffc68bc"
+ }
+]

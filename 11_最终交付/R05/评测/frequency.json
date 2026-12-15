@@ -1,0 +1,33 @@
+{
+  "freq": {
+    "active": 35,
+    "eligible": 14734,
+    "events": 193,
+    "excluded": {
+      "near80": 4,
+      "script": 47
+    },
+    "negative": 1330,
+    "positive": 170,
+    "queries": 61,
+    "sample": 1500,
+    "sec": 8099.96,
+    "speakers": 30
+  },
+  "freqdev": {
+    "active": 17,
+    "eligible": 16484,
+    "events": 48,
+    "excluded": {
+      "heldword": 81,
+      "near80": 4,
+      "script": 15
+    },
+    "negative": 654,
+    "positive": 46,
+    "queries": 60,
+    "sample": 700,
+    "sec": 3705.06,
+    "speakers": 30
+  }
+}

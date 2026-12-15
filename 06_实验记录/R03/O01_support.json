@@ -1,0 +1,418 @@
+{
+  "all_context": {
+    "by_length": {
+      "1": {
+        "C": 2982,
+        "D": 735,
+        "D3": 735,
+        "D3_docs": 214,
+        "D_docs": 214
+      },
+      "2": {
+        "C": 37767,
+        "D": 1759,
+        "D3": 1759,
+        "D3_docs": 214,
+        "D_docs": 214
+      },
+      "3": {
+        "C": 40336,
+        "D": 995,
+        "D3": 995,
+        "D3_docs": 204,
+        "D_docs": 204
+      },
+      "4": {
+        "C": 18194,
+        "D": 307,
+        "D3": 307,
+        "D3_docs": 117,
+        "D_docs": 117
+      },
+      "5": {
+        "C": 4685,
+        "D": 68,
+        "D3": 68,
+        "D3_docs": 40,
+        "D_docs": 40
+      }
+    },
+    "long_scripts": 59869,
+    "multi_speaker_scripts": 215,
+    "n_C": 103964,
+    "n_D": 3864,
+    "n_D3": 3864,
+    "order": {
+      "any": {
+        "distinct_speakers": 4,
+        "docs": 215,
+        "speaker_doc_pairs": 430
+      },
+      "both_controls": {
+        "distinct_speakers": 4,
+        "docs": 214,
+        "speaker_doc_pairs": 428
+      },
+      "both_three_controls": {
+        "distinct_speakers": 4,
+        "docs": 214,
+        "speaker_doc_pairs": 428
+      }
+    },
+    "short_queries": {
+      "magic": {
+        "C": {
+          "after_query_speaker_removal_audio": 2579,
+          "after_query_speaker_removal_unique": 1575,
+          "audio": 2656,
+          "known_speaker_audio": 2656,
+          "r02_unseen_audio": 227,
+          "unique": 1638,
+          "unique_no_r02_reading_in_group": 104,
+          "unique_with_r02_unseen_audio": 211,
+          "unknown_speaker_audio": 0
+        },
+        "D": {
+          "after_query_speaker_removal_audio": 463,
+          "after_query_speaker_removal_unique": 203,
+          "audio": 466,
+          "known_speaker_audio": 466,
+          "r02_unseen_audio": 42,
+          "unique": 204,
+          "unique_no_r02_reading_in_group": 10,
+          "unique_with_r02_unseen_audio": 33,
+          "unknown_speaker_audio": 0
+        },
+        "D3": {
+          "after_query_speaker_removal_audio": 463,
+          "after_query_speaker_removal_unique": 203,
+          "audio": 466,
+          "known_speaker_audio": 466,
+          "r02_unseen_audio": 42,
+          "unique": 204,
+          "unique_no_r02_reading_in_group": 10,
+          "unique_with_r02_unseen_audio": 33,
+          "unknown_speaker_audio": 0
+        },
+        "all": {
+          "after_query_speaker_removal_audio": 10443,
+          "after_query_speaker_removal_unique": 8073,
+          "audio": 10443,
+          "known_speaker_audio": 10443,
+          "r02_unseen_audio": 886,
+          "unique": 8073,
+          "unique_no_r02_reading_in_group": 578,
+          "unique_with_r02_unseen_audio": 856,
+          "unknown_speaker_audio": 0
+        }
+      },
+      "scene": {
+        "C": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 117,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 6,
+          "unique": 115,
+          "unique_no_r02_reading_in_group": 6,
+          "unique_with_r02_unseen_audio": 6,
+          "unknown_speaker_audio": 117
+        },
+        "D": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 24,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 1,
+          "unique": 23,
+          "unique_no_r02_reading_in_group": 1,
+          "unique_with_r02_unseen_audio": 1,
+          "unknown_speaker_audio": 24
+        },
+        "D3": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 24,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 1,
+          "unique": 23,
+          "unique_no_r02_reading_in_group": 1,
+          "unique_with_r02_unseen_audio": 1,
+          "unknown_speaker_audio": 24
+        },
+        "all": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 973,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 35,
+          "unique": 968,
+          "unique_no_r02_reading_in_group": 35,
+          "unique_with_r02_unseen_audio": 35,
+          "unknown_speaker_audio": 973
+        }
+      },
+      "yubao_sentence": {
+        "C": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 1490,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 68,
+          "unique": 1320,
+          "unique_no_r02_reading_in_group": 54,
+          "unique_with_r02_unseen_audio": 68,
+          "unknown_speaker_audio": 1490
+        },
+        "D": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 493,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 24,
+          "unique": 418,
+          "unique_no_r02_reading_in_group": 17,
+          "unique_with_r02_unseen_audio": 24,
+          "unknown_speaker_audio": 493
+        },
+        "D3": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 493,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 24,
+          "unique": 418,
+          "unique_no_r02_reading_in_group": 17,
+          "unique_with_r02_unseen_audio": 24,
+          "unknown_speaker_audio": 493
+        },
+        "all": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 1873,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 88,
+          "unique": 1698,
+          "unique_no_r02_reading_in_group": 72,
+          "unique_with_r02_unseen_audio": 87,
+          "unknown_speaker_audio": 1873
+        }
+      }
+    }
+  },
+  "definition": "1-5 Han chars; >=8-char magic, distinct normalized contexts, known speakers; C >=3 docs, >=3 speakers, >=2 environments; D and D3 require >=2 readers with >=1 or >=3 distinct matching donor scripts each, duration ratio [0.8,1.25].",
+  "elapsed_seconds": 25.82,
+  "inputs": {
+    "allowed": 125609,
+    "allowlist_sha": "97b52e82d7115cf6f258309c6d1c9f3bd7ac49bf5f3a5cf6bd1e612ab5e4842e",
+    "known_magic_rows": 85905,
+    "known_magic_speakers": 322,
+    "not_seen": 8953,
+    "r02_unique": 116656,
+    "training_sha": "f7f17b8dbd9d6bde56fce9294465f64a1a40738e2ba361c5a174c7566771b66b"
+  },
+  "peak_MiB": 245.3,
+  "r02_context": {
+    "by_length": {
+      "1": {
+        "C": 2953,
+        "D": 697,
+        "D3": 697,
+        "D3_docs": 189,
+        "D_docs": 189
+      },
+      "2": {
+        "C": 36048,
+        "D": 1567,
+        "D3": 1567,
+        "D3_docs": 189,
+        "D_docs": 189
+      },
+      "3": {
+        "C": 37749,
+        "D": 869,
+        "D3": 869,
+        "D3_docs": 179,
+        "D_docs": 179
+      },
+      "4": {
+        "C": 16745,
+        "D": 268,
+        "D3": 268,
+        "D3_docs": 101,
+        "D_docs": 101
+      },
+      "5": {
+        "C": 4256,
+        "D": 59,
+        "D3": 59,
+        "D3_docs": 36,
+        "D_docs": 36
+      }
+    },
+    "long_scripts": 56305,
+    "multi_speaker_scripts": 190,
+    "n_C": 97751,
+    "n_D": 3460,
+    "n_D3": 3460,
+    "order": {
+      "any": {
+        "distinct_speakers": 4,
+        "docs": 190,
+        "speaker_doc_pairs": 380
+      },
+      "both_controls": {
+        "distinct_speakers": 4,
+        "docs": 189,
+        "speaker_doc_pairs": 378
+      },
+      "both_three_controls": {
+        "distinct_speakers": 4,
+        "docs": 189,
+        "speaker_doc_pairs": 378
+      }
+    },
+    "short_queries": {
+      "magic": {
+        "C": {
+          "after_query_speaker_removal_audio": 2547,
+          "after_query_speaker_removal_unique": 1550,
+          "audio": 2611,
+          "known_speaker_audio": 2611,
+          "r02_unseen_audio": 224,
+          "unique": 1602,
+          "unique_no_r02_reading_in_group": 102,
+          "unique_with_r02_unseen_audio": 208,
+          "unknown_speaker_audio": 0
+        },
+        "D": {
+          "after_query_speaker_removal_audio": 427,
+          "after_query_speaker_removal_unique": 188,
+          "audio": 430,
+          "known_speaker_audio": 430,
+          "r02_unseen_audio": 37,
+          "unique": 189,
+          "unique_no_r02_reading_in_group": 9,
+          "unique_with_r02_unseen_audio": 29,
+          "unknown_speaker_audio": 0
+        },
+        "D3": {
+          "after_query_speaker_removal_audio": 427,
+          "after_query_speaker_removal_unique": 188,
+          "audio": 430,
+          "known_speaker_audio": 430,
+          "r02_unseen_audio": 37,
+          "unique": 189,
+          "unique_no_r02_reading_in_group": 9,
+          "unique_with_r02_unseen_audio": 29,
+          "unknown_speaker_audio": 0
+        },
+        "all": {
+          "after_query_speaker_removal_audio": 10443,
+          "after_query_speaker_removal_unique": 8073,
+          "audio": 10443,
+          "known_speaker_audio": 10443,
+          "r02_unseen_audio": 886,
+          "unique": 8073,
+          "unique_no_r02_reading_in_group": 578,
+          "unique_with_r02_unseen_audio": 856,
+          "unknown_speaker_audio": 0
+        }
+      },
+      "scene": {
+        "C": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 115,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 6,
+          "unique": 113,
+          "unique_no_r02_reading_in_group": 6,
+          "unique_with_r02_unseen_audio": 6,
+          "unknown_speaker_audio": 115
+        },
+        "D": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 24,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 1,
+          "unique": 23,
+          "unique_no_r02_reading_in_group": 1,
+          "unique_with_r02_unseen_audio": 1,
+          "unknown_speaker_audio": 24
+        },
+        "D3": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 24,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 1,
+          "unique": 23,
+          "unique_no_r02_reading_in_group": 1,
+          "unique_with_r02_unseen_audio": 1,
+          "unknown_speaker_audio": 24
+        },
+        "all": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 973,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 35,
+          "unique": 968,
+          "unique_no_r02_reading_in_group": 35,
+          "unique_with_r02_unseen_audio": 35,
+          "unknown_speaker_audio": 973
+        }
+      },
+      "yubao_sentence": {
+        "C": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 1478,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 68,
+          "unique": 1308,
+          "unique_no_r02_reading_in_group": 54,
+          "unique_with_r02_unseen_audio": 68,
+          "unknown_speaker_audio": 1478
+        },
+        "D": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 470,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 23,
+          "unique": 396,
+          "unique_no_r02_reading_in_group": 16,
+          "unique_with_r02_unseen_audio": 23,
+          "unknown_speaker_audio": 470
+        },
+        "D3": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 470,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 23,
+          "unique": 396,
+          "unique_no_r02_reading_in_group": 16,
+          "unique_with_r02_unseen_audio": 23,
+          "unknown_speaker_audio": 470
+        },
+        "all": {
+          "after_query_speaker_removal_audio": 0,
+          "after_query_speaker_removal_unique": 0,
+          "audio": 1873,
+          "known_speaker_audio": 0,
+          "r02_unseen_audio": 88,
+          "unique": 1698,
+          "unique_no_r02_reading_in_group": 72,
+          "unique_with_r02_unseen_audio": 87,
+          "unknown_speaker_audio": 1873
+        }
+      }
+    }
+  },
+  "schema": 1,
+  "script_sha256": "80aada8999697886c52d12d5b45d29aa8643c154c653257cb2e80d3317c127df"
+}

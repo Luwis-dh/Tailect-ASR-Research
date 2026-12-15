@@ -1,0 +1,48 @@
+{
+ "anchors": 157125,
+ "categories": {
+  "cold": 10,
+  "coldold": 4,
+  "core": 707,
+  "core_source": 53,
+  "cut": 569,
+  "cut_source": 96,
+  "factory": 64,
+  "general": 516,
+  "phone": 196,
+  "reserve": 241,
+  "reserve_source": 48,
+  "wideA": 362,
+  "wideA_source": 181,
+  "wideB": 362,
+  "wideB_source": 180
+ },
+ "comparisons": 504243,
+ "contact_pairs": 18,
+ "events": {
+  "core": 8,
+  "cut": 3,
+  "general": 4,
+  "reserve": 3
+ },
+ "exact": {},
+ "maximum": 0.985803,
+ "multi": 0,
+ "no_anchors": {
+  "core": 6,
+  "cut": 3,
+  "general": 3,
+  "reserve": 1
+ },
+ "records": 55801,
+ "simulated": {
+  "cut": 19,
+  "invert": 23,
+  "noise": 23,
+  "other": 0,
+  "weak": 16
+ },
+ "targets": 3589,
+ "threshold": 0.97,
+ "training_anchors": 1756563
+}

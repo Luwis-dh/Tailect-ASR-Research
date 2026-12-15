@@ -1,0 +1,361 @@
+{
+  "acoustic_evidence_obtained": false,
+  "controls": {
+    "count": 81,
+    "minimum": 24,
+    "sources": {
+      "audio/110_audio": 10,
+      "douyin": 2,
+      "luyin": 9,
+      "magic": 45,
+      "scene": 6,
+      "ttrjs": 9
+    }
+  },
+  "dev_sha256": "2f92c7c0dfa65c404f619d6f1e781f9ba67e76aef0918958cc240b8d9ab4bdeb",
+  "experiment": "TE01",
+  "gates": {
+    "extension": {
+      "by_source": {},
+      "gates": {
+        "independent_controls": true,
+        "min_pairs": false,
+        "two_sources": false
+      },
+      "minimum": 8,
+      "n": 0,
+      "recommend_acoustic_pilot": false
+    },
+    "rewrite": {
+      "by_source": {
+        "audio/110_audio": 1,
+        "douyin": 1,
+        "magic": 1,
+        "ttrjs": 2
+      },
+      "gates": {
+        "independent_controls": true,
+        "min_pairs": false,
+        "two_sources": false
+      },
+      "minimum": 12,
+      "n": 5,
+      "recommend_acoustic_pilot": false
+    }
+  },
+  "inputs": {
+    "e2": "c6654d7b8f2939f39d558741e4463da5098b36bc88b95b946b18e05cf8de6b56",
+    "f0": "542757800f22438ced0705a4642dbcecf459b81ba592189950878831fe6355b0"
+  },
+  "natural": {
+    "counts": {
+      "e2_long": 2,
+      "max_tail_ge6": 14,
+      "neg_surface": 1,
+      "one_or_both_marked": 9
+    },
+    "exclusions_overlapping": {
+      "duration": 4,
+      "insufficient_controls": 1,
+      "non_direct": 1,
+      "short_prefix": 9,
+      "wide_tail": 13
+    },
+    "n": 487,
+    "primary_before_gates": {
+      "extension": 2,
+      "rewrite": 18
+    },
+    "primary_ready": {
+      "rewrite": 5
+    },
+    "shape": {
+      "extension": 2,
+      "interior": 89,
+      "rewrite": 18,
+      "same": 336,
+      "short_extension": 5,
+      "small_or_mixed": 37
+    }
+  },
+  "phase": "cpu_inventory_only",
+  "plan_sha256": "a26a1c769611d59123029d50ed8180ec857dd7438734a88a1bde6d49cf423353",
+  "reaudit_edit_bound": {
+    "by_subset": {
+      "all": {
+        "could_reverse": true,
+        "current_contribution": 87,
+        "interval_contains_zero": true,
+        "n": 487,
+        "pair_distance": 466,
+        "possible_gap_after_reaudit": [
+          -466,
+          466
+        ]
+      },
+      "any_difference": {
+        "could_reverse": true,
+        "current_contribution": 87,
+        "interval_contains_zero": true,
+        "n": 151,
+        "pair_distance": 466,
+        "possible_gap_after_reaudit": [
+          -466,
+          466
+        ]
+      },
+      "extension_or_fuzzy": {
+        "could_reverse": false,
+        "current_contribution": 39,
+        "interval_contains_zero": false,
+        "n": 2,
+        "pair_distance": 39,
+        "possible_gap_after_reaudit": [
+          9,
+          87
+        ]
+      },
+      "fuzzy_head_only": {
+        "could_reverse": false,
+        "current_contribution": 0,
+        "interval_contains_zero": false,
+        "n": 0,
+        "pair_distance": 0,
+        "possible_gap_after_reaudit": [
+          87,
+          87
+        ]
+      },
+      "ready_extension": {
+        "could_reverse": false,
+        "current_contribution": 0,
+        "interval_contains_zero": false,
+        "n": 0,
+        "pair_distance": 0,
+        "possible_gap_after_reaudit": [
+          87,
+          87
+        ]
+      },
+      "ready_rewrite": {
+        "could_reverse": false,
+        "current_contribution": 3,
+        "interval_contains_zero": false,
+        "n": 5,
+        "pair_distance": 25,
+        "possible_gap_after_reaudit": [
+          59,
+          109
+        ]
+      },
+      "ready_union": {
+        "could_reverse": false,
+        "current_contribution": 3,
+        "interval_contains_zero": false,
+        "n": 5,
+        "pair_distance": 25,
+        "possible_gap_after_reaudit": [
+          59,
+          109
+        ]
+      },
+      "shape_extension": {
+        "could_reverse": false,
+        "current_contribution": 39,
+        "interval_contains_zero": false,
+        "n": 2,
+        "pair_distance": 39,
+        "possible_gap_after_reaudit": [
+          9,
+          87
+        ]
+      },
+      "shape_rewrite": {
+        "could_reverse": true,
+        "current_contribution": 12,
+        "interval_contains_zero": true,
+        "n": 18,
+        "pair_distance": 104,
+        "possible_gap_after_reaudit": [
+          -29,
+          179
+        ]
+      },
+      "shape_union": {
+        "could_reverse": true,
+        "current_contribution": 51,
+        "interval_contains_zero": true,
+        "n": 20,
+        "pair_distance": 143,
+        "possible_gap_after_reaudit": [
+          -107,
+          179
+        ]
+      }
+    },
+    "e2": 1775,
+    "e2_minus_f0": 87,
+    "f0": 1688,
+    "ref_chars": 6638
+  },
+  "schema": 1,
+  "scope": "dev1",
+  "script": "6cb7686c45f01b9f05fb5d1e8621eb1d5886d4fc0df05e01a1f4abcdb0e848df",
+  "sources": {
+    "audio/110_audio": {
+      "counts": {
+        "max_tail_ge6": 1,
+        "neg_surface": 1,
+        "one_or_both_marked": 1
+      },
+      "exclusions_overlapping": {
+        "short_prefix": 1,
+        "wide_tail": 1
+      },
+      "n": 82,
+      "primary_before_gates": {
+        "rewrite": 2
+      },
+      "primary_ready": {
+        "rewrite": 1
+      },
+      "shape": {
+        "interior": 24,
+        "rewrite": 2,
+        "same": 50,
+        "small_or_mixed": 6
+      }
+    },
+    "douyin": {
+      "counts": {
+        "max_tail_ge6": 2,
+        "one_or_both_marked": 1
+      },
+      "exclusions_overlapping": {
+        "duration": 3,
+        "short_prefix": 3,
+        "wide_tail": 3
+      },
+      "n": 38,
+      "primary_before_gates": {
+        "rewrite": 4
+      },
+      "primary_ready": {
+        "rewrite": 1
+      },
+      "shape": {
+        "interior": 7,
+        "rewrite": 4,
+        "same": 24,
+        "small_or_mixed": 3
+      }
+    },
+    "luyin": {
+      "counts": {
+        "e2_long": 2,
+        "max_tail_ge6": 3,
+        "one_or_both_marked": 1
+      },
+      "exclusions_overlapping": {
+        "insufficient_controls": 1,
+        "non_direct": 1,
+        "short_prefix": 1,
+        "wide_tail": 2
+      },
+      "n": 37,
+      "primary_before_gates": {
+        "extension": 2,
+        "rewrite": 2
+      },
+      "primary_ready": {},
+      "shape": {
+        "extension": 2,
+        "interior": 14,
+        "rewrite": 2,
+        "same": 18,
+        "small_or_mixed": 1
+      }
+    },
+    "magic": {
+      "counts": {
+        "max_tail_ge6": 3,
+        "one_or_both_marked": 2
+      },
+      "exclusions_overlapping": {
+        "duration": 1,
+        "short_prefix": 2,
+        "wide_tail": 3
+      },
+      "n": 204,
+      "primary_before_gates": {
+        "rewrite": 4
+      },
+      "primary_ready": {
+        "rewrite": 1
+      },
+      "shape": {
+        "interior": 35,
+        "rewrite": 4,
+        "same": 149,
+        "short_extension": 4,
+        "small_or_mixed": 12
+      }
+    },
+    "scene": {
+      "counts": {
+        "max_tail_ge6": 1,
+        "one_or_both_marked": 1
+      },
+      "exclusions_overlapping": {
+        "short_prefix": 1,
+        "wide_tail": 1
+      },
+      "n": 41,
+      "primary_before_gates": {
+        "rewrite": 1
+      },
+      "primary_ready": {},
+      "shape": {
+        "interior": 4,
+        "rewrite": 1,
+        "same": 32,
+        "small_or_mixed": 4
+      }
+    },
+    "ttrjs": {
+      "counts": {
+        "max_tail_ge6": 4,
+        "one_or_both_marked": 3
+      },
+      "exclusions_overlapping": {
+        "short_prefix": 1,
+        "wide_tail": 3
+      },
+      "n": 42,
+      "primary_before_gates": {
+        "rewrite": 5
+      },
+      "primary_ready": {
+        "rewrite": 2
+      },
+      "shape": {
+        "interior": 5,
+        "rewrite": 5,
+        "same": 29,
+        "small_or_mixed": 3
+      }
+    },
+    "yubao_sentence": {
+      "counts": {},
+      "exclusions_overlapping": {},
+      "n": 43,
+      "primary_before_gates": {},
+      "primary_ready": {},
+      "shape": {
+        "same": 34,
+        "short_extension": 1,
+        "small_or_mixed": 8
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "bank_absent": 434,
+ "input_sha": "765ddb8e2e6fb770b196d79c13cc937a286ed62977b415ce7f95d2f04c7e1571",
+ "items": 36,
+ "no_predictions": true,
+ "samples": 451,
+ "script": "33de469623da209e6c671643b7ddff570dd9a71b3a1337cf3499e2593b14fba9",
+ "seal": "b5d1877ef1b7f05f4603fd85a86738466039a2a3ff19c15989583e05993349a7"
+}

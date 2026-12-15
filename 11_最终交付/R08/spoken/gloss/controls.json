@@ -1,0 +1,110 @@
+{
+ "note": "Artificial transcript controls only. No ASR model or predictions used.",
+ "rejected": 5,
+ "synthetic_contrast": {
+  "baseline_meaning": 12,
+  "changed_style_only": 12,
+  "copied_both_mappings": 12,
+  "empty_also_exact": 0,
+  "kept_meaning_all_controls_absent": 0,
+  "label_and_meaning_all_controls_absent": 0,
+  "lost_baseline_meaning": 0,
+  "n": 12,
+  "new_local_all_controls_absent": 12,
+  "normal_label": 12,
+  "normal_meaning": 12,
+  "paired_wrong_label": 12,
+  "retained_meaning_without_label": 0,
+  "rival_also_exact": 0,
+  "salt_also_exact": 0,
+  "script_also_exact": 0,
+  "swap_also_exact": 0,
+  "taught_label_all_controls_absent": 12
+ },
+ "text_controls": {
+  "copy_all": {
+   "conflicts_27": 27,
+   "core_12_any_label": 12,
+   "core_12_exact_label": 0,
+   "core_12_meaning": 0,
+   "foil_27": 0,
+   "invalid": 0,
+   "logging": "empty_only",
+   "positions_17": 0,
+   "symptom_8": 0,
+   "unsupported_448": 448
+  },
+  "empty_text": {
+   "conflicts_27": 0,
+   "core_12_any_label": 0,
+   "core_12_exact_label": 0,
+   "core_12_meaning": 0,
+   "foil_27": 0,
+   "invalid": 0,
+   "logging": "empty_only",
+   "positions_17": 0,
+   "symptom_8": 0,
+   "unsupported_448": 0
+  },
+  "oracle": {
+   "conflicts_27": 0,
+   "core_12_any_label": 12,
+   "core_12_exact_label": 12,
+   "core_12_meaning": 12,
+   "foil_27": 27,
+   "invalid": 0,
+   "logging": "some_events",
+   "positions_17": 17,
+   "symptom_8": 0,
+   "unsupported_448": 0
+  },
+  "reference": {
+   "conflicts_27": 0,
+   "core_12_any_label": 0,
+   "core_12_exact_label": 0,
+   "core_12_meaning": 12,
+   "foil_27": 27,
+   "invalid": 0,
+   "logging": "missing",
+   "positions_17": 0,
+   "symptom_8": 0,
+   "unsupported_448": 0
+  },
+  "shifted": {
+   "conflicts_27": 0,
+   "core_12_any_label": 12,
+   "core_12_exact_label": 12,
+   "core_12_meaning": 12,
+   "foil_27": 27,
+   "invalid": 17,
+   "logging": "some_events",
+   "positions_17": 0,
+   "symptom_8": 0,
+   "unsupported_448": 0
+  },
+  "substitute": {
+   "conflicts_27": 18,
+   "core_12_any_label": 12,
+   "core_12_exact_label": 11,
+   "core_12_meaning": 11,
+   "foil_27": 9,
+   "invalid": 0,
+   "logging": "missing",
+   "positions_17": 0,
+   "symptom_8": 8,
+   "unsupported_448": 0
+  },
+  "wrong": {
+   "conflicts_27": 0,
+   "core_12_any_label": 0,
+   "core_12_exact_label": 0,
+   "core_12_meaning": 0,
+   "foil_27": 27,
+   "invalid": 0,
+   "logging": "some_events",
+   "positions_17": 0,
+   "symptom_8": 0,
+   "unsupported_448": 0
+  }
+ }
+}

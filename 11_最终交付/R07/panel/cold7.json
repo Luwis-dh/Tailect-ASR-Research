@@ -1,0 +1,2906 @@
+{
+ "下棋": {
+  "all": {
+   "n": 10,
+   "nonmagic": 1,
+   "novel": 2,
+   "person": 6,
+   "unique": 9,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 1,
+    "nonmagic": 1,
+    "novel": 1,
+    "person": 0,
+    "unique": 1,
+    "val": 0
+   },
+   "history": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 2,
+    "unique": 2,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 7,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 4,
+    "unique": 6,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 8,
+   "nonmagic": 1,
+   "novel": 1,
+   "person": 4,
+   "unique": 7,
+   "val": 0
+  }
+ },
+ "下雨": {
+  "all": {
+   "n": 37,
+   "nonmagic": 0,
+   "novel": 15,
+   "person": 18,
+   "unique": 27,
+   "val": 1
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 2,
+    "person": 2,
+    "unique": 2,
+    "val": 0
+   },
+   "history": {
+    "n": 14,
+    "nonmagic": 0,
+    "novel": 8,
+    "person": 10,
+    "unique": 14,
+    "val": 1
+   },
+   "near": {
+    "n": 9,
+    "nonmagic": 0,
+    "novel": 5,
+    "person": 5,
+    "unique": 9,
+    "val": 0
+   },
+   "r05": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 2,
+    "unique": 2,
+    "val": 0
+   },
+   "seen": {
+    "n": 9,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 7,
+    "unique": 9,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 4,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 11,
+   "nonmagic": 0,
+   "novel": 2,
+   "person": 9,
+   "unique": 11,
+   "val": 0
+  }
+ },
+ "不认识": {
+  "all": {
+   "n": 72,
+   "nonmagic": 3,
+   "novel": 13,
+   "person": 33,
+   "unique": 63,
+   "val": 7
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 33,
+    "nonmagic": 3,
+    "novel": 10,
+    "person": 24,
+    "unique": 33,
+    "val": 7
+   },
+   "near": {
+    "n": 8,
+    "nonmagic": 0,
+    "novel": 2,
+    "person": 6,
+    "unique": 8,
+    "val": 0
+   },
+   "r05": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 2,
+    "unique": 2,
+    "val": 0
+   },
+   "seen": {
+    "n": 29,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 18,
+    "unique": 28,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": false,
+  "seeds": 1,
+  "strict": {
+   "n": 29,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 18,
+   "unique": 28,
+   "val": 0
+  }
+ },
+ "乌鸦": {
+  "all": {
+   "n": 4,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 2,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "seen": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 2,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  }
+ },
+ "亲嘴": {
+  "all": {
+   "n": 3,
+   "nonmagic": 0,
+   "novel": 1,
+   "person": 2,
+   "unique": 3,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "seen": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  }
+ },
+ "什么": {
+  "all": {
+   "n": 4399,
+   "nonmagic": 120,
+   "novel": 1139,
+   "person": 122,
+   "unique": 3833,
+   "val": 325
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 640,
+    "nonmagic": 24,
+    "novel": 640,
+    "person": 30,
+    "unique": 560,
+    "val": 0
+   },
+   "history": {
+    "n": 1095,
+    "nonmagic": 37,
+    "novel": 339,
+    "person": 112,
+    "unique": 1077,
+    "val": 324
+   },
+   "near": {
+    "n": 369,
+    "nonmagic": 1,
+    "novel": 93,
+    "person": 73,
+    "unique": 361,
+    "val": 1
+   },
+   "r05": {
+    "n": 1105,
+    "nonmagic": 58,
+    "novel": 67,
+    "person": 68,
+    "unique": 927,
+    "val": 0
+   },
+   "seen": {
+    "n": 1190,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 83,
+    "unique": 1115,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 701,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 1830,
+   "nonmagic": 24,
+   "novel": 640,
+   "person": 113,
+   "unique": 1675,
+   "val": 0
+  }
+ },
+ "侄子": {
+  "all": {
+   "n": 6,
+   "nonmagic": 0,
+   "novel": 1,
+   "person": 6,
+   "unique": 6,
+   "val": 2
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 3,
+    "unique": 3,
+    "val": 2
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 3,
+    "unique": 3,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 3,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 3,
+   "unique": 3,
+   "val": 0
+  }
+ },
+ "公公": {
+  "all": {
+   "n": 3,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 2,
+   "unique": 2,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 2,
+    "unique": 2,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "吹牛": {
+  "all": {
+   "n": 7,
+   "nonmagic": 1,
+   "novel": 2,
+   "person": 4,
+   "unique": 6,
+   "val": 2
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "history": {
+    "n": 3,
+    "nonmagic": 1,
+    "novel": 1,
+    "person": 2,
+    "unique": 3,
+    "val": 2
+   },
+   "near": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "r05": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "seen": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 2,
+   "nonmagic": 0,
+   "novel": 1,
+   "person": 2,
+   "unique": 2,
+   "val": 0
+  }
+ },
+ "外甥": {
+  "all": {
+   "n": 4,
+   "nonmagic": 1,
+   "novel": 1,
+   "person": 2,
+   "unique": 3,
+   "val": 1
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 1,
+    "nonmagic": 1,
+    "novel": 1,
+    "person": 0,
+    "unique": 1,
+    "val": 1
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 2,
+    "unique": 2,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 3,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 2,
+   "unique": 2,
+   "val": 0
+  }
+ },
+ "大年初一": {
+  "all": {
+   "n": 4,
+   "nonmagic": 0,
+   "novel": 2,
+   "person": 4,
+   "unique": 4,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "history": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "near": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "r05": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 1,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  }
+ },
+ "奶奶": {
+  "all": {
+   "n": 98,
+   "nonmagic": 27,
+   "novel": 47,
+   "person": 32,
+   "unique": 93,
+   "val": 3
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "history": {
+    "n": 58,
+    "nonmagic": 27,
+    "novel": 44,
+    "person": 20,
+    "unique": 57,
+    "val": 3
+   },
+   "near": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 2,
+    "person": 2,
+    "unique": 3,
+    "val": 0
+   },
+   "r05": {
+    "n": 4,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 4,
+    "unique": 4,
+    "val": 0
+   },
+   "seen": {
+    "n": 32,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 18,
+    "unique": 31,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 8,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 33,
+   "nonmagic": 0,
+   "novel": 1,
+   "person": 19,
+   "unique": 32,
+   "val": 0
+  }
+ },
+ "娶妻子": {
+  "all": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "孕妇": {
+  "all": {
+   "n": 6,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 4,
+   "unique": 5,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "seen": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 3,
+    "unique": 3,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 3,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 3,
+   "unique": 3,
+   "val": 0
+  }
+ },
+ "宁可": {
+  "all": {
+   "n": 3,
+   "nonmagic": 0,
+   "novel": 1,
+   "person": 3,
+   "unique": 3,
+   "val": 1
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "history": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 1
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 2,
+   "nonmagic": 0,
+   "novel": 1,
+   "person": 2,
+   "unique": 2,
+   "val": 0
+  }
+ },
+ "尼姑": {
+  "all": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "干菜": {
+  "all": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "年轻": {
+  "all": {
+   "n": 227,
+   "nonmagic": 9,
+   "novel": 37,
+   "person": 55,
+   "unique": 195,
+   "val": 11
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 13,
+    "nonmagic": 2,
+    "novel": 13,
+    "person": 8,
+    "unique": 12,
+    "val": 0
+   },
+   "history": {
+    "n": 48,
+    "nonmagic": 2,
+    "novel": 13,
+    "person": 27,
+    "unique": 48,
+    "val": 10
+   },
+   "near": {
+    "n": 30,
+    "nonmagic": 0,
+    "novel": 6,
+    "person": 14,
+    "unique": 30,
+    "val": 0
+   },
+   "r05": {
+    "n": 80,
+    "nonmagic": 5,
+    "novel": 5,
+    "person": 26,
+    "unique": 60,
+    "val": 1
+   },
+   "seen": {
+    "n": 56,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 24,
+    "unique": 56,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 47,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 69,
+   "nonmagic": 2,
+   "novel": 13,
+   "person": 32,
+   "unique": 68,
+   "val": 0
+  }
+ },
+ "拉肚子": {
+  "all": {
+   "n": 4,
+   "nonmagic": 0,
+   "novel": 3,
+   "person": 3,
+   "unique": 3,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 2,
+    "person": 3,
+    "unique": 3,
+    "val": 0
+   },
+   "near": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": false,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "早晨": {
+  "all": {
+   "n": 17,
+   "nonmagic": 0,
+   "novel": 7,
+   "person": 12,
+   "unique": 14,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 5,
+    "nonmagic": 0,
+    "novel": 5,
+    "person": 3,
+    "unique": 4,
+    "val": 0
+   },
+   "history": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 2,
+    "person": 3,
+    "unique": 3,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 5,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 3,
+    "unique": 3,
+    "val": 0
+   },
+   "seen": {
+    "n": 4,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 4,
+    "unique": 4,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 2,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 9,
+   "nonmagic": 0,
+   "novel": 5,
+   "person": 7,
+   "unique": 8,
+   "val": 0
+  }
+ },
+ "柚子": {
+  "all": {
+   "n": 8,
+   "nonmagic": 1,
+   "novel": 4,
+   "person": 3,
+   "unique": 8,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 3,
+    "person": 1,
+    "unique": 3,
+    "val": 0
+   },
+   "history": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 3,
+    "nonmagic": 1,
+    "novel": 1,
+    "person": 1,
+    "unique": 3,
+    "val": 0
+   },
+   "seen": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 4,
+   "nonmagic": 0,
+   "novel": 3,
+   "person": 2,
+   "unique": 4,
+   "val": 0
+  }
+ },
+ "柳树": {
+  "all": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 1,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 1,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  }
+ },
+ "柿子": {
+  "all": {
+   "n": 6,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 3,
+   "unique": 6,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 3,
+    "val": 0
+   },
+   "seen": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 2,
+    "unique": 3,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 2,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 3,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 2,
+   "unique": 3,
+   "val": 0
+  }
+ },
+ "棚": {
+  "all": {
+   "n": 9,
+   "nonmagic": 1,
+   "novel": 1,
+   "person": 5,
+   "unique": 8,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 3,
+    "nonmagic": 1,
+    "novel": 1,
+    "person": 2,
+    "unique": 3,
+    "val": 0
+   },
+   "seen": {
+    "n": 6,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 4,
+    "unique": 5,
+    "val": 0
+   }
+  },
+  "forms": {
+   "word": 1
+  },
+  "learn": 0,
+  "legacy_short": false,
+  "seeds": 1,
+  "strict": {
+   "n": 6,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 4,
+   "unique": 5,
+   "val": 0
+  }
+ },
+ "橘子": {
+  "all": {
+   "n": 14,
+   "nonmagic": 1,
+   "novel": 10,
+   "person": 7,
+   "unique": 14,
+   "val": 1
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 6,
+    "nonmagic": 0,
+    "novel": 6,
+    "person": 2,
+    "unique": 6,
+    "val": 0
+   },
+   "history": {
+    "n": 7,
+    "nonmagic": 0,
+    "novel": 3,
+    "person": 6,
+    "unique": 7,
+    "val": 1
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 1,
+    "nonmagic": 1,
+    "novel": 1,
+    "person": 0,
+    "unique": 1,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 3,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 6,
+   "nonmagic": 0,
+   "novel": 6,
+   "person": 2,
+   "unique": 6,
+   "val": 0
+  }
+ },
+ "沙子": {
+  "all": {
+   "n": 2,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 2,
+   "unique": 2,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "seen": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  }
+ },
+ "熟悉": {
+  "all": {
+   "n": 44,
+   "nonmagic": 0,
+   "novel": 12,
+   "person": 27,
+   "unique": 40,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 10,
+    "nonmagic": 0,
+    "novel": 10,
+    "person": 6,
+    "unique": 10,
+    "val": 0
+   },
+   "history": {
+    "n": 5,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 5,
+    "unique": 5,
+    "val": 0
+   },
+   "near": {
+    "n": 4,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 4,
+    "unique": 4,
+    "val": 0
+   },
+   "r05": {
+    "n": 12,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 7,
+    "unique": 9,
+    "val": 0
+   },
+   "seen": {
+    "n": 13,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 8,
+    "unique": 13,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 9,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 23,
+   "nonmagic": 0,
+   "novel": 10,
+   "person": 14,
+   "unique": 23,
+   "val": 0
+  }
+ },
+ "理发师": {
+  "all": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 1,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "盖子": {
+  "all": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  }
+ },
+ "相当于他妈的的口头禅": {
+  "all": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": false,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "簸箕": {
+  "all": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "继母": {
+  "all": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "绿豆": {
+  "all": {
+   "n": 3,
+   "nonmagic": 0,
+   "novel": 2,
+   "person": 2,
+   "unique": 3,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 2,
+    "person": 1,
+    "unique": 2,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 3,
+   "nonmagic": 0,
+   "novel": 2,
+   "person": 2,
+   "unique": 3,
+   "val": 0
+  }
+ },
+ "肚子疼": {
+  "all": {
+   "n": 3,
+   "nonmagic": 0,
+   "novel": 2,
+   "person": 2,
+   "unique": 2,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 2,
+    "unique": 2,
+    "val": 0
+   },
+   "near": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 1,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": false,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "脸盆": {
+  "all": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 1,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "芋头": {
+  "all": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 1,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 1,
+   "val": 0
+  }
+ },
+ "街道": {
+  "all": {
+   "n": 106,
+   "nonmagic": 98,
+   "novel": 101,
+   "person": 6,
+   "unique": 105,
+   "val": 7
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 31,
+    "nonmagic": 30,
+    "novel": 31,
+    "person": 1,
+    "unique": 31,
+    "val": 0
+   },
+   "history": {
+    "n": 17,
+    "nonmagic": 14,
+    "novel": 15,
+    "person": 2,
+    "unique": 17,
+    "val": 7
+   },
+   "near": {
+    "n": 4,
+    "nonmagic": 3,
+    "novel": 4,
+    "person": 1,
+    "unique": 4,
+    "val": 0
+   },
+   "r05": {
+    "n": 52,
+    "nonmagic": 51,
+    "novel": 51,
+    "person": 1,
+    "unique": 52,
+    "val": 0
+   },
+   "seen": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 2,
+    "unique": 2,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 50,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 33,
+   "nonmagic": 30,
+   "novel": 31,
+   "person": 3,
+   "unique": 33,
+   "val": 0
+  }
+ },
+ "衬衫": {
+  "all": {
+   "n": 5,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 3,
+   "unique": 5,
+   "val": 1
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 2,
+    "unique": 2,
+    "val": 1
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "seen": {
+    "n": 2,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 2,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 2,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 2,
+   "val": 0
+  }
+ },
+ "跳蚤": {
+  "all": {
+   "n": 4,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 1,
+   "unique": 3,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "near": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 3,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 2,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "辣椒": {
+  "all": {
+   "n": 44,
+   "nonmagic": 0,
+   "novel": 19,
+   "person": 17,
+   "unique": 40,
+   "val": 1
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 14,
+    "nonmagic": 0,
+    "novel": 14,
+    "person": 4,
+    "unique": 12,
+    "val": 0
+   },
+   "history": {
+    "n": 12,
+    "nonmagic": 0,
+    "novel": 5,
+    "person": 7,
+    "unique": 12,
+    "val": 1
+   },
+   "near": {
+    "n": 1,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 1,
+    "unique": 1,
+    "val": 0
+   },
+   "r05": {
+    "n": 5,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 2,
+    "unique": 3,
+    "val": 0
+   },
+   "seen": {
+    "n": 12,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 8,
+    "unique": 12,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 4,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 26,
+   "nonmagic": 0,
+   "novel": 14,
+   "person": 12,
+   "unique": 24,
+   "val": 0
+  }
+ },
+ "钳子": {
+  "all": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "零钱": {
+  "all": {
+   "n": 24,
+   "nonmagic": 2,
+   "novel": 1,
+   "person": 5,
+   "unique": 21,
+   "val": 1
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 24,
+    "nonmagic": 2,
+    "novel": 1,
+    "person": 5,
+    "unique": 21,
+    "val": 1
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "马铃薯": {
+  "all": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "history": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "near": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "r05": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   },
+   "seen": {
+    "n": 0,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 0,
+    "unique": 0,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 0,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 0,
+   "nonmagic": 0,
+   "novel": 0,
+   "person": 0,
+   "unique": 0,
+   "val": 0
+  }
+ },
+ "鸡蛋": {
+  "all": {
+   "n": 67,
+   "nonmagic": 0,
+   "novel": 35,
+   "person": 21,
+   "unique": 63,
+   "val": 5
+  },
+  "by_tier": {
+   "fresh": {
+    "n": 20,
+    "nonmagic": 0,
+    "novel": 20,
+    "person": 5,
+    "unique": 19,
+    "val": 0
+   },
+   "history": {
+    "n": 21,
+    "nonmagic": 0,
+    "novel": 13,
+    "person": 11,
+    "unique": 20,
+    "val": 5
+   },
+   "near": {
+    "n": 3,
+    "nonmagic": 0,
+    "novel": 2,
+    "person": 3,
+    "unique": 3,
+    "val": 0
+   },
+   "r05": {
+    "n": 9,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 7,
+    "unique": 9,
+    "val": 0
+   },
+   "seen": {
+    "n": 14,
+    "nonmagic": 0,
+    "novel": 0,
+    "person": 8,
+    "unique": 14,
+    "val": 0
+   }
+  },
+  "forms": {
+   "vocabulary": 1
+  },
+  "learn": 4,
+  "legacy_short": true,
+  "seeds": 1,
+  "strict": {
+   "n": 34,
+   "nonmagic": 0,
+   "novel": 20,
+   "person": 13,
+   "unique": 33,
+   "val": 0
+  }
+ }
+}

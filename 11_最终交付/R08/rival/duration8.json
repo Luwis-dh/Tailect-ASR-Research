@@ -1,0 +1,5816 @@
+{
+ "batch": true,
+ "isolates": "5b4350382044e2d92e2b3a62061202a794ece3c6ba755a6d07b0ba4ff675f8d4",
+ "layers": {
+  "L12": {
+   "left_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0986,
+       "negative_higher": 23,
+       "peak": [
+        4.538,
+        5.0
+       ],
+       "score": 0.37219
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.2063,
+       "negative_higher": 4,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.46829
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00136,
+       "negative_higher": 4,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.46414
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.15794,
+       "negative_higher": 32,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.34046
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.12278,
+       "negative_higher": 3,
+       "peak": [
+        1.154,
+        1.538
+       ],
+       "score": 0.46281
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.00515,
+       "negative_higher": 5,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.43015
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.06267,
+       "negative_higher": 94,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.27692
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00137,
+       "negative_higher": 144,
+       "peak": [
+        2.846,
+        3.231
+       ],
+       "score": 0.28871
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00046,
+       "negative_higher": 14,
+       "peak": [
+        4.308,
+        4.769
+       ],
+       "score": 0.42057
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": true,
+       "mute_drop": 0.00497,
+       "negative_higher": 216,
+       "peak": [
+        0.462,
+        0.769
+       ],
+       "score": 0.21965
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00456,
+       "negative_higher": 174,
+       "peak": [
+        1.692,
+        1.846
+       ],
+       "score": 0.26308
+      }
+     },
+     "orig": 11
+    }
+   },
+   "offset_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04283,
+       "negative_higher": 25,
+       "peak": [
+        4.769,
+        4.923
+       ],
+       "score": 0.42628
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.15633,
+       "negative_higher": 18,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.46038
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00584,
+       "negative_higher": 12,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.49901
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.16846,
+       "negative_higher": 121,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.29824
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09519,
+       "negative_higher": 4,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.45867
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00018,
+       "negative_higher": 4,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.45547
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.11865,
+       "negative_higher": 58,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.29632
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00335,
+       "negative_higher": 98,
+       "peak": [
+        3.0,
+        3.154
+       ],
+       "score": 0.3125
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00236,
+       "negative_higher": 9,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.4544
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.0005,
+       "negative_higher": 164,
+       "peak": [
+        1.154,
+        1.308
+       ],
+       "score": 0.26561
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00691,
+       "negative_higher": 127,
+       "peak": [
+        1.692,
+        1.846
+       ],
+       "score": 0.29296
+      }
+     },
+     "orig": 10
+    }
+   },
+   "pad_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09358,
+       "negative_higher": 22,
+       "peak": [
+        4.615,
+        5.0
+       ],
+       "score": 0.36832
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.15486,
+       "negative_higher": 9,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.44571
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00112,
+       "negative_higher": 5,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.46648
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.11204,
+       "negative_higher": 76,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.28866
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09818,
+       "negative_higher": 4,
+       "peak": [
+        1.154,
+        1.538
+       ],
+       "score": 0.44126
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.02156,
+       "negative_higher": 6,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.40977
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.01333,
+       "negative_higher": 171,
+       "peak": [
+        2.231,
+        2.615
+       ],
+       "score": 0.22829
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.0003,
+       "negative_higher": 115,
+       "peak": [
+        3.0,
+        3.154
+       ],
+       "score": 0.30546
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00154,
+       "negative_higher": 12,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.44306
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00069,
+       "negative_higher": 194,
+       "peak": [
+        1.154,
+        1.308
+       ],
+       "score": 0.23089
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00517,
+       "negative_higher": 172,
+       "peak": [
+        1.692,
+        1.846
+       ],
+       "score": 0.25954
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_head": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08791,
+       "negative_higher": 19,
+       "peak": [
+        4.615,
+        5.0
+       ],
+       "score": 0.3831
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.16459,
+       "negative_higher": 10,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.45553
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00048,
+       "negative_higher": 6,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.47784
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.13618,
+       "negative_higher": 54,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.3175
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.14566,
+       "negative_higher": 4,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.50408
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09607,
+       "negative_higher": 0,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.58377
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.13408,
+       "negative_higher": 93,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.28196
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01822,
+       "negative_higher": 191,
+       "peak": [
+        0.615,
+        0.923
+       ],
+       "score": 0.21881
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00557,
+       "negative_higher": 120,
+       "peak": [
+        5.538,
+        5.692
+       ],
+       "score": 0.27966
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.02259,
+       "negative_higher": 192,
+       "peak": [
+        0.462,
+        0.769
+       ],
+       "score": 0.21789
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01717,
+       "negative_higher": 114,
+       "peak": [
+        0.462,
+        0.769
+       ],
+       "score": 0.28611
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_middle": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08791,
+       "negative_higher": 19,
+       "peak": [
+        4.615,
+        5.0
+       ],
+       "score": 0.3831
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.16459,
+       "negative_higher": 10,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.45553
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00048,
+       "negative_higher": 6,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.47784
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.13618,
+       "negative_higher": 54,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.3175
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.14566,
+       "negative_higher": 4,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.50408
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09607,
+       "negative_higher": 0,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.58377
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.13408,
+       "negative_higher": 93,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.28196
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00073,
+       "negative_higher": 41,
+       "peak": [
+        3.0,
+        3.154
+       ],
+       "score": 0.43116
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00178,
+       "negative_higher": 3,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.5648
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.0044,
+       "negative_higher": 159,
+       "peak": [
+        1.154,
+        1.308
+       ],
+       "score": 0.27352
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00863,
+       "negative_higher": 70,
+       "peak": [
+        1.692,
+        1.846
+       ],
+       "score": 0.37097
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08791,
+       "negative_higher": 19,
+       "peak": [
+        4.615,
+        5.0
+       ],
+       "score": 0.3831
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.16459,
+       "negative_higher": 10,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.45553
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00048,
+       "negative_higher": 6,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.47784
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.13618,
+       "negative_higher": 54,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.3175
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08839,
+       "negative_higher": 3,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.46429
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.05043,
+       "negative_higher": 3,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.5265
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.12291,
+       "negative_higher": 76,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.3022
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 3e-05,
+       "negative_higher": 112,
+       "peak": [
+        3.0,
+        3.154
+       ],
+       "score": 0.32212
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00025,
+       "negative_higher": 10,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.45268
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00404,
+       "negative_higher": 185,
+       "peak": [
+        1.154,
+        1.308
+       ],
+       "score": 0.25849
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00718,
+       "negative_higher": 166,
+       "peak": [
+        1.692,
+        1.846
+       ],
+       "score": 0.28212
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_tail": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08791,
+       "negative_higher": 19,
+       "peak": [
+        4.615,
+        5.0
+       ],
+       "score": 0.3831
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.16459,
+       "negative_higher": 10,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.45553
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00048,
+       "negative_higher": 6,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.47784
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.13618,
+       "negative_higher": 54,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.3175
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.1638,
+       "negative_higher": 4,
+       "peak": [
+        1.154,
+        1.538
+       ],
+       "score": 0.46423
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00311,
+       "negative_higher": 7,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.44097
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.18449,
+       "negative_higher": 66,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.30443
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00574,
+       "negative_higher": 67,
+       "peak": [
+        3.077,
+        3.231
+       ],
+       "score": 0.53739
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.0033,
+       "negative_higher": 2,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.67842
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00607,
+       "negative_higher": 167,
+       "peak": [
+        3.231,
+        3.385
+       ],
+       "score": 0.4208
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00659,
+       "negative_higher": 145,
+       "peak": [
+        1.692,
+        1.846
+       ],
+       "score": 0.44875
+      }
+     },
+     "orig": 11
+    }
+   }
+  },
+  "L16": {
+   "left_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.30958,
+       "negative_higher": 35,
+       "peak": [
+        4.692,
+        4.846
+       ],
+       "score": 0.64387
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.29032,
+       "negative_higher": 25,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.6659
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.00317,
+       "negative_higher": 16,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.69662
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.3133,
+       "negative_higher": 16,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.69698
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.25507,
+       "negative_higher": 8,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.58282
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09922,
+       "negative_higher": 5,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.60924
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.21269,
+       "negative_higher": 5,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.61067
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.02894,
+       "negative_higher": 211,
+       "peak": [
+        4.154,
+        4.462
+       ],
+       "score": 0.21764
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00423,
+       "negative_higher": 1,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.50002
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00176,
+       "negative_higher": 119,
+       "peak": [
+        0.077,
+        0.385
+       ],
+       "score": 0.27398
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01693,
+       "negative_higher": 58,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.31455
+      }
+     },
+     "orig": 11
+    }
+   },
+   "offset_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.2787,
+       "negative_higher": 21,
+       "peak": [
+        4.769,
+        4.923
+       ],
+       "score": 0.55811
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.21556,
+       "negative_higher": 15,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.5769
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.008,
+       "negative_higher": 5,
+       "peak": [
+        1.385,
+        1.538
+       ],
+       "score": 0.63068
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.234,
+       "negative_higher": 45,
+       "peak": [
+        2.385,
+        2.538
+       ],
+       "score": 0.48264
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.28751,
+       "negative_higher": 6,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.61416
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.01743,
+       "negative_higher": 11,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.57936
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.24028,
+       "negative_higher": 8,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.59461
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00073,
+       "negative_higher": 216,
+       "peak": [
+        0.692,
+        1.077
+       ],
+       "score": 0.16715
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00599,
+       "negative_higher": 8,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.49252
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00803,
+       "negative_higher": 201,
+       "peak": [
+        0.077,
+        0.385
+       ],
+       "score": 0.18129
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.02044,
+       "negative_higher": 65,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.30451
+      }
+     },
+     "orig": 10
+    }
+   },
+   "pad_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.31388,
+       "negative_higher": 26,
+       "peak": [
+        4.692,
+        4.846
+       ],
+       "score": 0.59125
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.30879,
+       "negative_higher": 18,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.61408
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00161,
+       "negative_higher": 17,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.62664
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.31731,
+       "negative_higher": 26,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.5877
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.23448,
+       "negative_higher": 9,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.61705
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.01446,
+       "negative_higher": 14,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.57413
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.20187,
+       "negative_higher": 16,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.56749
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.00227,
+       "negative_higher": 228,
+       "peak": [
+        4.692,
+        5.0
+       ],
+       "score": 0.16936
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00785,
+       "negative_higher": 2,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.49718
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00798,
+       "negative_higher": 165,
+       "peak": [
+        0.077,
+        0.385
+       ],
+       "score": 0.22486
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01895,
+       "negative_higher": 65,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.30116
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_head": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.32873,
+       "negative_higher": 25,
+       "peak": [
+        4.692,
+        4.846
+       ],
+       "score": 0.63208
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.32508,
+       "negative_higher": 19,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.65584
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00064,
+       "negative_higher": 12,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.68203
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.33841,
+       "negative_higher": 19,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.65687
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.1979,
+       "negative_higher": 14,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.60893
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09684,
+       "negative_higher": 3,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.69002
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.1778,
+       "negative_higher": 18,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.60204
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00035,
+       "negative_higher": 191,
+       "peak": [
+        0.154,
+        0.462
+       ],
+       "score": 0.20937
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00034,
+       "negative_higher": 84,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.30005
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": -0.00855,
+       "negative_higher": 200,
+       "peak": [
+        0.769,
+        0.923
+       ],
+       "score": 0.19854
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01749,
+       "negative_higher": 83,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.2996
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_middle": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.32873,
+       "negative_higher": 25,
+       "peak": [
+        4.692,
+        4.846
+       ],
+       "score": 0.63208
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.32508,
+       "negative_higher": 19,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.65584
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00064,
+       "negative_higher": 12,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.68203
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.33841,
+       "negative_higher": 19,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.65687
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.1979,
+       "negative_higher": 14,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.60893
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09684,
+       "negative_higher": 3,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.69002
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.1778,
+       "negative_higher": 18,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.60204
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00022,
+       "negative_higher": 210,
+       "peak": [
+        3.0,
+        3.154
+       ],
+       "score": 0.16447
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00268,
+       "negative_higher": 1,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.51624
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01235,
+       "negative_higher": 190,
+       "peak": [
+        0.154,
+        0.308
+       ],
+       "score": 0.18292
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01904,
+       "negative_higher": 41,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.32493
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.32873,
+       "negative_higher": 25,
+       "peak": [
+        4.692,
+        4.846
+       ],
+       "score": 0.63208
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.32508,
+       "negative_higher": 19,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.65584
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00064,
+       "negative_higher": 12,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.68203
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.33841,
+       "negative_higher": 19,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.65687
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.24546,
+       "negative_higher": 9,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.62438
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.12295,
+       "negative_higher": 4,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.67513
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.21133,
+       "negative_higher": 6,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.64745
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01451,
+       "negative_higher": 228,
+       "peak": [
+        4.154,
+        4.462
+       ],
+       "score": 0.20203
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00448,
+       "negative_higher": 2,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.50608
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00249,
+       "negative_higher": 116,
+       "peak": [
+        0.077,
+        0.385
+       ],
+       "score": 0.27553
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01816,
+       "negative_higher": 74,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.30489
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_tail": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.32873,
+       "negative_higher": 25,
+       "peak": [
+        4.692,
+        4.846
+       ],
+       "score": 0.63208
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.32508,
+       "negative_higher": 19,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.65584
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00064,
+       "negative_higher": 12,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.68203
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.33841,
+       "negative_higher": 19,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.65687
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.35959,
+       "negative_higher": 5,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.65044
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0488,
+       "negative_higher": 9,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.62617
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.26528,
+       "negative_higher": 8,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.63832
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00104,
+       "negative_higher": 164,
+       "peak": [
+        3.077,
+        3.231
+       ],
+       "score": 0.35049
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00271,
+       "negative_higher": 0,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.65822
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01214,
+       "negative_higher": 217,
+       "peak": [
+        0.077,
+        0.231
+       ],
+       "score": 0.29368
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01028,
+       "negative_higher": 211,
+       "peak": [
+        0.154,
+        0.308
+       ],
+       "score": 0.30091
+      }
+     },
+     "orig": 11
+    }
+   }
+  },
+  "L22": {
+   "left_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.36771,
+       "negative_higher": 11,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.69577
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.39002,
+       "negative_higher": 0,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.79582
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.03647,
+       "negative_higher": 8,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.70772
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04921,
+       "negative_higher": 1,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.73076
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.39345,
+       "negative_higher": 5,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.70545
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04792,
+       "negative_higher": 3,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.73061
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0435,
+       "negative_higher": 11,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.68706
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00427,
+       "negative_higher": 140,
+       "peak": [
+        0.615,
+        1.077
+       ],
+       "score": 0.20512
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.0419,
+       "negative_higher": 3,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.42341
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.02971,
+       "negative_higher": 220,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.15803
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01201,
+       "negative_higher": 95,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.24058
+      }
+     },
+     "orig": 11
+    }
+   },
+   "offset_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.34161,
+       "negative_higher": 0,
+       "peak": [
+        4.538,
+        5.0
+       ],
+       "score": 0.65306
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09761,
+       "negative_higher": 11,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.56826
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.07178,
+       "negative_higher": 10,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.57012
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.14957,
+       "negative_higher": 3,
+       "peak": [
+        2.385,
+        2.538
+       ],
+       "score": 0.63042
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.33293,
+       "negative_higher": 6,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.66924
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.06569,
+       "negative_higher": 2,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.71813
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.00244,
+       "negative_higher": 16,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.62522
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01773,
+       "negative_higher": 152,
+       "peak": [
+        2.615,
+        2.769
+       ],
+       "score": 0.19785
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.03729,
+       "negative_higher": 5,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.4273
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.07291,
+       "negative_higher": 115,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.23084
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00708,
+       "negative_higher": 86,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.25141
+      }
+     },
+     "orig": 10
+    }
+   },
+   "pad_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.29058,
+       "negative_higher": 9,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.63556
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.31591,
+       "negative_higher": 0,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.70738
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04897,
+       "negative_higher": 6,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.64997
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.03007,
+       "negative_higher": 17,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.62241
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.28471,
+       "negative_higher": 5,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.64528
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.07104,
+       "negative_higher": 2,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.67246
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04058,
+       "negative_higher": 7,
+       "peak": [
+        2.385,
+        2.538
+       ],
+       "score": 0.62435
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01882,
+       "negative_higher": 143,
+       "peak": [
+        2.615,
+        2.769
+       ],
+       "score": 0.20692
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.04109,
+       "negative_higher": 3,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.42833
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0651,
+       "negative_higher": 136,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.21222
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00933,
+       "negative_higher": 95,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.24647
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_head": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.38425,
+       "negative_higher": 2,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.71036
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.38054,
+       "negative_higher": 0,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.75832
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04597,
+       "negative_higher": 3,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.70992
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09662,
+       "negative_higher": 1,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.7324
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.44766,
+       "negative_higher": 0,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.78767
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.14638,
+       "negative_higher": 0,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.81467
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": -0.02525,
+       "negative_higher": 4,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.69371
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00569,
+       "negative_higher": 91,
+       "peak": [
+        0.615,
+        0.923
+       ],
+       "score": 0.25888
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00538,
+       "negative_higher": 57,
+       "peak": [
+        5.615,
+        5.769
+       ],
+       "score": 0.31305
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04227,
+       "negative_higher": 216,
+       "peak": [
+        0.385,
+        0.692
+       ],
+       "score": 0.14033
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00408,
+       "negative_higher": 77,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.26799
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_middle": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.38425,
+       "negative_higher": 2,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.71036
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.38054,
+       "negative_higher": 0,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.75832
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04597,
+       "negative_higher": 3,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.70992
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09662,
+       "negative_higher": 1,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.7324
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.44766,
+       "negative_higher": 0,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.78767
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.14638,
+       "negative_higher": 0,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.81467
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": -0.02525,
+       "negative_higher": 4,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.69371
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.02128,
+       "negative_higher": 149,
+       "peak": [
+        2.615,
+        2.769
+       ],
+       "score": 0.17797
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.03605,
+       "negative_higher": 4,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.40285
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.01112,
+       "negative_higher": 168,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.16713
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00494,
+       "negative_higher": 39,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.26749
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.38425,
+       "negative_higher": 2,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.71036
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.38054,
+       "negative_higher": 0,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.75832
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04597,
+       "negative_higher": 3,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.70992
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09662,
+       "negative_higher": 1,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.7324
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.37705,
+       "negative_higher": 1,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.73432
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.10738,
+       "negative_higher": 1,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.77123
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.03124,
+       "negative_higher": 9,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.67227
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.01022,
+       "negative_higher": 137,
+       "peak": [
+        4.769,
+        5.077
+       ],
+       "score": 0.20976
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.04302,
+       "negative_higher": 3,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.42667
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.03627,
+       "negative_higher": 208,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.16448
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01038,
+       "negative_higher": 89,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.24907
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_tail": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.38425,
+       "negative_higher": 2,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.71036
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.38054,
+       "negative_higher": 0,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.75832
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04597,
+       "negative_higher": 3,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.70992
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09662,
+       "negative_higher": 1,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.7324
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.4694,
+       "negative_higher": 4,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.78087
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0111,
+       "negative_higher": 7,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.76201
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04657,
+       "negative_higher": 9,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.73448
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08292,
+       "negative_higher": 137,
+       "peak": [
+        4.923,
+        5.077
+       ],
+       "score": 0.30531
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.04142,
+       "negative_higher": 12,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.44055
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01566,
+       "negative_higher": 119,
+       "peak": [
+        3.231,
+        3.385
+       ],
+       "score": 0.31744
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01961,
+       "negative_higher": 94,
+       "peak": [
+        2.462,
+        2.846
+       ],
+       "score": 0.33288
+      }
+     },
+     "orig": 11
+    }
+   }
+  },
+  "L8": {
+   "left_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.10088,
+       "negative_higher": 25,
+       "peak": [
+        4.538,
+        4.923
+       ],
+       "score": 0.3282
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00044,
+       "negative_higher": 100,
+       "peak": [
+        2.923,
+        3.385
+       ],
+       "score": 0.24076
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00506,
+       "negative_higher": 23,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.33461
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.012,
+       "negative_higher": 126,
+       "peak": [
+        1.769,
+        1.923
+       ],
+       "score": 0.22682
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.01805,
+       "negative_higher": 9,
+       "peak": [
+        1.154,
+        1.538
+       ],
+       "score": 0.33505
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00066,
+       "negative_higher": 5,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.3619
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00659,
+       "negative_higher": 103,
+       "peak": [
+        0.462,
+        0.769
+       ],
+       "score": 0.25951
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00169,
+       "negative_higher": 38,
+       "peak": [
+        3.462,
+        3.615
+       ],
+       "score": 0.36501
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.0033,
+       "negative_higher": 1,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.49228
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00799,
+       "negative_higher": 54,
+       "peak": [
+        1.077,
+        1.231
+       ],
+       "score": 0.34489
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.0128,
+       "negative_higher": 142,
+       "peak": [
+        2.615,
+        2.923
+       ],
+       "score": 0.28072
+      }
+     },
+     "orig": 11
+    }
+   },
+   "offset_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.03507,
+       "negative_higher": 67,
+       "peak": [
+        4.615,
+        5.0
+       ],
+       "score": 0.3072
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00032,
+       "negative_higher": 122,
+       "peak": [
+        3.0,
+        3.462
+       ],
+       "score": 0.25757
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01301,
+       "negative_higher": 162,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.23094
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.00892,
+       "negative_higher": 136,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.24859
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.07112,
+       "negative_higher": 12,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.33338
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00614,
+       "negative_higher": 6,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.35597
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.00625,
+       "negative_higher": 83,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.25308
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00414,
+       "negative_higher": 48,
+       "peak": [
+        3.462,
+        3.615
+       ],
+       "score": 0.37471
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00415,
+       "negative_higher": 2,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.51471
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00896,
+       "negative_higher": 78,
+       "peak": [
+        1.154,
+        1.308
+       ],
+       "score": 0.3482
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01737,
+       "negative_higher": 173,
+       "peak": [
+        0.077,
+        0.231
+       ],
+       "score": 0.25877
+      }
+     },
+     "orig": 10
+    }
+   },
+   "pad_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.06483,
+       "negative_higher": 45,
+       "peak": [
+        4.615,
+        5.0
+       ],
+       "score": 0.30706
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00305,
+       "negative_higher": 93,
+       "peak": [
+        2.923,
+        3.385
+       ],
+       "score": 0.25616
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01411,
+       "negative_higher": 70,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.28252
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00653,
+       "negative_higher": 182,
+       "peak": [
+        1.769,
+        1.923
+       ],
+       "score": 0.19215
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.02605,
+       "negative_higher": 14,
+       "peak": [
+        1.154,
+        1.538
+       ],
+       "score": 0.3167
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00338,
+       "negative_higher": 11,
+       "peak": [
+        1.154,
+        1.538
+       ],
+       "score": 0.32365
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00396,
+       "negative_higher": 63,
+       "peak": [
+        0.462,
+        0.769
+       ],
+       "score": 0.2534
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00157,
+       "negative_higher": 61,
+       "peak": [
+        3.462,
+        3.615
+       ],
+       "score": 0.36373
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00586,
+       "negative_higher": 4,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.50615
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00878,
+       "negative_higher": 71,
+       "peak": [
+        1.154,
+        1.308
+       ],
+       "score": 0.35506
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01783,
+       "negative_higher": 173,
+       "peak": [
+        2.846,
+        3.0
+       ],
+       "score": 0.27083
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_head": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.05933,
+       "negative_higher": 47,
+       "peak": [
+        4.538,
+        4.923
+       ],
+       "score": 0.31558
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00221,
+       "negative_higher": 74,
+       "peak": [
+        2.923,
+        3.385
+       ],
+       "score": 0.28638
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01071,
+       "negative_higher": 39,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.32916
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00259,
+       "negative_higher": 135,
+       "peak": [
+        1.769,
+        1.923
+       ],
+       "score": 0.23779
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08339,
+       "negative_higher": 9,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.38505
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00274,
+       "negative_higher": 1,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.50475
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00206,
+       "negative_higher": 91,
+       "peak": [
+        0.462,
+        0.769
+       ],
+       "score": 0.26191
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00224,
+       "negative_higher": 165,
+       "peak": [
+        0.615,
+        0.923
+       ],
+       "score": 0.25062
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00327,
+       "negative_higher": 25,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.36188
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08528,
+       "negative_higher": 78,
+       "peak": [
+        0.462,
+        0.769
+       ],
+       "score": 0.30491
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00379,
+       "negative_higher": 183,
+       "peak": [
+        0.0,
+        0.308
+       ],
+       "score": 0.23878
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_middle": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.05933,
+       "negative_higher": 47,
+       "peak": [
+        4.538,
+        4.923
+       ],
+       "score": 0.31558
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00221,
+       "negative_higher": 74,
+       "peak": [
+        2.923,
+        3.385
+       ],
+       "score": 0.28638
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01071,
+       "negative_higher": 39,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.32916
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00259,
+       "negative_higher": 135,
+       "peak": [
+        1.769,
+        1.923
+       ],
+       "score": 0.23779
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08339,
+       "negative_higher": 9,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.38505
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00274,
+       "negative_higher": 1,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.50475
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00206,
+       "negative_higher": 91,
+       "peak": [
+        0.462,
+        0.769
+       ],
+       "score": 0.26191
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.0017,
+       "negative_higher": 101,
+       "peak": [
+        3.462,
+        3.615
+       ],
+       "score": 0.34798
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.0056,
+       "negative_higher": 6,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.5266
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00197,
+       "negative_higher": 80,
+       "peak": [
+        1.154,
+        1.308
+       ],
+       "score": 0.37753
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01144,
+       "negative_higher": 135,
+       "peak": [
+        0.077,
+        0.231
+       ],
+       "score": 0.31949
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.05933,
+       "negative_higher": 47,
+       "peak": [
+        4.538,
+        4.923
+       ],
+       "score": 0.31558
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00221,
+       "negative_higher": 74,
+       "peak": [
+        2.923,
+        3.385
+       ],
+       "score": 0.28638
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01071,
+       "negative_higher": 39,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.32916
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00259,
+       "negative_higher": 135,
+       "peak": [
+        1.769,
+        1.923
+       ],
+       "score": 0.23779
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0388,
+       "negative_higher": 11,
+       "peak": [
+        1.154,
+        1.538
+       ],
+       "score": 0.35409
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00051,
+       "negative_higher": 2,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.43175
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00133,
+       "negative_higher": 41,
+       "peak": [
+        0.462,
+        0.769
+       ],
+       "score": 0.30269
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00019,
+       "negative_higher": 54,
+       "peak": [
+        3.462,
+        3.615
+       ],
+       "score": 0.38887
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00566,
+       "negative_higher": 1,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.54844
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00467,
+       "negative_higher": 46,
+       "peak": [
+        1.154,
+        1.308
+       ],
+       "score": 0.40129
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.0224,
+       "negative_higher": 159,
+       "peak": [
+        0.077,
+        0.231
+       ],
+       "score": 0.29672
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_tail": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.05933,
+       "negative_higher": 47,
+       "peak": [
+        4.538,
+        4.923
+       ],
+       "score": 0.31558
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00221,
+       "negative_higher": 74,
+       "peak": [
+        2.923,
+        3.385
+       ],
+       "score": 0.28638
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01071,
+       "negative_higher": 39,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.32916
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00259,
+       "negative_higher": 135,
+       "peak": [
+        1.769,
+        1.923
+       ],
+       "score": 0.23779
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.13986,
+       "negative_higher": 1,
+       "peak": [
+        1.154,
+        1.538
+       ],
+       "score": 0.39
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01085,
+       "negative_higher": 1,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.42885
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.07194,
+       "negative_higher": 31,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.29299
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.03048,
+       "negative_higher": 170,
+       "peak": [
+        3.462,
+        3.846
+       ],
+       "score": 0.31537
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.0103,
+       "negative_higher": 1,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.53752
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.05782,
+       "negative_higher": 88,
+       "peak": [
+        0.231,
+        0.385
+       ],
+       "score": 0.37444
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01021,
+       "negative_higher": 181,
+       "peak": [
+        1.692,
+        1.846
+       ],
+       "score": 0.30746
+      }
+     },
+     "orig": 11
+    }
+   }
+  },
+  "ctc": {
+   "left_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.33481,
+       "negative_higher": 4,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.65219
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.31065,
+       "negative_higher": 2,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.71867
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00142,
+       "negative_higher": 9,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.62111
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08235,
+       "negative_higher": 16,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.61168
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.37672,
+       "negative_higher": 4,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.66599
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01183,
+       "negative_higher": 10,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.63592
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0526,
+       "negative_higher": 11,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.6242
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00403,
+       "negative_higher": 164,
+       "peak": [
+        0.692,
+        1.077
+       ],
+       "score": 0.2049
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.03377,
+       "negative_higher": 1,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.42158
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.10257,
+       "negative_higher": 106,
+       "peak": [
+        0.385,
+        0.769
+       ],
+       "score": 0.24336
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01254,
+       "negative_higher": 34,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.3098
+      }
+     },
+     "orig": 11
+    }
+   },
+   "offset_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.3071,
+       "negative_higher": 0,
+       "peak": [
+        4.538,
+        5.0
+       ],
+       "score": 0.6266
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.17309,
+       "negative_higher": 9,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.548
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00474,
+       "negative_higher": 19,
+       "peak": [
+        1.385,
+        1.538
+       ],
+       "score": 0.50499
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.16105,
+       "negative_higher": 2,
+       "peak": [
+        2.385,
+        2.538
+       ],
+       "score": 0.58066
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.31606,
+       "negative_higher": 8,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.62706
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.02638,
+       "negative_higher": 11,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.6035
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.03656,
+       "negative_higher": 19,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.56914
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01137,
+       "negative_higher": 149,
+       "peak": [
+        2.615,
+        2.769
+       ],
+       "score": 0.21151
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.0279,
+       "negative_higher": 11,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.43405
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.16113,
+       "negative_higher": 56,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.306
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01148,
+       "negative_higher": 24,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.36383
+      }
+     },
+     "orig": 10
+    }
+   },
+   "pad_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.24072,
+       "negative_higher": 10,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.59251
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.24478,
+       "negative_higher": 1,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.66337
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00107,
+       "negative_higher": 19,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.55985
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0632,
+       "negative_higher": 10,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.59253
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.29877,
+       "negative_higher": 6,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.61464
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.02822,
+       "negative_higher": 11,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.58275
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.05633,
+       "negative_higher": 12,
+       "peak": [
+        2.385,
+        2.538
+       ],
+       "score": 0.56756
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00354,
+       "negative_higher": 190,
+       "peak": [
+        0.692,
+        1.077
+       ],
+       "score": 0.18566
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.03265,
+       "negative_higher": 9,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.41445
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.14715,
+       "negative_higher": 78,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.27623
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01229,
+       "negative_higher": 28,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.32742
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_head": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.35634,
+       "negative_higher": 2,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.64464
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.29331,
+       "negative_higher": 1,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.70044
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00268,
+       "negative_higher": 7,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.62702
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09256,
+       "negative_higher": 1,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.67275
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.31594,
+       "negative_higher": 1,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.70665
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.12643,
+       "negative_higher": 1,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.71872
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04221,
+       "negative_higher": 5,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.64114
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00088,
+       "negative_higher": 207,
+       "peak": [
+        0.615,
+        0.923
+       ],
+       "score": 0.16053
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01101,
+       "negative_higher": 115,
+       "peak": [
+        4.385,
+        4.538
+       ],
+       "score": 0.23819
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09792,
+       "negative_higher": 104,
+       "peak": [
+        0.385,
+        0.692
+       ],
+       "score": 0.24881
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01011,
+       "negative_higher": 43,
+       "peak": [
+        0.923,
+        1.077
+       ],
+       "score": 0.31926
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_middle": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.35634,
+       "negative_higher": 2,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.64464
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.29331,
+       "negative_higher": 1,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.70044
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00268,
+       "negative_higher": 7,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.62702
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09256,
+       "negative_higher": 1,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.67275
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.31594,
+       "negative_higher": 1,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.70665
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.12643,
+       "negative_higher": 1,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.71872
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04221,
+       "negative_higher": 5,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.64114
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01336,
+       "negative_higher": 166,
+       "peak": [
+        2.615,
+        2.769
+       ],
+       "score": 0.16331
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.03085,
+       "negative_higher": 5,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.40629
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.12308,
+       "negative_higher": 71,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.26384
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01713,
+       "negative_higher": 33,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.31848
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.35634,
+       "negative_higher": 2,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.64464
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.29331,
+       "negative_higher": 1,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.70044
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00268,
+       "negative_higher": 7,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.62702
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09256,
+       "negative_higher": 1,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.67275
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.3319,
+       "negative_higher": 3,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.65594
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04836,
+       "negative_higher": 7,
+       "peak": [
+        0.385,
+        0.769
+       ],
+       "score": 0.62497
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.06303,
+       "negative_higher": 11,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.60383
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00113,
+       "negative_higher": 188,
+       "peak": [
+        0.692,
+        1.077
+       ],
+       "score": 0.19265
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.03495,
+       "negative_higher": 1,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.42044
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.07563,
+       "negative_higher": 128,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.22816
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01135,
+       "negative_higher": 39,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.30536
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_tail": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.35634,
+       "negative_higher": 2,
+       "peak": [
+        4.615,
+        4.769
+       ],
+       "score": 0.64464
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.29331,
+       "negative_higher": 1,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.70044
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00268,
+       "negative_higher": 7,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.62702
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.09256,
+       "negative_higher": 1,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.67275
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.47031,
+       "negative_higher": 2,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.72623
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.01779,
+       "negative_higher": 8,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.64869
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04971,
+       "negative_higher": 8,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.65
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0163,
+       "negative_higher": 162,
+       "peak": [
+        4.846,
+        5.154
+       ],
+       "score": 0.30965
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.04762,
+       "negative_higher": 4,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.49325
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00232,
+       "negative_higher": 205,
+       "peak": [
+        3.077,
+        3.385
+       ],
+       "score": 0.27448
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.03051,
+       "negative_higher": 128,
+       "peak": [
+        2.462,
+        2.846
+       ],
+       "score": 0.32489
+      }
+     },
+     "orig": 11
+    }
+   }
+  },
+  "out": {
+   "left_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.37093,
+       "negative_higher": 4,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.70522
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.29824,
+       "negative_higher": 3,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.71171
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00353,
+       "negative_higher": 9,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.64454
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": -0.0087,
+       "negative_higher": 15,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.61072
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.377,
+       "negative_higher": 3,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.65388
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.05981,
+       "negative_higher": 8,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.60688
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0883,
+       "negative_higher": 6,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.62734
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01256,
+       "negative_higher": 229,
+       "peak": [
+        1.385,
+        1.538
+       ],
+       "score": 0.16056
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.05453,
+       "negative_higher": 4,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.42037
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.12057,
+       "negative_higher": 85,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.26842
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01842,
+       "negative_higher": 64,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.29078
+      }
+     },
+     "orig": 11
+    }
+   },
+   "offset_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.25973,
+       "negative_higher": 4,
+       "peak": [
+        4.538,
+        5.0
+       ],
+       "score": 0.59474
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.01861,
+       "negative_higher": 34,
+       "peak": [
+        1.385,
+        1.538
+       ],
+       "score": 0.45307
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00055,
+       "negative_higher": 42,
+       "peak": [
+        1.385,
+        1.538
+       ],
+       "score": 0.42418
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.14039,
+       "negative_higher": 6,
+       "peak": [
+        2.385,
+        2.538
+       ],
+       "score": 0.56339
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.3294,
+       "negative_higher": 4,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.61085
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.05777,
+       "negative_higher": 11,
+       "peak": [
+        0.538,
+        0.692
+       ],
+       "score": 0.55267
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04515,
+       "negative_higher": 11,
+       "peak": [
+        2.231,
+        2.615
+       ],
+       "score": 0.5596
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01871,
+       "negative_higher": 157,
+       "peak": [
+        2.615,
+        2.769
+       ],
+       "score": 0.20779
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.04504,
+       "negative_higher": 7,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.44807
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.18391,
+       "negative_higher": 51,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.3225
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01554,
+       "negative_higher": 38,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.34277
+      }
+     },
+     "orig": 10
+    }
+   },
+   "pad_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.22646,
+       "negative_higher": 9,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.57613
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.19785,
+       "negative_higher": 3,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.61143
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.00192,
+       "negative_higher": 26,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.51052
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.00731,
+       "negative_higher": 30,
+       "peak": [
+        2.154,
+        2.538
+       ],
+       "score": 0.50346
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.31737,
+       "negative_higher": 2,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.59245
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.0607,
+       "negative_higher": 14,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.51067
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.10479,
+       "negative_higher": 4,
+       "peak": [
+        2.385,
+        2.538
+       ],
+       "score": 0.57982
+      }
+     },
+     "orig": 7
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.02079,
+       "negative_higher": 210,
+       "peak": [
+        2.615,
+        2.769
+       ],
+       "score": 0.1662
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.05453,
+       "negative_higher": 5,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.42987
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.14511,
+       "negative_higher": 56,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.30745
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01733,
+       "negative_higher": 49,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.31871
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_head": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.3057,
+       "negative_higher": 2,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.64436
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.30957,
+       "negative_higher": 1,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.67785
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.034,
+       "negative_higher": 19,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.57373
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04341,
+       "negative_higher": 4,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.62856
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.43981,
+       "negative_higher": 0,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.79326
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.24131,
+       "negative_higher": 0,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.778
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.02222,
+       "negative_higher": 1,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.6858
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.0212,
+       "negative_higher": 138,
+       "peak": [
+        0.538,
+        0.846
+       ],
+       "score": 0.22195
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.00323,
+       "negative_higher": 97,
+       "peak": [
+        5.615,
+        5.769
+       ],
+       "score": 0.26454
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.06943,
+       "negative_higher": 133,
+       "peak": [
+        0.385,
+        0.692
+       ],
+       "score": 0.22594
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01721,
+       "negative_higher": 74,
+       "peak": [
+        0.923,
+        1.077
+       ],
+       "score": 0.28304
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_middle": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.3057,
+       "negative_higher": 2,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.64436
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.30957,
+       "negative_higher": 1,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.67785
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.034,
+       "negative_higher": 19,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.57373
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04341,
+       "negative_higher": 4,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.62856
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.43981,
+       "negative_higher": 0,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.79326
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.24131,
+       "negative_higher": 0,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.778
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.02222,
+       "negative_higher": 1,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.6858
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01757,
+       "negative_higher": 159,
+       "peak": [
+        3.077,
+        3.231
+       ],
+       "score": 0.17119
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.04864,
+       "negative_higher": 4,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.40102
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.18543,
+       "negative_higher": 64,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.27157
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01657,
+       "negative_higher": 54,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.27915
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_stretch": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.3057,
+       "negative_higher": 2,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.64436
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.30957,
+       "negative_higher": 1,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.67785
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.034,
+       "negative_higher": 19,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.57373
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04341,
+       "negative_higher": 4,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.62856
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.35511,
+       "negative_higher": 1,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.66423
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.16039,
+       "negative_higher": 3,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.64273
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.07521,
+       "negative_higher": 3,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.60047
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": false,
+       "mute_drop": 0.0113,
+       "negative_higher": 233,
+       "peak": [
+        1.385,
+        1.538
+       ],
+       "score": 0.14973
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.05415,
+       "negative_higher": 4,
+       "peak": [
+        4.462,
+        4.615
+       ],
+       "score": 0.41722
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.08161,
+       "negative_higher": 84,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.26982
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": -0.01881,
+       "negative_higher": 68,
+       "peak": [
+        1.0,
+        1.154
+       ],
+       "score": 0.28792
+      }
+     },
+     "orig": 11
+    }
+   },
+   "trim_tail": {
+    "Oil1": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.3057,
+       "negative_higher": 2,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.64436
+      },
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.30957,
+       "negative_higher": 1,
+       "peak": [
+        1.231,
+        1.385
+       ],
+       "score": 0.67785
+      },
+      "Pomelo3": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.034,
+       "negative_higher": 19,
+       "peak": [
+        0.462,
+        0.615
+       ],
+       "score": 0.57373
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.04341,
+       "negative_higher": 4,
+       "peak": [
+        2.231,
+        2.385
+       ],
+       "score": 0.62856
+      }
+     },
+     "orig": 5
+    },
+    "Pomelo1": {
+     "dest": {
+      "Pomelo2": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.4837,
+       "negative_higher": 1,
+       "peak": [
+        1.308,
+        1.462
+       ],
+       "score": 0.69307
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": true,
+       "mute_drop": 0.01518,
+       "negative_higher": 20,
+       "peak": [
+        0.615,
+        0.769
+       ],
+       "score": 0.57544
+      },
+      "Pomelo4": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.07446,
+       "negative_higher": 9,
+       "peak": [
+        2.308,
+        2.462
+       ],
+       "score": 0.62582
+      }
+     },
+     "orig": 6
+    },
+    "W10": {
+     "dest": {
+      "Pomelo1": {
+       "batch_matched": true,
+       "matched": true,
+       "mute_drop": 0.01712,
+       "negative_higher": 213,
+       "peak": [
+        4.769,
+        5.077
+       ],
+       "score": 0.24613
+      },
+      "Pomelo2": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.05555,
+       "negative_higher": 27,
+       "peak": [
+        4.538,
+        4.692
+       ],
+       "score": 0.42638
+      },
+      "Pomelo3": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01756,
+       "negative_higher": 97,
+       "peak": [
+        3.231,
+        3.385
+       ],
+       "score": 0.34343
+      },
+      "Pomelo4": {
+       "batch_matched": false,
+       "matched": false,
+       "mute_drop": 0.01369,
+       "negative_higher": 95,
+       "peak": [
+        2.462,
+        2.846
+       ],
+       "score": 0.34416
+      }
+     },
+     "orig": 11
+    }
+   }
+  }
+ },
+ "nframes": 5,
+ "script": "2b6921ed266a1c9d162e873ea601572a3032c248db8f9f05eece04cb203876c8"
+}

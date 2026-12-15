@@ -1,0 +1,12 @@
+{
+ "accepted": 3605,
+ "blocked_groups": {
+  "legacy": 1,
+  "primary": 3,
+  "wide": 2
+ },
+ "distinct_types": 4,
+ "examined": 3611,
+ "other_retries": 0,
+ "rejected": 6
+}

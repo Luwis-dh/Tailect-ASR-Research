@@ -1,0 +1,99 @@
+{
+  "header": {
+    "team": [
+      "声学 · 同句低通与原声保持度",
+      "独立复核 · 查看确认结果的反证",
+      "交付 · 原权重保护流程复查",
+      "归档 · 核对依赖和摘要"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "补充研究只用训练许可池，不改本轮候选，也不混入确认集。"
+  },
+  "wait": [
+    "R03_Q38",
+    "R03_BWcheck",
+    "R03_BWpre"
+  ],
+  "stages": [
+    {
+      "job": "R03_BWrun",
+      "run": "R03_BW01",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 训练内同一句话干预带宽",
+      "count": "640 条 × 四种条件，逐条轮换",
+      "issue": "只用于诊断声学机制，训练内的对稿变化不作泛化结论",
+      "next": "比较 512 条有高频与 128 条窄频对照，按稿件重抽",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_bwrun.py",
+        "run"
+      ],
+      "scripts": [
+        "r3_bwrun.py",
+        "r3_bw.py",
+        "r3_domain.py",
+        "r3_lengthaudit.py",
+        "engine.py",
+        "adapt.py",
+        "R02_metrics.py"
+      ],
+      "needs": [
+        "R03_Q38",
+        "R03_BWcheck",
+        "R03_BWpre"
+      ],
+      "require": [
+        "runs/R03_BW01/summary.json"
+      ]
+    }
+  ],
+  "hashes": {
+    "r3_bwrun.py": "2be97285e831a27aef0c58d6286dd4c1c7120cbc19945fe2e4e56a464af8f193",
+    "r3_bw.py": "ef132158eb86765b8994d155c1e4adbad908fb0b9e4e3ab82a59065c74c3637a",
+    "r3_domain.py": "36d6b07307b9668a386620baf672bb2635f77179993e6d38056399b254972368",
+    "r3_lengthaudit.py": "bf2500cfefe329138481f4c33ae992eba4fb163a89be95cc82bc52866c4b4064",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "r3_pipeline2.py": "c4c28f55963d26833b1fdd3556529188b7f62b7b1bf183b75091bd030c68900a"
+  }
+}

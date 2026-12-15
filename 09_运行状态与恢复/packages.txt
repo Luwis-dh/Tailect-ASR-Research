@@ -1,0 +1,37 @@
+/root/miniconda3
+/root/miniconda3/bin/python
+/root/miniconda3/bin/python3
+/root/miniconda3/bin/python3-config
+/root/miniconda3/bin/python3.1
+/root/miniconda3/bin/python3.12
+/root/miniconda3/bin/python3.12-config
+COMMAND
+/root/miniconda3/bin/python /root/miniconda3/bin/tensorboard --host 0.0.0.0 --port 6007 [logdir omitted]
+LICENSE
+MANIFEST.in
+README.md
+assets
+docker
+examples
+finetuning
+pyproject.toml
+qwen_asr
+6006 loopback connection 111
+3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]
+torch 2.8.0+cu128
+torchvision 0.23.0+cu128
+missing torchaudio
+missing qwen-asr
+missing transformers
+missing accelerate
+missing peft
+missing soundfile
+missing librosa
+missing safetensors
+missing jiwer
+missing rapidfuzz
+['id', 'audio', 'text', 'duration', 'speaker_id', 'source', 'utterance_type', 'duration_bucket', 'quality_flags', 'split', 'region', 'city', 'county', 'original_stem', 'original_filename', 'list_name']
+language Tiantai 16000 1 3200 600
+language Tiantai 16000 1 4800 600
+language Tiantai 16000 1 4800 600
+language Tiantai 16000 1 4800 600

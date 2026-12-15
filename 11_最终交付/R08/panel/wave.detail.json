@@ -1,0 +1,17 @@
+[
+ {
+  "against": "magic",
+  "alignment_corr": 0.01305,
+  "cohort": "shared_character",
+  "entire_corr": 0.04963,
+  "history": true,
+  "learn": false,
+  "max_corr": 0.99821,
+  "new_augment": false,
+  "panel": "cut",
+  "same_group": true,
+  "secs_90": 0.3,
+  "secs_99": 0.25,
+  "source": "magic"
+ }
+]

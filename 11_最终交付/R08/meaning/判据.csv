@@ -1,0 +1,441 @@
+﻿旧听记,录音索引,来源,层组,目标,词库,句中听感,词音听感,音形,类别,旧依据或复核提示,整句时窗,抽片内重切,应见线索正则,冲突线索正则,分层,另见旧听记,组卷号
+A01,train-81078,magic,legacy,妻子,add,近娘交,娘卡,uncertain,review,原训练候选含小姐，不能单凭俗称确定亲属身份,,,,,小姐,,m2a0f7977234c1317a7a8
+A02,train-111170,magic,legacy,妻子,add,姑娘,娘卡,absent,foil,原训练候选含姑娘，不能单凭俗称确定亲属身份,,,小姐|姑娘|女孩|女孩子|女头,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,姑娘,,ma2fdaa613b263faf80f1
+A03,train-4454,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[2.58, 2.97]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,me9af9ade36788c71efa8
+A04,train-90799,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.54, 1.91]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,mc127724dbd6f3b3f119b
+A05,train-122214,magic,legacy,妻子,add,老婆婆,娘卡,absent,shared,原训练候选含老婆，不能单凭俗称确定亲属身份,,,老婆婆|阿婆|老太太|年长妇人,,老婆,,m3bcd2cdf4b3b32716d3e
+A06,train-104354,magic,legacy,妻子,add,娘卡,娘卡,near,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,"[2.42, 2.89]",,,媳妇,,m21dd986aed454814e1d9
+A07,train-71437,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[2.71, 3.12]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m192ece2e154037e478ab
+A08,train-58559,magic,legacy,妻子,add,老婆,娘卡,absent,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m8be442d0bf8aa4d6c61c
+A09,train-58660,magic,legacy,妻子,add,娶媳妇,娘卡,absent,support,旧听记为娶媳妇,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,媳妇,,m027ec78ba0181e1cbeea
+A10,train-124135,magic,legacy,妻子,add,姑娘,娘卡,absent,foil,原训练候选含姑娘，不能单凭俗称确定亲属身份,,,小姐|姑娘|女孩|女孩子|女头,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,姑娘,,meabd179220219a5247c5
+A11,train-104546,magic,legacy,妻子,add,新妇,娘卡,absent,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,,,,媳妇,,m4843d7b9bb9780a09cbe
+A12,train-121411,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.89, 2.26]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m8f64ce5479ccf6cfc851
+A13,train-2202,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.98, 2.49]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m632d97f28f03a8b9a644
+A14,train-6130,magic,legacy,妻子,add,娘卡,娘卡,near,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,"[1.68, 2.14]",,,媳妇,,m9fdd05990c1595066290
+A15,train-119351,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.76, 2.21]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,me1529f0d22fe5de12f50
+A16,train-62054,magic,legacy,妻子,add,老婆,娘卡,absent,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m6fd145de5c9d037d2603
+A17,train-96375,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.65, 2.02]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m04818a8700a875b02b57
+A18,train-68695,douyin,legacy,妻子,add,娘卡,娘卡,near,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,"[1.79, 2.24]",,,媳妇,,m7f7ed8e20a654aa172a3
+A19,train-89738,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.81, 2.31]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m44a9a55a44ed2084fe1b
+A20,train-66120,magic,legacy,妻子,add,老婆,娘卡,absent,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,md0e8a2228f5c4a79a0cf
+A21,train-124288,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.96, 2.37]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m4e3a31cd835b88ff913e
+A22,train-51374,douyin,legacy,妻子,add,娘卡,娘卡,near,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,"[0.79, 1.06]",,,媳妇,,mc647a0e0a12cdda39409
+A23,train-106681,magic,legacy,妻子,add,阿婆,娘卡,absent,shared,原训练候选含老婆，不能单凭俗称确定亲属身份,,,老婆婆|阿婆|老太太|年长妇人,,老婆,,me51bfeb3516e3dcf6003
+A24,train-83987,magic,legacy,妻子,add,女头,娘卡,absent,foil,原训练候选含姑娘，不能单凭俗称确定亲属身份,,,小姐|姑娘|女孩|女孩子|女头,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,姑娘,,md9849dd5313377a4d671
+A25,train-113601,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.38, 1.99]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m81daea4a0a3e19efbfe1
+A26,train-111038,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[0.89, 1.24]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,mb5020e25aef04f68c25d
+A27,train-58054,magic,legacy,妻子,add,女头,娘卡,absent,foil,原训练候选含姑娘，不能单凭俗称确定亲属身份,,,小姐|姑娘|女孩|女孩子|女头,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,姑娘,,mef898a12458b5d9f5e13
+A28,train-104240,magic,legacy,妻子,add,女头,娘卡,absent,foil,原训练候选含姑娘，不能单凭俗称确定亲属身份,,,小姐|姑娘|女孩|女孩子|女头,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,姑娘,,mff8f32dcf0dc5490be92
+A29,train-66800,magic,legacy,妻子,add,媳妇,娘卡,absent,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,,,,媳妇,,ma0db041e4e2d59becc8f
+A30,train-83408,yubao_sentence,legacy,妻子,add,老姑娘,娘卡,absent,foil,原训练候选含姑娘，不能单凭俗称确定亲属身份,,,小姐|姑娘|女孩|女孩子|女头,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,姑娘,,m1c3e559a7734620598cd
+A31,train-88021,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.37, 1.74]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m3b43bc2dcbc8e2753188
+A32,train-48650,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[0.96, 1.24]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,mb85075291fcabaf9915c
+A33,train-75403,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.02, 1.55]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,mf54a0062a5e3738eb238
+A34,train-40104,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[0.33, 0.71]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m1f45b90df26632d96165
+A35,train-76958,magic,legacy,妻子,add,媳妇,娘卡,absent,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,,,,媳妇,,m4afd25e082004279468b
+A36,train-78359,yubao_sentence,legacy,妻子,add,新妇,娘卡,absent,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,,,,媳妇,,m09de3088f23a07a43728
+A37,train-112700,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[1.65, 2.2]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,mb862150cf4ad57a1fe1b
+A38,train-121110,magic,legacy,妻子,add,姑娘,娘卡,absent,foil,原训练候选含姑娘，不能单凭俗称确定亲属身份,,,小姐|姑娘|女孩|女孩子|女头,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,姑娘,,m3e7a4ba77f43f89af206
+A39,train-108679,magic,legacy,妻子,add,女头,娘卡,absent,foil,原训练候选含姑娘，不能单凭俗称确定亲属身份,,,小姐|姑娘|女孩|女孩子|女头,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,姑娘,,m4cc133a87c47eeb0b6a8
+A40,train-56252,magic,legacy,妻子,add,娘卡,娘卡,near,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,"[1.94, 2.4]",,,媳妇,,m04fa166a1d61cbeb590f
+A41,train-91910,magic,legacy,妻子,add,媳妇,娘卡,absent,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,,,,媳妇,,me04e4ea0af767d307195
+A42,train-108855,magic,legacy,妻子,add,老婆,娘卡,absent,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m0dcaafb138a3cad69213
+A43,train-72112,magic,legacy,妻子,add,娘卡,娘卡,near,review,原训练候选含媳妇，不能单凭俗称确定亲属身份,,"[1.46, 2.01]",,,媳妇,,mcf54b823e3f9d12c66b9
+A44,train-71700,magic,legacy,妻子,add,老婆,娘卡,absent,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m5da2289c32ad0b2ee666
+A45,train-125468,magic,legacy,妻子,add,不明,娘卡,uncertain,review,原训练候选含老婆，不能单凭俗称确定亲属身份,,,,,老婆,,m99c29cf64aa0d177c562
+A46,train-49351,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[0.53, 0.89]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,ma7925760df4048a59120
+A47,train-115052,magic,legacy,妻子,add,女头,娘卡,absent,foil,原训练候选含姑娘，不能单凭俗称确定亲属身份,,,小姐|姑娘|女孩|女孩子|女头,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,姑娘,,mc882fd46c978eaf4f296
+A48,train-98251,magic,legacy,妻子,add,娘卡,娘卡,near,support,原训练候选含老婆，不能单凭俗称确定亲属身份,,"[0.91, 1.42]",妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,老婆,,m5283464a07b0f178c157
+C01,train-121013,magic,pre,零钱,add,灵日,细钞票,uncertain,review,零用钱和手中散钱的边界待复核,,,,,pocket,,mf251fd14740e631b62ad
+C02,train-118756,magic,pre,零钱,add,灵日通,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m6a432a0c156d16a29533
+C03,train-123813,magic,pre,零钱,add,灵日支付,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m65bb1315c5d15e30fbd6
+C04,train-117455,magic,pre,零钱,add,灵日通,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m65860a93f4828916ae8e
+C05,train-113337,magic,pre,零钱,add,灵日,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m87e1603e2412c22c5ea9
+C06,train-112130,magic,pre,零钱,add,灵,细钞票,uncertain,support,可携带、准备或翻找的零钱,,,零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,,cash,,m566c2da6afc406502088
+C07,train-82929,magic,pre,零钱,add,苏古钞票,细钞票,uncertain,support,可携带、准备或翻找的零钱,,,零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,,cash,,ma04bf008ad326118a1e6
+C08,train-99063,magic,pre,零钱,add,灵日支付,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m3def5decb903ffa79e57
+C09,train-129188,magic,pre,零钱,add,找灵日,细钞票,far,support,可携带、准备或翻找的零钱,,,零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,,cash,,m73154ed303c33838067c
+C10,train-125560,magic,pre,零钱,add,灵日,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m8453b73e64b34f55c1d9
+C11,train-125890,magic,pre,零钱,add,灵日通,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m4e82dcec3d001a251542
+C12,train-129053,magic,pre,零钱,add,灵,细钞票,uncertain,shared,须保留找钱的动作,,,"找(?:给|他|她|你|我|一下|回|了|的|些|点|个|细){0,3}(?:零|钱|钞票)|退.{0,2}(?:钱|零)",,return_change,,m19ee7539620bef5fceb1
+C13,train-5257,magic,pre,零钱,add,灵笛,细钞票,far,support,可携带、准备或翻找的零钱,,,零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,,cash,M016.q04,m53e2287a574dad14bf63
+C14,train-80877,magic,pre,零钱,add,细钞票,细钞票,near,support,可携带、准备或翻找的零钱,"[1.91, 2.7]",,零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,,cash,,m874216b667b2ed92db4d
+C15,train-120312,magic,pre,零钱,add,灵日,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m90d5acbd6d3d261b9186
+C16,train-109675,magic,pre,零钱,add,灵日,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m0c3279d93c90d9b3a4c9
+C17,train-69401,magic,pre,零钱,add,找钞票,细钞票,far,shared,须保留找钱的动作,,,"找(?:给|他|她|你|我|一下|回|了|的|些|点|个|细){0,3}(?:零|钱|钞票)|退.{0,2}(?:钱|零)",,return_change,,m061d48f7d7e53c38e0d8
+C18,train-83084,magic,pre,零钱,add,灵日,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,M001.q04,m35867eeadd0f759d4cca
+C19,train-95414,magic,pre,零钱,add,灵日通,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细) 且 零钱通",散钱|零钞|细钞票|小额现金,wallet,M045.q04,mbbc973013cddbec5cafe
+C20,train-5694,magic,pre,零钱,add,灵日,细钞票,far,support,可携带、准备或翻找的零钱,,,零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,,cash,,m1edd9a55ef3d20eb2ee4
+C21,train-123337,magic,pre,零钱,add,找细钞票,细钞票,uncertain,shared,须保留找钱的动作,"[11.64, 12.24]",,"找(?:给|他|她|你|我|一下|回|了|的|些|点|个|细){0,3}(?:零|钱|钞票)|退.{0,2}(?:钱|零)",,return_change,,m32bfd70c5b02e6c024dc
+C22,train-5948,magic,pre,零钱,add,灵日,细钞票,far,support,可携带、准备或翻找的零钱,,,零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,,cash,M069.q04,mc9fcdcb14e0941eebfbf
+C23,train-119794,magic,pre,零钱,add,灵日,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,mca1179a7427d69afd585
+C24,train-124579,magic,pre,零钱,add,灵日通,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m353fc1c92e55d174f4fb
+C25,train-126303,magic,pre,零钱,add,灵日,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,,m4d0a463672fc516d69ee
+C26,train-103107,magic,pre,零钱,add,灵日,细钞票,far,shared,微信余额或支付功能，同字不等于实体零钱,,,"零钱通|余额|微信|支付|钱包|转账|付款|提现|充值|收款|零钱.{0,4}(?:钱款|明细)",散钱|零钞|细钞票|小额现金,wallet,M050.q04,macaa6f3a5933c1857677
+C27,train-128857,magic,pre,零钱,add,找灵,细钞票,far,shared,须保留找钱的动作,,,"找(?:给|他|她|你|我|一下|回|了|的|些|点|个|细){0,3}(?:零|钱|钞票)|退.{0,2}(?:钱|零)",,return_change,,m599ada0064cd6f8d1a40
+D01,train-68094,luyin,pre,奶奶,add,nia-nia,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,m00e79075d32ba2b2b704
+D02,train-64511,magic,pre,爷爷,add,lao-yi,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,mae02bd3dad5a756c8e75
+D03,train-44215,douyin,pre,奶奶,add,nai-nai,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,md1e021fc1956866b943e
+D04,train-119925,magic,pre,爷爷,add,lao-ta-gong称谓可能泛指长者,,uncertain,review,按旧听记标注本地或常见读法，未主张与孤词同音,,,,,lock,,m7c4433f2d5e27304fbbe
+D05,train-54826,douyin,pre,奶奶,add,nai-nai,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,m1297daa77382b5064adb
+D06,train-96201,ttrjs,pre,麻糍,none,ching-mo-z青麻糍,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,麻糍|麻糍粑|麻滋|麻糍粿,,lock,,m384f9a2cbde5102f7444
+D07,train-80358,scene,pre,老婆,none,ny-ka,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,lock,,m2325eaf095e7602a4169
+D08,train-42192,douyin,pre,麻糍,none,mo-z,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,麻糍|麻糍粑|麻滋|麻糍粿,,lock,,mb54a45a6a15bea854668
+D09,train-77390,magic,pre,天亮,add,ti-liang语义不明,,uncertain,review,按旧听记标注本地或常见读法，未主张与孤词同音,,,,,lock,,m65f1d2f79d76831a05bb
+D10,train-95776,scene,pre,晓得,none,xiao-le,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,晓得|知道,,lock,,m56f3fb943588b869932e
+D11,train-5104,magic,pre,爷爷,add,lao-yi,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,m105e5b9f3d503fb5ffdd
+D12,train-112604,magic,pre,晓得,none,xiao-le,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,晓得|知道,,lock,,mef85d047a9e4881d5ac4
+D13,train-115628,magic,pre,爷爷,add,lao-yi,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,ma86712ce011d594cdd75
+D14,train-53180,douyin,pre,奶奶,add,lao-nia,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,m2428123bbed19ea02096
+D15,train-70941,magic,pre,爷爷,add,lao-yi,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,m7ea295dafb5fb4b364a7
+D16,train-110774,luyin,pre,老公,none,lao-gui,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,老公|丈夫,,lock,,m5165cdfd9da6176a0430
+D17,train-57498,ttrjs,pre,钞票,none,cao-piao,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,钞票|纸币,,lock,,m8207848ce82b528f1b72
+D18,train-97950,magic,pre,晓得,none,xiao-le,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,晓得|知道,,lock,,m1dc7d20972b8f07bbe68
+D19,train-39623,douyin,pre,奶奶,add,lao-nia,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,m1906a14ff3baf1e3a199
+D20,train-91400,magic,pre,爷爷,add,lao-yi,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,m129aaef43fc319d17253
+D21,train-122017,magic,pre,妻子,add,ny-ka,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,lock,,mc9055a4865b0a9ae0262
+D22,train-61633,douyin,pre,奶奶,add,nai-nai,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,m410ed5399812789429a9
+D23,train-51204,magic,pre,爷爷,add,lao-yi,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,m8f2a38895e3374ff7891
+D24,train-102399,ttrjs,pre,老公,none,lao-gui,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,老公|丈夫,,lock,,m76822cfd231ad2ddb8c3
+D25,train-42177,douyin,pre,奶奶,add,lao-nia,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,mceac7bbc7b285436759d
+D26,train-87314,magic,pre,晓得,none,xiao-le,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,晓得|知道,,lock,,me84c48e3bce955553a99
+D27,train-73415,magic,pre,老公,none,lao-gong,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,老公|丈夫,,lock,,mef472039100ef1bf4333
+D28,train-106560,magic,pre,女儿,factory,nu,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,女儿|闺女,,lock,,m5948226497691994e41a
+D29,train-2088,magic,pre,爷爷,add,lao-yi,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,md0cd98048a9ded6db925
+D30,train-48777,ttrjs,pre,钞票,none,cao-piao,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,钞票|纸币,,lock,,m4d52acee4fe966fafe47
+D31,train-68752,ttrjs,pre,钞票,none,cao-piao,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,钞票|纸币,,lock,,me354dee9864e92fbb7f3
+D32,train-83455,magic,pre,爷爷,add,lao-yi,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,madf57a9b7709786976b3
+D33,train-67374,ttrjs,pre,麻糍,none,ching-mo-z青麻糍,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,麻糍|麻糍粑|麻滋|麻糍粿,,lock,,m48d9684514ffa8b2e22a
+D34,train-61529,douyin,pre,奶奶,add,lao-nia,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,mdaf5f216c5e5a945d915
+D35,train-121454,magic,pre,天亮,add,ti-liang,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,天亮,,lock,,m1c7d2794a64ef5d6c588
+D36,train-66965,magic,pre,帽子,factory,gui-mao尾字疑似省略,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,"帽子|草帽|礼帽|军帽|戴.{0,4}帽|顶.{0,4}帽",,lock,,m83a13a3f33fee84cee2b
+D37,train-44146,douyin,pre,奶奶,add,nai-nai,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,ma65143772da57b7cfc81
+D38,train-91905,magic,pre,帽子,factory,mao-zi,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,"帽子|草帽|礼帽|军帽|戴.{0,4}帽|顶.{0,4}帽",,lock,,m3d8328cd4fb9d095ff7f
+D39,train-120840,magic,pre,天亮,add,ti-lia天黑天亮用法不明,,uncertain,review,按旧听记标注本地或常见读法，未主张与孤词同音,,,,,lock,,m3074b68c18326e8bd17a
+D40,train-96039,magic,pre,帽子,factory,mao-ze,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,"帽子|草帽|礼帽|军帽|戴.{0,4}帽|顶.{0,4}帽",,lock,,m4a578f8e132b53740d8f
+D41,train-74140,douyin,pre,钞票,none,cao-piao,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,钞票|纸币,,lock,,m73cc36819bcf9f775cf0
+D42,train-51368,douyin,pre,奶奶,add,nai-nai,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,m8222ed292fec23de8cbc
+D43,train-91615,magic,pre,帽子,factory,mao-zi,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,"帽子|草帽|礼帽|军帽|戴.{0,4}帽|顶.{0,4}帽",,lock,,m50c203ce06110bcc519c
+D44,train-6104,magic,pre,爷爷,add,lao-yi,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,m5467735e9d56679d7ab8
+D45,train-74174,ttrjs,pre,钞票,none,cao-piao,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,钞票|纸币,,lock,,m039cde7dbec9ebaf30a2
+D46,train-95004,magic,pre,爷爷,add,lao-yi,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,m637640c9f6e0323a02a5
+D47,train-100099,magic,pre,爷爷,add,yi-yi,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!毛)爷爷|(?<!外)祖父,,lock,,mb2dd5be152146bdb1230
+D48,train-106780,magic,pre,父亲,factory,ba-lai双人重叠,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,lock,,mf785209ee55750e877ee
+D49,train-66627,magic,pre,父亲,factory,fu-qin疑似官称梗,,uncertain,review,按旧听记标注本地或常见读法，未主张与孤词同音,,,,,lock,,m6a7c1874efbf49d89a3c
+D50,train-41498,magic,pre,帽子,factory,mao-z,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,"帽子|草帽|礼帽|军帽|戴.{0,4}帽|顶.{0,4}帽",,lock,,mddb8e1e9b8c1d2425fcb
+D51,train-52225,douyin,pre,奶奶,add,nai-nai,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,mebbf4660aa35ccba94e8
+D52,train-6475,douyin,pre,女儿,factory,nu,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,女儿|闺女,,lock,,mc6ab5e6093d9ba20dc73
+D53,train-47611,douyin,pre,奶奶,add,nai-nai,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,奶奶|(?<!外)祖母,,lock,,m7c1b85ff530e4c923c43
+D54,train-6451,ttrjs,pre,钞票,none,cao-piao,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,钞票|纸币,,lock,,m85d9505b7003391f2f0f
+D55,train-119425,magic,pre,母亲,factory,mu-qin,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,lock,,m4cb3df0af6181a2865d6
+D56,train-118046,magic,pre,老公,none,lao-gong,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,老公|丈夫,,lock,,m19bb6867047adcc40b4f
+D57,train-52286,scene,pre,晓得,none,xiao-te,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,晓得|知道,,lock,,m4dc417dd606056ae9385
+D58,train-63284,ttrjs,pre,钞票,none,cao-piao,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,钞票|纸币,,lock,,m3137948621fbe1da85b8
+D59,validation-5175,magic,pre,女儿,factory,nuo,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,女儿|闺女,,transfer,,m585116b84eabc6838a25
+D60,validation-383,magic,pre,女儿,factory,nuo,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,女儿|闺女,,transfer,,m95e7d753622a24d8213c
+D61,validation-5919,magic,pre,父亲,factory,fu-jin,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,transfer,,mc235a93434d7b97bab59
+D62,validation-5055,magic,pre,老公,none,lao-gong,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,老公|丈夫,,transfer,,m1e9396dae2a5821d6fae
+D63,validation-3858,magic,pre,老公,none,lao-gong,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,老公|丈夫,,transfer,,m48e14928cdd07f53a8de
+D64,validation-4961,magic,pre,女儿,factory,nu,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,女儿|闺女,,transfer,,m543f91c8d73ee82f1c49
+D65,validation-5990,magic,pre,老公,none,lao-gu后段不全,,uncertain,review,按旧听记标注本地或常见读法，未主张与孤词同音,,,,,transfer,,mba2672f74cf939d7e7d7
+D66,validation-5575,magic,pre,女儿,factory,ny-er,,common,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,女儿|闺女,,transfer,,mc851ec748e8cca036439
+D67,validation-2716,magic,pre,老婆,none,ny-cha,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,transfer,,mce568fddeaf468d23e69
+D68,validation-6166,magic,pre,妻子,add,ny-ka,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,transfer,,mc7efe52a312d07ef7a81
+D69,validation-240,magic,pre,女儿,factory,nuo,,dialect,support,按旧听记标注本地或常见读法，未主张与孤词同音,,,女儿|闺女,,transfer,,mdcaba0b09120e87a6234
+E01,train-67063,magic,pre,唱歌,add,cho-ku,cho-se-ku,part,support,孤词似有中间音，两句均只听到两音节,,,唱歌|唱首歌|唱个歌,,,,m7e7cebf5bee841cdc532
+E02,train-111506,magic,pre,唱歌,add,cho-ku,cho-se-ku,part,support,孤词似有中间音，两句均只听到两音节,,,唱歌|唱首歌|唱个歌,,,,mb097dce9cb4cb10b29b2
+E03,train-46553,magic,pre,对面,factory,dei-mi,dei-mang,part,support,首音近，后音韵尾听感有别，对面玩家有引申,,,对面,,,,m1f751b20b71cff9d8c92
+E04,train-118654,magic,pre,对面,factory,dai-mi,dei-mang,part,support,首音近，后音韵尾听感有别，对面玩家有引申,,,对面,,,,mddf96a8ea5e3685ccb3e
+E05,train-117519,magic,pre,头发,factory,deu-fe,deu-fa,near,support,均可听到连续头发,,,头发,,,,m1d702da5660c384433a1
+E06,train-111414,magic,pre,头发,factory,deu-fa,deu-fa,near,support,均可听到连续头发,,,头发,,,,mdd1dd1698ba6b4fbd3ef
+E07,train-97900,magic,pre,太阳,factory,ni-deu,ni-deu,near,support,第二句为太阳穴，语义不成立,,,太阳(?!穴|队)|阳光|日头,,,,m7ac49ef771e33239b664
+E08,train-118387,magic,pre,太阳,factory,tai-ya,ni-deu,boundary,shared,第二句为太阳穴，语义不成立,,,太阳穴|额角|鬓角,,,,m6b0e6a710de5d1d555ff
+E09,train-94766,magic,pre,后悔,add,heu-hwai,hwei,part,support,孤词单音，句中两音,,,后悔,,,,m8c2d487a79ff99b0d769
+E10,train-124879,magic,pre,后悔,add,heu-wei,hwei,part,support,孤词单音，句中两音,,,后悔,,,,m4bd3f5a207b2bfb59a6b
+E11,train-102940,magic,pre,高兴,add,gao-hin,gao-hin,near,support,双音结构接近，第二例轻微擦音差,,,高兴,,,,m0f0ecde428f93a54e57c
+E12,train-120760,magic,pre,高兴,add,gao-sin,gao-hin,near,support,双音结构接近，第二例轻微擦音差,,,高兴,,,,m730e28d0ed208f0e4d81
+E13,train-121064,magic,pre,天气,factory,ti-gu,ti-gu,near,support,均近ti-gu,,,天气,,,,m5e38b32e8172aeabd08f
+E14,train-114292,magic,pre,天气,factory,ti-go,ti-gu,near,support,均近ti-gu,,,天气,,,,mc26f51189d1fd6277d31
+E15,train-116939,magic,pre,随便,factory,xu-bi,sui-vang-jia,part,support,孤词较长，两句近随便文读,,,随便,,,,m471706e3732979b62bce
+E16,train-108089,magic,pre,随便,factory,xu-bi,sui-vang-jia,part,support,孤词较长，两句近随便文读,,,随便,,,,me94de32b040427466a23
+E17,train-4698,magic,pre,胡子,add,wu-xu,wu-xu,near,support,第二例取首次出现,,,胡子,,,,m2b7e11a1d8170455f762
+E18,train-123830,magic,pre,胡子,add,wu-xu,wu-xu,near,support,第二例取首次出现,,,胡子,,,,m8c3bb6dbc2b3fb807c3f
+E19,train-113787,magic,pre,女孩,add,ny-a-zi,nu-deu,far,support,第一句为异读，均指女孩,,,女孩|女孩子|姑娘,,,,mb75f78c529117732b4a9
+E20,train-59098,magic,pre,女孩,add,nu-deu,nu-deu,near,support,第一句为异读，均指女孩,,,女孩|女孩子|姑娘,,,,mceed7905d06d7af65314
+E21,train-91650,magic,pre,生气,factory,sa-qi,qi,boundary,review,第一句似生气很强，义项可疑。第二句首音多出,,,,,,,mdf7e2c09fc61f15e47c5
+E22,train-83148,magic,pre,生气,factory,sa-qi,qi,part,support,第一句似生气很强，义项可疑。第二句首音多出,,,生气|发火|不能气|发脾气,,,,m85ffc06dfbeff709b3a7
+E23,train-112864,magic,pre,老鼠,factory,lao-tsi,lao-tsi,near,support,第一句是比喻中的名词，未改变词音,,,老鼠,,,,m3cbaa34150ef510d5770
+E24,train-87054,magic,pre,老鼠,factory,lao-tsi,lao-tsi,near,support,第一句是比喻中的名词，未改变词音,,,老鼠,,,,m2307a83638a58b79aa4e
+E25,train-107642,magic,pre,记得,add,gi-lao,tsang-ki / tsang-ki-lei,far,support,孤词里实际听到两种长度，疑似想起、想起来，与两句记得均不同,,,记得|记着|还记|有印象,,,,mec28b119bd02433ef243
+E26,train-110693,magic,pre,记得,add,gi-lao,tsang-ki / tsang-ki-lei,far,support,孤词里实际听到两种长度，疑似想起、想起来，与两句记得均不同,,,记得|记着|还记|有印象,,,,me1b872de8e7b3963f61e
+E27,train-116530,magic,pre,今年,factory,gi-ni,gi-ni,near,support,第一句讯号断续但目标双音可辨,,,今年|本年度|这一年,,,,m5170fc3e06952aa25260
+E28,train-56929,magic,pre,今年,factory,gi-ni,gi-ni,near,support,第一句讯号断续但目标双音可辨,,,今年|本年度|这一年,,,,mdb2662ffcf77eadbdb8c
+E29,train-72856,magic,pre,今天,factory,go-xin?,gi-nin,uncertain,review,第一句与早上连音难判断,,,,,,,m7bc36c73fd072d85645c
+E30,train-119315,magic,pre,今天,factory,gi-nin,gi-nin,near,support,第一句与早上连音难判断,,,今天|今日|今儿,,,,m633fd767e917d3772096
+E31,train-116164,magic,pre,女儿,factory,no,no,near,support,第二句普通话式双音明显,,,女儿|闺女,,,,m0eaeb919d3cd0026d9cb
+E32,train-59262,magic,pre,女儿,factory,ny-er,no,far,support,第二句普通话式双音明显,,,女儿|闺女,,,,m85dc01474e3aaad92ea9
+E33,train-121842,magic,pre,手指,factory,xiu-zi-deu,xiu-ji-deu,near,support,第二句末音缩短，未能辨出头,,,手指,,,,md513c6889d4016a39c74
+E34,train-98238,magic,pre,手指,factory,xiu-ji,xiu-ji-deu,part,support,第二句末音缩短，未能辨出头,,,手指,,,,m7afe5d8cd149cb5813c2
+E35,train-119042,magic,pre,开玩笑,factory,kai-wei-xiao,ko-mei-xiao,part,support,同尾音，但两句前两个音都更像普通话式读法,,,开玩笑|说笑,,,,mb319818b53c47a19c913
+E36,train-78119,magic,pre,开玩笑,factory,kai-wei-xiao,ko-mei-xiao,part,support,同尾音，但两句前两个音都更像普通话式读法,,,开玩笑|说笑,,,,m5db3619b2d60c60aa625
+E37,train-93762,magic,pre,哥哥,factory,go-go,ei,boundary,review,第一句为尊称，第二句疑断句拼接，均不像孤词,,,,,,,m45678194e5beb8176bef
+E38,train-115073,magic,pre,哥哥,factory,go-go-zi,ei,boundary,review,第一句为尊称，第二句疑断句拼接，均不像孤词,,,,,,,md254ab2cc1f214f721ad
+E39,train-116539,magic,pre,出去,add,ao-chue,chue-ke,part,support,一例顺序有别，一例未听清去音,,,出去,,,,m91f6e56ca796154805cb
+E40,train-114955,magic,pre,出去,add,chue,chue-ke,part,support,一例顺序有别，一例未听清去音,,,出去,,,,m36225c0a1ef3986f6303
+E41,train-100883,magic,pre,妈妈,add,ma,m-ma,near,support,第二句双音较完整，孤词首音只有鼻音,,,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,,,m18b33c41d695d590f134
+E42,train-92987,magic,pre,妈妈,add,ma-ma,m-ma,part,support,第二句双音较完整，孤词首音只有鼻音,,,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,,,m8d95b2b30b18c94205d7
+E43,train-119631,magic,pre,苹果,factory,bing-gu,bing-gu,near,support,第二句为手机品牌，同音亦非水果,,,苹果(?!机|手机|公司|电脑|品牌|平板),,,,md5b20d82c1ec7ae98069
+E44,train-116148,magic,pre,苹果,factory,bing-gu,bing-gu,boundary,shared,第二句为手机品牌，同音亦非水果,,,"苹果.{0,3}(?:机|手机|电话)|iphone|苹果牌",,,,m85974a528674e94f7645
+E45,train-80169,magic,pre,师傅,factory,si-fu,lao-si-deu,far,review,两句师傅与孤词整体明显不同，用作师父义仍待本地人核实,,,,,,,m7fb77ecc3d5e93b00a7f
+E46,train-123830,magic,pre,师傅,factory,si-fu,lao-si-deu,far,review,两句师傅与孤词整体明显不同，用作师父义仍待本地人核实,,,,,,,m8c3bb6dbc2b3fb807c3f
+E47,train-117322,magic,pre,垃圾,factory,la-ji,le-se,far,support,第一句普通话式读法，第二句有前置停顿重读,,,垃圾,,,,m6cb8fa843f2c1ffcd18d
+E48,train-99553,magic,pre,垃圾,factory,le-se,le-se,near,support,第一句普通话式读法，第二句有前置停顿重读,,,垃圾,,,,m77e0ad873a186a3581d7
+F01,fresh:pa0f692da723ad88c0358,magic,post,肚子,factory,教词像 tiao-du，后半句听到 du-di，前后还有吃或不吃，两个音节并不相同,,part,shared,饿了与肚子饿均可，不证明原话含肚子,,,饿,,,,m1ce2caf8837df78290a8
+F02,fresh:p69b76fb52fa3fb77ea54,scene,post,今天,factory,末尾 ki-ning 与孤词很像，只靠声音难断是哪一个时间词,,near,support,,,,今天|今日|今儿,,,,m9612cf601c15c7d2019e
+F03,fresh:p2e38185b5b794f61fb98,magic,post,什么时候,factory,教词有两种读法，中间像 sao-cha，接近前一种,,near,support,,,,什么时候|啥时候|何时,,,,m0b00dd934b016b338678
+F04,fresh:pd884d70492e5b84ea600,magic,post,水果,factory,前半段 da 后的 sui-gu 很清晰，后面还听见味道一类音,,near,foil,暑假工作,,,"(?:暑假|暑期|假期).{0,3}工|工.{0,3}(?:暑假|暑期)",水果,,,m17dd64a4eded42936d30
+F05,fresh:p70020efe032ec4502769,magic,post,小孩,factory,靠后 kao-lü-dao 后能听到 xiao-la-ning，后面谈教育问题,,near,support,,,,小孩|孩子|儿童|小朋友,,,,m5aa41f6b4e462920bc9b
+F06,fresh:p5ef0d1afd3e344514517,magic,post,进去,factory,孤词近 jin-he，句中钞票后面有 ga-jin-he 一类音，分词没把握,,part,support,,,,进去,,,,ma51645771cfae87a33ff
+F07,fresh:pec7b3120bee54fb908e6,magic,post,味道,factory,开头的 mi-dao 清楚，紧接着像确实好吃，末尾问喜不喜欢吃,,near,support,,,,味道,,,,m10746b0c0808e5efcec1
+F08,fresh:p657d974aff9e2705c083,magic,post,太阳,factory,开头两处近 ni-la 和 ni-de，另有 tai-ya 和鸡蛋，未确定哪个位置对应孤词,,part,support,,,,太阳(?!穴|队)|阳光|日头,,,,mf77800c8b18dcb73a655
+F09,fresh:p7bd3905b619e5eabb757,magic,post,小孩,factory,很快，起首像 xiao-la 后接没听过，末节不够清楚,,uncertain,shared,小女孩性别信息不能丢失,,,女孩|姑娘|女童,,,,m1dc8357b91e001021109
+F10,fresh:p233c5486172121af66dc,scene,post,认识,factory,非常短，后半清楚有 shi-le 两个音,,near,support,题稿在相识前有否定，原话需听者核对,,,"(?:没|不|未|无).{0,3}(?:认识|认得|识得|结识)",,,,m8c878a52e5405eaa7189
+F11,fresh:p80c122c7957e8fdcbe50,magic,post,头发,factory,开始不久听到 tau-fa，像在说头发，后面还有钞票,,near,support,,,,头发,,,,m8adaada99ba820f50af2
+F12,fresh:pd5daab6defa62b6b1c02,magic,post,忘记,factory,句中 mo-ki 与教词相近，背景有人说话，后半不清楚,,near,support,,,,忘记|忘了|忘掉,,,,me2808cdd213fa21c9346
+H01,foil:pa44653ae67fa1ca9cbac,magic,pre,上学,factory,开头 ho-do-ko，三节很像，末节元音稍变,ho-do-ke,near,shared,前后学期的时间段,,,上学期|上个学期,,,,mec05f078e9c81c690e72
+H02,fresh:pfb994cfc591f9ce423ca,luyin,pre,学校,factory,开头和 xiuxi wo-dang 附近没把握，未稳听到该串,ho-do,uncertain,support,,,,学校,,,,m0bb082f82ef9cd71c4db
+H03,foil:p13a9759c7c6d11f09340,magic,pre,去年,factory,短句 da-o-ni-le，只近末节 ni,sha-ni,part,foil,明年,,,明年|下一年,去年|上年(?!纪)|上一年,,,mcdb6ec50879e21341090
+H04,fresh:p4315ed29cfe59b9dc879,magic,pre,头发,factory,开头像 xi-hua，后面未稳辨出该串,tau-fa,uncertain,support,,,,头发,,,,m8f885df67ea587006c1c
+H05,foil:p3b8ece76e8d91163d51c,magic,pre,明天,factory,开头时间像 kin-ni，往后说开始和小目标,ti-nia,far,foil,今天,,,今天|今日,明天|明日|明儿,,,me2817bd0b3bed917c51b
+H06,foil:p5fe4526ec2dc7d8eaf82,magic,pre,姐姐,factory,短句 no-hai-fei-ya，没听出清楚的 da,da,far,foil,哪不一样,,,不一样|不同|一样,姐姐|(?:他|她|我|你|邻居|表|堂|亲)姐(?!夫),,,mdece17a6d7babdb9893c
+H07,foil:p89a3708a36e227977915,ttrjs,pre,帽子,factory,开头停顿后像 se-dau，有第二节相似,mao-dou,part,foil,石头和象形石,,,石头|象形石,"帽子|草帽|礼帽|军帽|戴.{0,4}帽|顶.{0,4}帽",,,m7153f11e4657d26a8308
+H08,foil:p5c37063989eb065e8e12,luyin,pre,父亲,factory,整句极轻，靠后一个 ba 音没把握,ba,uncertain,foil,住处附近,,,附近|近处|旁边,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,,m6a78e9bdad17a7242aed
+H09,foil:p86a765acee8d45952b21,magic,pre,帽子,factory,开头是 o-a-zi，没听到这两个音节连续出现,mao-dou,far,foil,类似情况,,,类似|情况,"帽子|草帽|礼帽|军帽|戴.{0,4}帽|顶.{0,4}帽",,,mae8ab7fad5980aacc22c
+H10,fresh:p77d47c7cf4860e49361e,scene,pre,容易,factory,句尾像 yong-yi-tu，读音不贴近，可能意义另有关系,ao-sao,far,support,,,,容易,,,,m24f57742459f955ca963
+H11,foil:pe7e900e108ca24004b62,ttrjs,pre,姐姐,factory,开头后有 da-ning 一类音，单音容易碰撞,da,near,foil,听众大家,,,大家|大伙|各位,姐姐|(?:他|她|我|你|邻居|表|堂|亲)姐(?!夫),,,mdf280bb8b1156eed0c5a
+H12,fresh:p4de98c78313ab765684a,magic,pre,名字,factory,末尾 ming-zi-o 很清楚,ming-zi,near,support,,,,名字,,,,mb202674cd1f64e11eff5
+H13,fresh:pca405bed0a5448f79ce3,magic,pre,水果,factory,后段 sui-gu 一串很像,sui-guo,near,support,,,,水果,,,,m2e9911f42c299c7034d3
+H14,fresh:pdd535ddb4ee2e836a139,magic,pre,外面,factory,中部 ngai-xia 后另有 dao 一类音，组合不同,ngai-mi 与 ngai-dou,part,support,,,,外面,,,,mb0f001c4b0604eea0ce5
+H15,foil:p631ec841be14409ec1e5,magic,pre,今年,factory,后段像 qu-ni，首节有别，疑似另一个时间,ki-ni,part,foil,去年,,,去年|上年(?!纪)|上一年,今年|本年度|这一年,,,m330958b8236e761a7566
+H16,fresh:pc3bd4187da67f03e2a8c,magic,pre,爸爸,factory,末尾 ba-ba，听到重复两遍,ba,near,support,,,,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,,,mf9e687dd3bc26ab29dc9
+H17,foil:pe56b89657df7fb559884,magic,pre,今天,factory,中后有 yo-ki 和结尾 ning，未听到紧邻,ki-ning,far,foil,单机游戏,,,游戏,今天|今日|今儿,,,m934890baf16d63520383
+H18,foil:pd008fae4d2b4f6364d81,magic,pre,今天,factory,后段像 ji-nien，出现两次，收尾不完全同,ki-ning,part,foil,第一天和过几天,,,第一天|几天,今天|今日|今儿,,,md565bb4d8fc21fa40690
+H19,foil:p0284a1e1bcafc1b526fc,magic,pre,今年,factory,中后段 ki-mi-hu-bao 及 ji-ning 相近但不确切,ki-ni,part,foil,电影与档期,,,电影|暑期档|贺岁档,今年|本年度|这一年,,,m15cc47e59e043172b361
+H20,fresh:pd202b932f72afb263077,magic,pre,太阳,factory,开头 ki-ni tai-ya，没听到对应连读,ni-dau,far,shared,球队名称,,,太阳队|太阳球队,,,,mae9fbd1e6cc5ecea3718
+H21,fresh:p64ac80654b8706fe4470,douyin,pre,回来,factory,开头 ju-liang 韵不同，短句很快,xu-lai,part,support,,,,回来|回来了,,,,meeafce5e23ab0020b2d9
+H22,foil:p63c08e7ecf9befed4571,magic,pre,随便,factory,句首 xu-de 一类音，没辨出三个音节,xi-wang-ja,far,foil,虽然,,,虽然|尽管,随便,,,md95fe0d1d0415e0a6e64
+H23,fresh:p4d3a201e146c902ac49c,scene,pre,朋友,factory,末尾 bang-yu-gu 很贴近,bang-yu-gu,near,support,,,,朋友,,,,m20cbef9fc08120bb48a3
+H24,fresh:p922652b2ac9b4466e947,magic,pre,母亲,factory,后段有 uh 和 mu-qin，单个鼻音无法定位,鼻音近 ng,uncertain,support,,,,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,,,me33dca2cd140385abcf4
+L001,train-99240,magic,pre,爸爸,factory,爸爸,,part,support,,"[1.23, 1.68]",,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,full,,m4509dc3bcfe621c4ddeb
+L002,train-107909,magic,pre,妻子,add,娘卡,,near,support,,"[5.2, 5.78]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,full,,m87da34f50fceeb3de26a
+L003,train-93187,magic,pre,母亲,factory,母母亲,,far,support,,"[2.4, 3.48]",,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,other,,m3c51859c8eecea5e6563
+L004,train-119732,magic,pre,爷爷,add,老易,,part,support,前面阿公阿婆与此处分开。,"[4.78, 5.24]",,(?<!毛)爷爷|(?<!外)祖父,,other,,mb976e5a028bc1748c2f2
+L005,train-124201,magic,pre,爷爷,add,老易,,part,support,,"[9.0, 9.7]",,(?<!毛)爷爷|(?<!外)祖父,,other,,m5d5277c0dabfd2cc690a
+L006,train-116590,magic,pre,爷爷,add,易,,near,support,,"[3.541, 3.991]",,(?<!毛)爷爷|(?<!外)祖父,,other,,m81295ea140a902e9874e
+L007,train-86467,magic,pre,母亲,factory,父母,,boundary,shared,稿含父母亲，音近父母，不单独算母亲。,"[0.54, 1.02]",,父母|爸妈|爹妈,,boundary,,med3ea3bce2f622cb0abf
+L008,train-106462,magic,pre,母亲,factory,母亲,,far,review,第一处预听近父亲，尾部可听母亲。仅给尾部位置。,"[6.5, 7.12]",,,,other,,m0b68ab046fea2cb42874
+L009,train-69514,magic,pre,爸爸,factory,爸爸,,part,support,,"[0.7, 1.1]",,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,full,,mdaa399c653e31b968088
+L010,train-98903,magic,pre,爷爷,add,老易,,part,review,听到老娘老易两组，单个爷爷不覆盖全义。,"[2.76, 3.5]",,,,other,,m87c0a3ecffacd48124e5
+L011,train-51450,magic,pre,爸爸,factory,爸,,near,support,,"[1.48, 1.88]",,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,part,,mb25d0994e5ae33aef7e7
+L012,train-94075,magic,pre,母亲,factory,母亲,,far,support,,"[2.282, 2.973]",,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,other,,mcba6c1f61fa5118797bd
+L013,train-111871,magic,pre,爷爷,add,老易,,part,support,截窗偏到后文，回到原录重听开头。,"[0.8, 1.26]",,(?<!毛)爷爷|(?<!外)祖父,,other,,m05c929fa8e83f2d9f372
+L014,train-122538,magic,pre,母亲,factory,母亲,,far,support,截窗偏到后文，回到原录重听前半。,"[5.12, 5.88]",,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,other,,mdd9712b87bc3e3ce4197
+L015,train-83537,magic,pre,爷爷,add,易易,,part,support,,"[3.44, 3.88]",,(?<!毛)爷爷|(?<!外)祖父,,other,,m94bec2fb16f42ff9e53d
+L016,train-111414,magic,pre,爸爸,factory,爸,,near,support,,"[4.52, 4.82]",,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,part,,mdd1dd1698ba6b4fbd3ef
+L017,train-102063,magic,pre,爸爸,factory,瓦或爸,,uncertain,review,我听爸讲或近音，未确认。,"[2.97, 3.44]",,,,unclear,,m46a44151034258ea3763
+L018,train-96104,magic,pre,爸爸,factory,爸爸,,part,support,,"[2.611, 2.991]",,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,full,,m84ca26835d7ef1bd1cc4
+L019,train-4112,magic,pre,爷爷,add,易易,,part,shared,毛爷爷称呼，不是亲属关系。,"[4.39, 4.81]",,毛爷爷|毛主席,,other,,m9598edd3a9e38d8a760d
+L020,train-121887,magic,pre,妻子,add,娘卡,,near,support,,"[5.539, 6.059]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,full,,meec7bd2b2acef3a0b38f
+L021,train-74903,magic,pre,爷爷,add,老易,,part,support,,"[2.32, 2.98]",,(?<!毛)爷爷|(?<!外)祖父,,other,,m88ab402afc4c1caf0e72
+L022,train-95704,magic,pre,爸爸,factory,爸爸,,part,review,小爸爸疑为作品名。,"[1.25, 1.91]",,,,full,,m10a7d10c9734ad34885e
+L023,train-80904,magic,pre,爸爸,factory,爸爸,,part,support,,"[3.04, 3.56]",,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,full,,m7e70a5714122c579ecd8
+L024.M010,train-105133,magic,pre,妻子,add,娘卡,,near,support,,"[1.08, 1.62]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,full,,m00efb4bd278c1e5e56ef
+M003.q01,train-36582,douyin,pre,妻子,add,,娘卡,uncertain,review,开头被切，无法判是否全称。,,,,,m_main,,m7ff3e4e619ced115de45
+M003.q07,train-36582,douyin,pre,娶妻子,add,,讨娘卡,uncertain,review,开头被切，无法判是否全称。,,,,,m_main,,m7ff3e4e619ced115de45
+M004.q04,train-50414,ttrjs,pre,零钱,add,,细钞票,absent,review,,,,,,m_main,,m87b711b88ed26ce69229
+M005.q02,train-37320,douyin,pre,公公,add,,老易,absent,review,,,,,,m_main,,meef408968f1f6e6fc85f
+M005.q05,train-37320,douyin,pre,爷爷,add,,易,absent,review,,,,,,m_main,,meef408968f1f6e6fc85f
+M007.q01,train-73667,magic,pre,妻子,add,娘卡,娘卡,near,review,节目名，非当场指认。,"[1.64, 2.15]",,,,m_main,,mbcfa6f0aa71e10a934a2
+M008.q03,train-128674,magic,pre,婆婆,add,老娘,老娘,near,foil,老娘为自称，回到全段才听到，非婆婆。,"[7.25, 7.86]",,老娘|我自己,婆婆,m_excluded,,m90e00a57ddd9ffee78c3
+M008.q09,train-128674,magic,pre,母亲,factory,,鼻音m,uncertain,review,老娘为自称，回到全段才听到，非婆婆。,,,,,m_main,,m90e00a57ddd9ffee78c3
+M009.q01,train-80152,luyin,pre,妻子,add,,娘卡,absent,support,近普通话妻子。,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,m40be0402768ed895ba2a
+M013.q03,train-59203,ttrjs,pre,婆婆,add,老娘,老娘,near,foil,你老娘指母亲，非婆婆。,"[1.86, 2.38]",,"你.{0,1}(?:老娘|母亲|妈)",婆婆,m_excluded,,mbbfbdf77b317706894f8
+M013.q06,train-59203,ttrjs,pre,奶奶,add,,娘,absent,review,你老娘指母亲，非婆婆。,,,,,m_main,,mbbfbdf77b317706894f8
+M013.q08,train-59203,ttrjs,pre,继母,add,,老基娘,absent,review,你老娘指母亲，非婆婆。,,,,,m_main,,mbbfbdf77b317706894f8
+M013.q09,train-59203,ttrjs,pre,母亲,factory,,鼻音m,absent,support,你老娘指母亲，非婆婆。,,,"你.{0,1}(?:老娘|母亲|妈)",,m_main,,mbbfbdf77b317706894f8
+M014.q04,train-5986,douyin,pre,零钱,add,,细钞票,absent,review,,,,,,m_main,,m4088f82277ab1ab45171
+M015.q01,train-80959,magic,pre,妻子,add,娘卡,娘卡,near,support,,"[2.68, 3.34]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,m8866cccf5a7f0b7a6024
+M015.q07,train-80959,magic,pre,娶妻子,add,,讨娘卡,absent,review,,,,,,m_main,,m8866cccf5a7f0b7a6024
+M017.q02,train-63064,magic,pre,公公,add,老易,老易,near,foil,题稿为爷爷，非公公。,"[1.48, 1.95]",,(?<!毛)爷爷|(?<!外)祖父,公公,m_main,,m988270f1b3ceb34483c0
+M017.q05,train-63064,magic,pre,爷爷,add,,易,absent,support,题稿为爷爷，非公公。,,,(?<!毛)爷爷|(?<!外)祖父,,m_main,,m988270f1b3ceb34483c0
+M018.q01,train-116032,magic,pre,妻子,add,娘卡,娘卡,near,support,回听整段另有近娘卡，讨与娘卡不相连。,"[4.2, 4.89]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,mbdae3cf194bb065831c1
+M018.q07,train-116032,magic,pre,娶妻子,add,,讨娘卡,absent,support,回听整段另有近娘卡，讨与娘卡不相连。,,,"(?:娶|讨).{0,6}(?:老婆(?!婆)|妻子|媳妇)|(?:媳妇|老婆(?!婆)|妻子).{0,4}(?:娶|讨)",,m_main,,mbdae3cf194bb065831c1
+M019.q02,train-52252,magic,pre,公公,add,老易,老易,near,foil,题稿爷爷，非公公。,"[1.15, 1.78]",,(?<!毛)爷爷|(?<!外)祖父,公公,m_main,,m2e4f383257f07b80f220
+M019.q05,train-52252,magic,pre,爷爷,add,,易,absent,support,题稿爷爷，非公公。,,,(?<!毛)爷爷|(?<!外)祖父,,m_main,,m2e4f383257f07b80f220
+M020.q01,train-59335,magic,pre,妻子,add,娘卡,娘卡,near,support,,"[1.24, 1.96]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,m52fe7a5a6dad0de9f8fd
+M020.q07,train-59335,magic,pre,娶妻子,add,,讨娘卡,absent,review,,,,,,m_main,,m52fe7a5a6dad0de9f8fd
+M021.q03,train-123955,magic,pre,婆婆,add,,老娘,uncertain,review,近宝宝，婆婆身份未校。,,,,,m_excluded,,m9944ad6f018b8683c1d7
+M022.q01,train-116331,magic,pre,妻子,add,,娘卡,uncertain,review,后音像特，不能确认娘卡。,,,,,m_main,,m2aff15b9c39018bfe428
+M023.q06,train-41281,douyin,pre,奶奶,add,,娘,absent,support,,,,奶奶|(?<!外)祖母,,m_main,,m0385d8088ada9e1057bf
+M024.q02,train-44198,douyin,pre,公公,add,,老易,uncertain,review,称呼连在一起，难切分。,,,,,m_main,,m184572ff824bc003c330
+M024.q05,train-44198,douyin,pre,爷爷,add,,易,uncertain,review,称呼连在一起，难切分。,,,,,m_main,,m184572ff824bc003c330
+M024.q06,train-44198,douyin,pre,奶奶,add,,娘,absent,support,称呼连在一起，难切分。,,,奶奶|(?<!外)祖母,,m_main,,m184572ff824bc003c330
+M025.q01,train-53059,douyin,pre,妻子,add,,娘卡,absent,review,,,,,,m_main,,m3854d8d26d455987f134
+M026.q02,train-121338,magic,pre,公公,add,,老易,absent,shared,山阳公，公侯伯子男，跨句假命中。,,,公侯|山阳公,,m_main,,m7c4ea19baa1dc519941d
+M027.q06,train-41228,douyin,pre,奶奶,add,,娘,uncertain,review,,,,,,m_main,,mccf7b58f4dc7f39f4a49
+M028.q03,train-98520,magic,pre,婆婆,add,,老娘,uncertain,review,婆婆或人物称呼，声证不足。,,,,,m_excluded,,m1476a020471d00676bfd
+M029.q01,train-2464,douyin,pre,妻子,add,娘卡,娘卡,near,review,起音近切，低置信。,"[0, 0.42]",,,,m_main,,mb27240d72bb52c539ae9
+M030.q01,train-121330,magic,pre,妻子,add,,娘卡,absent,foil,近小娘，稿为小姑姑。,,,姑姑|小姑,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,m_main,,mf76c06d84133439ee68e
+M030.q03,train-121330,magic,pre,婆婆,add,,老娘,absent,review,近小娘，稿为小姑姑。,,,,,m_excluded,,mf76c06d84133439ee68e
+M031.q02,train-96906,magic,pre,公公,add,,老易,absent,review,阿婆后面另有老年人。,,,,,m_main,,m114768dda38a2674e171
+M031.q03,train-96906,magic,pre,婆婆,add,,老娘,absent,review,阿婆后面另有老年人。,,,,,m_excluded,,m114768dda38a2674e171
+M033.q01,train-47517,douyin,pre,妻子,add,娘卡,娘卡,near,support,谈娶媳妇，动作与对象顺序不同，不能打成完整讨娘卡。,"[0.56, 0.98]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,mf7c609a3de0a2f4adae5
+M033.q07,train-47517,douyin,pre,娶妻子,add,,讨娘卡,absent,support,谈娶媳妇，动作与对象顺序不同，不能打成完整讨娘卡。,,,"(?:娶|讨).{0,6}(?:老婆(?!婆)|妻子|媳妇)|(?:媳妇|老婆(?!婆)|妻子).{0,4}(?:娶|讨)",,m_main,,mf7c609a3de0a2f4adae5
+M035.q01,train-83378,ttrjs,pre,妻子,add,,娘卡,absent,review,,,,,,m_main,,mb5a2d115fe7e4b759c75
+M035.q03,train-83378,ttrjs,pre,婆婆,add,,老娘,absent,review,,,,,,m_excluded,,mb5a2d115fe7e4b759c75
+M036.q01,train-463,douyin,pre,妻子,add,娘卡,娘卡,near,support,有音高抬升，媳妇娶不来，否定不可丢。,"[0.46, 0.98]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,m1bea1b9a198596f23423
+M036.q07,train-463,douyin,pre,娶妻子,add,,讨娘卡,absent,support,有音高抬升，媳妇娶不来，否定不可丢。,,,"(?:娶|讨).{0,6}(?:老婆(?!婆)|妻子|媳妇)|(?:媳妇|老婆(?!婆)|妻子).{0,4}(?:娶|讨) 且 (?:娶|讨)(?:不|没)|(?:没法|不能|没|无法|未能).{0,2}(?:娶|讨)",,m_main,,m1bea1b9a198596f23423
+M037.q04,train-38764,ttrjs,pre,零钱,add,,细钞票,absent,review,,,,,,m_main,,m2ed27e36425dc50a6464
+M038.q04,train-66923,magic,pre,零钱,add,,细钞票,absent,foil,近ze钞票，稿为赚钱。,,,"[挣赚].{0,3}(?:钱|钞票)",零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,m_main,,md009e861fc990c787373
+M039.q02,train-39014,magic,pre,公公,add,,老易,uncertain,review,毛爷爷为称呼。,,,,,m_main,,me269629393a387aeec5d
+M039.q05,train-39014,magic,pre,爷爷,add,,易,uncertain,shared,毛爷爷为称呼。,,,毛爷爷|毛主席,,m_main,,me269629393a387aeec5d
+M040.q04,train-36122,magic,pre,零钱,add,,细钞票,absent,foil,近si-gi钞票，稿为自己挣钱。,,,"[挣赚].{0,3}(?:钱|钞票)",零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,m_main,,m06ad8fd551ff0df74ae8
+M041.q06,train-39589,douyin,pre,奶奶,add,,娘,absent,support,,,,奶奶|(?<!外)祖母,,m_main,,mb60c420c7bd92e519662
+M042.q09,train-42191,douyin,pre,母亲,factory,,鼻音m,uncertain,review,,,,,,m_main,,mb9655ed6277cbb153865
+M042.q10,train-42191,douyin,pre,父亲,factory,,爸,uncertain,review,,,,,,m_main,,mb9655ed6277cbb153865
+M045.q01,train-95414,magic,pre,妻子,add,,娘卡,absent,foil,亲属卡末尾极似娘卡，但不能译成妻子。零钱通也不是散钱。,,,亲属卡|亲情卡|亲友卡,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,m_main,,mbbc973013cddbec5cafe
+M047.q04,validation-1697,magic,pre,零钱,add,,细钞票,uncertain,review,末段疑钞票。,,,,,m_main,,m663be95d869c26e7295b
+M048.q05,train-41876,magic,pre,爷爷,add,易,易,near,support,爷爷奶奶连说。,"[0.27, 0.61]",,(?<!毛)爷爷|(?<!外)祖父,,m_main,,mec30545df0c51b149b70
+M051.q06,train-36579,douyin,pre,奶奶,add,,娘,absent,support,,,,奶奶|(?<!外)祖母,,m_main,,mfbd3eb70b7de4ecf34b2
+M055.q05,train-63036,magic,pre,爷爷,add,,易,uncertain,shared,毛爷爷后接故居，不能因两个gu反推姑姑。,,,毛爷爷|毛主席,,m_excluded,,m1212758b7d4a85ffe48b
+M057.q06,train-41255,douyin,pre,奶奶,add,,娘,uncertain,review,,,,,,m_main,,mcaee86922c7b493834ce
+M058.q01,train-95216,ttrjs,pre,妻子,add,,娘卡,absent,review,,,,,,m_main,,m100f78b0d264365db112
+M058.q03,train-95216,ttrjs,pre,婆婆,add,,老娘,absent,review,,,,,,m_excluded,,m100f78b0d264365db112
+M060.q06,train-36584,douyin,pre,奶奶,add,,娘,absent,support,,,,奶奶|(?<!外)祖母,,m_main,,mc1b8dd5191310a812c27
+M061.q04,train-40594,magic,pre,零钱,add,,细钞票,absent,foil,稿为当老师不赚钱。,,,"(?:不|没|无|未).{0,2}[挣赚].{0,3}(?:钱|钞票)|[挣赚]不(?:到|了)钱",零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,m_main,,mc4a6331ffe34b80a6c27
+M062.q01,train-41271,douyin,pre,妻子,add,娘卡,娘卡,near,support,,"[0.63, 1.04]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,mae274fee55fbe32602d0
+M062.q07,train-41271,douyin,pre,娶妻子,add,,讨娘卡,absent,review,,,,,,m_main,,mae274fee55fbe32602d0
+M063.q09,train-42564,magic,pre,母亲,factory,,鼻音m,absent,support,,,,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,m_main,,mef2f8b22e7c801bcc1d3
+M065.q09,train-78290,douyin,pre,母亲,factory,,鼻音m,uncertain,review,,,,,,m_main,,m57baf4021c0b64325d95
+M067.q03,train-126102,magic,pre,婆婆,add,老娘,老娘,near,support,回听完整声团，近老娘，题为婆婆。,"[3.51, 4.1]",,婆婆,,m_excluded,,mddf3b5a3abd954ab659d
+M067.q08,train-126102,magic,pre,继母,add,,老基娘,absent,review,回听完整声团，近老娘，题为婆婆。,,,,,m_main,,mddf3b5a3abd954ab659d
+M068.q01,train-511,magic,pre,妻子,add,娘卡,娘卡,near,support,,"[0.62, 1.05]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,m3622b54a5069713e01ec
+M068.q07,train-511,magic,pre,娶妻子,add,,讨娘卡,absent,review,,,,,,m_main,,m3622b54a5069713e01ec
+M070.q06,train-35862,douyin,pre,奶奶,add,,娘,absent,support,,,,奶奶|(?<!外)祖母,,m_main,,m3f235eafd1829184d8ea
+M071.q01,train-253,magic,pre,妻子,add,娘卡,娘卡,near,support,,"[0.48, 0.92]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,m640abe9edfce34fe3ded
+M074.q04,train-41921,magic,pre,零钱,add,,细钞票,absent,foil,近查钞票，稿为挣钱。,,,"[挣赚].{0,3}(?:钱|钞票)",零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,m_main,,me10f164f929775e03c33
+M075.q04,train-2347,ttrjs,pre,零钱,add,,细钞票,absent,review,,,,,,m_main,,md797c4f465956e9017f4
+M076.q02,train-105814,magic,pre,公公,add,,老易,absent,foil,普通话式的老姨，语义不同。,,,老姨|阿姨,公公,m_main,,m25d717781bb180a4db5f
+M076.q05,train-105814,magic,pre,爷爷,add,,易,absent,review,普通话式的老姨，语义不同。,,,,,m_main,,m25d717781bb180a4db5f
+M076.q10,train-105814,magic,pre,父亲,factory,,爸,absent,review,普通话式的老姨，语义不同。,,,,,m_main,,m25d717781bb180a4db5f
+M077.q01,train-771,douyin,pre,妻子,add,娘卡,娘卡,near,support,彩礼语境做媳妇。,"[0.43, 0.96]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,m87f095c82cd5ff1f6b5f
+M077.q07,train-771,douyin,pre,娶妻子,add,,讨娘卡,absent,review,彩礼语境做媳妇。,,,,,m_main,,m87f095c82cd5ff1f6b5f
+M078.q04,train-79690,magic,pre,零钱,add,,细钞票,absent,foil,近杀钞票，稿为省钱。,,,"省.{0,2}(?:钱|钞票)|节约",零钱(?!通|包|支付|余额)|散钱|零钞|小额现金|零散的?钱|细钞票,m_main,,m08603deb5079533586d5
+M080.q03,train-41241,douyin,pre,婆婆,add,老娘,老娘,near,foil,奶奶带孙，近老娘。,"[0.15, 0.67]",,奶奶|(?<!外)祖母,婆婆,m_excluded,,m43c01ae53b340d84187c
+M080.q06,train-41241,douyin,pre,奶奶,add,,娘,absent,support,奶奶带孙，近老娘。,,,奶奶|(?<!外)祖母,,m_main,,m43c01ae53b340d84187c
+M080.q08,train-41241,douyin,pre,继母,add,,老基娘,absent,review,奶奶带孙，近老娘。,,,,,m_main,,m43c01ae53b340d84187c
+M081.q01,train-62984,magic,pre,妻子,add,娘卡,娘卡,near,support,,"[0.82, 1.55]",,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,m_main,,m6a53f8db361caaf7b6a2
+M081.q07,train-62984,magic,pre,娶妻子,add,,讨娘卡,absent,review,,,,,,m_main,,m6a53f8db361caaf7b6a2
+M082.q02,train-41881,magic,pre,公公,add,,老易,uncertain,review,,,,,,m_main,,m16da198c686832a8d263
+M082.q05,train-41881,magic,pre,爷爷,add,,易,uncertain,review,,,,,,m_main,,m16da198c686832a8d263
+M083.q03,train-92663,magic,pre,婆婆,add,,老娘,absent,foil,老母猪，非人类亲属。,,,母猪,婆婆,m_excluded,,m98f51435e71e67ee11fc
+M083.q09,train-92663,magic,pre,母亲,factory,,鼻音m,absent,foil,老母猪，非人类亲属。,,,母猪,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),m_main,,m98f51435e71e67ee11fc
+M084.q02,train-62944,magic,pre,公公,add,,老易,absent,review,,,,,,m_main,,m3a7552ff9915f2fa9eb8
+M084.q05,train-62944,magic,pre,爷爷,add,,易,absent,support,,,,(?<!毛)爷爷|(?<!外)祖父,,m_main,,m3a7552ff9915f2fa9eb8
+M085.q09,validation-1596,magic,pre,母亲,factory,,鼻音m,uncertain,review,,,,,,m_main,,m388e04fd0c01c52b0ed7
+M086.q03,train-75526,magic,pre,婆婆,add,,老娘,absent,foil,老母猪，非人类亲属。,,,母猪,婆婆,m_excluded,,md67a3f87ebe30e84d50d
+M086.q09,train-75526,magic,pre,母亲,factory,,鼻音m,absent,foil,老母猪，非人类亲属。,,,母猪,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),m_excluded,,md67a3f87ebe30e84d50d
+N01,foil:pb2bc6ccab3a3985c72a3,magic,post,今天,factory,开头 ki-ning 接着说聊一聊，听起来是谈话时间,,near,support,,,,今天|今日|今儿,,,,m58cb335562878067b7fe
+N02,foil:pf79424956fa1dd15b8c3,magic,post,今天,factory,像 bi ki-nien，稍后又出现类似 sha-ni 的音，时间词可能相互对比,,part,support,比较句，今天作比较基准,,,"比.{0,2}(?:今天|今日).{0,3}冷",,,,me03fc0e424bfd3087168
+N03,foil:pf4c1e1deda462e51c079,magic,post,今天,factory,嗯后有清晰的 ki-ning，向下像说要聊一聊,,near,support,,,,今天|今日|今儿,,,,m89658f6d433952c429f7
+N04,foil:p493ff70bfdad19b65602,magic,post,水果,factory,前半句 ki-ni 后像 xu-guo，后面还有两次近似时间的音，不能单凭这个片段断定是水果,,near,foil,暑假，还要保留明年,,,暑假|暑期|假期 且 明年|下一年,水果,,,m3f9f928439375a8bf63b
+N05,foil:p04a3922c85d258b80059,scene,post,去年,factory,开头像 sha-ni，后面好像提到下雨，没听稳,,near,review,原稿昨天，近音也可能为去年，现有证据冲突,,,,,,,m7f2e9337a5cff5c496b7
+N06,foil:pbf5cbd7e94e98dcfe2b9,magic,post,今年,factory,因为后像 ki-ni，随后似乎在说雪落得怎样,,near,foil,近年来，跨年范围,,,近年|近几年来|近几年|这几年,今年,,,mb00524cc768ff6691b56
+N07,foil:p5c23c3b28ff645b000a2,scene,post,苹果,factory,中间听到 bing-gu 一类音，没把握是苹果还是另一种食物,,near,review,题稿平局，听感不稳，语义冲突待裁决,,,,,,,m513cf265e6c9995f85e7
+N08,foil:pa8c66165eca20d71e765,magic,post,苹果,factory,两次 bing-gu 后都连着手机一类发音，像是说某个品牌,,near,shared,手机品牌,,,"苹果.{0,3}(?:电话|机|手机)|iphone",,,,me9dda43f55290829db28
+T01,train-90189,other,pre,休息,factory,hieu-se,xie-ge-hi,far,support,,,,休息,,,,m63a1eacc327182467498
+T02,train-92177,magic,pre,休息,factory,hieu-se,xie-ge-hi,far,support,,,,休息,,,,m1bc389efac7708f5f643
+T03,train-90486,other,pre,做饭,factory,zo-ve,siau-ve,part,support,,,,做饭|烧饭|煮饭,,,,mc3dbdca4a2e38c358155
+T04,train-92036,magic,pre,做饭,factory,zo-ve,siau-ve,part,support,,,,做饭|烧饭|煮饭,,,,mb0d0076998028c86727c
+T05,train-6503,other,pre,名字,factory,ming-zi,ming-zi,near,support,,,,名字,,,,me5f954aab099b32751bb
+T06,train-69163,other,pre,味道,factory,vi-dao,mi-dao,part,support,,,,味道,,,,m103c4d3cf7ba58b49640
+T07,train-106624,magic,pre,味道,factory,vi-dao,mi-dao,part,support,,,,味道,,,,m0d7f027941b08148ee86
+T08,train-63258,other,pre,外面,factory,ngae-mi,ngae-mi或ngae-dao,near,support,,,,外面,,,,m892c4304ff05da84e605
+T09,train-40570,other,pre,天气,factory,thi-chi,thi-ku,part,support,,,,天气,,,,m02d7d301e6d7dde2df95
+T10,train-71575,other,pre,太阳,factory,thai-ya,nie-dau,far,support,,,,太阳(?!穴|队)|阳光|日头,,,,mb3809e7e1ccf1130944d
+T11,train-58451,magic,pre,太阳,factory,nie-dau,nie-dau,near,support,,,,太阳(?!穴|队)|阳光|日头,,,,me41415098f76ffa27120
+T12,train-38700,other,pre,头发,factory,tau-bat,tau-fa,part,support,,,,头发,,,,m892369649d4450817daa
+T13,train-64129,magic,pre,头发,factory,tau-fa,tau-fa,near,support,,,,头发,,,,m88fb2d92168da16ba03c
+T14,train-68209,other,pre,学校,factory,ho-dao,ho-dao,near,support,,,,学校,,,,m48e877939e8b06ca8bd1
+T15,train-85278,magic,pre,学校,factory,ho-dao,ho-dao,near,support,,,,学校,,,,m2a6719e1d67efccadf08
+T16,train-57486,other,pre,容易,factory,yong-yi,ao-sao,far,support,,,,容易,,,,m725a1ee168fd1efcdd96
+T17,train-115840,magic,pre,容易,factory,yong-yi,ao-sao,far,support,,,,容易,,,,m1bda2b063ab0d03f7ea9
+T18,train-60356,other,pre,小孩,factory,xiao-ning,xiao-la-ning,part,support,,,,小孩|孩子|儿童|小朋友,,,,mec4b69a64029cd36b39a
+T19,train-87879,magic,pre,小孩,factory,xiao-la-ning,xiao-la-ning,near,support,,,,小孩|孩子|儿童|小朋友,,,,mab23d400caef715312b0
+T20,train-37262,other,pre,师傅,factory,lao-dou,lao-si-dou,part,support,,,,师傅|师父,,,,m921c25bb780653759ea1
+T21,train-68140,magic,pre,师傅,factory,si-wu,lao-si-dou,far,support,,,,师傅|师父,,,,m94d9d831d2016d2080a8
+T22,train-1117,other,pre,干什么,factory,zo-nia,zo-yu-go,part,support,,,,干什么|干嘛|干啥|做什么|做啥,,,,m08656a9dee57863bf3b3
+T23,train-115340,magic,pre,干什么,factory,zo-ng-ya,zo-yu-go,part,support,,,,干什么|干嘛|干啥|做什么|做啥,,,,m7fe914db69973b2fac0c
+T24,train-37345,other,pre,打工,factory,da-gong,zo-me-kng,far,support,,,,打工|务工,,,,mea2174837fd320fd436b
+T25,train-55226,magic,pre,打工,factory,da-gong,zo-me-kng,far,support,,,,打工|务工,,,,mbab431291d74c4fcaab6
+T26,train-74685,other,pre,明天,factory,ming-ti,ti-nia,far,support,,,,明天|明日|明儿,,,,mb81bec31c68f040d798f
+T27,train-72838,magic,pre,明天,factory,ming-ti,ti-nia,far,support,,,,明天|明日|明儿,,,,m01b516e4d9664c7ff42f
+T28,train-60625,other,pre,水果,factory,sui-gu,sui-gu,near,support,,,,水果,,,,mb59972cd058fedb3e9c8
+T29,train-119730,magic,pre,水果,factory,mo-go对应处不清,sui-gu,uncertain,review,,,,,,,,md2754d29bacd6a077e97
+T30,train-3191,other,pre,爸爸,factory,ba-ba,ba,part,support,,,,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,,,m96857030f89dbaae72d2
+T31,train-107964,magic,pre,爸爸,factory,ba-ba,ba,part,support,,,,爸爸|父亲|老爸|(?:我|你|他|她)爸|爹爹,,,,maf44ffd60edaa59dfc9f
+T32,train-67313,other,pre,生日,factory,sha-ni,sha-ni,near,support,,,,生日,,,,m24a6d3596bd1111aaee3
+T33,train-5881,magic,pre,生日,factory,sha-ni,sha-ni,near,support,,,,生日,,,,m76497aba065ba090842b
+T34,train-5908,other,pre,生气,factory,khi,khi,near,support,,,,生气|发火|不能气|发脾气,,,,m18484081419d7106eb1b
+T35,train-78539,magic,pre,生气,factory,sha-khi,khi,part,support,,,,生气|发火|不能气|发脾气,,,,m2725b01c9aa9769ff3a4
+T36,train-38051,other,pre,眼睛,factory,nge-jing,nge-jing,near,support,,,,眼睛,,,,meb9cee3be96e7b5231ca
+T37,train-101640,magic,pre,眼睛,factory,nge-jing,nge-jing,near,support,,,,眼睛,,,,mb9329cc46ab7187f84ec
+T38,train-57391,other,pre,筷子,factory,zi-na,zi,part,support,,,,筷子,,,,mac3455ae6601ff132b78
+T39,train-39629,other,pre,肚子,factory,tiao-du,tiao-du,near,support,,,,肚子,,,,m9157c7d6a33fbdbab6db
+T40,train-77595,magic,pre,肚子,factory,tiao-du,tiao-du,near,support,,,,肚子,,,,m743fa954783b050c0b07
+T41,train-55895,other,pre,背后,factory,bei-eo,bei-eo,near,support,,,,背后,,,,m0cf4f9277f3512eab52b
+T42,train-101951,magic,pre,背后,factory,bei-eo,bei-eo,near,support,,,,背后,,,,ma244d413862fac94449a
+U021,train-112677,scene,post,今天,factory,ki-ning / ki-nien,,near,support,,,,今天|今日|今儿,今年,,,m9e5c17793268f4d8fc59
+U171,train-120439,magic,post,爸爸,factory,ba / ba-ma,,part,shared,父母合称,,,"父母|爸妈|爹妈|爸爸.{0,2}妈妈|妈妈.{0,2}爸爸",,,,m3c72adf27f3bf4b24621
+U177,train-123228,magic,post,爸爸,factory,ba / ba-ba ma-ma,,part,shared,父母合称,,,"父母|爸妈|爹妈|爸爸.{0,2}妈妈|妈妈.{0,2}爸爸",,,,m22aaf2ba4a4d5e5121e7
+U241,train-127215,magic,post,干什么,factory,zo-yu-go / zo-ya,,part,support,保留没做什么，不能改为没用,,,"(?:没|不).{0,2}(?:干什么|干嘛|干啥|做什么|做啥)","没.{0,2}用",,,maebb3df920f444639191
+U246,train-73655,scene,post,回来,factory,chü-lai / shou chü-la,,near,support,,,,回来|回来了,,,,me25606505ebe3b54a130
+U266,train-5808,douyin,post,明天,factory,ti-nia / ti-nia,,near,support,,,,明天|明日|明儿,,,,mfa177fde54a1f07e6314
+U273,train-119380,magic,post,姐姐,factory,da / da,,near,shared,邻居称谓，不能直接标为亲姐姐,,,"邻居.{0,2}姐|隔壁.{0,2}姐",,,,ma48426497b3fa4d6f795
+U283,train-89845,magic,post,太阳,factory,nie-dau / nie-dau,,near,support,,,,太阳(?!穴|队)|阳光|日头,,,,mb856181842e606da3924
+U390,train-64615,scene,post,明天,factory,ti-nia / ti-nia,,near,support,,,,明天|明日|明儿,,,,m1732ed3f4c9a83fab7d8
+U467,train-106768,scene,post,今天,factory,ki-ning / ki-ning,,near,support,,,,今天|今日|今儿,,,,me313b2e11ac0512c8926
+U472,train-111055,magic,post,今年,factory,ki-ni / ki-ni,,near,support,,,,今年|本年度|这一年,今天,,,m5e2434c957e7800cd638
+U474,train-53073,ttrjs,post,今天,factory,ki-ning / gi-ning,,near,support,,,,今天|今日|今儿,,,,ma7fc4865ba277e917c8f
+U522,train-83397,ttrjs,post,去年,factory,so-ni / so-ni,,near,support,,,,去年|上年(?!纪)|上一年,,,,m4500382a179970c34eb4
+U586,train-46737,ttrjs,post,今年,factory,ki-ni / ki-ni,,near,support,,,,今年|本年度|这一年,,,,mf2667480f79e6ef7e3cb
+U611,train-103371,magic,post,学校,factory,ho-dao / ho-dao,,near,support,,,,学校,,,,m15a2fedbdcda58dc0653
+U624,train-80335,magic,post,味道,factory,mi-dao / khi-dao,,part,support,气味与味道均允许,,,气味|味道,,,,m29552cee7868a218d135
+W01,train-90540,magic,special,柚子,add,,,unknown,support,旧题含柚子，独立补充，不计旧盲听,,,柚子|西柚|蜜柚|文旦,油,,,mc8dc366eacb9edc99dd4
+W02,train-105884,magic,special,柚子,add,,,unknown,support,旧题含柚子，独立补充，不计旧盲听,,,柚子|西柚|蜜柚|文旦,油,,,maf93c9d9323448acce2f
+W03,train-2712,magic,special,柚子,add,,,unknown,support,旧题含柚子，独立补充，不计旧盲听,,,柚子|西柚|蜜柚|文旦,油,,,me9d539caabfdbd7a9d8e
+W04,train-64714,magic,special,柚子,add,,,unknown,support,旧题含柚子，独立补充，不计旧盲听,,,柚子|西柚|蜜柚|文旦,油,,,m06164467b4ac8e7295ff
+W05,train-123383,magic,special,柚子,add,,,unknown,foil,旧题真油，独立补充，不计旧盲听,,,油,柚子|西柚|蜜柚|文旦,,,m7a60560451092747e04a
+X01,train-75937,magic,post,帽子,factory,mao,,part,support,两处单音合计一句，头上戴的物品,,,"帽子|草帽|礼帽|军帽|戴.{0,4}帽|顶.{0,4}帽",猫|毛头|矛头,,,m79d8e7fb5819eeed2eb8
+X02,train-65068,magic,post,姐姐,factory,da,,near,support,恢复称呼不足以证明有亲属关系,,,姐姐|(?:他|她|我|你|邻居|表|堂|亲)姐(?!夫),,,,mfe2927d565a143fc31ab
+X03,train-72657,magic,post,姐姐,factory,da,,near,support,恢复称呼不足以证明有亲属关系,,,姐姐|(?:他|她|我|你|邻居|表|堂|亲)姐(?!夫),,,,maefbb785c569064743b4
+X04,train-102972,magic,post,姐姐,factory,da-da,,part,support,连续两音，关系未单独核对,,,姐姐|(?:他|她|我|你|邻居|表|堂|亲)姐(?!夫),,,,mfb5ef4b1f078dc7e4980
+X05,train-121506,magic,post,姐姐,factory,da-da,,part,support,连续两音，关系未单独核对,,,姐姐|(?:他|她|我|你|邻居|表|堂|亲)姐(?!夫),,,,mc5df915510f7946b857c
+X06,train-82548,magic,post,姐姐,factory,na-da,,part,support,只核称呼，两个人名和关系存疑,,,姐姐|(?:他|她|我|你|邻居|表|堂|亲)姐(?!夫),,,,ma7f4b320572629f31ed8
+X07,train-88253,other,post,认识,factory,shi-le,,near,support,此处结识朋友也合义,,,"(?:认识|认得|识得|结识).{0,8}朋友",,,,m162c57b529eaa8d4b2db
+Y01,train-72081,magic,post,帽子,factory,mao-deu,,near,support,遮挡物,,,"帽子|草帽|礼帽|军帽|戴.{0,4}帽|顶.{0,4}帽",毛头|猫头|矛头,,,mbdab2bbe9c0a9636d23e
+Y02,train-91316,magic,post,难过,factory,nei-gu,,near,support,身体不适或难受，不能仅按情绪词打分,,,难过|难受|不舒服|撑得慌,,,,m314d0a8665e538365556
+Y03,train-116708,magic,post,难过,factory,nei-gu,,near,support,身体不适或难受，不能仅按情绪词打分,,,难过|难受|不舒服|撑得慌,,,,md4a6a79a5e590169c5f5
+Y04,train-78191,magic,post,难过,factory,nei-gu,,near,support,身体不适或难受，不能仅按情绪词打分,,,难过|难受|不舒服|撑得慌,,,,m53744372c8bd8489242e
+Y05,train-57074,magic,post,难过,factory,nei-gu,,near,support,身体不适或难受，不能仅按情绪词打分,,,难过|难受|不舒服|撑得慌,,,,me5f18d5fe21d8097c143
+Y06,train-116225,magic,post,难过,factory,nei-gu,,near,support,身体不适或难受，不能仅按情绪词打分,,,难过|难受|不舒服|撑得慌,,,,m52501ec221036b6189fb
+Y07,train-91731,magic,post,难过,factory,nei-gu,,near,support,身体不适或难受，不能仅按情绪词打分,,,难过|难受|不舒服|撑得慌,,,,m7f3500f5b756b691a9b6
+Y08,train-87342,magic,post,妻子,add,nia-ka,,near,support,老婆写法,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,,,macd56cec40d5adc9f796
+Y09,train-116164,magic,post,妻子,add,nia-ka,,near,support,老婆写法,,,妻子|老婆(?!婆)|(?<!儿)(?<!兒)媳妇|爱人|太太,,,,m0eaeb919d3cd0026d9cb
+Y10,train-120366,magic,post,妈妈,add,我妈,,part,support,我妈,,,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,,,me9ad5cc7bf79d7a0ec5a
+Y11,train-87442,magic,post,妈妈,add,我妈,,part,support,我妈,,,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,,,m2964694fc7b311ec33af
+Y12,train-100791,magic,post,爸爸,factory,pa,,part,review,停顿后有疑似父亲的声音,,,,,,,ma495f66ac8c78029eef3
+Y13,train-98903,magic,post,妈妈,add,m,,part,shared,爸妈合称,,,"爸妈|父母|爹妈|爸爸.{0,2}妈妈|妈妈.{0,2}爸爸",,,,m87c0a3ecffacd48124e5
+Y14,train-81192,magic,post,哥哥,factory,ei,,near,foil,叹词近音,,,,哥哥,,,mca6fb3ba62d435c3fe41
+Y15,train-59106,magic,post,妈妈,add,ma,,part,foil,语气音,,,,(?<!父)母亲|妈妈|(?:我|你|他|她|老)妈(?!的),,,m71acb1df6bc69a2ae86c

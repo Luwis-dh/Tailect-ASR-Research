@@ -1,0 +1,37 @@
+{
+  "schedule_hash": "7fc6b6adc1afc67de776581135b9868421cc843c763364977c017275628a06e7",
+  "source_plan": "R02_C1",
+  "v51": "historical coverage unknown",
+  "f1": {
+    "dev": {
+      "silence": 104,
+      "speed_or_noise": 209,
+      "plain": 272
+    },
+    "lock": {
+      "plain": 288,
+      "speed_or_noise": 234,
+      "silence": 106
+    },
+    "general": {
+      "validation": 600,
+      "known_pcm": 0,
+      "known_text": 0
+    },
+    "transfer": {
+      "validation": 600,
+      "known_pcm": 0,
+      "known_text": 443
+    },
+    "memory": {
+      "plain": 85,
+      "silence": 18,
+      "speed_or_noise": 41
+    },
+    "short": {
+      "validation": 61,
+      "known_pcm": 0,
+      "known_text": 22
+    }
+  }
+}

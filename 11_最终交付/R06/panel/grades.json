@@ -1,0 +1,746 @@
+[
+ {
+  "part": "lock",
+  "index": 51,
+  "word": "学校",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "C",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 1
+ },
+ {
+  "part": "lock",
+  "index": 179,
+  "word": "奶奶",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 2
+ },
+ {
+  "part": "lock",
+  "index": 260,
+  "word": "钞票",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 3
+ },
+ {
+  "part": "lock",
+  "index": 29,
+  "word": "麻糍",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "B",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 4
+ },
+ {
+  "part": "transfer",
+  "index": 71,
+  "word": "父亲",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 5
+ },
+ {
+  "part": "lock",
+  "index": 463,
+  "word": "父亲",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "A",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 6
+ },
+ {
+  "part": "lock",
+  "index": 98,
+  "word": "奶奶",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 7
+ },
+ {
+  "part": "lock",
+  "index": 107,
+  "word": "味道",
+  "cat": "solo-p",
+  "grade": {
+   "V51": "B",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 8
+ },
+ {
+  "part": "lock",
+  "index": 153,
+  "word": "爷爷",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 9
+ },
+ {
+  "part": "lock",
+  "index": 611,
+  "word": "老公",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "B",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 10
+ },
+ {
+  "part": "lock",
+  "index": 174,
+  "word": "老公",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 11
+ },
+ {
+  "part": "transfer",
+  "index": 403,
+  "word": "妻子",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "B",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 12
+ },
+ {
+  "part": "lock",
+  "index": 203,
+  "word": "容易",
+  "cat": "solo-d",
+  "grade": {
+   "V51": "A",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 13
+ },
+ {
+  "part": "lock",
+  "index": 244,
+  "word": "小孩",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 14
+ },
+ {
+  "part": "lock",
+  "index": 64,
+  "word": "奶奶",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 15
+ },
+ {
+  "part": "lock",
+  "index": 85,
+  "word": "老公",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "A",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 16
+ },
+ {
+  "part": "lock",
+  "index": 452,
+  "word": "爷爷",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "B",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 17
+ },
+ {
+  "part": "lock",
+  "index": 281,
+  "word": "名字",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 18
+ },
+ {
+  "part": "lock",
+  "index": 311,
+  "word": "帽子",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 19
+ },
+ {
+  "part": "lock",
+  "index": 222,
+  "word": "钞票",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 20
+ },
+ {
+  "part": "lock",
+  "index": 24,
+  "word": "麻糍",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 21
+ },
+ {
+  "part": "lock",
+  "index": 20,
+  "word": "奶奶",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "A",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 22
+ },
+ {
+  "part": "lock",
+  "index": 82,
+  "word": "学校",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "A",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 23
+ },
+ {
+  "part": "lock",
+  "index": 148,
+  "word": "妻子",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 24
+ },
+ {
+  "part": "lock",
+  "index": 604,
+  "word": "太阳",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "A",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 25
+ },
+ {
+  "part": "lock",
+  "index": 277,
+  "word": "生日",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "C",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 26
+ },
+ {
+  "part": "lock",
+  "index": 209,
+  "word": "爷爷",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 27
+ },
+ {
+  "part": "lock",
+  "index": 431,
+  "word": "爷爷",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "A",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 28
+ },
+ {
+  "part": "lock",
+  "index": 202,
+  "word": "女儿",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "C",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 29
+ },
+ {
+  "part": "lock",
+  "index": 580,
+  "word": "钞票",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "C",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 30
+ },
+ {
+  "part": "transfer",
+  "index": 519,
+  "word": "女儿",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "C",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 31
+ },
+ {
+  "part": "lock",
+  "index": 4,
+  "word": "爷爷",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 32
+ },
+ {
+  "part": "lock",
+  "index": 373,
+  "word": "奶奶",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 33
+ },
+ {
+  "part": "lock",
+  "index": 62,
+  "word": "师傅",
+  "cat": "solo-d",
+  "grade": {
+   "V51": "B",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 34
+ },
+ {
+  "part": "lock",
+  "index": 444,
+  "word": "休息",
+  "cat": "solo-d",
+  "grade": {
+   "V51": "B",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 35
+ },
+ {
+  "part": "lock",
+  "index": 488,
+  "word": "师傅",
+  "cat": "solo-p",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 36
+ },
+ {
+  "part": "lock",
+  "index": 566,
+  "word": "头发",
+  "cat": "solo-p",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 37
+ },
+ {
+  "part": "lock",
+  "index": 389,
+  "word": "爷爷",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 38
+ },
+ {
+  "part": "lock",
+  "index": 119,
+  "word": "做饭",
+  "cat": "solo-p",
+  "grade": {
+   "V51": "A",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 39
+ },
+ {
+  "part": "lock",
+  "index": 304,
+  "word": "天亮",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "B",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 40
+ },
+ {
+  "part": "lock",
+  "index": 621,
+  "word": "钞票",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "X",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 41
+ },
+ {
+  "part": "lock",
+  "index": 532,
+  "word": "女儿",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 42
+ },
+ {
+  "part": "lock",
+  "index": 292,
+  "word": "背后",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "A",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 43
+ },
+ {
+  "part": "transfer",
+  "index": 220,
+  "word": "女儿",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "A",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 44
+ },
+ {
+  "part": "lock",
+  "index": 0,
+  "word": "奶奶",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "A",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 45
+ },
+ {
+  "part": "lock",
+  "index": 320,
+  "word": "帽子",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 46
+ },
+ {
+  "part": "lock",
+  "index": 593,
+  "word": "筷子",
+  "cat": "solo-p",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 47
+ },
+ {
+  "part": "lock",
+  "index": 363,
+  "word": "帽子",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "C",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 48
+ },
+ {
+  "part": "lock",
+  "index": 216,
+  "word": "背后",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 49
+ },
+ {
+  "part": "transfer",
+  "index": 35,
+  "word": "女儿",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 50
+ },
+ {
+  "part": "lock",
+  "index": 43,
+  "word": "干什么",
+  "cat": "solo-p",
+  "grade": {
+   "V51": "B",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 51
+ },
+ {
+  "part": "lock",
+  "index": 399,
+  "word": "生气",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "B",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 52
+ },
+ {
+  "part": "lock",
+  "index": 192,
+  "word": "肚子",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 53
+ },
+ {
+  "part": "lock",
+  "index": 301,
+  "word": "奶奶",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 54
+ },
+ {
+  "part": "lock",
+  "index": 489,
+  "word": "生气",
+  "cat": "solo-p",
+  "grade": {
+   "V51": "B",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 55
+ },
+ {
+  "part": "lock",
+  "index": 60,
+  "word": "太阳",
+  "cat": "solo-d",
+  "grade": {
+   "V51": "A",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 56
+ },
+ {
+  "part": "lock",
+  "index": 54,
+  "word": "爷爷",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "A",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 57
+ },
+ {
+  "part": "lock",
+  "index": 616,
+  "word": "小孩",
+  "cat": "solo-p",
+  "grade": {
+   "V51": "B",
+   "mid50": "A",
+   "R06": "A"
+  },
+  "judged": 58
+ },
+ {
+  "part": "lock",
+  "index": 275,
+  "word": "爷爷",
+  "cat": "ear-d",
+  "grade": {
+   "V51": "B",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 59
+ },
+ {
+  "part": "lock",
+  "index": 267,
+  "word": "肚子",
+  "cat": "solo-f",
+  "grade": {
+   "V51": "X",
+   "mid50": "X",
+   "R06": "X"
+  },
+  "judged": 60
+ },
+ {
+  "part": "lock",
+  "index": 89,
+  "word": "钞票",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "B",
+   "mid50": "B",
+   "R06": "B"
+  },
+  "judged": 61
+ },
+ {
+  "part": "lock",
+  "index": 597,
+  "word": "母亲",
+  "cat": "ear-r",
+  "grade": {
+   "V51": "C",
+   "mid50": "C",
+   "R06": "C"
+  },
+  "judged": 62
+ }
+]

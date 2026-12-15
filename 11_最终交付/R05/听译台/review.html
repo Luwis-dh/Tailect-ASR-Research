@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>天台话 · 听译台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 "Microsoft Yahei UI","PingFang SC",sans-serif;color:#1b3435;background:#f5f6f3;overflow-wrap:anywhere}
+main{width:min(960px,94vw);margin:0 auto 70px}header,.row,.top{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{margin:24px 0;color:#126559;font-weight:bold}header span:last-child{margin-left:auto;font-size:13px;font-weight:normal}
+h1{font-size:25px;line-height:1.35;margin:0 0 10px}p{margin:5px 0;white-space:pre-wrap}.small,small,summary,.label{font-size:14px;color:#55696b}
+button,input,select,textarea,.file{font:inherit;color:inherit;border-radius:8px;border:1px solid #cad7d3;padding:7px 12px;background:white;max-width:100%}
+button,select,.file{cursor:pointer;font-size:14px;line-height:1.55}button:hover,.file:hover{background:#edf6f0;border-color:#47897e}
+.primary{background:#126559;color:white;border-color:#126559}.primary:hover{background:#0c5349}button:disabled{color:#84979b;background:#ebedec;cursor:default}
+.card,details.panel,.player{background:white;border:1px solid #dfe6e2;border-radius:14px;padding:18px 22px;margin:12px 0}
+summary{cursor:pointer;font-weight:bold}.player{position:sticky;top:5px;z-index:3;border-color:#bfd0cd;box-shadow:0 4px 14px #18372e09;padding:10px 14px}
+audio{width:220px;flex:auto;display:block;min-width:160px;height:44px}#rate{width:86px}#query{flex:auto;width:180px;font-size:14px}
+.top{font-size:14px;font-variant-numeric:tabular-nums}.warning,.tag{color:#904509;background:#fff2db;border-radius:6px;padding:3px 8px;font-size:14px}
+.note{background:#eef6f2;border-radius:8px;padding:11px 15px;margin:12px 0;font-size:15px}.note button{margin-right:8px}
+.sample{border-color:#abc8c1;background:#edf5f2}
+.sample audio{max-width:350px;min-width:140px;width:100%}
+.sample .refname{font-weight:600;font-size:19px;line-height:1.4}
+.sample h2{font-size:15px;margin:0;color:#126559}
+.sample .refwarn{font-size:14px;color:#73451c}
+.sample .row{justify-content:space-between}
+.myref{border-left:4px solid #bc7937;background:#fff6e9}
+.chosen{border-color:#126559;box-shadow:inset 4px 0 #126559}.hyp{font-size:19px;font-weight:500;margin:9px 0}
+.compare{display:grid;grid-template-columns:auto 1fr;gap:2px 18px;color:#445b5d;font-size:15px;margin:10px 0}
+.compare p{margin:0}.hidden,[hidden]{display:none!important}details+details{margin-top:8px}.label{display:block;margin-top:6px}
+textarea{resize:vertical;width:100%;min-height:56px;padding:6px}input[type=checkbox]{accent-color:#126559}.split{margin-left:auto}footer{border-top:1px solid #d6dfdb;margin:26px 0;padding-top:14px}
+#feedback{white-space:pre-wrap;color:#126559}#count{margin-top:12px}.saved{color:#126559}.unsafe{color:#8b3d22}
+@media(max-width:620px){.card,details.panel{padding:14px}.row,.top{gap:6px}button,.file{padding:6px 9px}header{margin:16px 0}h1{font-size:21px}.split{margin-left:0}audio{width:100%}.player{padding:6px}.compare{gap:3px 8px}}
+</style></head>
+<body><main>
+<header><svg viewBox="0 0 38 30" width="35" height="30" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><path d="M3 13v4m6-10v16m6-20v24m6-17v10m6-14v18m6-12v6"/></svg>天台话听译台 <small>R05</small><span>本机回听 · 离线可用</span></header>
+<h1 id="name"></h1>
+<div id="meta" class="small"></div><p id="state"></p>
+<div class="player row">
+  <audio id="player" controls preload="metadata" src="./audio.wav"></audio>
+  <select id="rate" aria-label="播放速度"><option value=".65">0.65 ×</option><option value=".8">0.8 ×</option><option value="1" selected>1.0 ×</option><option value="1.25">1.25 ×</option><option value="1.5">1.5 ×</option></select>
+  <button id="resume">连续听</button><button id="where">定位当前段</button>
+</div>
+<div class="row">
+  <input type="search" id="query" placeholder="查找词义、原稿、两版文字或订正" aria-label="搜索">
+  <select id="filter" aria-label="筛选"><option value="all">全部片段</option><option value="notes">有词条</option><option value="risk">需回听</option><option value="diff">与旧版不同</option><option value="edit">已记笔记</option></select>
+  <label class="small"><input type="checkbox" id="blind">先听后看</label>
+  <label class="small"><input type="checkbox" id="compare" checked>版本对照</label>
+</div>
+<div id="bulk">
+<section class="card sample" id="sample" hidden>
+  <h2>这次提供的一个新词</h2>
+  <div class="row"><div><p class="refname" id="refname"></p><p id="refform" class="small"></p></div><div id="referenceplayer"></div></div>
+  <p id="summary" class="small"></p>
+  <p id="same" class="refwarn"></p>
+  <div class="row"><button id="locate">只看新词线索</button><button id="reset">查看所有片段</button></div>
+</section>
+<details class="panel" id="full"><summary>查看普通话全文</summary><p id="transcript"></p><div class="row"><button id="saveText">下载初稿</button><button id="saveEdited">下载订正版</button></div></details>
+</div>
+<details class="panel" id="retest"><summary>保存笔记与复测</summary>
+<p class="small">逐段填写完整普通话订正、方言说法或疑点。浏览器可能清除本页记录，请下载笔记妥善保存。复测时重新听译同一录音，在新报告导入旧笔记。仅按音频指纹和分段时间匹配，不会把订正送去训练。</p>
+<div class="row"><button class="primary" id="saveNotes">下载笔记</button><button id="load">导入并复测</button><input type="file" id="open" accept=".json" hidden></div>
+<div id="feedback" role="status"></div></details>
+<p class="small" id="count"></p>
+<section id="cards"></section>
+<footer class="small">两个版本都可能听错，尤其是人名、亲属关系、数字、否定和临时改口。标记为片段级，只有给出词语时间的条目可以单独定位。订正版只替换你填写的完整句子。这里的文件含私人录音或内容，请勿公开。</footer>
+</main>
+<script>
+'use strict';
+const [meta,data]=/*RESULT_DATA*/;
+const $=id=>document.getElementById(id);
+const node=(tag,cls='',text='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
+const btn=(txt,fn,cls='')=>{const b=node('button',cls,txt);b.onclick=fn;return b};
+const fmt=t=>{const tenths=Math.round(t*10);return String(Math.floor(tenths/600)).padStart(2,'0')+':'+((tenths%600)/10).toFixed(1).padStart(4,'0')};
+const indicate=txt=>{$('feedback').textContent=txt};
+const historical=meta.scope==='R03-dev';
+const rows=data.segments, player=$('player'), key='tt05:'+meta.audio_sha256+':'+meta.run;
+const sample=meta.reference;
+const mine=n=>Boolean(sample && n && typeof n==='object' && n.reference_id!=null && n.reference_id!=='');
+let referencePlayer=null,refTick=0;
+if(sample){
+  $('sample').hidden=false;
+  $('refname').textContent=sample.meaning;
+  $('refform').textContent=(sample.form?'听记　'+sample.form+'　·　':'')+Number(sample.seconds).toFixed(2)+' 秒';
+  referencePlayer=node('audio');
+  referencePlayer.controls=true;
+  referencePlayer.src='./reference.wav';
+  referencePlayer.preload='metadata';
+  referencePlayer.setAttribute('aria-label','播放本次单词参考录音');
+  $('referenceplayer').append(referencePlayer);
+  if(sample.span){
+    $('refform').textContent+='　·　独立整句登记，目标词 '+sample.span.join('–')+' 秒';
+    $('referenceplayer').append(btn('▶ 登记词音',hearReference),btn('▶ 参考整句',()=>hearReference(true)));
+  }
+  player.onplay=()=>referencePlayer.pause();
+  referencePlayer.onplay=()=>player.pause();
+  const count=rows.filter(s=>s.notes?.some(mine)).length;
+  const manual=rows.flatMap(s=>s.notes||[]).filter(n=>mine(n)&&n.manual_only===true).length;
+  $('summary').textContent=count?'有 '+count+' 段提供了新词线索。'+(manual?'其中有 '+manual+' 处仅供手动比较，并未通过自动提示门槛。':'')+'请交替听参考和句中声音，核对读法与词义。':'未标出可供回听的新词线索。没有提示仍可能说了这个词。';
+  $('same').textContent=meta.same_recording?'参考音频与整段录音相同。找到它只能算原录复现。':'词义和近音由你提供。相似音可能表达别的意思，参考录音也可能包含不止一个说法。';
+  $('filter').append(new Option('本次新词','sample'));
+  $('locate').disabled=!count;
+  $('locate').onclick=()=>{$('filter').value='sample';$('query').value='';filter();$('cards').scrollIntoView({block:'start'})};
+  $('reset').onclick=()=>{$('filter').value='all';$('query').value='';filter()};
+}
+function hearReference(whole=false){
+  if(!referencePlayer)return;
+  clearInterval(refTick);
+  const range=whole===true?null:sample.span;
+  referencePlayer.currentTime=range?range[0]:0;
+  if(range)refTick=setInterval(()=>{
+    if(referencePlayer.currentTime>=range[1]){referencePlayer.pause();clearInterval(refTick)}
+    else if(referencePlayer.paused)clearInterval(refTick)
+  },25);
+  referencePlayer.play().catch(()=>alert('请确认 reference.wav 和回听页位于同一目录。'))
+}
+const timing=s=>s.start+'_'+s.end;
+const kin=s=>/爷爷|奶奶|外公|外婆|姥姥|姥爷|老姨|公公|婆婆|老婆|妻子|母亲|继母/.test([s.hyp,s.old_hyp,s.f1_hyp].join(' '));
+const risk=s=>!!(kin(s)||s.review_conflict||s.critical_conflict||s.uncertain||s.boundary_start||s.boundary_end||s.recovered||s.status==='silent'||/不确定|听不清|待核/.test(s.hyp)||s.notes?.length);
+const diff=s=>s.old_hyp!=null&&s.old_hyp!==s.hyp.replaceAll('[切分处待核]','');
+const fields=[['heard','第一遍听到什么 · 可写近音、含义或听不清'],['correction','普通话订正 · 完整替换本段，留空保留原稿'],['dialect','方言原话或近音 · 请注明近音还是有出处的本字'],['meaning','词义、语境或歧义 · 可填“听不清”']];
+let edits=Object.create(null),views=[],limit=null,active=-1,revealed=new Set();
+try{Object.assign(edits,JSON.parse(localStorage.getItem(key)||'{}'))}catch{}
+function persist(){
+  try{localStorage.setItem(key,JSON.stringify(edits));return '本机已暂存，请下载备份'}catch{return '仅保存在当前页，请下载笔记'}
+}
+function save(name,body,type){
+  const url=URL.createObjectURL(new Blob([body],{type}));
+  const a=node('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)
+}
+$('name').textContent=meta.name;
+$('meta').textContent=[fmt(meta.seconds),rows.length+' 段','传输与识别 '+meta.elapsed+' 秒','记录 '+meta.run].join('　·　');
+$('state').textContent=data.complete?'已处理。以下为机器初稿，重点内容请回听。':'处理未完成。请核查未处理音频和片尾。'+(data.first_incomplete_start!=null?' 首处异常 '+fmt(data.first_incomplete_start):'');
+$('state').className=data.complete?'small':'warning';
+$('transcript').textContent=data.text??rows.map(s=>s.hyp).join('\n');
+$('blind').checked=historical||location.hash==='#blind';
+if(historical){
+  $('meta').textContent=fmt(meta.seconds)+'　·　六条独立开发录音，中间插入静音。每段来自不同题，不能拼成一句。';
+  $('state').textContent='先播放并写下听到的说法，再看语保参考和历史初稿。近音仅供核听，未核定本字。本页没有运行新模型。';
+  $('filter').querySelector('[value=diff]').textContent='参考与旧版不同';
+  $('retest').querySelector('summary').textContent='下载或导入听记';
+  $('retest').querySelector('p').textContent='听记暂存于本页。请下载备份，可在同一组录音重新导入。已看参考标记只记录此浏览器本页操作，不能证明听辨者未接触过题目。';
+}
+$('rate').onchange=()=>{player.playbackRate=+$('rate').value};
+function current(){
+  const i=rows.findIndex(s=>s.start<=player.currentTime&&s.end>player.currentTime);
+  if(i!==active){views[active]?.card.classList.remove('chosen');views[i]?.card.classList.add('chosen');active=i}
+  return i
+}
+function follow(){
+  const i=current();
+  if(i<0||views[i].card.hidden){alert('当前时刻没有可见片段。请清空搜索、选择全部片段后重试。');return}
+  views[i].card.scrollIntoView({block:'center',behavior:'smooth'})
+}
+$('where').onclick=follow;
+function play(start,end){
+  limit=end;player.currentTime=Math.max(0,start);
+  player.play().catch(()=>alert('无法播放，请确认 audio.wav 与回听页位于同一目录。'))
+}
+$('resume').onclick=()=>play(player.ended?0:player.currentTime,null);
+player.addEventListener('seeking',()=>{if(limit!==null&&player.currentTime>limit+.2)limit=null});
+function tick(){
+  if(limit!==null&&player.currentTime>=limit){player.pause();limit=null}
+  current()
+}
+player.ontimeupdate=tick;
+setInterval(()=>{if(!player.paused&&limit!==null)tick()},35);
+function filter(){
+  const q=$('query').value.trim().toLowerCase(),mode=$('filter').value,blind=$('blind').checked;
+  $('bulk').hidden=blind||historical;$('query').disabled=blind;$('filter').disabled=blind;$('compare').disabled=blind;
+  let visible=0;
+  rows.forEach((s,i)=>{
+    const v=views[i],e=edits[timing(s)];
+    const show=blind||((!q||JSON.stringify([s,e]).toLowerCase().includes(q))&&
+      ({all:true,risk:risk(s),diff:diff(s),notes:!!s.notes?.length,sample:!!s.notes?.some(mine),edit:!!e})[mode]);
+    v.card.hidden=!show;visible+=Number(show);
+    v.entry.hidden=!(blind||historical||edits[timing(s)]?.heard);
+    v.body.hidden=blind&&!revealed.has(i);v.reveal.hidden=!v.body.hidden;
+    v.compare.hidden=!$('compare').checked
+  });
+  $('count').textContent=visible+' / '+rows.length+' 段'+(blind?'　回听后按「'+(historical?'看参考与两稿':'看初稿')+'」逐段揭示':'　·　'+rows.filter(risk).length+' 段建议复核　·　'+Object.keys(edits).length+' 段记录')
+}
+function build(){
+  $('cards').replaceChildren();views=[];active=-1;
+  rows.forEach((s,i)=>{
+    const k=timing(s),card=node('article','card'),top=node('div','top'),body=node('div'),compare=node('div','compare');
+    const reveal=btn(historical?'看参考与两稿':'看初稿',()=>{
+      if(historical){const e=edits[k]??={};if(!e.seen){e.before=e.heard||'';e.seen='已看参考';persist()}}
+      revealed.add(i);filter()
+    },'split');
+    top.append(btn('▶　'+fmt(s.start)+' – '+fmt(s.end),()=>play(s.start,s.end),'primary'),
+      historical?node('span','small',s.alias):btn('前后各 2 秒',()=>play(s.start-2,s.end+2)),reveal);
+    const entry=node('div');
+    card.append(top,entry,body);
+    if(historical)body.append(node('span','tag','语保参考义 · 待母语者确认'));
+    else{
+      body.append(node('span','small','本次普通话初稿　'));
+      if(risk(s))body.append(node('span','tag','建议复核'))
+    }
+    body.append(node('p','hyp',s.hyp||'［无文字］'));
+    if(kin(s)) body.append(node('p','note','请核对是谁的亲属。近“老易”的声音在不同材料里对应过爷爷、公公。听到相近的音，还要看是谁在说、怎样称呼对方。'));
+    if(s.hyp.startsWith('[候选待核]'))body.append(node('p','note','这是待核的另一种译法。请先听完整句，再决定是否采用。'));
+      for(const [label,h] of [['V5.1（复读保护）',s.old_hyp],['R03 F1',s.f1_hyp],['原段听写',s.whole_hyp],['复听',s.alternate_review]]){
+      if(h!=null&&typeof h==='string')compare.append(node('span','small',label),node('p','',h||'［无文字］'))
+    }
+    body.append(compare);
+    for(const n of s.notes||[]){
+      const item=node('div','note');
+      if(typeof n==='string'){item.textContent=n}
+      else{
+        if(mine(n)){
+          item.classList.add('myref');
+          item.append(node('p','small',n.manual_only===true?'本次新词 · 仅供手动查询，未过自动提示门槛':'本次新词 · 只作核听线索'),btn('▶ 参考原声',hearReference));
+        }
+        const approx=mine(n)||String(n.source||'').includes('估计位置');
+        if(approx)item.append(btn('▶ 听整段',()=>play(+s.start,+s.end)));
+        if(n.start!=null&&n.end!=null&&n.start>=0&&n.end>n.start&&n.end<=meta.seconds+.1)
+          item.append(btn((approx?'▶ 约 ':'▶ ')+fmt(+n.start),()=>play(+n.start-.25,+n.end+.25)));
+        const alt=n.alternative;
+        if(mine(n)&&alt&&alt.start>=0&&alt.end>alt.start&&alt.end<=meta.seconds+.1){
+          item.append(btn('▶ 另一处 '+fmt(alt.start),()=>play(alt.start,alt.end)));
+          item.append(node('p','small','两种方法指向不同位置。另一处按词头、词中和词尾共同寻找，仅供手动核对，不计入高分命中。'));
+        }
+        item.append(node('strong','',n.word||'待核听'),document.createTextNode(n.meaning?'　'+n.meaning:''));
+        if(n.reason)item.append(node('p','',n.reason));
+        if(n.source)item.append(node('small','',n.source));
+        if(Number.isFinite(n.score))item.append(node('p','small','相似度 '+n.score.toFixed(3)+'，未经校准，不能当作正确率。'))
+      }
+      body.append(item)
+    }
+    const d=node('details'),summary=node('summary','',edits[k]?'已记笔记 · 修改':'订正这段 / 记下新词'),status=node('small','saved');
+    d.append(summary);
+    for(const [field,label] of fields){
+      const l=node('label','label',label),t=node('textarea');t.rows=2;t.value=edits[k]?.[field]||'';
+      t.oninput=()=>{
+        const e=edits[k]??={};e[field]=t.value.trim();
+        if(!Object.values(e).some(Boolean))delete edits[k];
+        summary.textContent=edits[k]?'已记笔记 · 修改':'订正这段 / 记下新词';status.textContent=persist();if(field==='heard')entry.querySelector('small').textContent=status.textContent;
+        $('count').textContent=views.filter(v=>!v.card.hidden).length+' / '+rows.length+' 段　·　'+Object.keys(edits).length+' 段笔记'
+      };
+      l.append(t);
+      if(field==='heard')entry.append(l,node('small','saved',edits[k]?.seen||''));
+      else d.append(l)
+    }
+    d.append(status);body.append(d);$('cards').append(card);
+    views.push({card,body,reveal,compare,entry})
+  });
+  current();filter()
+}
+$('blind').onchange=()=>{
+  if($('blind').checked&&referencePlayer)referencePlayer.pause();
+  if(historical&&!$('blind').checked){
+    rows.forEach(s=>{const e=edits[timing(s)]??={};if(!e.seen){e.before=e.heard||'';e.seen='已看参考'}});persist()
+  }
+  revealed.clear();$('retest').open=false;filter()};
+$('query').oninput=$('filter').onchange=$('compare').onchange=filter;
+$('saveText').onclick=()=>save(meta.run+'_初稿.txt',$('transcript').textContent,'text/plain');
+$('saveEdited').onclick=()=>save(meta.run+'_订正.txt',rows.map(s=>edits[timing(s)]?.correction||s.hyp).join('\n'),'text/plain');
+$('saveNotes').onclick=()=>{
+  const items=rows.filter(s=>edits[timing(s)]).map(s=>({start:s.start,end:s.end,hyp:s.hyp,...edits[timing(s)]}));
+  if(!items.length)return indicate('还没有笔记。可在每段下方填写。');
+  save(meta.run+'_笔记.json',JSON.stringify({version:1,meta,items},null,2),'application/json');indicate('已请求浏览器下载 '+items.length+' 段笔记。')
+};
+$('load').onclick=()=>$('open').click();
+$('open').onchange=async e=>{
+  const file=e.target.files[0];e.target.value='';if(!file)return;
+  try{
+    if(file.size>16000000)throw Error('文件过大');
+    const old=JSON.parse(await file.text());
+    if(old.version!==1||old.meta.audio_sha256!==meta.audio_sha256)throw Error('不是同一份音频的笔记');
+    const index=new Map(rows.map(s=>[timing(s),s])),seen=new Set(),pending=Object.create(null);
+    let kept=0,no=0,ok=0,was=0,total=0;
+    for(const v of old.items){
+      const k=timing(v),s=index.get(k);if(!s){no++;continue}
+      if(seen.has(k))throw Error('有重复时间段');seen.add(k);
+      const val={};for(const [f] of fields)if(typeof v[f]==='string'&&v[f].trim())val[f]=v[f].trim();
+      if(v.seen){val.seen='已看参考';val.before=String(v.before||'')}if(!Object.keys(val).length)continue;
+      if(edits[k]&&Object.keys(edits[k]).some(f=>!['seen','before'].includes(f)))kept++;else pending[k]=val;
+      if(!historical&&val.correction){total++;ok+=Number(val.correction===s.hyp.trim());was+=Number(val.correction===v.hyp.trim())}
+    }
+    Object.assign(edits,pending);build();
+    indicate('导入 '+Object.keys(pending).length+' 段，保留本页已有 '+kept+' 段，时间不匹配 '+no+' 段。\n'+
+      (total?'完整订正逐字相同（去首尾空白）　原报告 '+was+'/'+total+'，本次 '+ok+'/'+total+'。这无法评判同义改写。\n':'')+persist())
+  }catch(err){indicate('无法导入。'+err.message)}
+};
+build();
+</script></body></html>

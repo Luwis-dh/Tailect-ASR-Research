@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src data:;media-src blob: data:;connect-src 'none';object-src 'none';base-uri 'none';form-action 'none'">
+<title>换一声示范 · 天台话声音实验</title>
+<style>
+:root{--ink:#113935;--teal:#00695d;--muted:#506762;--line:#cbdad4;--pale:#e1f4ec;--rust:#a14019;--sun:#ffdfab;--paper:#f5f5ef;--white:#fffefa}
+*{box-sizing:border-box}html{color-scheme:light;font-family:"Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;color:var(--ink);font-size:16px;background:var(--paper)}body{margin:0;font-variant-numeric:tabular-nums;line-height:1.65}button,select,a{font:inherit;line-height:1.42}a{color:var(--teal);text-underline-offset:.24em}button,select{display:inline-flex;justify-content:center;align-items:center;text-align:center;background:var(--white);border:1px solid var(--line);color:var(--ink);border-radius:10px;min-height:42px;padding:8px 14px;cursor:pointer;font-weight:600}select{max-width:100%}button:hover,select:hover{border-color:var(--teal);background:var(--pale)}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d27318;outline-offset:3px}button[disabled]{opacity:.45;cursor:default}button.active,.go,button.active:hover,.go:hover{background:var(--teal);color:white;border-color:var(--teal)}[hidden]{display:none!important}
+main{max-width:1170px;padding:24px 30px 115px;margin:auto}header,.line,.ops,footer,.nav,.keys{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}header{border-bottom:1px solid var(--line);padding-bottom:15px}.brand{font-weight:800;letter-spacing:.08em;display:flex;align-items:center;gap:10px}.brand svg{width:32px;height:26px}.kicker,.tag{display:inline-block;color:var(--teal);font-weight:700;font-size:.83rem;letter-spacing:.035em}.warn{color:var(--rust)!important}.tag{background:var(--pale);border-radius:7px;padding:3px 9px}.tag.warn{background:#ffeadc}p{margin:.4em 0}.quiet,small{color:var(--muted)}small,.quiet,.note{font-size:.88rem}.panel{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px 22px;min-width:0}.lead{margin:44px auto;max-width:730px;padding:38px}.lead p{margin:16px 0 26px}.lead .ops{margin-top:32px}.headroom{padding:22px 0 16px}h1,h2,h3{margin:0;line-height:1.35;letter-spacing:-.025em}h1{font-size:clamp(1.62rem,3vw,2.13rem);font-family:"Microsoft YaHei UI",sans-serif;font-weight:800}h2{font-size:1.18rem}h3{font-size:1.05rem}.hero{display:grid;grid-template-columns:.89fr 1.36fr;gap:14px;margin-bottom:15px}.teacher{background:#ebf5ef}.sentence{font-weight:600;font-size:1.06rem;line-height:1.62;min-height:28px;margin:13px 0 7px}.teacher .nav{margin-top:12px}.nav button{flex:1 1 25%;font-size:.87rem;padding:7px 5px}.nav [data-educator="5"]{border-style:dashed}.subhead{padding:4px 0;min-height:48px}mark{background:var(--sun);color:var(--ink);border-radius:4px;padding:2px 3px}.wavebox{position:relative;margin:3px 0 6px}.wavebox svg{width:100%;height:84px;display:block;overflow:visible}#rightwave svg{height:102px}.ticks{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);line-height:1.4}.ops{justify-content:flex-start;gap:8px;margin:12px 0}.ops button,.ops a{font-size:.92rem}.play:before{content:"";width:0;height:0;border-left:8px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent;margin-right:7px}.compare{background:var(--ink);color:white;border-color:var(--ink)}.compare:hover{background:var(--teal);color:white}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:13px 0}.metrics div{border-left:2px solid var(--line);padding:1px 9px}.metrics span{display:block;color:var(--muted);font-size:.82rem}.metrics b{font-size:1.38rem;line-height:1.2}.legend{font-size:.85rem;display:flex;gap:15px;flex-wrap:wrap}.legend span:before{content:"";display:inline-block;vertical-align:middle;width:12px;height:11px;background:var(--sun);margin-right:5px}.legend .peak:before{background:var(--teal);width:3px;height:16px}.note{border-top:1px solid var(--line);padding-top:11px;color:var(--muted)}#judge{font-weight:650;margin-top:8px}.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:13px 0 0}.cards button{display:block;padding:13px;text-align:left;min-height:122px;font-size:.88rem;position:relative}.cards strong{display:block;font-size:1.18rem;margin:7px 0 2px}.cards i{font-style:normal;font-size:.8rem;display:block;color:var(--muted);font-weight:400}.cards .current{outline:2px solid var(--teal);outline-offset:-2px;background:var(--pale)}.cards .risk{border-style:dashed}.cards .risk b{color:var(--rust)}.status{display:flex;align-items:center;gap:7px;flex:1}.status::before{content:"";display:inline-block;width:7px;height:7px;flex:none;border-radius:50%;background:#78c2ad}.status.on::before{background:#f3b656}.footwrap{position:fixed;inset:auto 0 0;z-index:10;background:#123d38;color:white;padding:10px 25px 12px}footer{max-width:1110px;margin:auto;font-size:.9rem}footer button{background:transparent;color:white;border-color:#679890;min-height:36px}footer button:hover{color:var(--ink)}.footwrap .busy{background:#aa5116}details{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}summary{cursor:pointer;font-weight:650;color:var(--ink)}li{margin:.4em 0}.panel .line label,.headroom label{font-size:.88rem}.headroom label{white-space:nowrap}.headroom select{margin-left:7px}.heading{display:flex;flex-wrap:wrap;gap:7px;align-items:center;justify-content:space-between}
+@media(max-width:850px){main{padding:17px 18px 115px}.hero{grid-template-columns:1fr}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.lead{margin:20px auto}.panel,.lead{padding:18px}.lead button,.lead a{width:100%}.nav button{flex:1 1 28%}.headroom{padding:16px 0}.headroom .line{gap:8px}}
+@media(max-width:520px){html{font-size:15px}main{padding:14px 12px 118px}header{gap:5px}.brand{font-size:14px}header a{font-size:14px}.cards{grid-template-columns:1fr 1fr}.panel,.lead{border-radius:14px;padding:15px 13px}.ops{gap:7px}.ops button{padding:7px 10px}.metrics{gap:4px}.metrics b{font-size:1.15rem}.metrics div{padding:1px 6px}.cards button{padding:11px;min-height:115px}.cards .risk{grid-column:1/-1;min-height:90px}.cards strong{margin:5px 0}.headroom select{padding:5px;min-height:38px}.legend{gap:6px}.footwrap{padding:9px 12px}.footwrap button{padding:6px 11px}.line{gap:6px}.hero{gap:9px}.ops button.compare{width:100%}.lead h1{font-size:1.45rem}h2{font-size:1.1rem}.status{font-size:13px}}
+</style>
+<main>
+<header>
+<div class="brand"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M3 12v6M10 6v18M17 2v26M24 8v14M31 4v22M38 12v6" stroke="#00695d" stroke-width="3" stroke-linecap="round"/></svg>天台话 · R08 听辨实验</div>
+<a href="近音听辨.html">先听八段原声</a>
+</header>
+<section id="intro" class="panel lead">
+<p class="kicker">第二段实验　·　揭晓后使用</p>
+<h1>换一声示范，电脑会听到哪儿？</h1>
+<p>这页会直接给出部分原声的题稿和模型结果。如果还想先凭自己耳朵判断，请先去听辨页完成记录。</p>
+<p class="quiet">本机离线播放。所有比较都来自已跑完的同一批历史录音。页面含受限原声，仅供当前授权账户自用。</p>
+<div class="ops"><button id="enter" class="go">已了解，打开对照</button><a href="近音听辨.html">先做不看答案的听辨</a></div>
+</section>
+<div id="lab" hidden>
+<section class="headroom">
+<div class="line"><h1 tabindex="-1" id="title">用不同的一声教“柚子”</h1>
+<label>检索模型<select id="model"><option value="gridB">gridB · 主对照</option><option value="gridC">gridC · 追加实验</option></select></label></div>
+<p class="quiet">每次只换一条示范，其余 73 个词不变。下方结果是声音检索，不能单凭排名认定词义。</p>
+<div class="ops"><button id="contrast" class="play compare">连听甲的示范、乙的柚子、丙的油</button><button id="misplaced" class="play">听 gridC 找错位置的一句</button></div>
+<p id="lesson" class="note" hidden></p>
+</section>
+<section class="hero">
+<div class="panel teacher">
+<div class="line"><h2>1　选谁来教</h2><span id="teachTag" class="tag"></span></div>
+<div id="teachers" class="nav" aria-label="选择示范"></div>
+<div class="line subhead"><small id="supportTime"></small><label id="boundaryLabel">截取方式 <select id="boundary"><option value="manual">人工听划</option><option value="automatic">自动对齐</option></select></label></div>
+<div id="teachText" class="sentence"></div>
+<div id="leftwave" class="wavebox"></div>
+<div class="ops"><button class="play go" id="teach">听示范词音</button><button class="play" id="original">带前后听</button></div>
+<div id="instruction" class="note"></div>
+</div>
+<div class="panel">
+<div class="line"><h2>2　看它找到了哪里</h2><span id="statusTag" class="tag"></span></div>
+<div id="queryText" class="sentence"></div>
+<div class="legend"><span id="known"></span><span id="spotted" class="peak"></span></div>
+<div id="rightwave" class="wavebox"></div>
+<div class="ops"><button id="pair" class="play compare">对听示范与模型找到处</button><button id="manual" class="play">听题稿处</button><button id="whole" class="play">听整句</button></div>
+<div class="metrics" aria-live="polite"><div><span>候选排名</span><b id="rank"></b></div><div><span>声音分</span><b id="score"></b></div><div><span>本库参照线</span><b id="cut"></b></div></div>
+<p id="judge"></p><p id="explanation" class="quiet"></p>
+</div>
+</section>
+<section class="panel">
+<div class="line"><h2>3　换另一句检验</h2><small>点卡片切换句子，再选上方的播放按钮。虚线框标出异义反例。</small></div>
+<div id="cards" class="cards" aria-label="切换要检验的句子"></div>
+</section>
+<details><summary>怎样读这些分数和位置</summary>
+<ul>
+<li>黄底表示人工圈出的题稿位置，绿线表示检索器找到的最高点。对听时先播示范，短暂停顿后播最高点前后各约 0.32 秒。最高点落在人工片段前后各放宽 0.12 秒以内，记作位置相近。边界有误差。</li>
+<li>声音分越高代表模型越偏向这个匹配。参照线来自同一套词库在 1,024 条训练背景中的最高分，只让最多十句超过它。分数不是正确率，排第一也可能过不了线。标记在取整前计算。</li>
+<li>原词表录音整段编码，随后按能量取词核。换成句中示范时，先截取显示的片段，在前后各补 0.12 秒静音，独立编码，再按能量切边。回听保留原速，不播放补入的静音。</li>
+<li>语保发音人的身份未完整核对。甲的三句话来自同一个人。把示范放回它的原句，或者让同一个人再说一遍，不能算换人后识别成功。</li>
+<li>四句“柚子”来自两个说话人组，其中一组在训练资料中可以匹配到。“换人换句”只表示示范与查询的两个人、两段录音和稿件不同。</li>
+<li>题稿和听感仅供核查。人物丙说的是油。若把它教成柚子后排名反而变高，说明机器可能只抓到了近似声音。自动切边借助已知稿件，不能视作自然对话中已经自动学会了这个词。</li>
+</ul></details>
+</div>
+</main>
+<div class="footwrap"><footer><div role="status" id="playing" class="status">离线听辨　·　仅限授权账户</div><button id="stop" disabled>停止</button></footer></div>
+<script type="application/json" id="storage">__INTERNAL__</script>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const data=JSON.parse(byId('storage').textContent);
+const corpus=data.audio, result=data.results;
+const labels=['原词表','甲 · 句一','甲 · 句二','甲 · 句三','乙 · 问句','丙 · 油'];
+const names=['语保词表 W10','人物甲 · 句一','人物甲 · 句二','人物甲 · 句三','人物乙 · 问句','人物丙 · 反例'];
+const transcript=['语保题面　<mark>柚子</mark>','还可以吃些<mark>柚子</mark>','可以吃点<mark>柚子</mark>，补充人体所需……','<mark>柚子</mark>里含有丰富的维生素……','还吃<mark>柚子</mark>吗？','那勺子很<mark>油</mark>'];
+const tabs=['第 04 段','第 06 段','第 08 段','第 01 段','第 03 段'];
+const reason={unknown:'示范人身份待核',self:'原句自测',overlap:'同一人或稿件相近',transfer:'换人换句'};
+let teacher=0,query=4;
+let ctx,src,ticket=0,clipCache=new Map();
+const set=(id,t)=>byId(id).textContent=t;
+const state=(message,busy=false)=>{set('playing',message);byId('playing').classList.toggle('on',busy);byId('stop').disabled=!busy};
+function cancel(message='已停止'){
+ ticket++;
+ if(src){try{src.stop()}catch{}src=null;}
+ state(message);
+}
+const when=t=>Number(t).toFixed(2);
+const between=ab=>when(ab[0])+'–'+when(ab[1])+' 秒';
+function row(){
+ const mode=byId('boundary').value==='automatic'&&teacher>0&&teacher<5;
+ return result[byId('model').value][mode?'auto'+teacher:corpus[teacher].name];
+}
+function interval(){return row().interval || corpus[teacher].span}
+function point(){return row().cases[corpus[query].name]}
+function draw(id,idx,span,peak){
+ const item=corpus[idx],scale=720/item.duration;
+ let x=span[0]*scale,w=(span[1]-span[0])*scale;
+ let path=item.bars.map((b,i)=>'M'+((i+.5)*720/item.bars.length).toFixed(2)+' '+(50-b*.42).toFixed(2)+'v'+Math.max(.75,b*.84).toFixed(2)).join('');
+ let needle=peak==null?'':'<path d="M'+(peak*scale)+' 1v98" stroke="#00695d" stroke-width="3" vector-effect="non-scaling-stroke"/><circle cx="'+(peak*scale)+'" cy="7" r="5" fill="#00695d"/>';
+ byId(id).innerHTML='<svg viewBox="0 0 720 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0" width="720" height="100" rx="8" fill="#dce8e2"/><rect x="'+x+'" width="'+w+'" height="100" fill="#ffcf8e"/><path d="'+path+'" stroke="#335952" opacity=".85" stroke-width="1.65"/>'+needle+'</svg><div class="ticks"><span>0 秒</span><span>'+when(item.duration)+' 秒</span></div>';
+}
+function switchQuery(i){query=i;render();if(window.innerWidth<=850)byId('queryText').scrollIntoView({block:'center'})}
+function tag(id,text,risk){set(id,text);byId(id).classList.toggle('warn',risk)}
+function render(){
+ cancel('就绪　·　原速播放');
+ const r=row(),v=point(),span=corpus[query].span;
+ const contrast=teacher===2&&byId('boundary').value==='manual'&&(query===4||query===5);
+ const misplaced=teacher===4&&query===2&&byId('boundary').value==='automatic'&&byId('model').value==='gridC';
+ byId('lesson').hidden=!contrast&&!misplaced;
+ if(contrast)set('lesson','用甲的第二句来教，乙的“柚子”和丙的“油”都排第一。真柚子的声音分为 '+when(r.cases.Pomelo4.logit)+'，油为 '+when(r.cases.Oil1.logit)+'。油得分更高，两句都没过线。单独调整这条线，无法只留下水果。');
+ if(misplaced)set('lesson','已切到 gridC 和自动对齐。依次播放乙的示范、甲的题稿处、模型找到处。模型把“柚子”排在第一，最高点却在 '+when(v.peak)+' 秒，和人工圈定的 '+between(span)+' 不重合。');
+ const bad=teacher===5,oil=query===5;
+ tag('teachTag',teacher===0?'原始登记':bad?'故意教错含义':'从句中截取',bad);
+ tag('statusTag',reason[v.relation],v.relation==='self'||v.relation==='overlap');
+ byId('boundaryLabel').hidden=teacher<1||teacher>4;
+ set('supportTime',between(interval()));
+ document.querySelectorAll('[data-educator]').forEach(b=>{
+   const active=+b.dataset.educator===teacher;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));
+ });
+ byId('teachText').innerHTML=transcript[teacher];
+ byId('queryText').innerHTML=names[query]+'　'+transcript[query];
+ set('known','题稿处 '+between(span));set('spotted','最高点 '+when(v.peak)+' 秒');
+ draw('leftwave',teacher,interval(),null);draw('rightwave',query,span,v.peak);
+ set('instruction',teacher===0?'先听原词表的说法，再换人物甲或乙教一次。注意整句中的那个音是否也这么读。':bad?'故意把形容勺子很油的那一声，登记成水果。这个选择只做反例，不会写入真实词库。':byId('boundary').value==='automatic'?'利用已知稿件估计词边界。相邻的字可能被带进来，请与人工听划的版本比较。':'单独截出这句话中人工圈定的一声，再交给同一台检索器。人工边界也可能偏早或偏晚。');
+ byId('instruction').classList.toggle('warn',bad);
+ set('rank',v.rank+' / 74');set('score',when(v.logit));set('cut',when(r.threshold));
+ const location=v.at_target?'位置接近题稿':'位置偏离题稿';
+ const above=v.above?'超过参照线':'没有超过参照线';
+ set('judge',location+'，'+above+'。');
+ byId('judge').classList.toggle('warn',!v.at_target||oil&&v.above);
+ let tip=bad?'故意教错的对照。声音接近，不能证明“油”和“柚子”是同一个词。':oil?'这句在说油，没提到柚子。排得靠前也不能当成找到水果。':v.relation==='self'?'这条就是教词所用的原句，不能用来证明换人识别。':v.relation==='overlap'?'说话人或稿件与示范重合，和真正换人的情况分开看。':v.rank===1&&!v.at_target?'虽然排第一，模型盯的却是另一个地方。请对比最高点和题稿位置。':'排名、是否过线和位置是三件事。对听后再判断两边是不是同一种读法。';
+ set('explanation',tip);
+ const parent=byId('cards');parent.replaceChildren();
+ corpus.slice(1).forEach((entry,j)=>{
+   const i=j+1,q=r.cases[entry.name],el=document.createElement('button'),active=i===query;
+   el.className=(active?'current ':'')+(i===5?'risk':'');el.dataset.query=i;el.setAttribute('aria-pressed',String(active));
+   el.innerHTML='<b>'+labels[i]+'</b><i>'+tabs[j]+' · '+reason[q.relation]+'</i><strong>第 '+q.rank+' 名</strong><i>'+(q.at_target?'近题稿':'偏离')+' · '+(q.above?'过线':'未过线')+'</i>';
+   el.onclick=()=>{switchQuery(i);if(window.innerWidth>850)document.querySelector('[data-query="'+i+'"]').focus({preventScroll:true})};parent.append(el);
+ });
+}
+async function buffer(i){
+ if(!clipCache.has(i)){
+  const s=atob(corpus[i].wave),bytes=Uint8Array.from(s,c=>c.charCodeAt(0));
+  clipCache.set(i,await ctx.decodeAudioData(bytes.buffer));
+ }
+ return clipCache.get(i);
+}
+async function play(parts){
+ cancel();const stamp=ticket;
+ try{
+  if(!ctx)ctx=new AudioContext();await ctx.resume();
+  for(let j=0;j<parts.length;j++){
+   const [i,l,r,label]=parts[j],buf=await buffer(i);
+   if(stamp!==ticket)return;
+   const a=Math.max(0,l),b=Math.min(buf.duration,r);
+   if(b<=a)throw new Error('empty');
+   state('播放中 · '+label+'　'+between([a,b]),true);
+   const clip=ctx.createBufferSource();src=clip;clip.buffer=buf;clip.connect(ctx.destination);
+   await new Promise(resolve=>{clip.onended=resolve;clip.start(0,a,b-a)});
+   if(stamp!==ticket)return;src=null;
+   if(j+1<parts.length)await new Promise(ok=>setTimeout(ok,320));
+  }
+  if(stamp===ticket)state('已播完 · '+parts.map(p=>p[3]).join(' → '));
+ }catch(error){if(stamp===ticket)state('未能播放，请检查浏览器音频权限。')}
+}
+labels.forEach((s,i)=>{
+ const el=document.createElement('button');el.textContent=s;el.dataset.educator=i;
+ el.onclick=()=>{teacher=i;render()};byId('teachers').append(el);
+});
+byId('enter').onclick=()=>{byId('intro').hidden=true;byId('lab').hidden=false;render();byId('title').focus({preventScroll:true})};
+byId('boundary').onchange=render;byId('model').onchange=render;
+byId('contrast').onclick=()=>{
+ teacher=2;query=4;byId('boundary').value='manual';render();
+ const z=row().cases;
+ play([[2,...interval(),'甲的示范'],[4,z.Pomelo4.peak-.32,z.Pomelo4.peak+.32,'乙的柚子'],[5,z.Oil1.peak-.32,z.Oil1.peak+.32,'丙的油']]);
+};
+byId('misplaced').onclick=()=>{
+ teacher=4;query=2;byId('boundary').value='automatic';byId('model').value='gridC';render();
+ const p=point().peak;
+ play([[4,...interval(),'乙的示范'],[2,...corpus[2].span,'甲的题稿处'],[2,p-.32,p+.32,'模型找到处']]);
+};
+byId('stop').onclick=()=>cancel();
+byId('teach').onclick=()=>play([[teacher,...interval(),'示范']]);
+byId('original').onclick=()=>play([[teacher,interval()[0]-.75,interval()[1]+.75,'示范前后']]);
+byId('manual').onclick=()=>play([[query,...corpus[query].span,'题稿处']]);
+byId('whole').onclick=()=>play([[query,0,corpus[query].duration,'整句']]);
+byId('pair').onclick=()=>play([[teacher,...interval(),'示范'],[query,point().peak-.32,point().peak+.32,'模型最高点']]);
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape')cancel()});
+window.addEventListener('pagehide',()=>cancel());
+</script>
+</html>

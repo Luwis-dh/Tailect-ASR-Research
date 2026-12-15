@@ -1,0 +1,8962 @@
+{
+  "R07": {
+    "groups": {
+      "all": {
+        "better": 2,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 13,
+            "new": 8,
+            "old": 5,
+            "won": 3
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 54,
+            "new": 43,
+            "old": 43,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 12,
+            "new": 4,
+            "old": 2,
+            "won": 2
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.225756,
+        "changed": 4,
+        "chars": 3836,
+        "errors": 866,
+        "false_events": {
+          "added": 1,
+          "added_by_word": {
+            "奶奶": 1
+          },
+          "added_rows": 1,
+          "after": 2,
+          "before": 1,
+          "fixed": 0,
+          "trials": 1128
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 34,
+          "new": 26,
+          "old": 26,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 9,
+            "before": 9,
+            "fixed": 0,
+            "n": 39
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 13
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 12
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 7,
+            "before": 7,
+            "fixed": 0,
+            "n": 64
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            10,
+            14
+          ],
+          "妻子": [
+            2,
+            10
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            8,
+            17
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            14,
+            19
+          ]
+        },
+        "literal_events": 71,
+        "literal_hits": 38,
+        "n": 178,
+        "old_cer": 0.22732,
+        "semantic": {
+          "lost": 0,
+          "n": 88,
+          "new": 60,
+          "old": 55,
+          "won": 5
+        },
+        "worse": 0
+      },
+      "cash": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.180905,
+        "changed": 0,
+        "chars": 199,
+        "errors": 36,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 42
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            4,
+            7
+          ]
+        },
+        "literal_events": 7,
+        "literal_hits": 4,
+        "n": 7,
+        "old_cer": 0.180905,
+        "semantic": {
+          "lost": 0,
+          "n": 7,
+          "new": 4,
+          "old": 4,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "confirmed_cash_form": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 1,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          }
+        },
+        "cer": 0.160714,
+        "changed": 0,
+        "chars": 56,
+        "errors": 9,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 12
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            1,
+            1
+          ]
+        },
+        "literal_events": 1,
+        "literal_hits": 1,
+        "n": 2,
+        "old_cer": 0.160714,
+        "semantic": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "long": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 2,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.208155,
+        "changed": 0,
+        "chars": 466,
+        "errors": 97,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 45
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 6
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            1
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            1
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 2,
+        "literal_hits": 0,
+        "n": 7,
+        "old_cer": 0.208155,
+        "semantic": {
+          "lost": 0,
+          "n": 4,
+          "new": 2,
+          "old": 2,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "magic": {
+        "better": 1,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 4,
+            "new": 3,
+            "old": 1,
+            "won": 2
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 46,
+            "new": 38,
+            "old": 38,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 11,
+            "new": 4,
+            "old": 2,
+            "won": 2
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.206629,
+        "changed": 3,
+        "chars": 3228,
+        "errors": 667,
+        "false_events": {
+          "added": 1,
+          "added_by_word": {
+            "奶奶": 1
+          },
+          "added_rows": 1,
+          "after": 2,
+          "before": 1,
+          "fixed": 0,
+          "trials": 720
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 27,
+          "new": 22,
+          "old": 22,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 7,
+            "before": 7,
+            "fixed": 0,
+            "n": 30
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 5
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 3,
+            "before": 3,
+            "fixed": 0,
+            "n": 52
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            4,
+            5
+          ],
+          "妻子": [
+            1,
+            9
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            8,
+            16
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            14,
+            19
+          ]
+        },
+        "literal_events": 60,
+        "literal_hits": 31,
+        "n": 117,
+        "old_cer": 0.207869,
+        "semantic": {
+          "lost": 0,
+          "n": 70,
+          "new": 50,
+          "old": 46,
+          "won": 4
+        },
+        "worse": 0
+      },
+      "new_known_session": {
+        "better": 1,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 3,
+            "new": 3,
+            "old": 1,
+            "won": 2
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 3,
+            "new": 3,
+            "old": 3,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 2,
+            "won": 2
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.215805,
+        "changed": 3,
+        "chars": 658,
+        "errors": 142,
+        "false_events": {
+          "added": 1,
+          "added_by_word": {
+            "奶奶": 1
+          },
+          "added_rows": 1,
+          "after": 1,
+          "before": 0,
+          "fixed": 0,
+          "trials": 133
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 6
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 3
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 7
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 11
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            3,
+            3
+          ],
+          "妻子": [
+            0,
+            3
+          ],
+          "婆婆": [
+            0,
+            1
+          ],
+          "爷爷": [
+            6,
+            11
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 18,
+        "literal_hits": 9,
+        "n": 21,
+        "old_cer": 0.221884,
+        "semantic": {
+          "lost": 0,
+          "n": 13,
+          "new": 10,
+          "old": 6,
+          "won": 4
+        },
+        "worse": 0
+      },
+      "no_target": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.198427,
+        "changed": 0,
+        "chars": 2162,
+        "errors": 429,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 628
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 6,
+            "before": 6,
+            "fixed": 0,
+            "n": 24
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 5,
+            "before": 5,
+            "fixed": 0,
+            "n": 35
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            1,
+            1
+          ],
+          "妻子": [
+            1,
+            2
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            3,
+            5
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            10,
+            12
+          ]
+        },
+        "literal_events": 29,
+        "literal_hits": 18,
+        "n": 94,
+        "old_cer": 0.198427,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "nonmagic": {
+        "better": 1,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 9,
+            "new": 5,
+            "old": 4,
+            "won": 1
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 8,
+            "new": 5,
+            "old": 5,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.327303,
+        "changed": 1,
+        "chars": 608,
+        "errors": 199,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 408
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 7,
+          "new": 4,
+          "old": 4,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 9
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 4,
+            "before": 4,
+            "fixed": 0,
+            "n": 12
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            6,
+            9
+          ],
+          "妻子": [
+            1,
+            1
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            1
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 11,
+        "literal_hits": 7,
+        "n": 61,
+        "old_cer": 0.330592,
+        "semantic": {
+          "lost": 0,
+          "n": 18,
+          "new": 10,
+          "old": 9,
+          "won": 1
+        },
+        "worse": 0
+      },
+      "return_change": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.072115,
+        "changed": 0,
+        "chars": 208,
+        "errors": 15,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 24
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 4
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 0,
+        "literal_hits": 0,
+        "n": 4,
+        "old_cer": 0.072115,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "single_script": {
+        "better": 2,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 13,
+            "new": 8,
+            "old": 5,
+            "won": 3
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 45,
+            "new": 35,
+            "old": 35,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 12,
+            "new": 4,
+            "old": 2,
+            "won": 2
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 1,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          }
+        },
+        "cer": 0.223329,
+        "changed": 4,
+        "chars": 3412,
+        "errors": 762,
+        "false_events": {
+          "added": 1,
+          "added_by_word": {
+            "奶奶": 1
+          },
+          "added_rows": 1,
+          "after": 2,
+          "before": 1,
+          "fixed": 0,
+          "trials": 1010
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 31,
+          "new": 23,
+          "old": 23,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 8,
+            "before": 8,
+            "fixed": 0,
+            "n": 37
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 13
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 12
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 6,
+            "before": 6,
+            "fixed": 0,
+            "n": 56
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            1,
+            1
+          ],
+          "奶奶": [
+            10,
+            14
+          ],
+          "妻子": [
+            2,
+            10
+          ],
+          "婆婆": [
+            0,
+            2
+          ],
+          "爷爷": [
+            8,
+            17
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            11,
+            13
+          ]
+        },
+        "literal_events": 59,
+        "literal_hits": 33,
+        "n": 158,
+        "old_cer": 0.225088,
+        "semantic": {
+          "lost": 0,
+          "n": 73,
+          "new": 49,
+          "old": 44,
+          "won": 5
+        },
+        "worse": 0
+      },
+      "wallet": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.062016,
+        "changed": 0,
+        "chars": 387,
+        "errors": 24,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 66
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 5
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            9,
+            11
+          ]
+        },
+        "literal_events": 11,
+        "literal_hits": 9,
+        "n": 11,
+        "old_cer": 0.062016,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      }
+    },
+    "sha": "faa2b0c332e349af4a66fd7178604dae7a230bdfbf640f18748600159afb611c"
+  },
+  "V51": {
+    "groups": {
+      "all": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 13,
+            "new": 5,
+            "old": 5,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 54,
+            "new": 43,
+            "old": 43,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 12,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.22732,
+        "changed": 0,
+        "chars": 3836,
+        "errors": 872,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 1,
+          "before": 1,
+          "fixed": 0,
+          "trials": 1128
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 34,
+          "new": 26,
+          "old": 26,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 9,
+            "before": 9,
+            "fixed": 0,
+            "n": 39
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 13
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 12
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 7,
+            "before": 7,
+            "fixed": 0,
+            "n": 64
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            7,
+            14
+          ],
+          "妻子": [
+            2,
+            10
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            6,
+            17
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            14,
+            19
+          ]
+        },
+        "literal_events": 71,
+        "literal_hits": 33,
+        "n": 178,
+        "old_cer": 0.22732,
+        "semantic": {
+          "lost": 0,
+          "n": 88,
+          "new": 55,
+          "old": 55,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "cash": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.180905,
+        "changed": 0,
+        "chars": 199,
+        "errors": 36,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 42
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            4,
+            7
+          ]
+        },
+        "literal_events": 7,
+        "literal_hits": 4,
+        "n": 7,
+        "old_cer": 0.180905,
+        "semantic": {
+          "lost": 0,
+          "n": 7,
+          "new": 4,
+          "old": 4,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "confirmed_cash_form": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 1,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          }
+        },
+        "cer": 0.160714,
+        "changed": 0,
+        "chars": 56,
+        "errors": 9,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 12
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            1,
+            1
+          ]
+        },
+        "literal_events": 1,
+        "literal_hits": 1,
+        "n": 2,
+        "old_cer": 0.160714,
+        "semantic": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "long": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 2,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.208155,
+        "changed": 0,
+        "chars": 466,
+        "errors": 97,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 45
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 6
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            1
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            1
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 2,
+        "literal_hits": 0,
+        "n": 7,
+        "old_cer": 0.208155,
+        "semantic": {
+          "lost": 0,
+          "n": 4,
+          "new": 2,
+          "old": 2,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "magic": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 4,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 46,
+            "new": 38,
+            "old": 38,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 11,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.207869,
+        "changed": 0,
+        "chars": 3228,
+        "errors": 671,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 1,
+          "before": 1,
+          "fixed": 0,
+          "trials": 720
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 27,
+          "new": 22,
+          "old": 22,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 7,
+            "before": 7,
+            "fixed": 0,
+            "n": 30
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 5
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 3,
+            "before": 3,
+            "fixed": 0,
+            "n": 52
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            2,
+            5
+          ],
+          "妻子": [
+            1,
+            9
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            6,
+            16
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            14,
+            19
+          ]
+        },
+        "literal_events": 60,
+        "literal_hits": 27,
+        "n": 117,
+        "old_cer": 0.207869,
+        "semantic": {
+          "lost": 0,
+          "n": 70,
+          "new": 46,
+          "old": 46,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "new_known_session": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 3,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 3,
+            "new": 3,
+            "old": 3,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 7,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.221884,
+        "changed": 0,
+        "chars": 658,
+        "errors": 146,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 133
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 6
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 3
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 7
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 11
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            1,
+            3
+          ],
+          "妻子": [
+            0,
+            3
+          ],
+          "婆婆": [
+            0,
+            1
+          ],
+          "爷爷": [
+            4,
+            11
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 18,
+        "literal_hits": 5,
+        "n": 21,
+        "old_cer": 0.221884,
+        "semantic": {
+          "lost": 0,
+          "n": 13,
+          "new": 6,
+          "old": 6,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "no_target": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.198427,
+        "changed": 0,
+        "chars": 2162,
+        "errors": 429,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 628
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 6,
+            "before": 6,
+            "fixed": 0,
+            "n": 24
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 5,
+            "before": 5,
+            "fixed": 0,
+            "n": 35
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            1,
+            1
+          ],
+          "妻子": [
+            1,
+            2
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            3,
+            5
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            10,
+            12
+          ]
+        },
+        "literal_events": 29,
+        "literal_hits": 18,
+        "n": 94,
+        "old_cer": 0.198427,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "nonmagic": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 9,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 8,
+            "new": 5,
+            "old": 5,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.330592,
+        "changed": 0,
+        "chars": 608,
+        "errors": 201,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 408
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 7,
+          "new": 4,
+          "old": 4,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 9
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 4,
+            "before": 4,
+            "fixed": 0,
+            "n": 12
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            5,
+            9
+          ],
+          "妻子": [
+            1,
+            1
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            1
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 11,
+        "literal_hits": 6,
+        "n": 61,
+        "old_cer": 0.330592,
+        "semantic": {
+          "lost": 0,
+          "n": 18,
+          "new": 9,
+          "old": 9,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "return_change": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.072115,
+        "changed": 0,
+        "chars": 208,
+        "errors": 15,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 24
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 4
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 0,
+        "literal_hits": 0,
+        "n": 4,
+        "old_cer": 0.072115,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "single_script": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 13,
+            "new": 5,
+            "old": 5,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 45,
+            "new": 35,
+            "old": 35,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 12,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 1,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          }
+        },
+        "cer": 0.225088,
+        "changed": 0,
+        "chars": 3412,
+        "errors": 768,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 1,
+          "before": 1,
+          "fixed": 0,
+          "trials": 1010
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 31,
+          "new": 23,
+          "old": 23,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 8,
+            "before": 8,
+            "fixed": 0,
+            "n": 37
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 13
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 12
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 6,
+            "before": 6,
+            "fixed": 0,
+            "n": 56
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            1,
+            1
+          ],
+          "奶奶": [
+            7,
+            14
+          ],
+          "妻子": [
+            2,
+            10
+          ],
+          "婆婆": [
+            0,
+            2
+          ],
+          "爷爷": [
+            6,
+            17
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            11,
+            13
+          ]
+        },
+        "literal_events": 59,
+        "literal_hits": 28,
+        "n": 158,
+        "old_cer": 0.225088,
+        "semantic": {
+          "lost": 0,
+          "n": 73,
+          "new": 44,
+          "old": 44,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "wallet": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.062016,
+        "changed": 0,
+        "chars": 387,
+        "errors": 24,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 66
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 5
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            9,
+            11
+          ]
+        },
+        "literal_events": 11,
+        "literal_hits": 9,
+        "n": 11,
+        "old_cer": 0.062016,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      }
+    },
+    "sha": "e0651cffbaa28672be89366fb007199e9b143bf533dd544a3f4209dd19ea1b58"
+  },
+  "only64": {
+    "groups": {
+      "all": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 13,
+            "new": 5,
+            "old": 5,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 54,
+            "new": 43,
+            "old": 43,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 12,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.22732,
+        "changed": 0,
+        "chars": 3836,
+        "errors": 872,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 1,
+          "before": 1,
+          "fixed": 0,
+          "trials": 1128
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 34,
+          "new": 26,
+          "old": 26,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 9,
+            "before": 9,
+            "fixed": 0,
+            "n": 39
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 13
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 12
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 7,
+            "before": 7,
+            "fixed": 0,
+            "n": 64
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            7,
+            14
+          ],
+          "妻子": [
+            2,
+            10
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            6,
+            17
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            14,
+            19
+          ]
+        },
+        "literal_events": 71,
+        "literal_hits": 33,
+        "n": 178,
+        "old_cer": 0.22732,
+        "semantic": {
+          "lost": 0,
+          "n": 88,
+          "new": 55,
+          "old": 55,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "cash": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.180905,
+        "changed": 0,
+        "chars": 199,
+        "errors": 36,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 42
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            4,
+            7
+          ]
+        },
+        "literal_events": 7,
+        "literal_hits": 4,
+        "n": 7,
+        "old_cer": 0.180905,
+        "semantic": {
+          "lost": 0,
+          "n": 7,
+          "new": 4,
+          "old": 4,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "confirmed_cash_form": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 1,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          }
+        },
+        "cer": 0.160714,
+        "changed": 0,
+        "chars": 56,
+        "errors": 9,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 12
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            1,
+            1
+          ]
+        },
+        "literal_events": 1,
+        "literal_hits": 1,
+        "n": 2,
+        "old_cer": 0.160714,
+        "semantic": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "long": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 2,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.208155,
+        "changed": 0,
+        "chars": 466,
+        "errors": 97,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 45
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 6
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            1
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            1
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 2,
+        "literal_hits": 0,
+        "n": 7,
+        "old_cer": 0.208155,
+        "semantic": {
+          "lost": 0,
+          "n": 4,
+          "new": 2,
+          "old": 2,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "magic": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 4,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 46,
+            "new": 38,
+            "old": 38,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 11,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.207869,
+        "changed": 0,
+        "chars": 3228,
+        "errors": 671,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 1,
+          "before": 1,
+          "fixed": 0,
+          "trials": 720
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 27,
+          "new": 22,
+          "old": 22,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 7,
+            "before": 7,
+            "fixed": 0,
+            "n": 30
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 5
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 3,
+            "before": 3,
+            "fixed": 0,
+            "n": 52
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            2,
+            5
+          ],
+          "妻子": [
+            1,
+            9
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            6,
+            16
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            14,
+            19
+          ]
+        },
+        "literal_events": 60,
+        "literal_hits": 27,
+        "n": 117,
+        "old_cer": 0.207869,
+        "semantic": {
+          "lost": 0,
+          "n": 70,
+          "new": 46,
+          "old": 46,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "new_known_session": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 3,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 3,
+            "new": 3,
+            "old": 3,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 7,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.221884,
+        "changed": 0,
+        "chars": 658,
+        "errors": 146,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 133
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 6
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 3
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 7
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 11
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            1,
+            3
+          ],
+          "妻子": [
+            0,
+            3
+          ],
+          "婆婆": [
+            0,
+            1
+          ],
+          "爷爷": [
+            4,
+            11
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 18,
+        "literal_hits": 5,
+        "n": 21,
+        "old_cer": 0.221884,
+        "semantic": {
+          "lost": 0,
+          "n": 13,
+          "new": 6,
+          "old": 6,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "no_target": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.198427,
+        "changed": 0,
+        "chars": 2162,
+        "errors": 429,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 628
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 6,
+            "before": 6,
+            "fixed": 0,
+            "n": 24
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 5,
+            "before": 5,
+            "fixed": 0,
+            "n": 35
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            1,
+            1
+          ],
+          "妻子": [
+            1,
+            2
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            3,
+            5
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            10,
+            12
+          ]
+        },
+        "literal_events": 29,
+        "literal_hits": 18,
+        "n": 94,
+        "old_cer": 0.198427,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "nonmagic": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 9,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 8,
+            "new": 5,
+            "old": 5,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.330592,
+        "changed": 0,
+        "chars": 608,
+        "errors": 201,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 408
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 7,
+          "new": 4,
+          "old": 4,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 9
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 4,
+            "before": 4,
+            "fixed": 0,
+            "n": 12
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            5,
+            9
+          ],
+          "妻子": [
+            1,
+            1
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            1
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 11,
+        "literal_hits": 6,
+        "n": 61,
+        "old_cer": 0.330592,
+        "semantic": {
+          "lost": 0,
+          "n": 18,
+          "new": 9,
+          "old": 9,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "return_change": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.072115,
+        "changed": 0,
+        "chars": 208,
+        "errors": 15,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 24
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 4
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 0,
+        "literal_hits": 0,
+        "n": 4,
+        "old_cer": 0.072115,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "single_script": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 13,
+            "new": 5,
+            "old": 5,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 45,
+            "new": 35,
+            "old": 35,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 12,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 1,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          }
+        },
+        "cer": 0.225088,
+        "changed": 0,
+        "chars": 3412,
+        "errors": 768,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 1,
+          "before": 1,
+          "fixed": 0,
+          "trials": 1010
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 31,
+          "new": 23,
+          "old": 23,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 8,
+            "before": 8,
+            "fixed": 0,
+            "n": 37
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 13
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 12
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 6,
+            "before": 6,
+            "fixed": 0,
+            "n": 56
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            1,
+            1
+          ],
+          "奶奶": [
+            7,
+            14
+          ],
+          "妻子": [
+            2,
+            10
+          ],
+          "婆婆": [
+            0,
+            2
+          ],
+          "爷爷": [
+            6,
+            17
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            11,
+            13
+          ]
+        },
+        "literal_events": 59,
+        "literal_hits": 28,
+        "n": 158,
+        "old_cer": 0.225088,
+        "semantic": {
+          "lost": 0,
+          "n": 73,
+          "new": 44,
+          "old": 44,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "wallet": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.062016,
+        "changed": 0,
+        "chars": 387,
+        "errors": 24,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 66
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 5
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            9,
+            11
+          ]
+        },
+        "literal_events": 11,
+        "literal_hits": 9,
+        "n": 11,
+        "old_cer": 0.062016,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      }
+    },
+    "sha": "334653b1a2f32aa25c7eabe4549d61173b5fd5a09b4413e8ed7d98cbbeb6427b"
+  },
+  "wrong": {
+    "groups": {
+      "all": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 13,
+            "new": 5,
+            "old": 5,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 54,
+            "new": 43,
+            "old": 43,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 12,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.22732,
+        "changed": 0,
+        "chars": 3836,
+        "errors": 872,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 1,
+          "before": 1,
+          "fixed": 0,
+          "trials": 1128
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 34,
+          "new": 26,
+          "old": 26,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 9,
+            "before": 9,
+            "fixed": 0,
+            "n": 39
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 13
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 12
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 7,
+            "before": 7,
+            "fixed": 0,
+            "n": 64
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            7,
+            14
+          ],
+          "妻子": [
+            2,
+            10
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            6,
+            17
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            14,
+            19
+          ]
+        },
+        "literal_events": 71,
+        "literal_hits": 33,
+        "n": 178,
+        "old_cer": 0.22732,
+        "semantic": {
+          "lost": 0,
+          "n": 88,
+          "new": 55,
+          "old": 55,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "cash": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.180905,
+        "changed": 0,
+        "chars": 199,
+        "errors": 36,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 42
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            4,
+            7
+          ]
+        },
+        "literal_events": 7,
+        "literal_hits": 4,
+        "n": 7,
+        "old_cer": 0.180905,
+        "semantic": {
+          "lost": 0,
+          "n": 7,
+          "new": 4,
+          "old": 4,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "confirmed_cash_form": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 1,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          }
+        },
+        "cer": 0.160714,
+        "changed": 0,
+        "chars": 56,
+        "errors": 9,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 12
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            1,
+            1
+          ]
+        },
+        "literal_events": 1,
+        "literal_hits": 1,
+        "n": 2,
+        "old_cer": 0.160714,
+        "semantic": {
+          "lost": 0,
+          "n": 1,
+          "new": 1,
+          "old": 1,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "long": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 2,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.208155,
+        "changed": 0,
+        "chars": 466,
+        "errors": 97,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 45
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 6
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            1
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            1
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 2,
+        "literal_hits": 0,
+        "n": 7,
+        "old_cer": 0.208155,
+        "semantic": {
+          "lost": 0,
+          "n": 4,
+          "new": 2,
+          "old": 2,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "magic": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 4,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 46,
+            "new": 38,
+            "old": 38,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 11,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 7,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          }
+        },
+        "cer": 0.207869,
+        "changed": 0,
+        "chars": 3228,
+        "errors": 671,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 1,
+          "before": 1,
+          "fixed": 0,
+          "trials": 720
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 27,
+          "new": 22,
+          "old": 22,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 7,
+            "before": 7,
+            "fixed": 0,
+            "n": 30
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 5
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 3,
+            "before": 3,
+            "fixed": 0,
+            "n": 52
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            2,
+            5
+          ],
+          "妻子": [
+            1,
+            9
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            6,
+            16
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            14,
+            19
+          ]
+        },
+        "literal_events": 60,
+        "literal_hits": 27,
+        "n": 117,
+        "old_cer": 0.207869,
+        "semantic": {
+          "lost": 0,
+          "n": 70,
+          "new": 46,
+          "old": 46,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "new_known_session": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 3,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 3,
+            "new": 3,
+            "old": 3,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 7,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.221884,
+        "changed": 0,
+        "chars": 658,
+        "errors": 146,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 133
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 6
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 3
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 7
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 11
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            1,
+            3
+          ],
+          "妻子": [
+            0,
+            3
+          ],
+          "婆婆": [
+            0,
+            1
+          ],
+          "爷爷": [
+            4,
+            11
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 18,
+        "literal_hits": 5,
+        "n": 21,
+        "old_cer": 0.221884,
+        "semantic": {
+          "lost": 0,
+          "n": 13,
+          "new": 6,
+          "old": 6,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "no_target": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.198427,
+        "changed": 0,
+        "chars": 2162,
+        "errors": 429,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 628
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 6,
+            "before": 6,
+            "fixed": 0,
+            "n": 24
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 5,
+            "before": 5,
+            "fixed": 0,
+            "n": 35
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            2,
+            3
+          ],
+          "奶奶": [
+            1,
+            1
+          ],
+          "妻子": [
+            1,
+            2
+          ],
+          "婆婆": [
+            1,
+            6
+          ],
+          "爷爷": [
+            3,
+            5
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            10,
+            12
+          ]
+        },
+        "literal_events": 29,
+        "literal_hits": 18,
+        "n": 94,
+        "old_cer": 0.198427,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "nonmagic": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 9,
+            "new": 4,
+            "old": 4,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 8,
+            "new": 5,
+            "old": 5,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 1,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.330592,
+        "changed": 0,
+        "chars": 608,
+        "errors": 201,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 408
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 7,
+          "new": 4,
+          "old": 4,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 9
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 4,
+            "before": 4,
+            "fixed": 0,
+            "n": 12
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            5,
+            9
+          ],
+          "妻子": [
+            1,
+            1
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            1
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 11,
+        "literal_hits": 6,
+        "n": 61,
+        "old_cer": 0.330592,
+        "semantic": {
+          "lost": 0,
+          "n": 18,
+          "new": 9,
+          "old": 9,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "return_change": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.072115,
+        "changed": 0,
+        "chars": 208,
+        "errors": 15,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 24
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 4
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            0,
+            0
+          ]
+        },
+        "literal_events": 0,
+        "literal_hits": 0,
+        "n": 4,
+        "old_cer": 0.072115,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "single_script": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 13,
+            "new": 5,
+            "old": 5,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 45,
+            "new": 35,
+            "old": 35,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 12,
+            "new": 2,
+            "old": 2,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 2,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 1,
+            "new": 1,
+            "old": 1,
+            "won": 0
+          }
+        },
+        "cer": 0.225088,
+        "changed": 0,
+        "chars": 3412,
+        "errors": 768,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 1,
+          "before": 1,
+          "fixed": 0,
+          "trials": 1010
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 31,
+          "new": 23,
+          "old": 23,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 8,
+            "before": 8,
+            "fixed": 0,
+            "n": 37
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 4
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 13
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 12
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 2
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 9
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 6,
+            "before": 6,
+            "fixed": 0,
+            "n": 56
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 2,
+            "before": 2,
+            "fixed": 0,
+            "n": 4
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            1,
+            1
+          ],
+          "奶奶": [
+            7,
+            14
+          ],
+          "妻子": [
+            2,
+            10
+          ],
+          "婆婆": [
+            0,
+            2
+          ],
+          "爷爷": [
+            6,
+            17
+          ],
+          "糍粑": [
+            1,
+            2
+          ],
+          "零钱": [
+            11,
+            13
+          ]
+        },
+        "literal_events": 59,
+        "literal_hits": 28,
+        "n": 158,
+        "old_cer": 0.225088,
+        "semantic": {
+          "lost": 0,
+          "n": 73,
+          "new": 44,
+          "old": 44,
+          "won": 0
+        },
+        "worse": 0
+      },
+      "wallet": {
+        "better": 0,
+        "blank": 0,
+        "by_word": {
+          "公公": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "奶奶": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "妻子": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "婆婆": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "爷爷": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "糍粑": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          },
+          "零钱": {
+            "lost": 0,
+            "n": 0,
+            "new": 0,
+            "old": 0,
+            "won": 0
+          }
+        },
+        "cer": 0.062016,
+        "changed": 0,
+        "chars": 387,
+        "errors": 24,
+        "false_events": {
+          "added": 0,
+          "added_by_word": {},
+          "added_rows": 0,
+          "after": 0,
+          "before": 0,
+          "fixed": 0,
+          "trials": 66
+        },
+        "form_and_meaning": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "issues": {
+          "body_digit_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "change_verb_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "elder_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandma_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_as_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "grandpa_near_inlaw": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "kin_card_as_wife": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 1
+          },
+          "money_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "negation_change": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 5
+          },
+          "titles_grandpa_marker_lost": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 0
+          },
+          "wallet_mentioned_as_coins": {
+            "added": 0,
+            "after": 0,
+            "before": 0,
+            "fixed": 0,
+            "n": 11
+          },
+          "wallet_tong_lost": {
+            "added": 0,
+            "after": 1,
+            "before": 1,
+            "fixed": 0,
+            "n": 5
+          }
+        },
+        "literal_by_word": {
+          "公公": [
+            0,
+            0
+          ],
+          "奶奶": [
+            0,
+            0
+          ],
+          "妻子": [
+            0,
+            0
+          ],
+          "婆婆": [
+            0,
+            0
+          ],
+          "爷爷": [
+            0,
+            0
+          ],
+          "糍粑": [
+            0,
+            0
+          ],
+          "零钱": [
+            9,
+            11
+          ]
+        },
+        "literal_events": 11,
+        "literal_hits": 9,
+        "n": 11,
+        "old_cer": 0.062016,
+        "semantic": {
+          "lost": 0,
+          "n": 0,
+          "new": 0,
+          "old": 0,
+          "won": 0
+        },
+        "worse": 0
+      }
+    },
+    "sha": "62186d62dfea89addd32b03df8c85cf706ce17dce4589335f5dffd93328da552"
+  }
+}

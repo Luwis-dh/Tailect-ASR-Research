@@ -1,0 +1,1339 @@
+{
+ "inputs": {
+  "training/devThin/cold/soundBlind.npz": "28b6e0a4abe4d621d4fff671aa4328a9da521cb408c904332d2ab29b093674e1",
+  "training/devThin/cold/soundThin.npz": "72bf1b3633117f1cc63725cd83b1a6fa850b657bfdcb0f7d9efce063c4015b07",
+  "training/devThin/proxy/soundBlind.npz": "2c0fed77d60c5245a2eed2f03109c29edcdd72166464752ba199d3acac92ad69",
+  "training/devThin/proxy/soundThin.npz": "7e32a9b5eff93ceb68acc1cba3c8ff58019b19281b9b5f16173e7b79c46f68ab",
+  "training/heard01/cold/gridB.npz": "ef5d5f66b73f7a26e54fa05635b89e052723cc7aa158aa0e5f0a666cde91ae99",
+  "training/heard01/cold/r07.npz": "edbe9a8238181bb1f6da22be88a529b834c55d288b55680908681c01832de93f",
+  "training/heard01/proxy/gridB.npz": "e2efbae59c1e0e238fe4584dc9d5060755559ad0664f5e570e6e4286ecd2192b",
+  "training/heard01/proxy/r07.npz": "bbda83a05b0cdf2e8fb4916825336a242ce80ca57a6ede416f37c05080fd515a"
+ },
+ "lock": "118512d238d9715970193d1d1699a5ad7f0fa1d7941fd0421bdf5243f930d300",
+ "tables": {
+  "cold": {
+   "gridB": {
+    "matched": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0,
+       "far_win": 0.7917772,
+       "first": 0.3076923,
+       "foilfirst": 0.0,
+       "gap": -0.0139257,
+       "margin": 2.5488309,
+       "marginGap": 0.5626586,
+       "near_first": 0.0,
+       "outrankB": 0.5910698,
+       "tied": 0.0,
+       "win": 0.8057029
+      },
+      "n": 13
+     },
+     "anchor_n": 13,
+     "paired": {
+      "means": {
+       "balanced": 0.6930077,
+       "both": 0.401341,
+       "first": 0.2777778,
+       "foilfirst": 0.0,
+       "rev": 0.0153257,
+       "whole": 0.2222222
+      },
+      "n": 9
+     },
+     "rows": 44,
+     "sources": 24
+    },
+    "minimal": {
+     "anchor_n": 1,
+     "durationForm": {
+      "means": {
+       "balanced": 0.25,
+       "both": 0.0,
+       "first": 0.0,
+       "foilfirst": 0.0,
+       "rev": 0.5,
+       "whole": 0.0
+      },
+      "n": 1
+     },
+     "paired": {
+      "means": {
+       "balanced": 0.25,
+       "both": 0.0,
+       "first": 0.0,
+       "foilfirst": 0.0,
+       "rev": 0.5,
+       "whole": 0.0
+      },
+      "n": 1
+     },
+     "rows": 5,
+     "sources": 3
+    },
+    "triples": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0,
+       "far_win": 0.7917772,
+       "first": 0.3076923,
+       "foilfirst": 0.0,
+       "gap": -0.0139257,
+       "margin": 2.5488309,
+       "marginGap": 0.6141732,
+       "near_first": 0.0,
+       "outrankB": 0.5910698,
+       "tied": 0.0,
+       "win": 0.8057029
+      },
+      "n": 13
+     },
+     "anchor_n": 13,
+     "paired": {
+      "means": {
+       "balanced": 0.6930077,
+       "both": 0.401341,
+       "first": 0.2777778,
+       "foilfirst": 0.0,
+       "rev": 0.0153257,
+       "whole": 0.2222222
+      },
+      "n": 9
+     },
+     "rows": 44,
+     "sources": 24
+    }
+   },
+   "r07": {
+    "matched": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0,
+       "far_win": 0.8600796,
+       "first": 0.4230769,
+       "foilfirst": 0.0,
+       "gap": 0.0324934,
+       "margin": 0.1781811,
+       "marginGap": 0.0194618,
+       "near_first": 0.0,
+       "outrankB": 0.5802387,
+       "tied": 0.0,
+       "win": 0.8275862
+      },
+      "n": 13
+     },
+     "anchor_n": 13,
+     "paired": {
+      "means": {
+       "balanced": 0.8199234,
+       "both": 0.6398467,
+       "first": 0.5555556,
+       "foilfirst": 0.0,
+       "rev": 0.0,
+       "whole": 0.4444444
+      },
+      "n": 9
+     },
+     "rows": 44,
+     "sources": 24
+    },
+    "minimal": {
+     "anchor_n": 1,
+     "durationForm": {
+      "means": {
+       "balanced": 0.625,
+       "both": 0.25,
+       "first": 0.0,
+       "foilfirst": 0.0,
+       "rev": 0.0,
+       "whole": 0.0
+      },
+      "n": 1
+     },
+     "paired": {
+      "means": {
+       "balanced": 0.625,
+       "both": 0.25,
+       "first": 0.0,
+       "foilfirst": 0.0,
+       "rev": 0.0,
+       "whole": 0.0
+      },
+      "n": 1
+     },
+     "rows": 5,
+     "sources": 3
+    },
+    "triples": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0,
+       "far_win": 0.9370027,
+       "first": 0.4230769,
+       "foilfirst": 0.0,
+       "gap": 0.1094164,
+       "margin": 0.1781811,
+       "marginGap": 0.0387134,
+       "near_first": 0.0,
+       "outrankB": 0.6571618,
+       "tied": 0.0,
+       "win": 0.8275862
+      },
+      "n": 13
+     },
+     "anchor_n": 13,
+     "paired": {
+      "means": {
+       "balanced": 0.8199234,
+       "both": 0.6398467,
+       "first": 0.5555556,
+       "foilfirst": 0.0,
+       "rev": 0.0,
+       "whole": 0.4444444
+      },
+      "n": 9
+     },
+     "rows": 44,
+     "sources": 24
+    }
+   },
+   "soundBlind": {
+    "matched": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0,
+       "far_win": 0.7751989,
+       "first": 0.2820513,
+       "foilfirst": 0.0026525,
+       "gap": -0.0006631,
+       "margin": 2.8255528,
+       "marginGap": 0.3901649,
+       "near_first": 0.0026525,
+       "outrankB": 0.5247569,
+       "tied": 0.0,
+       "win": 0.7758621
+      },
+      "n": 13
+     },
+     "anchor_n": 13,
+     "paired": {
+      "means": {
+       "balanced": 0.7686782,
+       "both": 0.6484674,
+       "first": 0.3148148,
+       "foilfirst": 0.0019157,
+       "rev": 0.1111111,
+       "whole": 0.3333333
+      },
+      "n": 9
+     },
+     "rows": 44,
+     "sources": 24
+    },
+    "minimal": {
+     "anchor_n": 1,
+     "durationForm": {
+      "means": {
+       "balanced": 0.25,
+       "both": 0.0,
+       "first": 0.0,
+       "foilfirst": 0.0,
+       "rev": 0.5,
+       "whole": 0.0
+      },
+      "n": 1
+     },
+     "paired": {
+      "means": {
+       "balanced": 0.25,
+       "both": 0.0,
+       "first": 0.0,
+       "foilfirst": 0.0,
+       "rev": 0.5,
+       "whole": 0.0
+      },
+      "n": 1
+     },
+     "rows": 5,
+     "sources": 3
+    },
+    "triples": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0,
+       "far_win": 0.7751989,
+       "first": 0.2820513,
+       "foilfirst": 0.0026525,
+       "gap": -0.0006631,
+       "margin": 2.8255528,
+       "marginGap": 0.4483156,
+       "near_first": 0.0026525,
+       "outrankB": 0.5247569,
+       "tied": 0.0,
+       "win": 0.7758621
+      },
+      "n": 13
+     },
+     "anchor_n": 13,
+     "paired": {
+      "means": {
+       "balanced": 0.7686782,
+       "both": 0.6484674,
+       "first": 0.3148148,
+       "foilfirst": 0.0019157,
+       "rev": 0.1111111,
+       "whole": 0.3333333
+      },
+      "n": 9
+     },
+     "rows": 44,
+     "sources": 24
+    }
+   },
+   "soundThin": {
+    "matched": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0,
+       "far_win": 0.9098143,
+       "first": 0.3076923,
+       "foilfirst": 0.0,
+       "gap": 0.0291777,
+       "margin": 3.2444388,
+       "marginGap": 0.6874825,
+       "near_first": 0.0,
+       "outrankB": 0.4942529,
+       "tied": 0.0,
+       "win": 0.8806366
+      },
+      "n": 13
+     },
+     "anchor_n": 13,
+     "paired": {
+      "means": {
+       "balanced": 0.8304598,
+       "both": 0.6609195,
+       "first": 0.2777778,
+       "foilfirst": 0.0,
+       "rev": 0.0,
+       "whole": 0.5555556
+      },
+      "n": 9
+     },
+     "rows": 44,
+     "sources": 24
+    },
+    "minimal": {
+     "anchor_n": 1,
+     "durationForm": {
+      "means": {
+       "balanced": 0.75,
+       "both": 0.5,
+       "first": 0.0,
+       "foilfirst": 0.0,
+       "rev": 0.0,
+       "whole": 0.0
+      },
+      "n": 1
+     },
+     "paired": {
+      "means": {
+       "balanced": 0.75,
+       "both": 0.5,
+       "first": 0.0,
+       "foilfirst": 0.0,
+       "rev": 0.0,
+       "whole": 0.0
+      },
+      "n": 1
+     },
+     "rows": 5,
+     "sources": 3
+    },
+    "triples": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0,
+       "far_win": 0.9098143,
+       "first": 0.3076923,
+       "foilfirst": 0.0,
+       "gap": 0.0291777,
+       "margin": 3.2444388,
+       "marginGap": 0.6481046,
+       "near_first": 0.0,
+       "outrankB": 0.4942529,
+       "tied": 0.0,
+       "win": 0.8806366
+      },
+      "n": 13
+     },
+     "anchor_n": 13,
+     "paired": {
+      "means": {
+       "balanced": 0.8304598,
+       "both": 0.6609195,
+       "first": 0.2777778,
+       "foilfirst": 0.0,
+       "rev": 0.0,
+       "whole": 0.5555556
+      },
+      "n": 9
+     },
+     "rows": 44,
+     "sources": 24
+    }
+   }
+  },
+  "proxy": {
+   "gridB": {
+    "matched": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0033333,
+       "far_win": 0.9516667,
+       "first": 0.6889881,
+       "foilfirst": 0.0,
+       "gap": -0.0233333,
+       "margin": 6.0838629,
+       "marginGap": 0.311596,
+       "near_first": 0.0,
+       "outrankB": 0.6013214,
+       "tied": 0.0,
+       "win": 0.975
+      },
+      "n": 100,
+      "naive_anchor_CI": {
+       "far_first": [
+        0.0,
+        0.01
+       ],
+       "far_win": [
+        0.91,
+        0.9866667
+       ],
+       "first": [
+        0.6025551,
+        0.7758333
+       ],
+       "foilfirst": [
+        0.0,
+        0.0
+       ],
+       "gap": [
+        -0.0616667,
+        0.0116667
+       ],
+       "margin": [
+        5.5162581,
+        6.6608508
+       ],
+       "marginGap": [
+        0.0117104,
+        0.5912587
+       ],
+       "near_first": [
+        0.0,
+        0.0
+       ],
+       "outrankB": [
+        0.5078077,
+        0.6913467
+       ],
+       "tied": [
+        0.0,
+        0.0
+       ],
+       "win": [
+        0.9466667,
+        0.9966667
+       ]
+      }
+     },
+     "anchor_n": 100,
+     "paired": {
+      "means": {
+       "balanced": 0.9774306,
+       "both": 0.9548611,
+       "first": 0.7027387,
+       "foilfirst": 0.0043403,
+       "rev": 0.0,
+       "whole": 0.9270833
+      },
+      "n": 96,
+      "naive_anchor_CI": {
+       "balanced": [
+        0.9592014,
+        0.9921875
+       ],
+       "both": [
+        0.9184028,
+        0.984375
+       ],
+       "first": [
+        0.6360937,
+        0.7678475
+       ],
+       "foilfirst": [
+        0.0,
+        0.0112847
+       ],
+       "rev": [
+        0.0,
+        0.0
+       ],
+       "whole": [
+        0.875,
+        0.96875
+       ]
+      }
+     },
+     "rows": 171,
+     "sources": 72
+    },
+    "minimal": {
+     "anchor_n": 12,
+     "durationForm": {
+      "means": {
+       "balanced": 0.8527549,
+       "both": 0.7055098,
+       "first": 0.6090125,
+       "foilfirst": 0.1209936,
+       "rev": 0.0,
+       "whole": 0.4166667
+      },
+      "n": 12
+     },
+     "paired": {
+      "means": {
+       "balanced": 0.8148978,
+       "both": 0.6297956,
+       "first": 0.5519327,
+       "foilfirst": 0.0955558,
+       "rev": 0.0,
+       "whole": 0.4210526
+      },
+      "n": 19
+     },
+     "rows": 84,
+     "sources": 47
+    },
+    "triples": {
+     "anchor": {
+      "means": {
+       "far_first": 0.003367,
+       "far_win": 0.9511785,
+       "first": 0.6905086,
+       "foilfirst": 0.008288,
+       "gap": -0.015651,
+       "margin": 5.8176876,
+       "marginGap": 0.5332703,
+       "near_first": 0.008288,
+       "outrankB": 0.6408129,
+       "tied": 0.0,
+       "win": 0.9668295
+      },
+      "n": 99,
+      "naive_anchor_CI": {
+       "far_first": [
+        0.0,
+        0.010101
+       ],
+       "far_win": [
+        0.9124158,
+        0.9848485
+       ],
+       "first": [
+        0.6006119,
+        0.7688282
+       ],
+       "foilfirst": [
+        0.0,
+        0.0233489
+       ],
+       "gap": [
+        -0.0565245,
+        0.0228475
+       ],
+       "margin": [
+        5.2310099,
+        6.3933276
+       ],
+       "marginGap": [
+        0.205715,
+        0.8852844
+       ],
+       "near_first": [
+        0.0,
+        0.0233489
+       ],
+       "outrankB": [
+        0.5459295,
+        0.7325788
+       ],
+       "tied": [
+        0.0,
+        0.0
+       ],
+       "win": [
+        0.9350594,
+        0.990676
+       ]
+      }
+     },
+     "anchor_n": 99,
+     "paired": {
+      "means": {
+       "balanced": 0.9668725,
+       "both": 0.9337449,
+       "first": 0.7181847,
+       "foilfirst": 0.0093841,
+       "rev": 0.0,
+       "whole": 0.8865979
+      },
+      "n": 97,
+      "naive_anchor_CI": {
+       "balanced": [
+        0.9444071,
+        0.9850461
+       ],
+       "both": [
+        0.8888141,
+        0.9700922
+       ],
+       "first": [
+        0.6540517,
+        0.7775168
+       ],
+       "foilfirst": [
+        0.000793,
+        0.0206186
+       ],
+       "rev": [
+        0.0,
+        0.0
+       ],
+       "whole": [
+        0.814433,
+        0.9484536
+       ]
+      }
+     },
+     "rows": 172,
+     "sources": 72
+    }
+   },
+   "r07": {
+    "matched": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0033333,
+       "far_win": 0.9313333,
+       "first": 0.4782024,
+       "foilfirst": 0.0,
+       "gap": 0.0223333,
+       "margin": 0.2264117,
+       "marginGap": 0.0275291,
+       "near_first": 0.0,
+       "outrankB": 0.6255952,
+       "tied": 0.0,
+       "win": 0.909
+      },
+      "n": 100,
+      "naive_anchor_CI": {
+       "far_first": [
+        0.0,
+        0.01
+       ],
+       "far_win": [
+        0.881325,
+        0.9763333
+       ],
+       "first": [
+        0.3802807,
+        0.5754092
+       ],
+       "foilfirst": [
+        0.0,
+        0.0
+       ],
+       "gap": [
+        -0.0270167,
+        0.08
+       ],
+       "margin": [
+        0.1936412,
+        0.2595001
+       ],
+       "marginGap": [
+        0.0056283,
+        0.0491492
+       ],
+       "near_first": [
+        0.0,
+        0.0
+       ],
+       "outrankB": [
+        0.5346786,
+        0.7166667
+       ],
+       "tied": [
+        0.0,
+        0.0
+       ],
+       "win": [
+        0.84965,
+        0.959025
+       ]
+      }
+     },
+     "anchor_n": 100,
+     "paired": {
+      "means": {
+       "balanced": 0.9178285,
+       "both": 0.8426015,
+       "first": 0.4985281,
+       "foilfirst": 0.0017361,
+       "rev": 0.0069444,
+       "whole": 0.7916667
+      },
+      "n": 96,
+      "naive_anchor_CI": {
+       "balanced": [
+        0.8810881,
+        0.9527257
+       ],
+       "both": [
+        0.7741927,
+        0.9069444
+       ],
+       "first": [
+        0.4401979,
+        0.556636
+       ],
+       "foilfirst": [
+        0.0,
+        0.0052083
+       ],
+       "rev": [
+        0.0,
+        0.0173611
+       ],
+       "whole": [
+        0.71875,
+        0.8645833
+       ]
+      }
+     },
+     "rows": 171,
+     "sources": 72
+    },
+    "minimal": {
+     "anchor_n": 12,
+     "durationForm": {
+      "means": {
+       "balanced": 0.7035638,
+       "both": 0.4071276,
+       "first": 0.438721,
+       "foilfirst": 0.1184753,
+       "rev": 0.0,
+       "whole": 0.1666667
+      },
+      "n": 12
+     },
+     "paired": {
+      "means": {
+       "balanced": 0.6835905,
+       "both": 0.4237274,
+       "first": 0.3625278,
+       "foilfirst": 0.0963576,
+       "rev": 0.0565463,
+       "whole": 0.2631579
+      },
+      "n": 19
+     },
+     "rows": 84,
+     "sources": 47
+    },
+    "triples": {
+     "anchor": {
+      "means": {
+       "far_first": 0.003367,
+       "far_win": 0.9412069,
+       "first": 0.4726986,
+       "foilfirst": 0.005994,
+       "gap": 0.034114,
+       "margin": 0.2112008,
+       "marginGap": 0.0355784,
+       "near_first": 0.005994,
+       "outrankB": 0.6726237,
+       "tied": 0.0,
+       "win": 0.9070929
+      },
+      "n": 99,
+      "naive_anchor_CI": {
+       "far_first": [
+        0.0,
+        0.010101
+       ],
+       "far_win": [
+        0.8891447,
+        0.979798
+       ],
+       "first": [
+        0.3766066,
+        0.5715652
+       ],
+       "foilfirst": [
+        0.0,
+        0.015096
+       ],
+       "gap": [
+        -0.025012,
+        0.0925565
+       ],
+       "margin": [
+        0.1822145,
+        0.2403203
+       ],
+       "marginGap": [
+        0.0132389,
+        0.0568346
+       ],
+       "near_first": [
+        0.0,
+        0.015096
+       ],
+       "outrankB": [
+        0.5867424,
+        0.7518939
+       ],
+       "tied": [
+        0.0,
+        0.0
+       ],
+       "win": [
+        0.851295,
+        0.9526275
+       ]
+      }
+     },
+     "anchor_n": 99,
+     "paired": {
+      "means": {
+       "balanced": 0.9164779,
+       "both": 0.8398286,
+       "first": 0.516441,
+       "foilfirst": 0.0062498,
+       "rev": 0.0068729,
+       "whole": 0.7835052
+      },
+      "n": 97,
+      "naive_anchor_CI": {
+       "balanced": [
+        0.8812729,
+        0.950296
+       ],
+       "both": [
+        0.7731345,
+        0.9044598
+       ],
+       "first": [
+        0.4547933,
+        0.5793077
+       ],
+       "foilfirst": [
+        0.0014728,
+        0.012972
+       ],
+       "rev": [
+        0.0,
+        0.0171821
+       ],
+       "whole": [
+        0.7010309,
+        0.8659794
+       ]
+      }
+     },
+     "rows": 172,
+     "sources": 72
+    }
+   },
+   "soundBlind": {
+    "matched": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0033333,
+       "far_win": 0.9766667,
+       "first": 0.6205476,
+       "foilfirst": 0.0,
+       "gap": 0.005,
+       "margin": 6.6176438,
+       "marginGap": 0.356304,
+       "near_first": 0.0,
+       "outrankB": 0.5815595,
+       "tied": 0.0,
+       "win": 0.9716667
+      },
+      "n": 100,
+      "naive_anchor_CI": {
+       "far_first": [
+        0.0,
+        0.01
+       ],
+       "far_win": [
+        0.9483333,
+        0.9983333
+       ],
+       "first": [
+        0.5313327,
+        0.7093923
+       ],
+       "foilfirst": [
+        0.0,
+        0.0
+       ],
+       "gap": [
+        -0.0200417,
+        0.0333333
+       ],
+       "margin": [
+        6.0034992,
+        7.1926173
+       ],
+       "marginGap": [
+        -0.0682592,
+        0.7718958
+       ],
+       "near_first": [
+        0.0,
+        0.0
+       ],
+       "outrankB": [
+        0.4835449,
+        0.6721765
+       ],
+       "tied": [
+        0.0,
+        0.0
+       ],
+       "win": [
+        0.9383333,
+        0.9966667
+       ]
+      }
+     },
+     "anchor_n": 100,
+     "paired": {
+      "means": {
+       "balanced": 0.9713542,
+       "both": 0.9427083,
+       "first": 0.6566201,
+       "foilfirst": 0.0017361,
+       "rev": 0.0,
+       "whole": 0.9166667
+      },
+      "n": 96,
+      "naive_anchor_CI": {
+       "balanced": [
+        0.9479167,
+        0.9895833
+       ],
+       "both": [
+        0.8958333,
+        0.9791667
+       ],
+       "first": [
+        0.5883652,
+        0.724679
+       ],
+       "foilfirst": [
+        0.0,
+        0.0052083
+       ],
+       "rev": [
+        0.0,
+        0.0
+       ],
+       "whole": [
+        0.8541667,
+        0.96875
+       ]
+      }
+     },
+     "rows": 171,
+     "sources": 72
+    },
+    "minimal": {
+     "anchor_n": 12,
+     "durationForm": {
+      "means": {
+       "balanced": 0.8455433,
+       "both": 0.7049756,
+       "first": 0.6357982,
+       "foilfirst": 0.1133242,
+       "rev": 0.0138889,
+       "whole": 0.4166667
+      },
+      "n": 12
+     },
+     "paired": {
+      "means": {
+       "balanced": 0.8127355,
+       "both": 0.634243,
+       "first": 0.5326231,
+       "foilfirst": 0.0907119,
+       "rev": 0.0087719,
+       "whole": 0.4210526
+      },
+      "n": 19
+     },
+     "rows": 84,
+     "sources": 47
+    },
+    "triples": {
+     "anchor": {
+      "means": {
+       "far_first": 0.003367,
+       "far_win": 0.976431,
+       "first": 0.6274374,
+       "foilfirst": 0.008954,
+       "gap": 0.0020905,
+       "margin": 6.2573251,
+       "marginGap": 0.6299736,
+       "near_first": 0.008954,
+       "outrankB": 0.6323954,
+       "tied": 0.0,
+       "win": 0.9743405
+      },
+      "n": 99,
+      "naive_anchor_CI": {
+       "far_first": [
+        0.0,
+        0.010101
+       ],
+       "far_win": [
+        0.9494529,
+        0.9983165
+       ],
+       "first": [
+        0.5336129,
+        0.7145993
+       ],
+       "foilfirst": [
+        0.0,
+        0.0239899
+       ],
+       "gap": [
+        -0.021244,
+        0.023976
+       ],
+       "margin": [
+        5.6598958,
+        6.8637815
+       ],
+       "marginGap": [
+        0.1844,
+        1.0847224
+       ],
+       "near_first": [
+        0.0,
+        0.0239899
+       ],
+       "outrankB": [
+        0.5361803,
+        0.7239117
+       ],
+       "tied": [
+        0.0,
+        0.0
+       ],
+       "win": [
+        0.9465849,
+        0.996226
+       ]
+      }
+     },
+     "anchor_n": 99,
+     "paired": {
+      "means": {
+       "balanced": 0.9715645,
+       "both": 0.943129,
+       "first": 0.6781136,
+       "foilfirst": 0.0104603,
+       "rev": 0.0,
+       "whole": 0.8969072
+      },
+      "n": 97,
+      "naive_anchor_CI": {
+       "balanced": [
+        0.949962,
+        0.9886239
+       ],
+       "both": [
+        0.899924,
+        0.9772478
+       ],
+       "first": [
+        0.6092385,
+        0.7399362
+       ],
+       "foilfirst": [
+        0.0021147,
+        0.0218473
+       ],
+       "rev": [
+        0.0,
+        0.0
+       ],
+       "whole": [
+        0.8350515,
+        0.9484536
+       ]
+      }
+     },
+     "rows": 172,
+     "sources": 72
+    }
+   },
+   "soundThin": {
+    "matched": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0,
+       "far_win": 0.99,
+       "first": 0.6135476,
+       "foilfirst": 0.0,
+       "gap": 0.0233333,
+       "margin": 6.891336,
+       "marginGap": 0.4418455,
+       "near_first": 0.0,
+       "outrankB": 0.5727381,
+       "tied": 0.0,
+       "win": 0.9666667
+      },
+      "n": 100,
+      "naive_anchor_CI": {
+       "far_first": [
+        0.0,
+        0.0
+       ],
+       "far_win": [
+        0.9766667,
+        1.0
+       ],
+       "first": [
+        0.5213982,
+        0.7016845
+       ],
+       "foilfirst": [
+        0.0,
+        0.0
+       ],
+       "gap": [
+        -0.0033333,
+        0.0566667
+       ],
+       "margin": [
+        6.2991156,
+        7.4549383
+       ],
+       "marginGap": [
+        0.0262951,
+        0.8370479
+       ],
+       "near_first": [
+        0.0,
+        0.0
+       ],
+       "outrankB": [
+        0.467131,
+        0.6635714
+       ],
+       "tied": [
+        0.0,
+        0.0
+       ],
+       "win": [
+        0.9316667,
+        0.995
+       ]
+      }
+     },
+     "anchor_n": 100,
+     "paired": {
+      "means": {
+       "balanced": 0.9639757,
+       "both": 0.9279514,
+       "first": 0.6427179,
+       "foilfirst": 0.0026042,
+       "rev": 0.0,
+       "whole": 0.875
+      },
+      "n": 96,
+      "naive_anchor_CI": {
+       "balanced": [
+        0.9409722,
+        0.9826497
+       ],
+       "both": [
+        0.8819444,
+        0.9652995
+       ],
+       "first": [
+        0.5769898,
+        0.7067984
+       ],
+       "foilfirst": [
+        0.0,
+        0.0078125
+       ],
+       "rev": [
+        0.0,
+        0.0
+       ],
+       "whole": [
+        0.8020833,
+        0.9375
+       ]
+      }
+     },
+     "rows": 171,
+     "sources": 72
+    },
+    "minimal": {
+     "anchor_n": 12,
+     "durationForm": {
+      "means": {
+       "balanced": 0.8365957,
+       "both": 0.6870803,
+       "first": 0.6349969,
+       "foilfirst": 0.109375,
+       "rev": 0.0138889,
+       "whole": 0.3333333
+      },
+      "n": 12
+     },
+     "paired": {
+      "means": {
+       "balanced": 0.7915341,
+       "both": 0.5918402,
+       "first": 0.5476672,
+       "foilfirst": 0.0858254,
+       "rev": 0.0087719,
+       "whole": 0.3157895
+      },
+      "n": 19
+     },
+     "rows": 84,
+     "sources": 47
+    },
+    "triples": {
+     "anchor": {
+      "means": {
+       "far_first": 0.0,
+       "far_win": 0.989899,
+       "first": 0.6196674,
+       "foilfirst": 0.006734,
+       "gap": 0.018389,
+       "margin": 6.5350894,
+       "marginGap": 0.7402454,
+       "near_first": 0.006734,
+       "outrankB": 0.6248196,
+       "tied": 0.0,
+       "win": 0.97151
+      },
+      "n": 99,
+      "naive_anchor_CI": {
+       "far_first": [
+        0.0,
+        0.0
+       ],
+       "far_win": [
+        0.9747475,
+        1.0
+       ],
+       "first": [
+        0.5255085,
+        0.7061087
+       ],
+       "foilfirst": [
+        0.0,
+        0.020202
+       ],
+       "gap": [
+        -0.003367,
+        0.045325
+       ],
+       "margin": [
+        5.9227294,
+        7.1289538
+       ],
+       "marginGap": [
+        0.309651,
+        1.1783069
+       ],
+       "near_first": [
+        0.0,
+        0.020202
+       ],
+       "outrankB": [
+        0.5299423,
+        0.7146465
+       ],
+       "tied": [
+        0.0,
+        0.0
+       ],
+       "win": [
+        0.9428904,
+        0.9933955
+       ]
+      }
+     },
+     "anchor_n": 99,
+     "paired": {
+      "means": {
+       "balanced": 0.9738633,
+       "both": 0.9477267,
+       "first": 0.6594445,
+       "foilfirst": 0.0068729,
+       "rev": 0.0,
+       "whole": 0.8969072
+      },
+      "n": 97,
+      "naive_anchor_CI": {
+       "balanced": [
+        0.9558221,
+        0.9892628
+       ],
+       "both": [
+        0.9116442,
+        0.9785256
+       ],
+       "first": [
+        0.5960345,
+        0.7187911
+       ],
+       "foilfirst": [
+        0.0,
+        0.0171821
+       ],
+       "rev": [
+        0.0,
+        0.0
+       ],
+       "whole": [
+        0.8350515,
+        0.9484536
+       ]
+      }
+     },
+     "rows": 172,
+     "sources": 72
+    }
+   }
+  }
+ }
+}

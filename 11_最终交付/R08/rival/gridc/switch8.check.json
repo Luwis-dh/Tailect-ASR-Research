@@ -1,0 +1,45 @@
+{
+ "hash": "e39c54142d922589e68a8055ee8b68b8f5c5cfcf3d6c51b11f0f86de6a04686d",
+ "checks": [
+  {
+   "width": 1300,
+   "height": 930,
+   "cells": 100,
+   "dual": 11,
+   "manual": 1,
+   "teacher": 1,
+   "triple": 3,
+   "escaped": true,
+   "stop": true,
+   "network": 0,
+   "errors": 0
+  },
+  {
+   "width": 390,
+   "height": 850,
+   "cells": 100,
+   "dual": 1,
+   "manual": 1,
+   "teacher": 1,
+   "triple": 3,
+   "escaped": true,
+   "stop": true,
+   "network": 0,
+   "errors": 0
+  },
+  {
+   "width": 320,
+   "height": 740,
+   "cells": 100,
+   "dual": 1,
+   "manual": 1,
+   "teacher": 1,
+   "triple": 3,
+   "escaped": true,
+   "stop": true,
+   "network": 0,
+   "errors": 0
+  }
+ ],
+ "browser": "159.0.4402.55"
+}

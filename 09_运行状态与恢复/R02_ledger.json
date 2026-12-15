@@ -1,0 +1,520 @@
+{
+ "start": 1797259221.4987233,
+ "end": 1797259244.0423539,
+ "release_bytes": 13110283035,
+ "release_files": 23369,
+ "files": {
+  "/root/autodl-tmp/Tiantai_ASR_R02/.R02": [
+   11,
+   "fac918708c62c55685a77a54737dfdee30df4e935227a4c9de1a670518ff216d"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/MODEL.json": [
+   1764,
+   "8580037c8c79db3cf3f536918a04b08ae314f1d608109aa08d865eae12d4a081"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/QWEN_LICENSE": [
+   11343,
+   "a44a6081c73ad75f0255bb2bb5cab74ef1829565a895a24e53a4f11290ab7655"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/README.md": [
+   4579,
+   "e55776113a82a8d680b93a20bab48f3a9234b037389a23862c05ec459570df84"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/engine.py": [
+   11913,
+   "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/README.md": [
+   57456,
+   "5058416891bc47a2051557765997e8c42f8eb78a0e33c3e775bd17d4b0ba4d50"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/chat_template.json": [
+   1161,
+   "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/config.json": [
+   6194,
+   "2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/configuration.json": [
+   56,
+   "c57f6a580d63f7465c6a22ba95847aee05a1ae1181f5abddffb943d9febda061"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/generation_config.json": [
+   142,
+   "1da527824d81e07118facff437e03f2e24a23311e3bdeb2368973fe77e5f275c"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/merges.txt": [
+   1671853,
+   "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/model-00001-of-00002.safetensors": [
+   4220320824,
+   "74d71365223389fb5c995e79f76bdad23beb6c0016398f9ca098cf52f42fbb93"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/model-00002-of-00002.safetensors": [
+   478200688,
+   "891f73023f9c8cc3bc50fb0c7202164abf2cd0c3099e086f1bc8959fd713757a"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/model.safetensors.index.json": [
+   64821,
+   "f994739fe38e5210b9e3e8ce6c6307315e2ceac3cb630e7b7414d69dce520f60"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/preprocessor_config.json": [
+   330,
+   "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/tokenizer_config.json": [
+   12487,
+   "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/model/vocab.json": [
+   2776833,
+   "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/policy.json": [
+   147,
+   "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/requirements.lock": [
+   1335,
+   "bcc5b764ba74dc864a7dc9c7b46d972ed980b1fbe97514ea1b8d81e8d12e5249"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/run.sh": [
+   337,
+   "5effd71e53805d67f79c3f503c0356ae94ac514f0651ac4374a89fd3706a5fc1"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/flash_attn_2_cuda.cpython-312-x86_64-linux-gnu.so": [
+   1000969440,
+   "2b047e79190b7721f0b27630f8321d6dea49d65d25f7b3fe856f3dd2775d6e34"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/llvmlite/binding/libllvmlite.so": [
+   178749368,
+   "977e27481b9c4c94dfc5bfe62541b02533524ab243c66d9bbc0f67098ea37160"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cublas/lib/libcublas.so.12": [
+   116388640,
+   "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cublas/lib/libcublasLt.so.12": [
+   751771728,
+   "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cuda_nvrtc/lib/libnvrtc.alt.so.12": [
+   104966520,
+   "d8260dbfdba5820d0e710dd00f4370285d5ebe18c7d98ba2a6737deedf48d3eb"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cuda_nvrtc/lib/libnvrtc.so.12": [
+   104487248,
+   "43731e24cd89e3749826304f304e8aa11fbecf1188715271b1f5018d6212b5e6"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn_adv.so.9": [
+   285226600,
+   "9814d64e04fce1f6cbd16d02ccefd6611541b3c61736fb450e334b482635ca07"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn_engines_precompiled.so.9": [
+   547383096,
+   "f504745d346542609f975de51227080647d3675eac576ead82c396b8124f8f28"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn_ops.so.9": [
+   127936080,
+   "34f56d67f3df108949d1e5e03543064e055e217d0f5e53dc6d4f7c9454d852f8"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cufft/lib/libcufft.so.11": [
+   278925016,
+   "5c912146449614f9d73ebd1a5cb604242da6b819d94ba5b4a99272a0649f3761"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/curand/lib/libcurand.so.10": [
+   136749240,
+   "f9bea038a2703b721571fd45a299a898141fd8cb264a5912635c95116f5960fe"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cusolver/lib/libcusolver.so.11": [
+   243303872,
+   "b64b838bf3e2f27373a59312aff73a5fb7e452300c4048db353a7f30d009a1d7"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cusolver/lib/libcusolverMg.so.11": [
+   161493576,
+   "d947654631c536e9099abcc9fe551ece97d0ffeb8fbab142189ea2c85bc55e8e"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cusparse/lib/libcusparse.so.12": [
+   387990224,
+   "437651d1ec5d0e5b1b4d07b8c492f153cb4825222fe2d763232a407f667d9bb2"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/cusparselt/lib/libcusparseLt.so.0": [
+   451980513,
+   "b3d85a0311eadfd3cec86b0291c9a4b5769cba2f248a9e7e8167fbf3ffa99863"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/nccl/lib/libnccl.so.2": [
+   429634192,
+   "1fc36eebc84f4b10923eee21538ed8fa25725647d06f4840bc0fe399a6ed9bc4"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/nvidia/nvjitlink/lib/libnvJitLink.so.12": [
+   94101392,
+   "0369e6867d44b800437de4e146d72c65afc6c75adf677a15c2ecd8e6a7ac135f"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/torch/lib/libtorch_cpu.so": [
+   430926857,
+   "75540e9ff02ef34b961f6c1c9434a953b3c945f23992b939c263ee8091a8eb33"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so": [
+   1015364433,
+   "e371cd8f07cb7ecb2b5eaa47a18bcdadddaec5a4e39364d05f3ceea2db1dcf7f"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/torch/lib/libtorch_cuda_linalg.so": [
+   127492609,
+   "8db2767d5bc9813b6a2ddcbb0c01aa39b2d1e5b405c43469e570211ee8becaab"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/runtime/lib/python3.12/site-packages/triton/_C/libtriton.so": [
+   353085664,
+   "0d0ab0a6f849bfed40e39586bbfc4f32b94977ceb78b60a59b565e225d9fa59e"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/session.py": [
+   4037,
+   "340259dfed836451b42b3bf88a76061d68d931b598ded2870e9529abfb9f874e"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/test_cpu.py": [
+   1259,
+   "b4bc4811b7cac0d51b190d1f6e9b02159108f1b0605547d57778eb56978eb038"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/transcribe.py": [
+   3044,
+   "bf686da3d05fee604b0c755cddc7a71fcfcf091bce0a675a8fd1ee644fcbffa9"
+  ],
+  "/root/autodl-tmp/Tiantai_ASR_R02/SHA256SUMS": [
+   3449757,
+   "4aa7ba0db0570bbddaf0ceb812bdc25affcc0c5112da1f097cf199655d02417a"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_A01.log": [
+   280,
+   "eb8547083784e52a4f61c600bf544463c360cde570990b48fbfa3bc9b113f9fc"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_A02.log": [
+   893,
+   "1eb68d169df06d57e68113e1cd6947ada4a133a7c82c2554550e38ef7c70877a"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_D01.log": [
+   3053,
+   "d7957ff4b5a190c42fd8303763a1ce063ca522192f63a0126641325a50b12e9f"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_D02.log": [
+   9759,
+   "44969734d70052d3503ca8c42990abe0b7127f05e7d51f32cf846c5609fd9b31"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_D03.log": [
+   549,
+   "fa734e697b2e4780c1af22a24968a209b485ca6c13c106271e5b546dd7bd6e1b"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_D04.log": [
+   10763,
+   "86fb961892799a099fbdecd52e28c8f399e1d610e64615772ed47cd9c00b7552"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_H01.log": [
+   2254,
+   "3a2a8425de049ae4a047bef0e81c37b964e45b462acbb4a644bf4f937fb77807"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_I01.log": [
+   1503531,
+   "9d5667b37c628ce953654221166e4bc6289cd0cf237072102a574e3311cd6dfd"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_J1.log": [
+   1770,
+   "ca1aa5135cd2639b6363cbdc2569ebeb97ad08c1252f9c4e2b11886114f23447"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_J2.log": [
+   504908,
+   "d5b4be7dee0164519d20c2144664a4263fb86a74b8b625672caa255141403b35"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_P01.log": [
+   17510,
+   "5ea466f6fbb6abad1b535453aa678701cd252483fea45b3053aa531eecaf7008"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_Post.log": [
+   2856,
+   "6bf14b1d7df54a4968fc80a2f1805cb13dd7ffc75de84f527041a1d66c2d571e"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_Queue.log": [
+   279751,
+   "ea3fbd1a0899a2e58fa2f96968d493c2bdf731c0e8e4be89e4a87f1a9eac438c"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_SealFiles.log": [
+   235,
+   "6bb13f17a6edd0de667011a0d65827e220687f9701ecb05c31daf7af01665025"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_Test.log": [
+   11058,
+   "2423f176110166893731823f58bd00d07e54f7701a6c13c35c1bde0d25ad952d"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/logs/R02_X01.log": [
+   1288,
+   "81c57f994d54cbc876421aa5781ca46b83fcf306038a66bf094d2c558776ba6d"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/best_proxy.json": [
+   377,
+   "ae125ea44218ff0330f4a67cd1d489692627ba7e0ee60b88362cbb5e3b465ff7"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000000/adapter.safetensors": [
+   23683800,
+   "cf4c89bc8c7db48d37d3d876bc59ca8818a9427ed194f4f750a6e103bd1c5a0d"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000000/checksums.json": [
+   172,
+   "b83700b4e0d301dae0f00faa933ae38c751657ff4eb1481fede785a61a235452"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000000/state.pt": [
+   15573,
+   "d8a350195b7d5cbea9d13b21c3db4813f6df2faadd53ee9786d8a94307074048"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000160/adapter.safetensors": [
+   23683800,
+   "5659f6dfba91db918b1fb2108f628376e7abf9176092dc075c01106b68675dc0"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000160/checksums.json": [
+   172,
+   "f45af5a3d94319263e72fb0386883d7aa7bfc1a3ec40a6369f55cf71a0540246"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000160/state.pt": [
+   47488091,
+   "694403fc39a79c46699d33896b3453106fcc740b12d98f5490ee1acf4b3c301c"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000320/adapter.safetensors": [
+   23683800,
+   "4571ce36c31279e9b2b226108196cfd3ce5850d2bf1b6272fdcd22a95c514758"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000320/checksums.json": [
+   172,
+   "3f91d5e6dc7e9b9f7d6d186fc3400399b24f61438632a1dccdabd202f6466353"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000320/state.pt": [
+   47488091,
+   "15f64b5ac10d482057da6eed44e8c3d45ac255f8aa1f002b5e8236d0dd8a228b"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000480/adapter.safetensors": [
+   23683800,
+   "381d237960c159adf89d14a66a012520c09c6bd03122b70bceb0cf6efac062ec"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000480/checksums.json": [
+   172,
+   "85cd406ad15378ac768512df81e01a5460b4dca5d07898eb30f70bdedc41b213"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/checkpoints/step-00000480/state.pt": [
+   47488091,
+   "f03879733ddf2af062780e99d08323a7a7bff5942527f38ddde2bcf3e8d04c72"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/config.json": [
+   3632,
+   "11a0acaff9e4a8a05808ff5df4c27be6008e1bc8f6693fa61010f9a45f005c13"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/latest.json": [
+   340,
+   "3b4e728d4d2938861f49fd8eb8363f4f7bb0d268a49232ca9ba97cc32b2785d9"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/lineage.json": [
+   181229,
+   "3762b8a1434219bce41529f4790c38c18dc1dc7913f1322233918290ae21bdfa"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_C1/metrics.jsonl": [
+   268575,
+   "84814c8921c5aed2c339882819991bb5857214aaef0bc96014993e4237cce5f2"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J1/metrics.jsonl": [
+   375,
+   "48bc17e4fab0c04aeaea9662e472f35fcbffc2c8e970d81105c94a7b84de1226"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/best_proxy.json": [
+   378,
+   "3a70e9213813f3384f7710d60c7679cf8bd7c9d2da502a6b6d20b371bb9704b6"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000000/adapter.safetensors": [
+   23683800,
+   "c6f37796e7e54a9116b614ece19977ef087182906a1c2362e5e53a4fac638b05"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000000/checksums.json": [
+   172,
+   "1d196f18a786eacc97109f1909a98e24eaea1efc1ef49e18d6d95bd7c76dbcba"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000000/state.pt": [
+   15701,
+   "e1bd98737846ba082cc40e44a0fe408ddb54ebc355c829cc61967b3d1b741b50"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000450/adapter.safetensors": [
+   23683800,
+   "3af73131e6260f7471f50847750768fc64afb98aa5b71fc5a2395df8ac685eaa"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000450/checksums.json": [
+   172,
+   "db0d5a1d10ec494b2822794e92a3bbd984ab4dcba7408fa29f994d9641b65555"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000450/state.pt": [
+   47488219,
+   "3394c5642193156635dd1380511a9b0e7d54e8253dfc90de318d365ce26a8838"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000900/adapter.safetensors": [
+   23683800,
+   "b25d5484e1a219e8bc9b6a20f6cd95f96b00ba92522abd63b84b83ebc96494e0"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000900/checksums.json": [
+   172,
+   "8e664682aa3b09217f3248f3713d92f40a4ed7b3d632ed4876d9b79307d2c764"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000900/state.pt": [
+   47488219,
+   "f212fee7af03c8f5e37ad529a5ad9d3f04c63089334fe044d9e4300d1fb6c9ea"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000901/adapter.safetensors": [
+   23683800,
+   "22efe6942ec6275a2d56c8bc6784769603c7d149ae4b3d7fe21004aaada96f33"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000901/checksums.json": [
+   172,
+   "5e70f81de450f86acf75f1e01c47758ff1f42c48727697aa5b92041cae44376e"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00000901/state.pt": [
+   47488219,
+   "5da5fc01689ae393ec858bcd50cba5ec44368c092e6002e43c3cf56ecd4f8f84"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00001350/adapter.safetensors": [
+   23683800,
+   "cf154a55e8913dfb26700bb7c2553f6fc4887d5ad226c7d7b902bde75b8dc945"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00001350/checksums.json": [
+   172,
+   "6c1fe520da8634025db2db044b54601e0decb85a7c2af02221d8b912f9977a1a"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00001350/state.pt": [
+   47488219,
+   "0bc38c7fa4a9f09e133f42778795d2278f7423a290e15f2cb60181fe9c5c860b"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00001800/adapter.safetensors": [
+   23683800,
+   "d3370759281976d60e87880f6ad1f87c0f613a2f77534eefa31170769a4f54d4"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00001800/checksums.json": [
+   172,
+   "aacdd6fecb9416d9ac00bd38b2daa42446ee8453fa454624eec0848a81c55fef"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00001800/state.pt": [
+   47488219,
+   "0ffd95e6bc8f508856cd93761cf948980b6ae073f0f6ca022c9d6eb41885bf22"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00002250/adapter.safetensors": [
+   23683800,
+   "dfbd573b059677a4ea1ec858797665dcebd9d4589c791ade080461c8f6c4c892"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00002250/checksums.json": [
+   172,
+   "3cc8c07c27e3948c58724a3c4c09a727165ebf925feea62ab456b00482248b6d"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00002250/state.pt": [
+   47488219,
+   "731df88b1da8a9e28e8f1514e9eee234a75202c0f933c83c97d67f7c1c0a7b63"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00002700/adapter.safetensors": [
+   23683800,
+   "f49d405165103bfc98d455567259ea0f76c064e0253d87433ff1e1828ab63d09"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00002700/checksums.json": [
+   172,
+   "7cd0d855c6d20421abfbac4ab7f15259ca18f71082fbe902374430d7d7bc2d33"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00002700/state.pt": [
+   47488219,
+   "440b75ef1cdebc9ce58f51bf645873d2a01e027519e8256b20f3f9a0557b61f4"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00003150/adapter.safetensors": [
+   23683800,
+   "db29fffe2a90e39afb14d3d61e190f805f5828d497fd809d1a37602b22b76084"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00003150/checksums.json": [
+   172,
+   "fd10eaf4b700d1237c42e8bb768075881dbd52f7eab187c7bf088f0712833286"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00003150/state.pt": [
+   47488219,
+   "be21d995fb3103eccfce6d144c3d2bbb4eec575304a3ba17ff06c5ca71483a36"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00003600/adapter.safetensors": [
+   23683800,
+   "45f92ad1ded67e6f9e85a6eb6fce9ac284e6d8fbb1dbfe12b571a7ad8d5ce62a"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00003600/checksums.json": [
+   172,
+   "c2e0c20a9331c71b960495130901027870e1f34fd62286e36ea67b76644c38df"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/checkpoints/step-00003600/state.pt": [
+   47488219,
+   "6b66a92c77bb6843d832f59eab0b96482fefc0fef8240ec25dc2c28928c9e5a6"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/config.json": [
+   3006,
+   "35b41b78f257ca3bc15555568a8bd8d9268f98da26621fbd0db79beabf1998aa"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/latest.json": [
+   341,
+   "949275499d1dd4eb2c19052da10201f01446a29378c0adf65a99bed8f7340a3f"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_J2/metrics.jsonl": [
+   1971641,
+   "2c002295d94b1fd14e52ba1edcab7450f5000e364c5955645410eb74cbea6154"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_all/score/summary.json": [
+   68739,
+   "09feeedf3c6f7ffd4f9445fc66cb88a796c9037928c154d6e5f040c1f159093b"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_audit/train.ids": [
+   772214,
+   "0e1e6944b1f43d0d339120bf07cdd98d461dec66ccdf91815b502d0ce018f188"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_audit/validation.ids": [
+   1964,
+   "1c8fae35a5ae9b47a4c89db6f631c94cfda24595f7cfc893866892eec3775fae"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_context/score/summary.json": [
+   70829,
+   "3e1ffab574c827a10d9929ffa1c57bdc45e46686cacfc966ff312c797b6bef1b"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_dev_joint1800c0/score/summary.json": [
+   73160,
+   "f4b4c4fe0f36cb0d0cb9080719dc4bd54147d44ed25fceb2e8fa00c8b5d160e4"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_dev_joint3600c0/score/summary.json": [
+   73081,
+   "ff3490cc55d25ea27923c8ac52b4e39da2c6a147d9ca3c35b822d3aa36c62b4e"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_dev_joint3600c160/score/summary.json": [
+   73000,
+   "812a7d0a09cb108d96c8919c97a74e7461f700c3fa4921fd2f00c51f8eb5242c"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_dev_joint3600c320/score/summary.json": [
+   72987,
+   "44849ca72dcea6d673fd0aae4d0b1bcc2d95bf97d81bc04007543f6d1990e628"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_dev_joint3600c480/score/summary.json": [
+   73001,
+   "0fea86a04a156476e3e67cafe1afe1603888ccd4a15de0a7b0ce8acf2c287175"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_dev_vguard3600c0/score/summary.json": [
+   72964,
+   "9a92c16aeb1f5b703425bce45a368238a7cffd0ce821ac8b4dec4a6808800bd4"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_lastdev/score/summary.json": [
+   70713,
+   "499ee7e0fc6f43f3d10b26a644094bb41aa79d9fd8aef01b27dc2e0971b05110"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_latency/score/summary.json": [
+   71579,
+   "8faa3bcaec482ef0b209d1c01f6a81ef31c0115e33f8b28c6a609ebc05fe5148"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_mid/score/summary.json": [
+   73129,
+   "28c9017ef12e8f1a30a8bbb524616ce8e9bb1ea2b0e7a0d89c8df373449b1767"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/runs/R02_probe/score/summary.json": [
+   44241,
+   "d9c40a004ee32b3ed1c273ad9f2e47ece31975b110dca9f455cb265ac7d1bb95"
+  ],
+  "/root/autodl-tmp/tt_asr_R01/state/flash_attn-2.8.3+cu12torch2.8cxx11abiTRUE-cp312-cp312-linux_x86_64.whl": [
+   256040057,
+   "f25da18657a87fc83dc1bfb8b7751b82246e9db355510226b674fd437c34b5fb"
+  ]
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "core": {
+  "acoustic_scan": {
+   "matched": 159,
+   "n": 2100,
+   "pool_digest": "1de9d9997d7010edfd609ccfe0e934952e0a42a1a32c0c8e33f9f41954c1401a"
+  },
+  "blocks": 69,
+  "chars": 15861,
+  "cohorts": {
+   "competitor": 205,
+   "control": 120,
+   "factory_contrast": 34,
+   "novel": 89,
+   "same": 24,
+   "shared_character": 7,
+   "spectral": 159,
+   "unknown": 4,
+   "voice_seen": 65
+  },
+  "cross_panel": {
+   "cut": 3,
+   "reserve": 2
+  },
+  "events": 182,
+  "factory_events": 6,
+  "files": {
+   "core.gold.jsonl": "6758b5277f6c51315e65515e3ada42712dd17ab48e903a6eb5df5d3035f016d4",
+   "core.inputs.jsonl": "d3c0360b27693917381f4c1e6abdb1453fb6a6cbf982b24066921fb6fe1935ff"
+  },
+  "groups": 61,
+  "max_seconds": 24.84,
+  "minutes": 73.4305,
+  "n": 707,
+  "novel": 529,
+  "part": "core",
+  "positive_row_count": 182,
+  "refbank": "core",
+  "relations": {
+   "different": 143,
+   "same_id": 24,
+   "unverified": 15
+  },
+  "seen": 89,
+  "signals": {
+   "block": 89,
+   "known": 618
+  },
+  "sources": {
+   "douyin": 15,
+   "luyin": 11,
+   "magic": 618,
+   "scene": 29,
+   "ttrjs": 34
+  },
+  "targetN": 405,
+  "types": 53,
+  "words": 53
+ },
+ "cut": {
+  "blocks": 79,
+  "chars": 14306,
+  "cohorts": {
+   "control": 130,
+   "factory_contrast": 12,
+   "novel": 118,
+   "shared_character": 287,
+   "unknown": 22
+  },
+  "cross_panel": {
+   "reserve": 1
+  },
+  "events": 140,
+  "factory_events": 0,
+  "files": {
+   "cut.gold.jsonl": "728cb35a283b658b24f5b1a47ed20830b2983e00d0a036ee26c0c7f142d62a8b",
+   "cut.inputs.jsonl": "fbd1c181943f39021622557aebcb5a2b4d32ff70ddd0e9e8c8d9e2f59209a0c8"
+  },
+  "groups": 30,
+  "max_seconds": 27.72,
+  "minutes": 66.7859,
+  "n": 569,
+  "novel": 468,
+  "part": "cut",
+  "positive_row_count": 140,
+  "quarantined": 1,
+  "refbank": "cut",
+  "relations": {
+   "different": 118,
+   "unverified": 22
+  },
+  "seen": 0,
+  "signals": {
+   "block": 101,
+   "known": 468
+  },
+  "sources": {
+   "douyin": 8,
+   "luyin": 14,
+   "magic": 468,
+   "scene": 34,
+   "ttrjs": 45
+  },
+  "targetN": 299,
+  "types": 96,
+  "words": 96
+ },
+ "general": {
+  "blocks": 118,
+  "chars": 9416,
+  "cohorts": {
+   "longest": 40,
+   "negation": 64,
+   "number": 64,
+   "random": 156,
+   "source": 192
+  },
+  "cross_panel": {
+   "cut": 4,
+   "reserve": 1
+  },
+  "events": 0,
+  "factory_events": 0,
+  "files": {
+   "general.gold.jsonl": "399d06085cdc7eed50f1c226fdd0bd080191f7e82cff7cef7af5d15a12a1be72",
+   "general.inputs.jsonl": "4225ba184a682a32685044698afca572c500a2298f91c40365810f5f37216e09"
+  },
+  "groups": 30,
+  "max_seconds": 22.8,
+  "minutes": 45.2786,
+  "n": 516,
+  "novel": 284,
+  "part": "general",
+  "positive_row_count": 0,
+  "refbank": "core",
+  "relations": {},
+  "seen": 0,
+  "signals": {
+   "block": 232,
+   "known": 284
+  },
+  "sources": {
+   "douyin": 52,
+   "luyin": 61,
+   "magic": 284,
+   "scene": 62,
+   "ttrjs": 57
+  },
+  "targetN": 0,
+  "types": 0,
+  "words": 53
+ },
+ "reserve": {
+  "blocks": 39,
+  "chars": 6001,
+  "cohorts": {
+   "control": 70,
+   "novel": 66,
+   "shared_character": 96,
+   "unknown": 9
+  },
+  "cross_panel": {
+   "cut": 2
+  },
+  "events": 76,
+  "factory_events": 0,
+  "files": {
+   "reserve.gold.jsonl": "2e5b7038dfc349cfcbb7c2bf371a9f60d29b8ec9d6533d1a56b0360cf9811293",
+   "reserve.inputs.jsonl": "0fa8ff79b62af5e931e838b77397bf58949d36cf0918e8ab3df16328df5b241e"
+  },
+  "groups": 30,
+  "max_seconds": 25.92,
+  "minutes": 27.7568,
+  "n": 241,
+  "novel": 197,
+  "part": "reserve",
+  "positive_row_count": 75,
+  "refbank": "reserve",
+  "relations": {
+   "different": 66,
+   "unverified": 10
+  },
+  "seen": 0,
+  "signals": {
+   "block": 44,
+   "known": 197
+  },
+  "sources": {
+   "douyin": 5,
+   "luyin": 4,
+   "magic": 197,
+   "scene": 14,
+   "ttrjs": 21
+  },
+  "targetN": 96,
+  "types": 48,
+  "words": 48
+ }
+}

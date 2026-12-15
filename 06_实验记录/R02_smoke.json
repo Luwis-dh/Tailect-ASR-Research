@@ -1,0 +1,148 @@
+[
+ {
+  "tag": "short",
+  "alias": "2d98e087b6bfd5e2",
+  "complete": true,
+  "error": null,
+  "elapsed": 19.6306,
+  "load": 17.4677,
+  "chars": 14,
+  "segments": [
+   {
+    "tokens": 10,
+    "status": "ok",
+    "seconds": 2.166,
+    "empty": false,
+    "start": 0.0,
+    "end": 2.166,
+    "elapsed": 0.9621
+   }
+  ],
+  "example": "我奶奶最讨厌就是美甲这种女的"
+ },
+ {
+  "tag": "idiom",
+  "alias": "56032104e0cb55f1",
+  "complete": true,
+  "error": null,
+  "elapsed": 19.8587,
+  "load": 17.5999,
+  "chars": 16,
+  "segments": [
+   {
+    "tokens": 12,
+    "status": "ok",
+    "seconds": 5.34,
+    "empty": false,
+    "start": 0.0,
+    "end": 5.34,
+    "elapsed": 1.0719
+   }
+  ],
+  "example": "我星期六日才有钱，除了别人还我钱"
+ },
+ {
+  "tag": "two_questions",
+  "alias": "15707a4dcb73095f",
+  "complete": true,
+  "error": null,
+  "elapsed": 19.6437,
+  "load": 17.3752,
+  "chars": 25,
+  "segments": [
+   {
+    "tokens": 6,
+    "status": "ok",
+    "seconds": 5.28,
+    "empty": false,
+    "start": 0.0,
+    "end": 5.28,
+    "elapsed": 0.8378
+   },
+   {
+    "tokens": 8,
+    "status": "ok",
+    "seconds": 4.8207,
+    "empty": false,
+    "start": 5.28,
+    "end": 10.1007,
+    "elapsed": 0.2705
+   }
+  ],
+  "example": "你喜欢吃饭还是喜欢馒头？\n饭和馒头，你喜欢吃哪个？"
+ },
+ {
+  "tag": "long",
+  "alias": "8c7ecb94999b1b35",
+  "complete": true,
+  "error": null,
+  "elapsed": 22.2915,
+  "load": 18.5785,
+  "chars": 94,
+  "segments": [
+   {
+    "tokens": 4,
+    "status": "ok",
+    "seconds": 2.72,
+    "empty": false,
+    "start": 0.0,
+    "end": 2.72,
+    "elapsed": 0.8031
+   },
+   {
+    "tokens": 4,
+    "status": "ok",
+    "seconds": 3.14,
+    "empty": false,
+    "start": 2.72,
+    "end": 5.86,
+    "elapsed": 0.172
+   },
+   {
+    "tokens": 3,
+    "status": "ok",
+    "seconds": 2.68,
+    "empty": false,
+    "start": 5.86,
+    "end": 8.54,
+    "elapsed": 0.1312
+   },
+   {
+    "tokens": 7,
+    "status": "ok",
+    "seconds": 4.04,
+    "empty": false,
+    "start": 8.54,
+    "end": 12.58,
+    "elapsed": 0.2377
+   },
+   {
+    "tokens": 6,
+    "status": "ok",
+    "seconds": 2.74,
+    "empty": false,
+    "start": 12.58,
+    "end": 15.32,
+    "elapsed": 0.2157
+   },
+   {
+    "tokens": 18,
+    "status": "ok",
+    "seconds": 9.92,
+    "empty": false,
+    "start": 15.32,
+    "end": 25.24,
+    "elapsed": 0.6091
+   },
+   {
+    "tokens": 12,
+    "status": "ok",
+    "seconds": 7.94,
+    "empty": false,
+    "start": 25.24,
+    "end": 33.18,
+    "elapsed": 0.393
+   }
+  ]
+ }
+]

@@ -1,0 +1,181 @@
+{
+  "header": {
+    "team": [
+      "原始权重 · 同一版本推理保护和录音",
+      "历史对照 · V5.1 原样及同策略",
+      "候选验证 · 按来源、稿尾和重复分别核验",
+      "本机听辨 · 127.0.0.1:6016/listen"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段。F0 在 487 条开发录音比 V5.1 少删 28 字，短词精确对稿 12/42，旧版 13/42。未完成正式验收。"
+  },
+  "stages": [
+    {
+      "job": "R03_N05",
+      "run": "R03_N5",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 新流程 · 对照与全量训练的数字顺序和单位",
+      "count": "20 对，每版 160 次",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "核对首轮触顶、漏数与多加数字",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_number4.py",
+        "--out",
+        "runs/R03_N5",
+        "--models",
+        "vcontrol",
+        "bcontrol",
+        "E3@1280",
+        "F1@4000",
+        "E4@4000"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_number4.py"
+      ],
+      "needs": [
+        "R03_Q10"
+      ],
+      "require": [
+        "runs/R03_N5/summary.json"
+      ],
+      "progress": "runs/R03_N5/progress.json"
+    },
+    {
+      "job": "R03_R03stress",
+      "run": "R03_Retain3",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 同推理 · 句中、停顿、真重复及跨切点",
+      "count": "24 组，每组含单独说和多种位置对照",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "分清解码和训练各自贡献，归档退步",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_retention.py",
+        "--out",
+        "runs/R03_Retain3",
+        "--models",
+        "vcontrol",
+        "bcontrol",
+        "R03_F0",
+        "R03_E2",
+        "R03_E3",
+        "R03_E4",
+        "R03_F1",
+        "--factory",
+        "vcontrol=r3_stress4:factory",
+        "--factory",
+        "bcontrol=r3_stress4:factory",
+        "--factory",
+        "R03_F0=r3_stress4:factory",
+        "--factory",
+        "R03_E2=r3_stress4:factory",
+        "--factory",
+        "R03_E3=r3_stress4:factory",
+        "--factory",
+        "R03_E4=r3_stress4:factory",
+        "--factory",
+        "R03_F1=r3_stress4:factory"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_status.py",
+        "r3_stress4.py",
+        "r3_retention.py"
+      ],
+      "needs": [
+        "R03_Q10"
+      ],
+      "require": [
+        "runs/R03_Retain3/summary.json"
+      ],
+      "progress": "runs/R03_Retain3/progress.json"
+    }
+  ],
+  "wait": [
+    "R03_Q10"
+  ],
+  "hashes": {
+    "r3_cand4.py": "bb73ccd7d09c5f4275a358fa747cd6150c0babea68a8fca01ce7cbf7e78ca837",
+    "r3_split.py": "14e07a5acd67c3cc85002c8ded2de7da514f8720a89796146f52bfcc13672e7f",
+    "r3_uncertainty.py": "71b9a5d16a18c4d6b39093cd34cd62c46565e6b6662ead5952505f8ae38f1039",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_reviewengine.py": "c4e60d35a1ce395b958c4321a8f46347cd96a2703ee2b8ad3947710afcfb691a",
+    "r3_stream.py": "ddb48754daa3353fa2800b5c6135b3a6d589f5932262a31a13aac51192f94297",
+    "r3_number4.py": "69489d6b87eeaca1515d783957cfe90f9fd0c1c08a216ae9db5e7bdde4100a04",
+    "r3_status.py": "77336378167d6a864b7513a8bf0a87eb65bfdc0daf4ec4d1ccec5d118d1d6967",
+    "r3_stress4.py": "7c7550d4ffa82774563c3ab1be57eeeb4e88f79356a9474a84c28a5a62fa089d",
+    "r3_retention.py": "a3e855c7cbbc23f0b1ccbb32ac4c16e8656983abd969ba4b269f1a7942021690",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

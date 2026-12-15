@@ -1,0 +1,92 @@
+{
+  "030a0ab3018e5463": {
+    "id": "296",
+    "g": "magic",
+    "d": 3.36,
+    "h": "db4bb8d013458288d6c4ce7321a77925efbf442576246507f65e7f27d216114f"
+  },
+  "781fad4eb8c0c71b": {
+    "id": "1024",
+    "g": "ttrjs",
+    "d": 0.9,
+    "h": "5d9901bf721a212c0e665fa3b0543f0f92c2771b66a41bb97ba5fe2330f1001f"
+  },
+  "808cb032070ecc0f": {
+    "id": "1373",
+    "g": "ttrjs",
+    "d": 1.4,
+    "h": "b3abfdc3b708a1a012fa14340ae0b066805b2d602abd8261f91aaffa4c80ba1f"
+  },
+  "a8c68633bc31775e": {
+    "id": "1467",
+    "g": "scene",
+    "d": 1.5,
+    "h": "19f35cca0b27508c25627c303d63125483047c3b82d947bfd5bdf2b7293876f8"
+  },
+  "e197f7f896306551": {
+    "id": "2077",
+    "g": "magic",
+    "d": 2.28,
+    "h": "2ed146c27018a9b472e0234ddf0c9e157a4c3896c7796ac852316dc406d477b1"
+  },
+  "83a68229f4b015a1": {
+    "id": "2233",
+    "g": "ttrjs",
+    "d": 2.4430625,
+    "h": "437e13015157e1797e692227c6df0f13c2093ffd4a7de249fcc198dd4e5bb1fa"
+  },
+  "df6c9a97b6c65d58": {
+    "id": "3023",
+    "g": "yubao_sentence",
+    "d": 3.483,
+    "h": "93ad0ee55e6ea41ccfd862b08deeb6c298cd20b36876e2d2fecf99ae8b5abb26"
+  },
+  "d099d6c58cbdb26b": {
+    "id": "3137",
+    "g": "magic",
+    "d": 3.66,
+    "h": "c3d51bb69a0f94c04c4fcca4615385d58fc0628563d128d2c6039cd4e51e5931"
+  },
+  "1a90b79b7d80c363": {
+    "id": "3325",
+    "g": "yubao_sentence",
+    "d": 3.8545,
+    "h": "1f5a728f1c6210427d0e0a710c86e5568a4acb681d7b9d5563b12e111c031b8b"
+  },
+  "fea3f31337e80231": {
+    "id": "3443",
+    "g": "magic",
+    "d": 4.02,
+    "h": "df3b372f406d74cb4a17a9b8dafeeaf3833e414f251c8dc3bb32de573576a018"
+  },
+  "ad1cfb6899df1e39": {
+    "id": "3668",
+    "g": "yubao_sentence",
+    "d": 4.342125,
+    "h": "3364f9791c76a7ae6ea792e066371fa4b3a0ff2333119004db77f7039c8ac491"
+  },
+  "df831065ba3071ae": {
+    "id": "4045",
+    "g": "magic",
+    "d": 4.98,
+    "h": "8b99fed30b874a59a81a610cef32dadf534de5dc1cc25b709cf711e38149877f"
+  },
+  "acae7871a9cdd788": {
+    "id": "4798",
+    "g": "luyin",
+    "d": 6.42,
+    "h": "01333dee28e1c822a72bb8abf95dc010dcf46a6c66d478b51ec4784b696acf74"
+  },
+  "472d8ce175352662": {
+    "id": "5433",
+    "g": "magic",
+    "d": 8.7,
+    "h": "0f590c4ed7790810a992fccb60450d5ac3c8a57eae67638c32b5016f1ff82ec6"
+  },
+  "fac9bee37141810f": {
+    "id": "5917",
+    "g": "magic",
+    "d": 11.82,
+    "h": "59d7f5200c80b29c7fb7bbaef23e5fcf64a1856663f8a3c59483febe17f7fdc2"
+  }
+}

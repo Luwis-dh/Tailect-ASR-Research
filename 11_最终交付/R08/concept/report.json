@@ -1,0 +1,9371 @@
+{
+ "context": {
+  "contrasts": [
+   {
+    "arms": [
+     "hear",
+     "shuffle"
+    ],
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "f_help": 0,
+    "f_hurt": 0,
+    "help": 0,
+    "hurt": 0,
+    "macro_delta": 0.0,
+    "n": 151
+   },
+   {
+    "arms": [
+     "hear",
+     "cross"
+    ],
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "f_help": 0,
+    "f_hurt": 0,
+    "help": 0,
+    "hurt": 0,
+    "macro_delta": 0.0,
+    "n": 151
+   },
+   {
+    "arms": [
+     "hear",
+     "empty"
+    ],
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "f_help": 0,
+    "f_hurt": 0,
+    "help": 0,
+    "hurt": 0,
+    "macro_delta": 0.0,
+    "n": 151
+   },
+   {
+    "arms": [
+     "hear",
+     "readKey"
+    ],
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "f_help": 0,
+    "f_hurt": 0,
+    "help": 0,
+    "hurt": 0,
+    "macro_delta": 0.0,
+    "n": 151
+   },
+   {
+    "arms": [
+     "three",
+     "hear"
+    ],
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "f_help": 0,
+    "f_hurt": 0,
+    "help": 0,
+    "hurt": 0,
+    "macro_delta": 0.0,
+    "n": 151
+   },
+   {
+    "arms": [
+     "mixed",
+     "veil"
+    ],
+    "ci": [
+     0.052137,
+     0.203785
+    ],
+    "f_help": 8,
+    "f_hurt": 0,
+    "help": 18,
+    "hurt": 0,
+    "macro_delta": 0.121734,
+    "n": 151
+   },
+   {
+    "arms": [
+     "mixed",
+     "mixedCross"
+    ],
+    "ci": [
+     -0.026215,
+     0.161884
+    ],
+    "f_help": 8,
+    "f_hurt": 1,
+    "help": 14,
+    "hurt": 3,
+    "macro_delta": 0.066585,
+    "n": 151
+   },
+   {
+    "arms": [
+     "joint",
+     "plain"
+    ],
+    "ci": [
+     0.06396,
+     0.227678
+    ],
+    "f_help": 9,
+    "f_hurt": 0,
+    "help": 19,
+    "hurt": 2,
+    "macro_delta": 0.141443,
+    "n": 151
+   },
+   {
+    "arms": [
+     "joint",
+     "jointCross"
+    ],
+    "ci": [
+     -0.013916,
+     0.140873
+    ],
+    "f_help": 4,
+    "f_hurt": 1,
+    "help": 11,
+    "hurt": 5,
+    "macro_delta": 0.056013,
+    "n": 151
+   },
+   {
+    "arms": [
+     "plain",
+     "veil"
+    ],
+    "ci": [
+     -0.08547,
+     0.102564
+    ],
+    "f_help": 4,
+    "f_hurt": 4,
+    "help": 11,
+    "hurt": 4,
+    "macro_delta": 0.008669,
+    "n": 151
+   },
+   {
+    "arms": [
+     "plain",
+     "literal"
+    ],
+    "ci": [
+     -0.381258,
+     -0.195116
+    ],
+    "f_help": 0,
+    "f_hurt": 12,
+    "help": 5,
+    "hurt": 30,
+    "macro_delta": -0.286142,
+    "n": 151
+   },
+   {
+    "arms": [
+     "reference",
+     "plain"
+    ],
+    "ci": [
+     0.012821,
+     0.115385
+    ],
+    "f_help": 5,
+    "f_hurt": 0,
+    "help": 6,
+    "hurt": 0,
+    "macro_delta": 0.056471,
+    "n": 151
+   }
+  ],
+  "contrasts_pos": [
+   {
+    "arms": [
+     "hear",
+     "shuffle"
+    ],
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "f_help": 0,
+    "f_hurt": 0,
+    "help": 0,
+    "hurt": 0,
+    "macro_delta": 0.0,
+    "n": 98
+   },
+   {
+    "arms": [
+     "hear",
+     "cross"
+    ],
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "f_help": 0,
+    "f_hurt": 0,
+    "help": 0,
+    "hurt": 0,
+    "macro_delta": 0.0,
+    "n": 98
+   },
+   {
+    "arms": [
+     "hear",
+     "empty"
+    ],
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "f_help": 0,
+    "f_hurt": 0,
+    "help": 0,
+    "hurt": 0,
+    "macro_delta": 0.0,
+    "n": 98
+   },
+   {
+    "arms": [
+     "mixed",
+     "veil"
+    ],
+    "ci": [
+     0.078205,
+     0.305678
+    ],
+    "f_help": 8,
+    "f_hurt": 0,
+    "help": 18,
+    "hurt": 0,
+    "macro_delta": 0.182601,
+    "n": 98
+   },
+   {
+    "arms": [
+     "mixed",
+     "mixedCross"
+    ],
+    "ci": [
+     -0.039322,
+     0.242827
+    ],
+    "f_help": 8,
+    "f_hurt": 1,
+    "help": 14,
+    "hurt": 3,
+    "macro_delta": 0.099878,
+    "n": 98
+   },
+   {
+    "arms": [
+     "joint",
+     "plain"
+    ],
+    "ci": [
+     0.101585,
+     0.345793
+    ],
+    "f_help": 9,
+    "f_hurt": 0,
+    "help": 19,
+    "hurt": 1,
+    "macro_delta": 0.216972,
+    "n": 98
+   },
+   {
+    "arms": [
+     "joint",
+     "jointCross"
+    ],
+    "ci": [
+     -0.019231,
+     0.216117
+    ],
+    "f_help": 4,
+    "f_hurt": 1,
+    "help": 11,
+    "hurt": 4,
+    "macro_delta": 0.088828,
+    "n": 98
+   }
+  ],
+  "n": 151,
+  "pos": 98,
+  "scores": {
+   "cross": {
+    "consistent": 114,
+    "consistent_hit": 43,
+    "consistent_poshit": 0,
+    "correct": 53,
+    "emptyhit": 53,
+    "first": 53,
+    "forced": 52,
+    "macro": 0.333333,
+    "matrix": [
+     [
+      0,
+      0,
+      60
+     ],
+     [
+      0,
+      0,
+      38
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 0,
+    "positive_macro": 0.0,
+    "same": 150,
+    "second": 54,
+    "unanswered": 98
+   },
+   "empty": {
+    "consistent": 117,
+    "consistent_hit": 41,
+    "consistent_poshit": 0,
+    "correct": 53,
+    "emptyhit": 53,
+    "first": 53,
+    "forced": 50,
+    "macro": 0.333333,
+    "matrix": [
+     [
+      0,
+      0,
+      60
+     ],
+     [
+      0,
+      0,
+      38
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 0,
+    "positive_macro": 0.0,
+    "same": 151,
+    "second": 53,
+    "unanswered": 98
+   },
+   "hear": {
+    "consistent": 97,
+    "consistent_hit": 40,
+    "consistent_poshit": 0,
+    "correct": 53,
+    "emptyhit": 53,
+    "first": 53,
+    "forced": 54,
+    "macro": 0.333333,
+    "matrix": [
+     [
+      0,
+      0,
+      60
+     ],
+     [
+      0,
+      0,
+      38
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 0,
+    "positive_macro": 0.0,
+    "same": 145,
+    "second": 56,
+    "unanswered": 98
+   },
+   "joint": {
+    "consistent": 45,
+    "consistent_hit": 34,
+    "consistent_poshit": 0,
+    "correct": 82,
+    "emptyhit": 52,
+    "first": 88,
+    "forced": 79,
+    "macro": 0.551394,
+    "matrix": [
+     [
+      22,
+      6,
+      32
+     ],
+     [
+      2,
+      8,
+      28
+     ],
+     [
+      1,
+      0,
+      52
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 30,
+    "positive_macro": 0.331899,
+    "same": 115,
+    "second": 83,
+    "unanswered": 60
+   },
+   "jointCross": {
+    "consistent": 44,
+    "consistent_hit": 32,
+    "consistent_poshit": 0,
+    "correct": 76,
+    "emptyhit": 53,
+    "first": 82,
+    "forced": 79,
+    "macro": 0.495381,
+    "matrix": [
+     [
+      13,
+      6,
+      41
+     ],
+     [
+      1,
+      10,
+      27
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 23,
+    "positive_macro": 0.243071,
+    "same": 117,
+    "second": 72,
+    "unanswered": 68
+   },
+   "literal": {
+    "consistent": 151,
+    "consistent_hit": 90,
+    "consistent_poshit": 37,
+    "correct": 90,
+    "emptyhit": 53,
+    "first": 90,
+    "forced": 37,
+    "macro": 0.696093,
+    "matrix": [
+     [
+      30,
+      2,
+      28
+     ],
+     [
+      21,
+      7,
+      10
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 37,
+    "positive_macro": 0.544139,
+    "same": 151,
+    "second": 90,
+    "unanswered": 38
+   },
+   "mixed": {
+    "consistent": 40,
+    "consistent_hit": 26,
+    "consistent_poshit": 0,
+    "correct": 76,
+    "emptyhit": 53,
+    "first": 74,
+    "forced": 76,
+    "macro": 0.523016,
+    "matrix": [
+     [
+      16,
+      3,
+      41
+     ],
+     [
+      3,
+      7,
+      28
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 23,
+    "positive_macro": 0.284524,
+    "same": 117,
+    "second": 72,
+    "unanswered": 69
+   },
+   "mixedCross": {
+    "consistent": 44,
+    "consistent_hit": 26,
+    "consistent_poshit": 0,
+    "correct": 65,
+    "emptyhit": 53,
+    "first": 72,
+    "forced": 78,
+    "macro": 0.456431,
+    "matrix": [
+     [
+      7,
+      3,
+      50
+     ],
+     [
+      0,
+      5,
+      33
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 12,
+    "positive_macro": 0.184646,
+    "same": 122,
+    "second": 61,
+    "unanswered": 83
+   },
+   "plain": {
+    "consistent": 70,
+    "consistent_hit": 42,
+    "consistent_poshit": 0,
+    "correct": 65,
+    "emptyhit": 53,
+    "first": 71,
+    "forced": 86,
+    "macro": 0.409951,
+    "matrix": [
+     [
+      8,
+      4,
+      48
+     ],
+     [
+      0,
+      4,
+      34
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 12,
+    "positive_macro": 0.114927,
+    "same": 124,
+    "second": 68,
+    "unanswered": 82
+   },
+   "readKey": {
+    "consistent": 103,
+    "consistent_hit": 39,
+    "consistent_poshit": 0,
+    "correct": 53,
+    "emptyhit": 53,
+    "first": 53,
+    "forced": 55,
+    "macro": 0.333333,
+    "matrix": [
+     [
+      0,
+      0,
+      60
+     ],
+     [
+      0,
+      0,
+      38
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 0,
+    "positive_macro": 0.0,
+    "same": 147,
+    "second": 54,
+    "unanswered": 98
+   },
+   "refLiteral": {
+    "consistent": 151,
+    "consistent_hit": 117,
+    "consistent_poshit": 64,
+    "correct": 117,
+    "emptyhit": 53,
+    "first": 117,
+    "forced": 64,
+    "macro": 0.819088,
+    "matrix": [
+     [
+      55,
+      0,
+      5
+     ],
+     [
+      23,
+      9,
+      6
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 64,
+    "positive_macro": 0.728632,
+    "same": 151,
+    "second": 117,
+    "unanswered": 11
+   },
+   "reference": {
+    "consistent": 57,
+    "consistent_hit": 42,
+    "consistent_poshit": 0,
+    "correct": 71,
+    "emptyhit": 53,
+    "first": 73,
+    "forced": 86,
+    "macro": 0.466422,
+    "matrix": [
+     [
+      13,
+      1,
+      46
+     ],
+     [
+      0,
+      5,
+      33
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 18,
+    "positive_macro": 0.199634,
+    "same": 121,
+    "second": 74,
+    "unanswered": 79
+   },
+   "shuffle": {
+    "consistent": 120,
+    "consistent_hit": 43,
+    "consistent_poshit": 0,
+    "correct": 53,
+    "emptyhit": 53,
+    "first": 53,
+    "forced": 52,
+    "macro": 0.333333,
+    "matrix": [
+     [
+      0,
+      0,
+      60
+     ],
+     [
+      0,
+      0,
+      38
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 0,
+    "positive_macro": 0.0,
+    "same": 149,
+    "second": 55,
+    "unanswered": 98
+   },
+   "three": {
+    "consistent": 84,
+    "consistent_hit": 42,
+    "consistent_poshit": 0,
+    "correct": 53,
+    "emptyhit": 53,
+    "first": 53,
+    "forced": 62,
+    "macro": 0.333333,
+    "matrix": [
+     [
+      0,
+      0,
+      60
+     ],
+     [
+      2,
+      0,
+      36
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 0,
+    "positive_macro": 0.0,
+    "same": 138,
+    "second": 62,
+    "unanswered": 96
+   },
+   "veil": {
+    "consistent": 62,
+    "consistent_hit": 33,
+    "consistent_poshit": 0,
+    "correct": 58,
+    "emptyhit": 53,
+    "first": 63,
+    "forced": 77,
+    "macro": 0.401282,
+    "matrix": [
+     [
+      2,
+      2,
+      56
+     ],
+     [
+      0,
+      3,
+      35
+     ],
+     [
+      0,
+      0,
+      53
+     ]
+    ],
+    "n": 151,
+    "null": 53,
+    "pos": 98,
+    "poshit": 5,
+    "positive_macro": 0.101923,
+    "same": 132,
+    "second": 60,
+    "unanswered": 91
+   }
+  },
+  "voices": 131
+ },
+ "family": {
+  "acquaintance": {
+   "class_counts": [
+    1,
+    1,
+    1
+   ],
+   "n": 3,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     1
+    ],
+    "empty": [
+     0,
+     0,
+     1
+    ],
+    "hear": [
+     0,
+     0,
+     1
+    ],
+    "joint": [
+     1,
+     0,
+     1
+    ],
+    "jointCross": [
+     0,
+     1,
+     1
+    ],
+    "literal": [
+     1,
+     0,
+     1
+    ],
+    "mixed": [
+     0,
+     0,
+     1
+    ],
+    "mixedCross": [
+     0,
+     1,
+     1
+    ],
+    "plain": [
+     0,
+     0,
+     1
+    ],
+    "readKey": [
+     0,
+     0,
+     1
+    ],
+    "refLiteral": [
+     1,
+     0,
+     1
+    ],
+    "reference": [
+     1,
+     0,
+     1
+    ],
+    "shuffle": [
+     0,
+     0,
+     1
+    ],
+    "three": [
+     0,
+     0,
+     1
+    ],
+    "veil": [
+     0,
+     0,
+     1
+    ]
+   },
+   "pos": 2
+  },
+  "action": {
+   "class_counts": [
+    2,
+    2,
+    2
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 2,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 4,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 2,
+    "speakers": 3,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 2,
+    "top3": 2,
+    "words": 2
+   },
+   "n": 6,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     2
+    ],
+    "empty": [
+     0,
+     0,
+     2
+    ],
+    "hear": [
+     0,
+     0,
+     2
+    ],
+    "joint": [
+     0,
+     2,
+     2
+    ],
+    "jointCross": [
+     0,
+     0,
+     2
+    ],
+    "literal": [
+     2,
+     2,
+     2
+    ],
+    "mixed": [
+     0,
+     1,
+     2
+    ],
+    "mixedCross": [
+     0,
+     0,
+     2
+    ],
+    "plain": [
+     0,
+     0,
+     2
+    ],
+    "readKey": [
+     0,
+     0,
+     2
+    ],
+    "refLiteral": [
+     2,
+     2,
+     2
+    ],
+    "reference": [
+     0,
+     0,
+     2
+    ],
+    "shuffle": [
+     0,
+     0,
+     2
+    ],
+    "three": [
+     0,
+     1,
+     2
+    ],
+    "veil": [
+     0,
+     0,
+     2
+    ]
+   },
+   "pos": 4
+  },
+  "address": {
+   "class_counts": [
+    5,
+    2,
+    4
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 1,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 7,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 3,
+    "speakers": 4,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 3,
+    "top3": 4,
+    "words": 2
+   },
+   "n": 11,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     4
+    ],
+    "empty": [
+     0,
+     0,
+     4
+    ],
+    "hear": [
+     0,
+     0,
+     4
+    ],
+    "joint": [
+     1,
+     0,
+     4
+    ],
+    "jointCross": [
+     0,
+     0,
+     4
+    ],
+    "literal": [
+     0,
+     1,
+     4
+    ],
+    "mixed": [
+     2,
+     0,
+     4
+    ],
+    "mixedCross": [
+     0,
+     0,
+     4
+    ],
+    "plain": [
+     0,
+     0,
+     4
+    ],
+    "readKey": [
+     0,
+     0,
+     4
+    ],
+    "refLiteral": [
+     5,
+     2,
+     4
+    ],
+    "reference": [
+     0,
+     0,
+     4
+    ],
+    "shuffle": [
+     0,
+     0,
+     4
+    ],
+    "three": [
+     2,
+     0,
+     4
+    ],
+    "veil": [
+     0,
+     0,
+     4
+    ]
+   },
+   "pos": 7
+  },
+  "age": {
+   "class_counts": [
+    3,
+    2,
+    3
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 1,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 5,
+    "noname_gain": 0,
+    "plain": 1,
+    "reached": 0,
+    "reference": 1,
+    "same_meaning": 0,
+    "speakers": 4,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 0,
+    "top3": 2,
+    "words": 2
+   },
+   "n": 8,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     3
+    ],
+    "empty": [
+     0,
+     0,
+     3
+    ],
+    "hear": [
+     0,
+     0,
+     3
+    ],
+    "joint": [
+     1,
+     0,
+     3
+    ],
+    "jointCross": [
+     1,
+     0,
+     3
+    ],
+    "literal": [
+     1,
+     1,
+     3
+    ],
+    "mixed": [
+     1,
+     0,
+     2
+    ],
+    "mixedCross": [
+     0,
+     0,
+     3
+    ],
+    "plain": [
+     1,
+     0,
+     3
+    ],
+    "readKey": [
+     0,
+     0,
+     3
+    ],
+    "refLiteral": [
+     3,
+     2,
+     3
+    ],
+    "reference": [
+     1,
+     0,
+     3
+    ],
+    "shuffle": [
+     0,
+     0,
+     3
+    ],
+    "three": [
+     0,
+     0,
+     3
+    ],
+    "veil": [
+     0,
+     0,
+     3
+    ]
+   },
+   "pos": 5
+  },
+  "ancestor": {
+   "class_counts": [
+    17,
+    18,
+    18
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 11,
+    "localized_grounded": 0,
+    "localized_n": 3,
+    "localized_near_grounded": 0,
+    "n": 35,
+    "noname_gain": 0,
+    "plain": 5,
+    "reached": 0,
+    "reference": 5,
+    "same_meaning": 0,
+    "speakers": 7,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 0,
+    "top3": 11,
+    "words": 2
+   },
+   "n": 53,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     18
+    ],
+    "empty": [
+     0,
+     0,
+     18
+    ],
+    "hear": [
+     0,
+     0,
+     18
+    ],
+    "joint": [
+     5,
+     6,
+     18
+    ],
+    "jointCross": [
+     2,
+     8,
+     16
+    ],
+    "literal": [
+     7,
+     13,
+     18
+    ],
+    "mixed": [
+     1,
+     1,
+     17
+    ],
+    "mixedCross": [
+     0,
+     1,
+     17
+    ],
+    "plain": [
+     1,
+     4,
+     18
+    ],
+    "readKey": [
+     0,
+     0,
+     18
+    ],
+    "refLiteral": [
+     17,
+     18,
+     18
+    ],
+    "reference": [
+     2,
+     3,
+     18
+    ],
+    "shuffle": [
+     0,
+     0,
+     18
+    ],
+    "three": [
+     0,
+     0,
+     18
+    ],
+    "veil": [
+     1,
+     1,
+     18
+    ]
+   },
+   "pos": 35
+  },
+  "anger": {
+   "class_counts": [
+    3,
+    2,
+    3
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 1,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 5,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 1,
+    "speakers": 3,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 1,
+    "top3": 3,
+    "words": 2
+   },
+   "n": 8,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     3
+    ],
+    "empty": [
+     0,
+     0,
+     3
+    ],
+    "hear": [
+     0,
+     0,
+     3
+    ],
+    "joint": [
+     1,
+     0,
+     3
+    ],
+    "jointCross": [
+     1,
+     0,
+     3
+    ],
+    "literal": [
+     3,
+     2,
+     3
+    ],
+    "mixed": [
+     1,
+     0,
+     3
+    ],
+    "mixedCross": [
+     1,
+     0,
+     3
+    ],
+    "plain": [
+     0,
+     0,
+     3
+    ],
+    "readKey": [
+     0,
+     0,
+     3
+    ],
+    "refLiteral": [
+     3,
+     2,
+     3
+    ],
+    "reference": [
+     0,
+     0,
+     3
+    ],
+    "shuffle": [
+     0,
+     0,
+     3
+    ],
+    "three": [
+     0,
+     0,
+     3
+    ],
+    "veil": [
+     0,
+     0,
+     3
+    ]
+   },
+   "pos": 5
+  },
+  "apple": {
+   "class_counts": [
+    1,
+    2,
+    2
+   ],
+   "n": 5,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     2
+    ],
+    "empty": [
+     0,
+     0,
+     2
+    ],
+    "hear": [
+     0,
+     0,
+     2
+    ],
+    "joint": [
+     1,
+     0,
+     2
+    ],
+    "jointCross": [
+     0,
+     0,
+     2
+    ],
+    "literal": [
+     1,
+     0,
+     2
+    ],
+    "mixed": [
+     1,
+     0,
+     2
+    ],
+    "mixedCross": [
+     1,
+     0,
+     2
+    ],
+    "plain": [
+     0,
+     0,
+     2
+    ],
+    "readKey": [
+     0,
+     0,
+     2
+    ],
+    "refLiteral": [
+     1,
+     0,
+     2
+    ],
+    "reference": [
+     0,
+     0,
+     2
+    ],
+    "shuffle": [
+     0,
+     0,
+     2
+    ],
+    "three": [
+     0,
+     0,
+     2
+    ],
+    "veil": [
+     1,
+     0,
+     2
+    ]
+   },
+   "pos": 3
+  },
+  "ask": {
+   "class_counts": [
+    1,
+    3,
+    2
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 1,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 4,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 1,
+    "speakers": 3,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 1,
+    "top3": 2,
+    "words": 2
+   },
+   "n": 6,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     2
+    ],
+    "empty": [
+     0,
+     0,
+     2
+    ],
+    "hear": [
+     0,
+     0,
+     2
+    ],
+    "joint": [
+     1,
+     0,
+     2
+    ],
+    "jointCross": [
+     1,
+     0,
+     2
+    ],
+    "literal": [
+     0,
+     0,
+     2
+    ],
+    "mixed": [
+     1,
+     0,
+     2
+    ],
+    "mixedCross": [
+     1,
+     0,
+     2
+    ],
+    "plain": [
+     0,
+     0,
+     2
+    ],
+    "readKey": [
+     0,
+     0,
+     2
+    ],
+    "refLiteral": [
+     1,
+     3,
+     2
+    ],
+    "reference": [
+     0,
+     0,
+     2
+    ],
+    "shuffle": [
+     0,
+     0,
+     2
+    ],
+    "three": [
+     0,
+     0,
+     2
+    ],
+    "veil": [
+     0,
+     0,
+     2
+    ]
+   },
+   "pos": 4
+  },
+  "card": {
+   "class_counts": [
+    9,
+    1,
+    5
+   ],
+   "n": 15,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     5
+    ],
+    "empty": [
+     0,
+     0,
+     5
+    ],
+    "hear": [
+     0,
+     0,
+     5
+    ],
+    "joint": [
+     5,
+     0,
+     5
+    ],
+    "jointCross": [
+     5,
+     0,
+     5
+    ],
+    "literal": [
+     0,
+     1,
+     5
+    ],
+    "mixed": [
+     3,
+     1,
+     5
+    ],
+    "mixedCross": [
+     2,
+     1,
+     5
+    ],
+    "plain": [
+     3,
+     0,
+     5
+    ],
+    "readKey": [
+     0,
+     0,
+     5
+    ],
+    "refLiteral": [
+     4,
+     1,
+     5
+    ],
+    "reference": [
+     3,
+     0,
+     5
+    ],
+    "shuffle": [
+     0,
+     0,
+     5
+    ],
+    "three": [
+     0,
+     0,
+     5
+    ],
+    "veil": [
+     0,
+     1,
+     5
+    ]
+   },
+   "pos": 10
+  },
+  "change": {
+   "class_counts": [
+    1,
+    4,
+    3
+   ],
+   "n": 8,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     3
+    ],
+    "empty": [
+     0,
+     0,
+     3
+    ],
+    "hear": [
+     0,
+     0,
+     3
+    ],
+    "joint": [
+     0,
+     1,
+     3
+    ],
+    "jointCross": [
+     0,
+     1,
+     3
+    ],
+    "literal": [
+     1,
+     0,
+     3
+    ],
+    "mixed": [
+     0,
+     1,
+     3
+    ],
+    "mixedCross": [
+     0,
+     0,
+     3
+    ],
+    "plain": [
+     0,
+     0,
+     3
+    ],
+    "readKey": [
+     0,
+     0,
+     3
+    ],
+    "refLiteral": [
+     1,
+     0,
+     3
+    ],
+    "reference": [
+     0,
+     0,
+     3
+    ],
+    "shuffle": [
+     0,
+     0,
+     3
+    ],
+    "three": [
+     0,
+     0,
+     3
+    ],
+    "veil": [
+     0,
+     0,
+     3
+    ]
+   },
+   "pos": 5
+  },
+  "day": {
+   "class_counts": [
+    7,
+    4,
+    6
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 5,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 11,
+    "noname_gain": 0,
+    "plain": 1,
+    "reached": 0,
+    "reference": 1,
+    "same_meaning": 6,
+    "speakers": 5,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 6,
+    "top3": 7,
+    "words": 2
+   },
+   "n": 17,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     6
+    ],
+    "empty": [
+     0,
+     0,
+     6
+    ],
+    "hear": [
+     0,
+     0,
+     6
+    ],
+    "joint": [
+     5,
+     0,
+     6
+    ],
+    "jointCross": [
+     1,
+     0,
+     6
+    ],
+    "literal": [
+     3,
+     2,
+     6
+    ],
+    "mixed": [
+     2,
+     0,
+     6
+    ],
+    "mixedCross": [
+     0,
+     0,
+     6
+    ],
+    "plain": [
+     1,
+     0,
+     6
+    ],
+    "readKey": [
+     0,
+     0,
+     6
+    ],
+    "refLiteral": [
+     7,
+     4,
+     6
+    ],
+    "reference": [
+     1,
+     0,
+     5
+    ],
+    "shuffle": [
+     0,
+     0,
+     6
+    ],
+    "three": [
+     0,
+     0,
+     6
+    ],
+    "veil": [
+     1,
+     0,
+     6
+    ]
+   },
+   "pos": 11
+  },
+  "edible": {
+   "class_counts": [
+    4,
+    2,
+    3
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 0,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 6,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 1,
+    "speakers": 4,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 1,
+    "top3": 1,
+    "words": 2
+   },
+   "n": 9,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     3
+    ],
+    "empty": [
+     0,
+     0,
+     3
+    ],
+    "hear": [
+     0,
+     0,
+     3
+    ],
+    "joint": [
+     0,
+     0,
+     3
+    ],
+    "jointCross": [
+     0,
+     0,
+     3
+    ],
+    "literal": [
+     2,
+     1,
+     3
+    ],
+    "mixed": [
+     0,
+     0,
+     3
+    ],
+    "mixedCross": [
+     0,
+     0,
+     3
+    ],
+    "plain": [
+     0,
+     0,
+     3
+    ],
+    "readKey": [
+     0,
+     0,
+     3
+    ],
+    "refLiteral": [
+     4,
+     2,
+     3
+    ],
+    "reference": [
+     0,
+     0,
+     3
+    ],
+    "shuffle": [
+     0,
+     0,
+     3
+    ],
+    "three": [
+     0,
+     0,
+     3
+    ],
+    "veil": [
+     0,
+     0,
+     3
+    ]
+   },
+   "pos": 6
+  },
+  "elder": {
+   "class_counts": [
+    12,
+    3,
+    8
+   ],
+   "n": 23,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     8
+    ],
+    "empty": [
+     0,
+     0,
+     8
+    ],
+    "hear": [
+     0,
+     0,
+     8
+    ],
+    "joint": [
+     6,
+     0,
+     7
+    ],
+    "jointCross": [
+     2,
+     0,
+     8
+    ],
+    "literal": [
+     7,
+     0,
+     8
+    ],
+    "mixed": [
+     3,
+     0,
+     8
+    ],
+    "mixedCross": [
+     1,
+     0,
+     8
+    ],
+    "plain": [
+     1,
+     0,
+     8
+    ],
+    "readKey": [
+     0,
+     0,
+     8
+    ],
+    "refLiteral": [
+     12,
+     0,
+     8
+    ],
+    "reference": [
+     1,
+     0,
+     8
+    ],
+    "shuffle": [
+     0,
+     0,
+     8
+    ],
+    "three": [
+     0,
+     0,
+     8
+    ],
+    "veil": [
+     1,
+     0,
+     8
+    ]
+   },
+   "pos": 15
+  },
+  "family": {
+   "class_counts": [
+    40,
+    8,
+    24
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 4,
+    "joint": 26,
+    "localized_grounded": 0,
+    "localized_n": 31,
+    "localized_near_grounded": 0,
+    "n": 48,
+    "noname_gain": 0,
+    "plain": 12,
+    "reached": 4,
+    "reference": 14,
+    "same_meaning": 5,
+    "speakers": 24,
+    "strict_flip": 0,
+    "teacher": 40,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 5,
+    "top3": 13,
+    "words": 2
+   },
+   "n": 72,
+   "performance": {
+    "cross": [
+     2,
+     0,
+     24
+    ],
+    "empty": [
+     0,
+     0,
+     24
+    ],
+    "hear": [
+     4,
+     0,
+     24
+    ],
+    "joint": [
+     26,
+     0,
+     23
+    ],
+    "jointCross": [
+     18,
+     0,
+     20
+    ],
+    "literal": [
+     2,
+     7,
+     24
+    ],
+    "mixed": [
+     22,
+     0,
+     21
+    ],
+    "mixedCross": [
+     7,
+     0,
+     21
+    ],
+    "plain": [
+     12,
+     0,
+     23
+    ],
+    "readKey": [
+     0,
+     0,
+     24
+    ],
+    "refLiteral": [
+     8,
+     8,
+     24
+    ],
+    "reference": [
+     14,
+     0,
+     23
+    ],
+    "shuffle": [
+     0,
+     0,
+     23
+    ],
+    "three": [
+     2,
+     0,
+     24
+    ],
+    "veil": [
+     1,
+     0,
+     24
+    ]
+   },
+   "pos": 48
+  },
+  "feeling": {
+   "class_counts": [
+    2,
+    6,
+    4
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 7,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 8,
+    "noname_gain": 0,
+    "plain": 3,
+    "reached": 0,
+    "reference": 4,
+    "same_meaning": 8,
+    "speakers": 6,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 8,
+    "top3": 8,
+    "words": 2
+   },
+   "n": 12,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     4
+    ],
+    "empty": [
+     0,
+     0,
+     4
+    ],
+    "hear": [
+     0,
+     0,
+     4
+    ],
+    "joint": [
+     2,
+     5,
+     4
+    ],
+    "jointCross": [
+     0,
+     4,
+     4
+    ],
+    "literal": [
+     2,
+     0,
+     4
+    ],
+    "mixed": [
+     1,
+     3,
+     4
+    ],
+    "mixedCross": [
+     0,
+     0,
+     4
+    ],
+    "plain": [
+     0,
+     3,
+     4
+    ],
+    "readKey": [
+     0,
+     0,
+     4
+    ],
+    "refLiteral": [
+     2,
+     1,
+     4
+    ],
+    "reference": [
+     0,
+     4,
+     3
+    ],
+    "shuffle": [
+     0,
+     0,
+     4
+    ],
+    "three": [
+     0,
+     0,
+     4
+    ],
+    "veil": [
+     0,
+     0,
+     4
+    ]
+   },
+   "pos": 8
+  },
+  "hair": {
+   "class_counts": [
+    6,
+    2,
+    4
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 7,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 8,
+    "noname_gain": 0,
+    "plain": 2,
+    "reached": 0,
+    "reference": 1,
+    "same_meaning": 5,
+    "speakers": 6,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 5,
+    "top3": 6,
+    "words": 2
+   },
+   "n": 12,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     4
+    ],
+    "empty": [
+     0,
+     0,
+     4
+    ],
+    "hear": [
+     0,
+     0,
+     4
+    ],
+    "joint": [
+     5,
+     2,
+     4
+    ],
+    "jointCross": [
+     0,
+     1,
+     4
+    ],
+    "literal": [
+     6,
+     2,
+     4
+    ],
+    "mixed": [
+     5,
+     0,
+     4
+    ],
+    "mixedCross": [
+     0,
+     0,
+     4
+    ],
+    "plain": [
+     0,
+     2,
+     4
+    ],
+    "readKey": [
+     0,
+     0,
+     4
+    ],
+    "refLiteral": [
+     6,
+     2,
+     4
+    ],
+    "reference": [
+     0,
+     1,
+     4
+    ],
+    "shuffle": [
+     0,
+     0,
+     4
+    ],
+    "three": [
+     5,
+     0,
+     4
+    ],
+    "veil": [
+     0,
+     0,
+     4
+    ]
+   },
+   "pos": 8
+  },
+  "income": {
+   "class_counts": [
+    4,
+    4,
+    4
+   ],
+   "n": 12,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     4
+    ],
+    "empty": [
+     0,
+     0,
+     4
+    ],
+    "hear": [
+     0,
+     0,
+     4
+    ],
+    "joint": [
+     1,
+     1,
+     4
+    ],
+    "jointCross": [
+     1,
+     3,
+     4
+    ],
+    "literal": [
+     3,
+     1,
+     4
+    ],
+    "mixed": [
+     1,
+     0,
+     4
+    ],
+    "mixedCross": [
+     0,
+     0,
+     4
+    ],
+    "plain": [
+     0,
+     2,
+     4
+    ],
+    "readKey": [
+     0,
+     0,
+     4
+    ],
+    "refLiteral": [
+     4,
+     2,
+     4
+    ],
+    "reference": [
+     0,
+     2,
+     4
+    ],
+    "shuffle": [
+     0,
+     0,
+     4
+    ],
+    "three": [
+     0,
+     0,
+     4
+    ],
+    "veil": [
+     0,
+     0,
+     4
+    ]
+   },
+   "pos": 8
+  },
+  "labor": {
+   "class_counts": [
+    2,
+    2,
+    2
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 3,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 4,
+    "noname_gain": 0,
+    "plain": 3,
+    "reached": 0,
+    "reference": 3,
+    "same_meaning": 0,
+    "speakers": 2,
+    "strict_flip": 0,
+    "teacher": 2,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 0,
+    "top3": 0,
+    "words": 2
+   },
+   "n": 6,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     2
+    ],
+    "empty": [
+     0,
+     0,
+     2
+    ],
+    "hear": [
+     0,
+     0,
+     2
+    ],
+    "joint": [
+     1,
+     2,
+     2
+    ],
+    "jointCross": [
+     1,
+     1,
+     2
+    ],
+    "literal": [
+     2,
+     2,
+     2
+    ],
+    "mixed": [
+     1,
+     0,
+     2
+    ],
+    "mixedCross": [
+     1,
+     0,
+     2
+    ],
+    "plain": [
+     1,
+     2,
+     2
+    ],
+    "readKey": [
+     0,
+     0,
+     2
+    ],
+    "refLiteral": [
+     2,
+     2,
+     2
+    ],
+    "reference": [
+     1,
+     2,
+     2
+    ],
+    "shuffle": [
+     0,
+     0,
+     2
+    ],
+    "three": [
+     0,
+     0,
+     2
+    ],
+    "veil": [
+     1,
+     0,
+     2
+    ]
+   },
+   "pos": 4
+  },
+  "location": {
+   "class_counts": [
+    2,
+    2,
+    2
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 0,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 4,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 0,
+    "speakers": 2,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 0,
+    "top3": 3,
+    "words": 2
+   },
+   "n": 6,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     2
+    ],
+    "empty": [
+     0,
+     0,
+     2
+    ],
+    "hear": [
+     0,
+     0,
+     2
+    ],
+    "joint": [
+     0,
+     0,
+     2
+    ],
+    "jointCross": [
+     0,
+     0,
+     2
+    ],
+    "literal": [
+     2,
+     1,
+     2
+    ],
+    "mixed": [
+     0,
+     0,
+     2
+    ],
+    "mixedCross": [
+     0,
+     0,
+     2
+    ],
+    "plain": [
+     0,
+     0,
+     2
+    ],
+    "readKey": [
+     0,
+     0,
+     2
+    ],
+    "refLiteral": [
+     2,
+     2,
+     2
+    ],
+    "reference": [
+     0,
+     0,
+     2
+    ],
+    "shuffle": [
+     0,
+     0,
+     2
+    ],
+    "three": [
+     0,
+     0,
+     2
+    ],
+    "veil": [
+     0,
+     0,
+     2
+    ]
+   },
+   "pos": 4
+  },
+  "motion": {
+   "class_counts": [
+    2,
+    1,
+    2
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 2,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 3,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 2,
+    "speakers": 3,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 2,
+    "top3": 2,
+    "words": 2
+   },
+   "n": 5,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     2
+    ],
+    "empty": [
+     0,
+     0,
+     2
+    ],
+    "hear": [
+     0,
+     0,
+     2
+    ],
+    "joint": [
+     1,
+     1,
+     1
+    ],
+    "jointCross": [
+     0,
+     0,
+     2
+    ],
+    "literal": [
+     2,
+     1,
+     2
+    ],
+    "mixed": [
+     1,
+     1,
+     2
+    ],
+    "mixedCross": [
+     0,
+     0,
+     2
+    ],
+    "plain": [
+     0,
+     0,
+     2
+    ],
+    "readKey": [
+     0,
+     0,
+     2
+    ],
+    "refLiteral": [
+     2,
+     1,
+     2
+    ],
+    "reference": [
+     0,
+     0,
+     2
+    ],
+    "shuffle": [
+     0,
+     0,
+     2
+    ],
+    "three": [
+     0,
+     0,
+     2
+    ],
+    "veil": [
+     0,
+     0,
+     2
+    ]
+   },
+   "pos": 3
+  },
+  "name": {
+   "class_counts": [
+    2,
+    4,
+    3
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 3,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 6,
+    "noname_gain": 0,
+    "plain": 2,
+    "reached": 0,
+    "reference": 2,
+    "same_meaning": 3,
+    "speakers": 4,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 3,
+    "top3": 5,
+    "words": 2
+   },
+   "n": 9,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     3
+    ],
+    "empty": [
+     0,
+     0,
+     3
+    ],
+    "hear": [
+     0,
+     0,
+     3
+    ],
+    "joint": [
+     0,
+     3,
+     3
+    ],
+    "jointCross": [
+     0,
+     3,
+     3
+    ],
+    "literal": [
+     2,
+     2,
+     3
+    ],
+    "mixed": [
+     0,
+     2,
+     3
+    ],
+    "mixedCross": [
+     0,
+     1,
+     3
+    ],
+    "plain": [
+     0,
+     2,
+     3
+    ],
+    "readKey": [
+     0,
+     0,
+     3
+    ],
+    "refLiteral": [
+     2,
+     4,
+     3
+    ],
+    "reference": [
+     0,
+     2,
+     3
+    ],
+    "shuffle": [
+     0,
+     0,
+     3
+    ],
+    "three": [
+     0,
+     0,
+     3
+    ],
+    "veil": [
+     0,
+     1,
+     3
+    ]
+   },
+   "pos": 6
+  },
+  "object": {
+   "class_counts": [
+    7,
+    1,
+    4
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 2,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 8,
+    "noname_gain": 0,
+    "plain": 1,
+    "reached": 0,
+    "reference": 1,
+    "same_meaning": 2,
+    "speakers": 2,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 2,
+    "top3": 5,
+    "words": 2
+   },
+   "n": 12,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     4
+    ],
+    "empty": [
+     0,
+     0,
+     4
+    ],
+    "hear": [
+     0,
+     0,
+     4
+    ],
+    "joint": [
+     2,
+     0,
+     4
+    ],
+    "jointCross": [
+     1,
+     0,
+     4
+    ],
+    "literal": [
+     5,
+     0,
+     4
+    ],
+    "mixed": [
+     2,
+     0,
+     4
+    ],
+    "mixedCross": [
+     0,
+     0,
+     4
+    ],
+    "plain": [
+     1,
+     0,
+     4
+    ],
+    "readKey": [
+     0,
+     0,
+     4
+    ],
+    "refLiteral": [
+     7,
+     1,
+     4
+    ],
+    "reference": [
+     1,
+     0,
+     4
+    ],
+    "shuffle": [
+     0,
+     0,
+     4
+    ],
+    "three": [
+     1,
+     0,
+     4
+    ],
+    "veil": [
+     0,
+     0,
+     4
+    ]
+   },
+   "pos": 8
+  },
+  "oil": {
+   "class_counts": [
+    4,
+    1,
+    3
+   ],
+   "n": 8,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     3
+    ],
+    "empty": [
+     0,
+     0,
+     3
+    ],
+    "hear": [
+     0,
+     0,
+     3
+    ],
+    "joint": [
+     0,
+     0,
+     3
+    ],
+    "jointCross": [
+     0,
+     0,
+     3
+    ],
+    "literal": [
+     2,
+     1,
+     3
+    ],
+    "mixed": [
+     0,
+     0,
+     3
+    ],
+    "mixedCross": [
+     0,
+     0,
+     3
+    ],
+    "plain": [
+     0,
+     0,
+     3
+    ],
+    "readKey": [
+     0,
+     0,
+     3
+    ],
+    "refLiteral": [
+     4,
+     1,
+     3
+    ],
+    "reference": [
+     0,
+     0,
+     3
+    ],
+    "shuffle": [
+     0,
+     0,
+     3
+    ],
+    "three": [
+     0,
+     0,
+     3
+    ],
+    "veil": [
+     0,
+     0,
+     3
+    ]
+   },
+   "pos": 5
+  },
+  "organ": {
+   "class_counts": [
+    2,
+    2,
+    2
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 0,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 4,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 1,
+    "speakers": 3,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 1,
+    "top3": 1,
+    "words": 2
+   },
+   "n": 6,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     2
+    ],
+    "empty": [
+     0,
+     0,
+     2
+    ],
+    "hear": [
+     0,
+     0,
+     2
+    ],
+    "joint": [
+     0,
+     0,
+     2
+    ],
+    "jointCross": [
+     0,
+     0,
+     2
+    ],
+    "literal": [
+     1,
+     2,
+     2
+    ],
+    "mixed": [
+     0,
+     0,
+     2
+    ],
+    "mixedCross": [
+     0,
+     0,
+     2
+    ],
+    "plain": [
+     0,
+     0,
+     2
+    ],
+    "readKey": [
+     0,
+     0,
+     2
+    ],
+    "refLiteral": [
+     2,
+     2,
+     2
+    ],
+    "reference": [
+     0,
+     0,
+     2
+    ],
+    "shuffle": [
+     0,
+     0,
+     2
+    ],
+    "three": [
+     0,
+     0,
+     2
+    ],
+    "veil": [
+     0,
+     0,
+     2
+    ]
+   },
+   "pos": 4
+  },
+  "parent": {
+   "class_counts": [
+    8,
+    11,
+    10
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 0,
+    "localized_grounded": 0,
+    "localized_n": 8,
+    "localized_near_grounded": 0,
+    "n": 19,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 7,
+    "speakers": 12,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 5,
+    "top3": 6,
+    "words": 4
+   },
+   "n": 29,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     10
+    ],
+    "empty": [
+     0,
+     0,
+     10
+    ],
+    "hear": [
+     0,
+     0,
+     10
+    ],
+    "joint": [
+     0,
+     0,
+     9
+    ],
+    "jointCross": [
+     0,
+     0,
+     10
+    ],
+    "literal": [
+     6,
+     8,
+     10
+    ],
+    "mixed": [
+     0,
+     0,
+     9
+    ],
+    "mixedCross": [
+     0,
+     0,
+     10
+    ],
+    "plain": [
+     0,
+     0,
+     10
+    ],
+    "readKey": [
+     0,
+     0,
+     10
+    ],
+    "refLiteral": [
+     8,
+     8,
+     10
+    ],
+    "reference": [
+     0,
+     0,
+     10
+    ],
+    "shuffle": [
+     0,
+     0,
+     10
+    ],
+    "three": [
+     0,
+     0,
+     10
+    ],
+    "veil": [
+     0,
+     0,
+     10
+    ]
+   },
+   "pos": 19
+  },
+  "payment": {
+   "class_counts": [
+    4,
+    2,
+    3
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 2,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 6,
+    "noname_gain": 0,
+    "plain": 2,
+    "reached": 0,
+    "reference": 2,
+    "same_meaning": 1,
+    "speakers": 5,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 1,
+    "top3": 3,
+    "words": 2
+   },
+   "n": 9,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     3
+    ],
+    "empty": [
+     0,
+     0,
+     3
+    ],
+    "hear": [
+     0,
+     0,
+     3
+    ],
+    "joint": [
+     2,
+     0,
+     3
+    ],
+    "jointCross": [
+     2,
+     0,
+     3
+    ],
+    "literal": [
+     2,
+     2,
+     3
+    ],
+    "mixed": [
+     1,
+     0,
+     3
+    ],
+    "mixedCross": [
+     1,
+     0,
+     3
+    ],
+    "plain": [
+     2,
+     0,
+     3
+    ],
+    "readKey": [
+     0,
+     0,
+     3
+    ],
+    "refLiteral": [
+     4,
+     2,
+     3
+    ],
+    "reference": [
+     2,
+     0,
+     3
+    ],
+    "shuffle": [
+     0,
+     0,
+     3
+    ],
+    "three": [
+     0,
+     0,
+     3
+    ],
+    "veil": [
+     1,
+     0,
+     3
+    ]
+   },
+   "pos": 6
+  },
+  "recall": {
+   "class_counts": [
+    2,
+    1,
+    2
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 3,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 3,
+    "noname_gain": 0,
+    "plain": 2,
+    "reached": 0,
+    "reference": 1,
+    "same_meaning": 3,
+    "speakers": 3,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 3,
+    "top3": 3,
+    "words": 2
+   },
+   "n": 5,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     2
+    ],
+    "empty": [
+     0,
+     0,
+     2
+    ],
+    "hear": [
+     0,
+     0,
+     2
+    ],
+    "joint": [
+     2,
+     1,
+     1
+    ],
+    "jointCross": [
+     0,
+     0,
+     2
+    ],
+    "literal": [
+     2,
+     0,
+     2
+    ],
+    "mixed": [
+     2,
+     1,
+     1
+    ],
+    "mixedCross": [
+     0,
+     0,
+     2
+    ],
+    "plain": [
+     1,
+     1,
+     2
+    ],
+    "readKey": [
+     0,
+     1,
+     2
+    ],
+    "refLiteral": [
+     2,
+     1,
+     2
+    ],
+    "reference": [
+     1,
+     0,
+     2
+    ],
+    "shuffle": [
+     0,
+     0,
+     2
+    ],
+    "three": [
+     1,
+     0,
+     2
+    ],
+    "veil": [
+     2,
+     0,
+     2
+    ]
+   },
+   "pos": 3
+  },
+  "rock": {
+   "class_counts": [
+    7,
+    1,
+    4
+   ],
+   "n": 12,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     4
+    ],
+    "empty": [
+     0,
+     0,
+     4
+    ],
+    "hear": [
+     0,
+     0,
+     4
+    ],
+    "joint": [
+     6,
+     1,
+     4
+    ],
+    "jointCross": [
+     5,
+     0,
+     4
+    ],
+    "literal": [
+     5,
+     1,
+     4
+    ],
+    "mixed": [
+     5,
+     0,
+     4
+    ],
+    "mixedCross": [
+     3,
+     0,
+     4
+    ],
+    "plain": [
+     4,
+     0,
+     4
+    ],
+    "readKey": [
+     0,
+     0,
+     4
+    ],
+    "refLiteral": [
+     7,
+     1,
+     4
+    ],
+    "reference": [
+     6,
+     0,
+     4
+    ],
+    "shuffle": [
+     0,
+     0,
+     4
+    ],
+    "three": [
+     0,
+     0,
+     4
+    ],
+    "veil": [
+     0,
+     0,
+     4
+    ]
+   },
+   "pos": 8
+  },
+  "scale": {
+   "class_counts": [
+    4,
+    1,
+    3
+   ],
+   "n": 8,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     3
+    ],
+    "empty": [
+     0,
+     0,
+     3
+    ],
+    "hear": [
+     0,
+     0,
+     3
+    ],
+    "joint": [
+     0,
+     1,
+     3
+    ],
+    "jointCross": [
+     0,
+     1,
+     3
+    ],
+    "literal": [
+     3,
+     1,
+     3
+    ],
+    "mixed": [
+     0,
+     1,
+     3
+    ],
+    "mixedCross": [
+     0,
+     0,
+     3
+    ],
+    "plain": [
+     0,
+     0,
+     3
+    ],
+    "readKey": [
+     0,
+     0,
+     3
+    ],
+    "refLiteral": [
+     4,
+     1,
+     3
+    ],
+    "reference": [
+     1,
+     0,
+     3
+    ],
+    "shuffle": [
+     0,
+     0,
+     3
+    ],
+    "three": [
+     0,
+     0,
+     3
+    ],
+    "veil": [
+     0,
+     0,
+     3
+    ]
+   },
+   "pos": 5
+  },
+  "season": {
+   "class_counts": [
+    2,
+    2,
+    2
+   ],
+   "n": 6,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     2
+    ],
+    "empty": [
+     0,
+     0,
+     2
+    ],
+    "hear": [
+     0,
+     0,
+     2
+    ],
+    "joint": [
+     0,
+     0,
+     2
+    ],
+    "jointCross": [
+     0,
+     0,
+     2
+    ],
+    "literal": [
+     2,
+     1,
+     2
+    ],
+    "mixed": [
+     0,
+     1,
+     2
+    ],
+    "mixedCross": [
+     0,
+     1,
+     2
+    ],
+    "plain": [
+     0,
+     0,
+     2
+    ],
+    "readKey": [
+     0,
+     0,
+     2
+    ],
+    "refLiteral": [
+     2,
+     2,
+     2
+    ],
+    "reference": [
+     0,
+     1,
+     2
+    ],
+    "shuffle": [
+     0,
+     0,
+     2
+    ],
+    "three": [
+     0,
+     0,
+     2
+    ],
+    "veil": [
+     0,
+     1,
+     2
+    ]
+   },
+   "pos": 4
+  },
+  "sister": {
+   "class_counts": [
+    6,
+    1,
+    4
+   ],
+   "n": 11,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     4
+    ],
+    "empty": [
+     0,
+     0,
+     4
+    ],
+    "hear": [
+     0,
+     0,
+     4
+    ],
+    "joint": [
+     2,
+     1,
+     4
+    ],
+    "jointCross": [
+     0,
+     1,
+     4
+    ],
+    "literal": [
+     0,
+     1,
+     4
+    ],
+    "mixed": [
+     2,
+     1,
+     4
+    ],
+    "mixedCross": [
+     0,
+     0,
+     4
+    ],
+    "plain": [
+     0,
+     1,
+     4
+    ],
+    "readKey": [
+     0,
+     0,
+     4
+    ],
+    "refLiteral": [
+     6,
+     1,
+     4
+    ],
+    "reference": [
+     1,
+     1,
+     4
+    ],
+    "shuffle": [
+     0,
+     0,
+     4
+    ],
+    "three": [
+     0,
+     0,
+     4
+    ],
+    "veil": [
+     0,
+     0,
+     4
+    ]
+   },
+   "pos": 7
+  },
+  "sky": {
+   "class_counts": [
+    5,
+    3,
+    4
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 6,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 8,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 5,
+    "speakers": 4,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 5,
+    "top3": 6,
+    "words": 2
+   },
+   "n": 12,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     4
+    ],
+    "empty": [
+     0,
+     0,
+     4
+    ],
+    "hear": [
+     0,
+     0,
+     4
+    ],
+    "joint": [
+     3,
+     3,
+     4
+    ],
+    "jointCross": [
+     0,
+     1,
+     4
+    ],
+    "literal": [
+     3,
+     3,
+     4
+    ],
+    "mixed": [
+     3,
+     1,
+     4
+    ],
+    "mixedCross": [
+     0,
+     0,
+     4
+    ],
+    "plain": [
+     0,
+     0,
+     4
+    ],
+    "readKey": [
+     0,
+     0,
+     4
+    ],
+    "refLiteral": [
+     5,
+     3,
+     4
+    ],
+    "reference": [
+     0,
+     0,
+     4
+    ],
+    "shuffle": [
+     0,
+     0,
+     4
+    ],
+    "three": [
+     0,
+     0,
+     4
+    ],
+    "veil": [
+     0,
+     0,
+     4
+    ]
+   },
+   "pos": 8
+  },
+  "sun": {
+   "class_counts": [
+    5,
+    2,
+    4
+   ],
+   "n": 11,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     4
+    ],
+    "empty": [
+     0,
+     0,
+     4
+    ],
+    "hear": [
+     0,
+     0,
+     4
+    ],
+    "joint": [
+     0,
+     1,
+     4
+    ],
+    "jointCross": [
+     0,
+     1,
+     4
+    ],
+    "literal": [
+     3,
+     0,
+     4
+    ],
+    "mixed": [
+     1,
+     1,
+     4
+    ],
+    "mixedCross": [
+     0,
+     1,
+     4
+    ],
+    "plain": [
+     0,
+     1,
+     4
+    ],
+    "readKey": [
+     0,
+     0,
+     4
+    ],
+    "refLiteral": [
+     5,
+     0,
+     4
+    ],
+    "reference": [
+     0,
+     1,
+     4
+    ],
+    "shuffle": [
+     0,
+     0,
+     4
+    ],
+    "three": [
+     0,
+     0,
+     4
+    ],
+    "veil": [
+     0,
+     0,
+     4
+    ]
+   },
+   "pos": 7
+  },
+  "wallet": {
+   "class_counts": [
+    4,
+    15,
+    10
+   ],
+   "n": 29,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     10
+    ],
+    "empty": [
+     0,
+     0,
+     10
+    ],
+    "hear": [
+     0,
+     0,
+     10
+    ],
+    "joint": [
+     0,
+     2,
+     10
+    ],
+    "jointCross": [
+     0,
+     2,
+     10
+    ],
+    "literal": [
+     2,
+     0,
+     10
+    ],
+    "mixed": [
+     0,
+     1,
+     10
+    ],
+    "mixedCross": [
+     0,
+     1,
+     10
+    ],
+    "plain": [
+     0,
+     0,
+     10
+    ],
+    "readKey": [
+     0,
+     0,
+     10
+    ],
+    "refLiteral": [
+     4,
+     0,
+     10
+    ],
+    "reference": [
+     0,
+     0,
+     10
+    ],
+    "shuffle": [
+     0,
+     0,
+     10
+    ],
+    "three": [
+     0,
+     0,
+     10
+    ],
+    "veil": [
+     0,
+     1,
+     10
+    ]
+   },
+   "pos": 19
+  },
+  "year": {
+   "class_counts": [
+    4,
+    1,
+    3
+   ],
+   "link": {
+    "blind_hit": 0,
+    "families": 1,
+    "flip": 0,
+    "grounded": 0,
+    "grounded_strict": 0,
+    "hint_ok": 0,
+    "joint": 0,
+    "localized_grounded": 0,
+    "localized_n": 0,
+    "localized_near_grounded": 0,
+    "n": 5,
+    "noname_gain": 0,
+    "plain": 0,
+    "reached": 0,
+    "reference": 0,
+    "same_meaning": 3,
+    "speakers": 3,
+    "strict_flip": 0,
+    "teacher": 0,
+    "teacher_flip": 0,
+    "teacher_strict": 0,
+    "top": 3,
+    "top3": 4,
+    "words": 2
+   },
+   "n": 8,
+   "performance": {
+    "cross": [
+     0,
+     0,
+     3
+    ],
+    "empty": [
+     0,
+     0,
+     3
+    ],
+    "hear": [
+     0,
+     0,
+     3
+    ],
+    "joint": [
+     0,
+     0,
+     3
+    ],
+    "jointCross": [
+     0,
+     0,
+     3
+    ],
+    "literal": [
+     3,
+     0,
+     3
+    ],
+    "mixed": [
+     0,
+     0,
+     3
+    ],
+    "mixedCross": [
+     0,
+     0,
+     3
+    ],
+    "plain": [
+     0,
+     0,
+     3
+    ],
+    "readKey": [
+     0,
+     0,
+     3
+    ],
+    "refLiteral": [
+     4,
+     1,
+     3
+    ],
+    "reference": [
+     0,
+     0,
+     3
+    ],
+    "shuffle": [
+     0,
+     0,
+     3
+    ],
+    "three": [
+     0,
+     0,
+     3
+    ],
+    "veil": [
+     0,
+     0,
+     3
+    ]
+   },
+   "pos": 5
+  }
+ },
+ "info": {
+  "cols": [
+   32,
+   33,
+   34
+  ],
+  "elapsed": 133.851,
+  "jobs": "6c110d3885a015af70cd86049cfbc86b92676ac65ed450f752de008f3d6ab548",
+  "links": "4efd8d4afeb48301f6a3ba03da49630ea0c35b167928e8c80a81cff676c46582",
+  "lock": "559a9c2122f71c96965849168bd5db793be97f6e618b02b582fdb21e518e8dbb",
+  "max_tokens": 174,
+  "min_tokens": 110,
+  "n": 27528,
+  "panel": "372ca372ee43c0fc2738bd343cf481db2c3282fa2db76254aa9fc9bc9485704e",
+  "peak": 3357,
+  "result": "b4b236f6d5c0e16c531306636a40612f94d626c2621caa8e4090ea8f951d2442",
+  "sound": "1f8069653dfac9c5152f7d48d450227e08cbf16f5ddb17e1a8aebd8c7be33365",
+  "tokens": 3523584
+ },
+ "old": [
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 2,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "acquaintance",
+   "label": 1,
+   "name": false,
+   "tag": "F10",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 0,
+    "literal": 0,
+    "plain": 2,
+    "reference": 0,
+    "veil": 2
+   },
+   "group": "acquaintance",
+   "label": 0,
+   "name": true,
+   "tag": "X07",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 0,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 0
+   },
+   "group": "apple",
+   "label": 0,
+   "name": true,
+   "tag": "E43",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "apple",
+   "label": 1,
+   "name": true,
+   "tag": "E44",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "apple",
+   "label": 1,
+   "name": true,
+   "tag": "N08",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 1,
+    "plain": 2,
+    "reference": 2,
+    "veil": 1
+   },
+   "group": "card",
+   "label": 1,
+   "name": false,
+   "tag": "M045.q01",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 2,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "card",
+   "label": 0,
+   "name": false,
+   "tag": "M068.q01",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "change",
+   "label": 0,
+   "name": true,
+   "tag": "C09",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 1,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "change",
+   "label": 1,
+   "name": true,
+   "tag": "C21",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "income",
+   "label": 0,
+   "name": true,
+   "tag": "C09",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 0,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "income",
+   "label": 0,
+   "name": true,
+   "tag": "C14",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 0,
+    "literal": 2,
+    "plain": 1,
+    "reference": 1,
+    "veil": 2
+   },
+   "group": "income",
+   "label": 1,
+   "name": false,
+   "tag": "M074.q04",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "oil",
+   "label": 0,
+   "name": true,
+   "tag": "W01",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 1,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "oil",
+   "label": 0,
+   "name": false,
+   "tag": "W02",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "oil",
+   "label": 0,
+   "name": true,
+   "tag": "W03",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 1,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "oil",
+   "label": 0,
+   "name": false,
+   "tag": "W04",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 1,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "oil",
+   "label": 1,
+   "name": false,
+   "tag": "W05",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 1,
+    "literal": 1,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "rock",
+   "label": 1,
+   "name": false,
+   "tag": "H07",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 2,
+    "plain": 2,
+    "reference": 0,
+    "veil": 2
+   },
+   "group": "rock",
+   "label": 0,
+   "name": false,
+   "tag": "X01",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 0,
+    "literal": 2,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "rock",
+   "label": 0,
+   "name": false,
+   "tag": "Y01",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 1,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "season",
+   "label": 1,
+   "name": false,
+   "tag": "F04",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "season",
+   "label": 0,
+   "name": true,
+   "tag": "H13",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 1,
+    "veil": 1
+   },
+   "group": "season",
+   "label": 1,
+   "name": true,
+   "tag": "N04",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 1,
+    "literal": 1,
+    "plain": 1,
+    "reference": 1,
+    "veil": 2
+   },
+   "group": "sister",
+   "label": 1,
+   "name": false,
+   "tag": "H11",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 0,
+    "literal": 2,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "sister",
+   "label": 0,
+   "name": false,
+   "tag": "U273",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "sun",
+   "label": 0,
+   "name": true,
+   "tag": "E07",
+   "top": true
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "sun",
+   "label": 1,
+   "name": true,
+   "tag": "E08",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "sun",
+   "label": 0,
+   "name": true,
+   "tag": "F08",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 1,
+    "literal": 0,
+    "plain": 1,
+    "reference": 1,
+    "veil": 2
+   },
+   "group": "sun",
+   "label": 1,
+   "name": true,
+   "tag": "H20",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "wallet",
+   "label": 0,
+   "name": true,
+   "tag": "C09",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 2,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "wallet",
+   "label": 0,
+   "name": false,
+   "tag": "C22",
+   "top": false
+  },
+  {
+   "answers": {
+    "hear": 2,
+    "joint": 2,
+    "literal": 0,
+    "plain": 2,
+    "reference": 2,
+    "veil": 2
+   },
+   "group": "wallet",
+   "label": 1,
+   "name": true,
+   "tag": "C26",
+   "top": false
+  }
+ ],
+ "pair": {
+  "contrasts": [
+   {
+    "arms": [
+     "hear",
+     "shuffle"
+    ],
+    "ci": [
+     0.0,
+     0.006439
+    ],
+    "f_help": 1,
+    "f_hurt": 0,
+    "help": 5,
+    "hurt": 0,
+    "macro_delta": 0.002146,
+    "n": 321
+   },
+   {
+    "arms": [
+     "hear",
+     "cross"
+    ],
+    "ci": [
+     0.0,
+     0.002273
+    ],
+    "f_help": 1,
+    "f_hurt": 0,
+    "help": 4,
+    "hurt": 2,
+    "macro_delta": 0.000758,
+    "n": 321
+   },
+   {
+    "arms": [
+     "hear",
+     "empty"
+    ],
+    "ci": [
+     0.0,
+     0.004545
+    ],
+    "f_help": 1,
+    "f_hurt": 0,
+    "help": 4,
+    "hurt": 0,
+    "macro_delta": 0.001515,
+    "n": 321
+   },
+   {
+    "arms": [
+     "hear",
+     "readKey"
+    ],
+    "ci": [
+     -0.045455,
+     0.004545
+    ],
+    "f_help": 1,
+    "f_hurt": 1,
+    "help": 4,
+    "hurt": 1,
+    "macro_delta": -0.013636,
+    "n": 321
+   },
+   {
+    "arms": [
+     "three",
+     "hear"
+    ],
+    "ci": [
+     0.007468,
+     0.069589
+    ],
+    "f_help": 5,
+    "f_hurt": 1,
+    "help": 12,
+    "hurt": 4,
+    "macro_delta": 0.035245,
+    "n": 321
+   },
+   {
+    "arms": [
+     "mixed",
+     "veil"
+    ],
+    "ci": [
+     0.064621,
+     0.183369
+    ],
+    "f_help": 13,
+    "f_hurt": 2,
+    "help": 48,
+    "hurt": 8,
+    "macro_delta": 0.120046,
+    "n": 321
+   },
+   {
+    "arms": [
+     "mixed",
+     "mixedCross"
+    ],
+    "ci": [
+     0.056332,
+     0.1888
+    ],
+    "f_help": 12,
+    "f_hurt": 1,
+    "help": 50,
+    "hurt": 10,
+    "macro_delta": 0.118514,
+    "n": 321
+   },
+   {
+    "arms": [
+     "joint",
+     "plain"
+    ],
+    "ci": [
+     0.071663,
+     0.205774
+    ],
+    "f_help": 13,
+    "f_hurt": 1,
+    "help": 50,
+    "hurt": 4,
+    "macro_delta": 0.134253,
+    "n": 321
+   },
+   {
+    "arms": [
+     "joint",
+     "jointCross"
+    ],
+    "ci": [
+     0.068583,
+     0.21411
+    ],
+    "f_help": 12,
+    "f_hurt": 1,
+    "help": 50,
+    "hurt": 11,
+    "macro_delta": 0.137612,
+    "n": 321
+   },
+   {
+    "arms": [
+     "plain",
+     "veil"
+    ],
+    "ci": [
+     0.029329,
+     0.111111
+    ],
+    "f_help": 10,
+    "f_hurt": 0,
+    "help": 26,
+    "hurt": 2,
+    "macro_delta": 0.066306,
+    "n": 321
+   },
+   {
+    "arms": [
+     "plain",
+     "literal"
+    ],
+    "ci": [
+     -0.408588,
+     -0.232427
+    ],
+    "f_help": 1,
+    "f_hurt": 20,
+    "help": 17,
+    "hurt": 94,
+    "macro_delta": -0.321273,
+    "n": 321
+   },
+   {
+    "arms": [
+     "reference",
+     "plain"
+    ],
+    "ci": [
+     -0.063032,
+     -0.000505
+    ],
+    "f_help": 2,
+    "f_hurt": 4,
+    "help": 7,
+    "hurt": 8,
+    "macro_delta": -0.025708,
+    "n": 321
+   }
+  ],
+  "contrasts_pos": [
+   {
+    "arms": [
+     "hear",
+     "shuffle"
+    ],
+    "ci": [
+     0.0,
+     0.006818
+    ],
+    "f_help": 1,
+    "f_hurt": 0,
+    "help": 4,
+    "hurt": 0,
+    "macro_delta": 0.002273,
+    "n": 211
+   },
+   {
+    "arms": [
+     "hear",
+     "cross"
+    ],
+    "ci": [
+     0.0,
+     0.003409
+    ],
+    "f_help": 1,
+    "f_hurt": 0,
+    "help": 4,
+    "hurt": 2,
+    "macro_delta": 0.001136,
+    "n": 211
+   },
+   {
+    "arms": [
+     "hear",
+     "empty"
+    ],
+    "ci": [
+     0.0,
+     0.006818
+    ],
+    "f_help": 1,
+    "f_hurt": 0,
+    "help": 4,
+    "hurt": 0,
+    "macro_delta": 0.002273,
+    "n": 211
+   },
+   {
+    "arms": [
+     "mixed",
+     "veil"
+    ],
+    "ci": [
+     0.119447,
+     0.298919
+    ],
+    "f_help": 14,
+    "f_hurt": 0,
+    "help": 48,
+    "hurt": 1,
+    "macro_delta": 0.205384,
+    "n": 211
+   },
+   {
+    "arms": [
+     "mixed",
+     "mixedCross"
+    ],
+    "ci": [
+     0.098643,
+     0.317484
+    ],
+    "f_help": 13,
+    "f_hurt": 0,
+    "help": 48,
+    "hurt": 5,
+    "macro_delta": 0.198983,
+    "n": 211
+   },
+   {
+    "arms": [
+     "joint",
+     "plain"
+    ],
+    "ci": [
+     0.126728,
+     0.338015
+    ],
+    "f_help": 14,
+    "f_hurt": 0,
+    "help": 50,
+    "hurt": 1,
+    "macro_delta": 0.226379,
+    "n": 211
+   },
+   {
+    "arms": [
+     "joint",
+     "jointCross"
+    ],
+    "ci": [
+     0.106494,
+     0.360688
+    ],
+    "f_help": 12,
+    "f_hurt": 0,
+    "help": 45,
+    "hurt": 8,
+    "macro_delta": 0.226053,
+    "n": 211
+   }
+  ],
+  "n": 321,
+  "pos": 211,
+  "scores": {
+   "cross": {
+    "consistent": 241,
+    "consistent_hit": 85,
+    "consistent_poshit": 0,
+    "correct": 112,
+    "emptyhit": 110,
+    "first": 110,
+    "forced": 95,
+    "macro": 0.334091,
+    "matrix": [
+     [
+      2,
+      0,
+      128
+     ],
+     [
+      1,
+      0,
+      80
+     ],
+     [
+      0,
+      0,
+      110
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 2,
+    "positive_macro": 0.001136,
+    "same": 311,
+    "second": 111,
+    "unanswered": 208
+   },
+   "empty": {
+    "consistent": 290,
+    "consistent_hit": 99,
+    "consistent_poshit": 0,
+    "correct": 110,
+    "emptyhit": 110,
+    "first": 110,
+    "forced": 122,
+    "macro": 0.333333,
+    "matrix": [
+     [
+      0,
+      0,
+      130
+     ],
+     [
+      0,
+      0,
+      81
+     ],
+     [
+      0,
+      0,
+      110
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 0,
+    "positive_macro": 0.0,
+    "same": 321,
+    "second": 110,
+    "unanswered": 211
+   },
+   "hear": {
+    "consistent": 225,
+    "consistent_hit": 93,
+    "consistent_poshit": 0,
+    "correct": 114,
+    "emptyhit": 110,
+    "first": 111,
+    "forced": 140,
+    "macro": 0.334848,
+    "matrix": [
+     [
+      4,
+      0,
+      126
+     ],
+     [
+      0,
+      0,
+      81
+     ],
+     [
+      0,
+      0,
+      110
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 4,
+    "positive_macro": 0.002273,
+    "same": 311,
+    "second": 119,
+    "unanswered": 207
+   },
+   "joint": {
+    "consistent": 74,
+    "consistent_hit": 55,
+    "consistent_poshit": 5,
+    "correct": 189,
+    "emptyhit": 106,
+    "first": 192,
+    "forced": 180,
+    "macro": 0.568471,
+    "matrix": [
+     [
+      58,
+      1,
+      71
+     ],
+     [
+      4,
+      25,
+      52
+     ],
+     [
+      3,
+      1,
+      106
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 83,
+    "positive_macro": 0.378654,
+    "same": 250,
+    "second": 167,
+    "unanswered": 123
+   },
+   "jointCross": {
+    "consistent": 70,
+    "consistent_hit": 47,
+    "consistent_poshit": 1,
+    "correct": 150,
+    "emptyhit": 104,
+    "first": 160,
+    "forced": 146,
+    "macro": 0.430859,
+    "matrix": [
+     [
+      28,
+      10,
+      92
+     ],
+     [
+      10,
+      18,
+      53
+     ],
+     [
+      6,
+      0,
+      104
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 46,
+    "positive_macro": 0.152602,
+    "same": 249,
+    "second": 136,
+    "unanswered": 145
+   },
+   "literal": {
+    "consistent": 321,
+    "consistent_hit": 220,
+    "consistent_poshit": 110,
+    "correct": 220,
+    "emptyhit": 110,
+    "first": 220,
+    "forced": 110,
+    "macro": 0.755492,
+    "matrix": [
+     [
+      58,
+      1,
+      71
+     ],
+     [
+      0,
+      52,
+      29
+     ],
+     [
+      0,
+      0,
+      110
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 110,
+    "positive_macro": 0.633238,
+    "same": 321,
+    "second": 220,
+    "unanswered": 100
+   },
+   "mixed": {
+    "consistent": 73,
+    "consistent_hit": 43,
+    "consistent_poshit": 1,
+    "correct": 159,
+    "emptyhit": 103,
+    "first": 162,
+    "forced": 155,
+    "macro": 0.487958,
+    "matrix": [
+     [
+      46,
+      3,
+      81
+     ],
+     [
+      1,
+      10,
+      70
+     ],
+     [
+      6,
+      1,
+      103
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 56,
+    "positive_macro": 0.257253,
+    "same": 261,
+    "second": 154,
+    "unanswered": 151
+   },
+   "mixedCross": {
+    "consistent": 69,
+    "consistent_hit": 37,
+    "consistent_poshit": 0,
+    "correct": 119,
+    "emptyhit": 106,
+    "first": 118,
+    "forced": 109,
+    "macro": 0.369444,
+    "matrix": [
+     [
+      11,
+      10,
+      109
+     ],
+     [
+      12,
+      2,
+      67
+     ],
+     [
+      3,
+      1,
+      106
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 13,
+    "positive_macro": 0.05827,
+    "same": 260,
+    "second": 123,
+    "unanswered": 176
+   },
+   "oracle": {
+    "consistent": 83,
+    "consistent_hit": 0,
+    "consistent_poshit": 0,
+    "correct": 42,
+    "emptyhit": 0,
+    "first": 6,
+    "forced": 181,
+    "macro": 0.045455,
+    "matrix": [
+     [
+      40,
+      0,
+      90
+     ],
+     [
+      0,
+      2,
+      79
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "n": 211,
+    "null": 0,
+    "pos": 211,
+    "poshit": 42,
+    "positive_macro": 0.045455,
+    "same": 152,
+    "second": 53,
+    "unanswered": 169
+   },
+   "oracleCross": {
+    "consistent": 118,
+    "consistent_hit": 0,
+    "consistent_poshit": 0,
+    "correct": 0,
+    "emptyhit": 0,
+    "first": 0,
+    "forced": 30,
+    "macro": 0.0,
+    "matrix": [
+     [
+      0,
+      2,
+      128
+     ],
+     [
+      8,
+      0,
+      73
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "n": 211,
+    "null": 0,
+    "pos": 211,
+    "poshit": 0,
+    "positive_macro": 0.0,
+    "same": 193,
+    "second": 0,
+    "unanswered": 201
+   },
+   "plain": {
+    "consistent": 146,
+    "consistent_hit": 76,
+    "consistent_poshit": 0,
+    "correct": 143,
+    "emptyhit": 109,
+    "first": 145,
+    "forced": 175,
+    "macro": 0.434219,
+    "matrix": [
+     [
+      20,
+      1,
+      109
+     ],
+     [
+      1,
+      14,
+      66
+     ],
+     [
+      1,
+      0,
+      109
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 34,
+    "positive_macro": 0.152275,
+    "same": 282,
+    "second": 130,
+    "unanswered": 175
+   },
+   "readKey": {
+    "consistent": 219,
+    "consistent_hit": 92,
+    "consistent_poshit": 0,
+    "correct": 111,
+    "emptyhit": 110,
+    "first": 110,
+    "forced": 141,
+    "macro": 0.348485,
+    "matrix": [
+     [
+      0,
+      0,
+      130
+     ],
+     [
+      0,
+      1,
+      80
+     ],
+     [
+      0,
+      0,
+      110
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 1,
+    "positive_macro": 0.022727,
+    "same": 318,
+    "second": 111,
+    "unanswered": 210
+   },
+   "refLiteral": {
+    "consistent": 321,
+    "consistent_hit": 281,
+    "consistent_poshit": 171,
+    "correct": 281,
+    "emptyhit": 110,
+    "first": 281,
+    "forced": 171,
+    "macro": 0.97112,
+    "matrix": [
+     [
+      98,
+      0,
+      32
+     ],
+     [
+      0,
+      73,
+      8
+     ],
+     [
+      0,
+      0,
+      110
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 171,
+    "positive_macro": 0.95668,
+    "same": 321,
+    "second": 281,
+    "unanswered": 40
+   },
+   "reference": {
+    "consistent": 139,
+    "consistent_hit": 77,
+    "consistent_poshit": 0,
+    "correct": 142,
+    "emptyhit": 107,
+    "first": 149,
+    "forced": 184,
+    "macro": 0.408511,
+    "matrix": [
+     [
+      23,
+      1,
+      106
+     ],
+     [
+      2,
+      12,
+      67
+     ],
+     [
+      2,
+      1,
+      107
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 35,
+    "positive_macro": 0.123182,
+    "same": 262,
+    "second": 134,
+    "unanswered": 173
+   },
+   "shuffle": {
+    "consistent": 267,
+    "consistent_hit": 85,
+    "consistent_poshit": 0,
+    "correct": 109,
+    "emptyhit": 109,
+    "first": 110,
+    "forced": 124,
+    "macro": 0.332702,
+    "matrix": [
+     [
+      0,
+      0,
+      130
+     ],
+     [
+      0,
+      0,
+      81
+     ],
+     [
+      1,
+      0,
+      109
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 0,
+    "positive_macro": 0.0,
+    "same": 319,
+    "second": 110,
+    "unanswered": 211
+   },
+   "three": {
+    "consistent": 166,
+    "consistent_hit": 79,
+    "consistent_poshit": 0,
+    "correct": 122,
+    "emptyhit": 110,
+    "first": 126,
+    "forced": 160,
+    "macro": 0.370094,
+    "matrix": [
+     [
+      11,
+      1,
+      118
+     ],
+     [
+      0,
+      1,
+      80
+     ],
+     [
+      0,
+      0,
+      110
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 12,
+    "positive_macro": 0.055141,
+    "same": 304,
+    "second": 124,
+    "unanswered": 198
+   },
+   "veil": {
+    "consistent": 161,
+    "consistent_hit": 65,
+    "consistent_poshit": 0,
+    "correct": 119,
+    "emptyhit": 110,
+    "first": 118,
+    "forced": 134,
+    "macro": 0.367913,
+    "matrix": [
+     [
+      7,
+      1,
+      122
+     ],
+     [
+      0,
+      2,
+      79
+     ],
+     [
+      0,
+      0,
+      110
+     ]
+    ],
+    "n": 321,
+    "null": 110,
+    "pos": 211,
+    "poshit": 9,
+    "positive_macro": 0.051869,
+    "same": 294,
+    "second": 116,
+    "unanswered": 201
+   }
+  },
+  "voices": 258
+ },
+ "relation": {
+  "all": {
+   "blind_hit": 0,
+   "families": 22,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 4,
+   "joint": 83,
+   "localized_grounded": 0,
+   "localized_n": 42,
+   "localized_near_grounded": 0,
+   "n": 211,
+   "noname_gain": 0,
+   "plain": 34,
+   "reached": 4,
+   "reference": 35,
+   "same_meaning": 59,
+   "speakers": 57,
+   "strict_flip": 0,
+   "teacher": 42,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 57,
+   "top3": 97,
+   "words": 46
+  },
+  "cautious": {
+   "blind_hit": 0,
+   "families": 11,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 0,
+   "joint": 9,
+   "localized_grounded": 0,
+   "localized_n": 1,
+   "localized_near_grounded": 0,
+   "n": 21,
+   "noname_gain": 0,
+   "plain": 2,
+   "reached": 0,
+   "reference": 2,
+   "same_meaning": 11,
+   "speakers": 13,
+   "strict_flip": 0,
+   "teacher": 0,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 11,
+   "top3": 15,
+   "words": 14
+  },
+  "in_draft": {
+   "blind_hit": 0,
+   "families": 21,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 1,
+   "joint": 41,
+   "localized_grounded": 0,
+   "localized_n": 7,
+   "localized_near_grounded": 0,
+   "n": 109,
+   "noname_gain": 0,
+   "plain": 17,
+   "reached": 1,
+   "reference": 14,
+   "same_meaning": 31,
+   "speakers": 34,
+   "strict_flip": 0,
+   "teacher": 4,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 30,
+   "top3": 51,
+   "words": 39
+  },
+  "near": {
+   "blind_hit": 0,
+   "families": 19,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 3,
+   "joint": 50,
+   "localized_grounded": 0,
+   "localized_n": 33,
+   "localized_near_grounded": 0,
+   "n": 89,
+   "noname_gain": 0,
+   "plain": 19,
+   "reached": 3,
+   "reference": 20,
+   "same_meaning": 38,
+   "speakers": 38,
+   "strict_flip": 0,
+   "teacher": 32,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 38,
+   "top3": 50,
+   "words": 28
+  },
+  "near_time": {
+   "blind_hit": 0,
+   "families": 3,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 3,
+   "joint": 22,
+   "localized_grounded": 0,
+   "localized_n": 33,
+   "localized_near_grounded": 0,
+   "n": 33,
+   "noname_gain": 0,
+   "plain": 9,
+   "reached": 3,
+   "reference": 12,
+   "same_meaning": 3,
+   "speakers": 17,
+   "strict_flip": 0,
+   "teacher": 31,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 3,
+   "top3": 6,
+   "words": 3
+  },
+  "nonmagic": {
+   "blind_hit": 0,
+   "families": 18,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 1,
+   "joint": 15,
+   "localized_grounded": 0,
+   "localized_n": 4,
+   "localized_near_grounded": 0,
+   "n": 49,
+   "noname_gain": 0,
+   "plain": 6,
+   "reached": 1,
+   "reference": 6,
+   "same_meaning": 9,
+   "speakers": 0,
+   "strict_flip": 0,
+   "teacher": 6,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 9,
+   "top3": 17,
+   "words": 24
+  },
+  "not_top": {
+   "blind_hit": 0,
+   "families": 20,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 0,
+   "joint": 46,
+   "localized_grounded": 0,
+   "localized_n": 39,
+   "localized_near_grounded": 0,
+   "n": 154,
+   "noname_gain": 0,
+   "plain": 25,
+   "reached": 0,
+   "reference": 27,
+   "same_meaning": 2,
+   "speakers": 50,
+   "strict_flip": 0,
+   "teacher": 38,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 0,
+   "top3": 40,
+   "words": 36
+  },
+  "out_of_draft": {
+   "blind_hit": 0,
+   "families": 17,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 3,
+   "joint": 42,
+   "localized_grounded": 0,
+   "localized_n": 35,
+   "localized_near_grounded": 0,
+   "n": 102,
+   "noname_gain": 0,
+   "plain": 17,
+   "reached": 3,
+   "reference": 21,
+   "same_meaning": 28,
+   "speakers": 41,
+   "strict_flip": 0,
+   "teacher": 38,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 27,
+   "top3": 46,
+   "words": 29
+  },
+  "pre": {
+   "blind_hit": 0,
+   "families": 22,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 1,
+   "joint": 51,
+   "localized_grounded": 0,
+   "localized_n": 24,
+   "localized_near_grounded": 0,
+   "n": 147,
+   "noname_gain": 0,
+   "plain": 21,
+   "reached": 1,
+   "reference": 21,
+   "same_meaning": 31,
+   "speakers": 41,
+   "strict_flip": 0,
+   "teacher": 18,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 29,
+   "top3": 62,
+   "words": 39
+  },
+  "preUnseen": {
+   "blind_hit": 0,
+   "families": 18,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 0,
+   "joint": 14,
+   "localized_grounded": 0,
+   "localized_n": 8,
+   "localized_near_grounded": 0,
+   "n": 52,
+   "noname_gain": 0,
+   "plain": 6,
+   "reached": 0,
+   "reference": 5,
+   "same_meaning": 17,
+   "speakers": 20,
+   "strict_flip": 0,
+   "teacher": 1,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 15,
+   "top3": 24,
+   "words": 27
+  },
+  "prompt_held": {
+   "blind_hit": 0,
+   "families": 22,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 0,
+   "joint": 43,
+   "localized_grounded": 0,
+   "localized_n": 8,
+   "localized_near_grounded": 0,
+   "n": 138,
+   "noname_gain": 0,
+   "plain": 18,
+   "reached": 0,
+   "reference": 17,
+   "same_meaning": 43,
+   "speakers": 40,
+   "strict_flip": 0,
+   "teacher": 2,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 41,
+   "top3": 65,
+   "words": 37
+  },
+  "top": {
+   "blind_hit": 0,
+   "families": 18,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 4,
+   "joint": 37,
+   "localized_grounded": 0,
+   "localized_n": 3,
+   "localized_near_grounded": 0,
+   "n": 57,
+   "noname_gain": 0,
+   "plain": 9,
+   "reached": 4,
+   "reference": 8,
+   "same_meaning": 57,
+   "speakers": 29,
+   "strict_flip": 0,
+   "teacher": 4,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 57,
+   "top3": 57,
+   "words": 27
+  },
+  "unseen": {
+   "blind_hit": 0,
+   "families": 22,
+   "flip": 0,
+   "grounded": 0,
+   "grounded_strict": 0,
+   "hint_ok": 0,
+   "joint": 42,
+   "localized_grounded": 0,
+   "localized_n": 14,
+   "localized_near_grounded": 0,
+   "n": 108,
+   "noname_gain": 0,
+   "plain": 16,
+   "reached": 0,
+   "reference": 16,
+   "same_meaning": 40,
+   "speakers": 25,
+   "strict_flip": 0,
+   "teacher": 6,
+   "teacher_flip": 0,
+   "teacher_strict": 0,
+   "top": 38,
+   "top3": 61,
+   "words": 40
+  }
+ },
+ "shared": {
+  "all": {
+   "families": 13,
+   "n": 98,
+   "performance": {
+    "cross": {
+     "consistent": 71,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 52,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       38
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 97,
+     "second": 1,
+     "unanswered": 98
+    },
+    "empty": {
+     "consistent": 76,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 50,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       38
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 98,
+     "second": 0,
+     "unanswered": 98
+    },
+    "hear": {
+     "consistent": 57,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 54,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       38
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 92,
+     "second": 3,
+     "unanswered": 98
+    },
+    "joint": {
+     "consistent": 11,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 30,
+     "emptyhit": 0,
+     "first": 39,
+     "forced": 79,
+     "macro": 0.331899,
+     "matrix": [
+      [
+       22,
+       6,
+       32
+      ],
+      [
+       2,
+       8,
+       28
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 30,
+     "positive_macro": 0.331899,
+     "same": 68,
+     "second": 32,
+     "unanswered": 60
+    },
+    "jointCross": {
+     "consistent": 12,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 23,
+     "emptyhit": 0,
+     "first": 34,
+     "forced": 79,
+     "macro": 0.243071,
+     "matrix": [
+      [
+       13,
+       6,
+       41
+      ],
+      [
+       1,
+       10,
+       27
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 23,
+     "positive_macro": 0.243071,
+     "same": 70,
+     "second": 20,
+     "unanswered": 68
+    },
+    "literal": {
+     "consistent": 98,
+     "consistent_hit": 37,
+     "consistent_poshit": 37,
+     "correct": 37,
+     "emptyhit": 0,
+     "first": 37,
+     "forced": 37,
+     "macro": 0.544139,
+     "matrix": [
+      [
+       30,
+       2,
+       28
+      ],
+      [
+       21,
+       7,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 37,
+     "positive_macro": 0.544139,
+     "same": 98,
+     "second": 37,
+     "unanswered": 38
+    },
+    "mixed": {
+     "consistent": 14,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 23,
+     "emptyhit": 0,
+     "first": 25,
+     "forced": 76,
+     "macro": 0.284524,
+     "matrix": [
+      [
+       16,
+       3,
+       41
+      ],
+      [
+       3,
+       7,
+       28
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 23,
+     "positive_macro": 0.284524,
+     "same": 69,
+     "second": 20,
+     "unanswered": 69
+    },
+    "mixedCross": {
+     "consistent": 18,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 12,
+     "emptyhit": 0,
+     "first": 22,
+     "forced": 78,
+     "macro": 0.184646,
+     "matrix": [
+      [
+       7,
+       3,
+       50
+      ],
+      [
+       0,
+       5,
+       33
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 12,
+     "positive_macro": 0.184646,
+     "same": 72,
+     "second": 8,
+     "unanswered": 83
+    },
+    "plain": {
+     "consistent": 28,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 12,
+     "emptyhit": 0,
+     "first": 18,
+     "forced": 86,
+     "macro": 0.114927,
+     "matrix": [
+      [
+       8,
+       4,
+       48
+      ],
+      [
+       0,
+       4,
+       34
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 12,
+     "positive_macro": 0.114927,
+     "same": 71,
+     "second": 15,
+     "unanswered": 82
+    },
+    "readKey": {
+     "consistent": 64,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 55,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       38
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 94,
+     "second": 1,
+     "unanswered": 98
+    },
+    "refLiteral": {
+     "consistent": 98,
+     "consistent_hit": 64,
+     "consistent_poshit": 64,
+     "correct": 64,
+     "emptyhit": 0,
+     "first": 64,
+     "forced": 64,
+     "macro": 0.728632,
+     "matrix": [
+      [
+       55,
+       0,
+       5
+      ],
+      [
+       23,
+       9,
+       6
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 64,
+     "positive_macro": 0.728632,
+     "same": 98,
+     "second": 64,
+     "unanswered": 11
+    },
+    "reference": {
+     "consistent": 15,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 18,
+     "emptyhit": 0,
+     "first": 20,
+     "forced": 86,
+     "macro": 0.199634,
+     "matrix": [
+      [
+       13,
+       1,
+       46
+      ],
+      [
+       0,
+       5,
+       33
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 18,
+     "positive_macro": 0.199634,
+     "same": 68,
+     "second": 21,
+     "unanswered": 79
+    },
+    "shuffle": {
+     "consistent": 77,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 52,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       38
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 96,
+     "second": 2,
+     "unanswered": 98
+    },
+    "three": {
+     "consistent": 42,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 62,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       2,
+       0,
+       36
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 85,
+     "second": 9,
+     "unanswered": 96
+    },
+    "veil": {
+     "consistent": 29,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 5,
+     "emptyhit": 0,
+     "first": 12,
+     "forced": 77,
+     "macro": 0.101923,
+     "matrix": [
+      [
+       2,
+       2,
+       56
+      ],
+      [
+       0,
+       3,
+       35
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 98,
+     "null": 0,
+     "pos": 98,
+     "poshit": 5,
+     "positive_macro": 0.101923,
+     "same": 81,
+     "second": 7,
+     "unanswered": 91
+    }
+   },
+   "voices": 94
+  },
+  "contrary": {
+   "families": 13,
+   "n": 38,
+   "performance": {
+    "cross": {
+     "consistent": 32,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 23,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       38
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 38,
+     "second": 0,
+     "unanswered": 38
+    },
+    "empty": {
+     "consistent": 33,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 24,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       38
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 38,
+     "second": 0,
+     "unanswered": 38
+    },
+    "hear": {
+     "consistent": 25,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 21,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       38
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 35,
+     "second": 0,
+     "unanswered": 38
+    },
+    "joint": {
+     "consistent": 2,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 8,
+     "emptyhit": 0,
+     "first": 18,
+     "forced": 29,
+     "macro": 0.317949,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       2,
+       8,
+       28
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 8,
+     "positive_macro": 0.317949,
+     "same": 26,
+     "second": 6,
+     "unanswered": 28
+    },
+    "jointCross": {
+     "consistent": 4,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 10,
+     "emptyhit": 0,
+     "first": 17,
+     "forced": 31,
+     "macro": 0.35641,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       10,
+       27
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 10,
+     "positive_macro": 0.35641,
+     "same": 26,
+     "second": 5,
+     "unanswered": 27
+    },
+    "literal": {
+     "consistent": 38,
+     "consistent_hit": 7,
+     "consistent_poshit": 7,
+     "correct": 7,
+     "emptyhit": 0,
+     "first": 7,
+     "forced": 7,
+     "macro": 0.442308,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       21,
+       7,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 7,
+     "positive_macro": 0.442308,
+     "same": 38,
+     "second": 7,
+     "unanswered": 10
+    },
+    "mixed": {
+     "consistent": 2,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 7,
+     "emptyhit": 0,
+     "first": 11,
+     "forced": 27,
+     "macro": 0.332051,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       3,
+       7,
+       28
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 7,
+     "positive_macro": 0.332051,
+     "same": 28,
+     "second": 4,
+     "unanswered": 28
+    },
+    "mixedCross": {
+     "consistent": 4,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 5,
+     "emptyhit": 0,
+     "first": 11,
+     "forced": 31,
+     "macro": 0.235897,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       5,
+       33
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 5,
+     "positive_macro": 0.235897,
+     "same": 27,
+     "second": 2,
+     "unanswered": 33
+    },
+    "plain": {
+     "consistent": 12,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 4,
+     "emptyhit": 0,
+     "first": 11,
+     "forced": 35,
+     "macro": 0.153846,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       34
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 4,
+     "positive_macro": 0.153846,
+     "same": 28,
+     "second": 3,
+     "unanswered": 34
+    },
+    "readKey": {
+     "consistent": 27,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 21,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       38
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 35,
+     "second": 0,
+     "unanswered": 38
+    },
+    "refLiteral": {
+     "consistent": 38,
+     "consistent_hit": 9,
+     "consistent_poshit": 9,
+     "correct": 9,
+     "emptyhit": 0,
+     "first": 9,
+     "forced": 9,
+     "macro": 0.5,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       23,
+       9,
+       6
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 9,
+     "positive_macro": 0.5,
+     "same": 38,
+     "second": 9,
+     "unanswered": 6
+    },
+    "reference": {
+     "consistent": 9,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 5,
+     "emptyhit": 0,
+     "first": 12,
+     "forced": 35,
+     "macro": 0.192308,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       5,
+       33
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 5,
+     "positive_macro": 0.192308,
+     "same": 26,
+     "second": 3,
+     "unanswered": 33
+    },
+    "shuffle": {
+     "consistent": 33,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 20,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       38
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 38,
+     "second": 0,
+     "unanswered": 38
+    },
+    "three": {
+     "consistent": 22,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 17,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       2,
+       0,
+       36
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 34,
+     "second": 0,
+     "unanswered": 36
+    },
+    "veil": {
+     "consistent": 9,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 3,
+     "emptyhit": 0,
+     "first": 8,
+     "forced": 31,
+     "macro": 0.120513,
+     "matrix": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       3,
+       35
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 38,
+     "null": 0,
+     "pos": 38,
+     "poshit": 3,
+     "positive_macro": 0.120513,
+     "same": 29,
+     "second": 1,
+     "unanswered": 35
+    }
+   },
+   "voices": 37
+  },
+  "favor": {
+   "families": 13,
+   "n": 60,
+   "performance": {
+    "cross": {
+     "consistent": 39,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 29,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 59,
+     "second": 1,
+     "unanswered": 60
+    },
+    "empty": {
+     "consistent": 43,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 26,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 60,
+     "second": 0,
+     "unanswered": 60
+    },
+    "hear": {
+     "consistent": 32,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 33,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 57,
+     "second": 3,
+     "unanswered": 60
+    },
+    "joint": {
+     "consistent": 9,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 22,
+     "emptyhit": 0,
+     "first": 21,
+     "forced": 50,
+     "macro": 0.345849,
+     "matrix": [
+      [
+       22,
+       6,
+       32
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 22,
+     "positive_macro": 0.345849,
+     "same": 42,
+     "second": 26,
+     "unanswered": 32
+    },
+    "jointCross": {
+     "consistent": 8,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 13,
+     "emptyhit": 0,
+     "first": 17,
+     "forced": 48,
+     "macro": 0.129731,
+     "matrix": [
+      [
+       13,
+       6,
+       41
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 13,
+     "positive_macro": 0.129731,
+     "same": 44,
+     "second": 15,
+     "unanswered": 41
+    },
+    "literal": {
+     "consistent": 60,
+     "consistent_hit": 30,
+     "consistent_poshit": 30,
+     "correct": 30,
+     "emptyhit": 0,
+     "first": 30,
+     "forced": 30,
+     "macro": 0.645971,
+     "matrix": [
+      [
+       30,
+       2,
+       28
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 30,
+     "positive_macro": 0.645971,
+     "same": 60,
+     "second": 30,
+     "unanswered": 28
+    },
+    "mixed": {
+     "consistent": 12,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 16,
+     "emptyhit": 0,
+     "first": 14,
+     "forced": 49,
+     "macro": 0.236996,
+     "matrix": [
+      [
+       16,
+       3,
+       41
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 16,
+     "positive_macro": 0.236996,
+     "same": 41,
+     "second": 16,
+     "unanswered": 41
+    },
+    "mixedCross": {
+     "consistent": 14,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 7,
+     "emptyhit": 0,
+     "first": 11,
+     "forced": 47,
+     "macro": 0.133394,
+     "matrix": [
+      [
+       7,
+       3,
+       50
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 7,
+     "positive_macro": 0.133394,
+     "same": 45,
+     "second": 6,
+     "unanswered": 50
+    },
+    "plain": {
+     "consistent": 16,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 8,
+     "emptyhit": 0,
+     "first": 7,
+     "forced": 51,
+     "macro": 0.076007,
+     "matrix": [
+      [
+       8,
+       4,
+       48
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 8,
+     "positive_macro": 0.076007,
+     "same": 43,
+     "second": 12,
+     "unanswered": 48
+    },
+    "readKey": {
+     "consistent": 37,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 34,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 59,
+     "second": 1,
+     "unanswered": 60
+    },
+    "refLiteral": {
+     "consistent": 60,
+     "consistent_hit": 55,
+     "consistent_poshit": 55,
+     "correct": 55,
+     "emptyhit": 0,
+     "first": 55,
+     "forced": 55,
+     "macro": 0.957265,
+     "matrix": [
+      [
+       55,
+       0,
+       5
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 55,
+     "positive_macro": 0.957265,
+     "same": 60,
+     "second": 55,
+     "unanswered": 5
+    },
+    "reference": {
+     "consistent": 6,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 13,
+     "emptyhit": 0,
+     "first": 8,
+     "forced": 51,
+     "macro": 0.20696,
+     "matrix": [
+      [
+       13,
+       1,
+       46
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 13,
+     "positive_macro": 0.20696,
+     "same": 42,
+     "second": 18,
+     "unanswered": 46
+    },
+    "shuffle": {
+     "consistent": 44,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 32,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 58,
+     "second": 2,
+     "unanswered": 60
+    },
+    "three": {
+     "consistent": 20,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 45,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       60
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 51,
+     "second": 9,
+     "unanswered": 60
+    },
+    "veil": {
+     "consistent": 20,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 2,
+     "emptyhit": 0,
+     "first": 4,
+     "forced": 46,
+     "macro": 0.083333,
+     "matrix": [
+      [
+       2,
+       2,
+       56
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 60,
+     "null": 0,
+     "pos": 60,
+     "poshit": 2,
+     "positive_macro": 0.083333,
+     "same": 52,
+     "second": 6,
+     "unanswered": 56
+    }
+   },
+   "voices": 57
+  },
+  "hitTop": {
+   "families": 9,
+   "n": 24,
+   "performance": {
+    "cross": {
+     "consistent": 18,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 11,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       14
+      ],
+      [
+       0,
+       0,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 24,
+     "second": 0,
+     "unanswered": 24
+    },
+    "empty": {
+     "consistent": 23,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 10,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       14
+      ],
+      [
+       0,
+       0,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 24,
+     "second": 0,
+     "unanswered": 24
+    },
+    "hear": {
+     "consistent": 2,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 15,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       14
+      ],
+      [
+       0,
+       0,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 18,
+     "second": 3,
+     "unanswered": 24
+    },
+    "joint": {
+     "consistent": 0,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 10,
+     "emptyhit": 0,
+     "first": 9,
+     "forced": 18,
+     "macro": 0.490741,
+     "matrix": [
+      [
+       6,
+       2,
+       6
+      ],
+      [
+       2,
+       4,
+       4
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 10,
+     "positive_macro": 0.490741,
+     "same": 16,
+     "second": 11,
+     "unanswered": 10
+    },
+    "jointCross": {
+     "consistent": 3,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 9,
+     "emptyhit": 0,
+     "first": 9,
+     "forced": 20,
+     "macro": 0.5,
+     "matrix": [
+      [
+       2,
+       2,
+       10
+      ],
+      [
+       0,
+       7,
+       3
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 9,
+     "positive_macro": 0.5,
+     "same": 19,
+     "second": 6,
+     "unanswered": 13
+    },
+    "literal": {
+     "consistent": 24,
+     "consistent_hit": 10,
+     "consistent_poshit": 10,
+     "correct": 10,
+     "emptyhit": 0,
+     "first": 10,
+     "forced": 10,
+     "macro": 0.472222,
+     "matrix": [
+      [
+       6,
+       0,
+       8
+      ],
+      [
+       3,
+       4,
+       3
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 10,
+     "positive_macro": 0.472222,
+     "same": 24,
+     "second": 10,
+     "unanswered": 11
+    },
+    "mixed": {
+     "consistent": 1,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 10,
+     "emptyhit": 0,
+     "first": 4,
+     "forced": 16,
+     "macro": 0.509259,
+     "matrix": [
+      [
+       7,
+       1,
+       6
+      ],
+      [
+       3,
+       3,
+       4
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 10,
+     "positive_macro": 0.509259,
+     "same": 14,
+     "second": 9,
+     "unanswered": 10
+    },
+    "mixedCross": {
+     "consistent": 2,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 2,
+     "emptyhit": 0,
+     "first": 4,
+     "forced": 18,
+     "macro": 0.166667,
+     "matrix": [
+      [
+       1,
+       1,
+       12
+      ],
+      [
+       0,
+       1,
+       9
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 2,
+     "positive_macro": 0.166667,
+     "same": 19,
+     "second": 1,
+     "unanswered": 21
+    },
+    "plain": {
+     "consistent": 8,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 4,
+     "emptyhit": 0,
+     "first": 6,
+     "forced": 22,
+     "macro": 0.148148,
+     "matrix": [
+      [
+       1,
+       1,
+       12
+      ],
+      [
+       0,
+       3,
+       7
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 4,
+     "positive_macro": 0.148148,
+     "same": 20,
+     "second": 3,
+     "unanswered": 19
+    },
+    "readKey": {
+     "consistent": 11,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 15,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       14
+      ],
+      [
+       0,
+       0,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 20,
+     "second": 1,
+     "unanswered": 24
+    },
+    "refLiteral": {
+     "consistent": 24,
+     "consistent_hit": 19,
+     "consistent_poshit": 19,
+     "correct": 19,
+     "emptyhit": 0,
+     "first": 19,
+     "forced": 19,
+     "macro": 0.703704,
+     "matrix": [
+      [
+       14,
+       0,
+       0
+      ],
+      [
+       3,
+       5,
+       2
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 19,
+     "positive_macro": 0.703704,
+     "same": 24,
+     "second": 19,
+     "unanswered": 2
+    },
+    "reference": {
+     "consistent": 6,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 6,
+     "emptyhit": 0,
+     "first": 5,
+     "forced": 21,
+     "macro": 0.189815,
+     "matrix": [
+      [
+       3,
+       0,
+       11
+      ],
+      [
+       0,
+       3,
+       7
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 6,
+     "positive_macro": 0.189815,
+     "same": 16,
+     "second": 7,
+     "unanswered": 18
+    },
+    "shuffle": {
+     "consistent": 24,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 16,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       14
+      ],
+      [
+       0,
+       0,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 24,
+     "second": 0,
+     "unanswered": 24
+    },
+    "three": {
+     "consistent": 3,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 12,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       14
+      ],
+      [
+       2,
+       0,
+       8
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 15,
+     "second": 6,
+     "unanswered": 22
+    },
+    "veil": {
+     "consistent": 6,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 1,
+     "emptyhit": 0,
+     "first": 2,
+     "forced": 15,
+     "macro": 0.055556,
+     "matrix": [
+      [
+       1,
+       1,
+       12
+      ],
+      [
+       0,
+       0,
+       10
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 24,
+     "null": 0,
+     "pos": 24,
+     "poshit": 1,
+     "positive_macro": 0.055556,
+     "same": 22,
+     "second": 1,
+     "unanswered": 22
+    }
+   },
+   "voices": 24
+  },
+  "namedshared": {
+   "families": 6,
+   "n": 35,
+   "performance": {
+    "cross": {
+     "consistent": 26,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 25,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       15
+      ],
+      [
+       0,
+       0,
+       20
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 35,
+     "second": 0,
+     "unanswered": 35
+    },
+    "empty": {
+     "consistent": 25,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 26,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       15
+      ],
+      [
+       0,
+       0,
+       20
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 35,
+     "second": 0,
+     "unanswered": 35
+    },
+    "hear": {
+     "consistent": 21,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 26,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       15
+      ],
+      [
+       0,
+       0,
+       20
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 35,
+     "second": 0,
+     "unanswered": 35
+    },
+    "joint": {
+     "consistent": 1,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 12,
+     "emptyhit": 0,
+     "first": 19,
+     "forced": 28,
+     "macro": 0.459249,
+     "matrix": [
+      [
+       8,
+       0,
+       7
+      ],
+      [
+       0,
+       4,
+       16
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 12,
+     "positive_macro": 0.459249,
+     "same": 24,
+     "second": 11,
+     "unanswered": 23
+    },
+    "jointCross": {
+     "consistent": 2,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 6,
+     "emptyhit": 0,
+     "first": 16,
+     "forced": 29,
+     "macro": 0.16163,
+     "matrix": [
+      [
+       2,
+       0,
+       13
+      ],
+      [
+       0,
+       4,
+       16
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 6,
+     "positive_macro": 0.16163,
+     "same": 21,
+     "second": 3,
+     "unanswered": 29
+    },
+    "literal": {
+     "consistent": 35,
+     "consistent_hit": 15,
+     "consistent_poshit": 15,
+     "correct": 15,
+     "emptyhit": 0,
+     "first": 15,
+     "forced": 15,
+     "macro": 0.583333,
+     "matrix": [
+      [
+       15,
+       0,
+       0
+      ],
+      [
+       20,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 15,
+     "positive_macro": 0.583333,
+     "same": 35,
+     "second": 15,
+     "unanswered": 0
+    },
+    "mixed": {
+     "consistent": 2,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 6,
+     "emptyhit": 0,
+     "first": 13,
+     "forced": 27,
+     "macro": 0.238553,
+     "matrix": [
+      [
+       3,
+       0,
+       12
+      ],
+      [
+       0,
+       3,
+       17
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 6,
+     "positive_macro": 0.238553,
+     "same": 25,
+     "second": 3,
+     "unanswered": 29
+    },
+    "mixedCross": {
+     "consistent": 3,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 4,
+     "emptyhit": 0,
+     "first": 11,
+     "forced": 28,
+     "macro": 0.143315,
+     "matrix": [
+      [
+       2,
+       0,
+       13
+      ],
+      [
+       0,
+       2,
+       18
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 4,
+     "positive_macro": 0.143315,
+     "same": 23,
+     "second": 1,
+     "unanswered": 31
+    },
+    "plain": {
+     "consistent": 10,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 2,
+     "emptyhit": 0,
+     "first": 10,
+     "forced": 31,
+     "macro": 0.053571,
+     "matrix": [
+      [
+       1,
+       0,
+       14
+      ],
+      [
+       0,
+       1,
+       19
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 2,
+     "positive_macro": 0.053571,
+     "same": 23,
+     "second": 3,
+     "unanswered": 33
+    },
+    "readKey": {
+     "consistent": 22,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 22,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       15
+      ],
+      [
+       0,
+       0,
+       20
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 35,
+     "second": 0,
+     "unanswered": 35
+    },
+    "refLiteral": {
+     "consistent": 35,
+     "consistent_hit": 15,
+     "consistent_poshit": 15,
+     "correct": 15,
+     "emptyhit": 0,
+     "first": 15,
+     "forced": 15,
+     "macro": 0.583333,
+     "matrix": [
+      [
+       15,
+       0,
+       0
+      ],
+      [
+       19,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 15,
+     "positive_macro": 0.583333,
+     "same": 35,
+     "second": 15,
+     "unanswered": 1
+    },
+    "reference": {
+     "consistent": 9,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 3,
+     "emptyhit": 0,
+     "first": 10,
+     "forced": 31,
+     "macro": 0.220238,
+     "matrix": [
+      [
+       2,
+       0,
+       13
+      ],
+      [
+       0,
+       1,
+       19
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 3,
+     "positive_macro": 0.220238,
+     "same": 25,
+     "second": 3,
+     "unanswered": 32
+    },
+    "shuffle": {
+     "consistent": 26,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 19,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       15
+      ],
+      [
+       0,
+       0,
+       20
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 35,
+     "second": 0,
+     "unanswered": 35
+    },
+    "three": {
+     "consistent": 20,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 23,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       15
+      ],
+      [
+       0,
+       0,
+       20
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 34,
+     "second": 1,
+     "unanswered": 35
+    },
+    "veil": {
+     "consistent": 6,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 3,
+     "emptyhit": 0,
+     "first": 5,
+     "forced": 30,
+     "macro": 0.101648,
+     "matrix": [
+      [
+       2,
+       0,
+       13
+      ],
+      [
+       0,
+       1,
+       19
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 35,
+     "null": 0,
+     "pos": 35,
+     "poshit": 3,
+     "positive_macro": 0.101648,
+     "same": 30,
+     "second": 3,
+     "unanswered": 32
+    }
+   },
+   "voices": 34
+  },
+  "shared": {
+   "families": 6,
+   "n": 51,
+   "performance": {
+    "cross": {
+     "consistent": 35,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 37,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       24
+      ],
+      [
+       0,
+       0,
+       27
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 51,
+     "second": 0,
+     "unanswered": 51
+    },
+    "empty": {
+     "consistent": 34,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 36,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       24
+      ],
+      [
+       0,
+       0,
+       27
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 51,
+     "second": 0,
+     "unanswered": 51
+    },
+    "hear": {
+     "consistent": 28,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 36,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       24
+      ],
+      [
+       0,
+       0,
+       27
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 51,
+     "second": 0,
+     "unanswered": 51
+    },
+    "joint": {
+     "consistent": 3,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 12,
+     "emptyhit": 0,
+     "first": 23,
+     "forced": 43,
+     "macro": 0.281944,
+     "matrix": [
+      [
+       8,
+       0,
+       16
+      ],
+      [
+       0,
+       4,
+       23
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 12,
+     "positive_macro": 0.281944,
+     "same": 36,
+     "second": 11,
+     "unanswered": 39
+    },
+    "jointCross": {
+     "consistent": 6,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 7,
+     "emptyhit": 0,
+     "first": 21,
+     "forced": 44,
+     "macro": 0.170833,
+     "matrix": [
+      [
+       2,
+       0,
+       22
+      ],
+      [
+       0,
+       5,
+       22
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 7,
+     "positive_macro": 0.170833,
+     "same": 32,
+     "second": 3,
+     "unanswered": 44
+    },
+    "literal": {
+     "consistent": 51,
+     "consistent_hit": 15,
+     "consistent_poshit": 15,
+     "correct": 15,
+     "emptyhit": 0,
+     "first": 15,
+     "forced": 15,
+     "macro": 0.390278,
+     "matrix": [
+      [
+       15,
+       0,
+       9
+      ],
+      [
+       20,
+       0,
+       7
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 15,
+     "positive_macro": 0.390278,
+     "same": 51,
+     "second": 15,
+     "unanswered": 16
+    },
+    "mixed": {
+     "consistent": 4,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 8,
+     "emptyhit": 0,
+     "first": 19,
+     "forced": 42,
+     "macro": 0.188889,
+     "matrix": [
+      [
+       5,
+       0,
+       19
+      ],
+      [
+       0,
+       3,
+       24
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 8,
+     "positive_macro": 0.188889,
+     "same": 37,
+     "second": 5,
+     "unanswered": 43
+    },
+    "mixedCross": {
+     "consistent": 6,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 5,
+     "emptyhit": 0,
+     "first": 16,
+     "forced": 43,
+     "macro": 0.220833,
+     "matrix": [
+      [
+       2,
+       0,
+       22
+      ],
+      [
+       0,
+       3,
+       24
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 5,
+     "positive_macro": 0.220833,
+     "same": 34,
+     "second": 1,
+     "unanswered": 46
+    },
+    "plain": {
+     "consistent": 16,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 2,
+     "emptyhit": 0,
+     "first": 13,
+     "forced": 46,
+     "macro": 0.048611,
+     "matrix": [
+      [
+       1,
+       0,
+       23
+      ],
+      [
+       0,
+       1,
+       26
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 2,
+     "positive_macro": 0.048611,
+     "same": 36,
+     "second": 3,
+     "unanswered": 49
+    },
+    "readKey": {
+     "consistent": 31,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 32,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       24
+      ],
+      [
+       0,
+       0,
+       27
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 51,
+     "second": 0,
+     "unanswered": 51
+    },
+    "refLiteral": {
+     "consistent": 51,
+     "consistent_hit": 24,
+     "consistent_poshit": 24,
+     "correct": 24,
+     "emptyhit": 0,
+     "first": 24,
+     "forced": 24,
+     "macro": 0.5,
+     "matrix": [
+      [
+       24,
+       0,
+       0
+      ],
+      [
+       23,
+       0,
+       4
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 24,
+     "positive_macro": 0.5,
+     "same": 51,
+     "second": 24,
+     "unanswered": 4
+    },
+    "reference": {
+     "consistent": 12,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 3,
+     "emptyhit": 0,
+     "first": 13,
+     "forced": 46,
+     "macro": 0.131944,
+     "matrix": [
+      [
+       2,
+       0,
+       22
+      ],
+      [
+       0,
+       1,
+       26
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 3,
+     "positive_macro": 0.131944,
+     "same": 37,
+     "second": 3,
+     "unanswered": 48
+    },
+    "shuffle": {
+     "consistent": 36,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 31,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       24
+      ],
+      [
+       0,
+       0,
+       27
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 51,
+     "second": 0,
+     "unanswered": 51
+    },
+    "three": {
+     "consistent": 27,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 0,
+     "emptyhit": 0,
+     "first": 0,
+     "forced": 34,
+     "macro": 0.0,
+     "matrix": [
+      [
+       0,
+       0,
+       24
+      ],
+      [
+       0,
+       0,
+       27
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 0,
+     "positive_macro": 0.0,
+     "same": 48,
+     "second": 3,
+     "unanswered": 51
+    },
+    "veil": {
+     "consistent": 10,
+     "consistent_hit": 0,
+     "consistent_poshit": 0,
+     "correct": 3,
+     "emptyhit": 0,
+     "first": 8,
+     "forced": 44,
+     "macro": 0.095833,
+     "matrix": [
+      [
+       2,
+       0,
+       22
+      ],
+      [
+       0,
+       1,
+       26
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ],
+     "n": 51,
+     "null": 0,
+     "pos": 51,
+     "poshit": 3,
+     "positive_macro": 0.095833,
+     "same": 43,
+     "second": 3,
+     "unanswered": 48
+    }
+   },
+   "voices": 50
+  }
+ }
+}

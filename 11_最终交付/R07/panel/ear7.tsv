@@ -1,0 +1,25 @@
+clip	match	word_rough	sentence_rough
+H01	near	ho-do-ke	开头 ho-do-ko，三节很像，末节元音稍变
+H02	uncertain	ho-do	开头和 xiuxi wo-dang 附近没把握，未稳听到该串
+H03	part	sha-ni	短句 da-o-ni-le，只近末节 ni
+H04	uncertain	tau-fa	开头像 xi-hua，后面未稳辨出该串
+H05	far	ti-nia	开头时间像 kin-ni，往后说开始和小目标
+H06	far	da	短句 no-hai-fei-ya，没听出清楚的 da
+H07	part	mao-dou	开头停顿后像 se-dau，有第二节相似
+H08	uncertain	ba	整句极轻，靠后一个 ba 音没把握
+H09	far	mao-dou	开头是 o-a-zi，没听到这两个音节连续出现
+H10	far	ao-sao	句尾像 yong-yi-tu，读音不贴近，可能意义另有关系
+H11	near	da	开头后有 da-ning 一类音，单音容易碰撞
+H12	near	ming-zi	末尾 ming-zi-o 很清楚
+H13	near	sui-guo	后段 sui-gu 一串很像
+H14	part	ngai-mi 与 ngai-dou	中部 ngai-xia 后另有 dao 一类音，组合不同
+H15	part	ki-ni	后段像 qu-ni，首节有别，疑似另一个时间
+H16	near	ba	末尾 ba-ba，听到重复两遍
+H17	far	ki-ning	中后有 yo-ki 和结尾 ning，未听到紧邻
+H18	part	ki-ning	后段像 ji-nien，出现两次，收尾不完全同
+H19	part	ki-ni	中后段 ki-mi-hu-bao 及 ji-ning 相近但不确切
+H20	far	ni-dau	开头 ki-ni tai-ya，没听到对应连读
+H21	part	xu-lai	开头 ju-liang 韵不同，短句很快
+H22	far	xi-wang-ja	句首 xu-de 一类音，没辨出三个音节
+H23	near	bang-yu-gu	末尾 bang-yu-gu 很贴近
+H24	uncertain	鼻音近 ng	后段有 uh 和 mu-qin，单个鼻音无法定位

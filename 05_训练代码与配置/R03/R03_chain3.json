@@ -1,0 +1,160 @@
+{
+  "header": {
+    "team": [
+      "核对数字 · 不同顺序与单位、重复和静音",
+      "反证释义定位 · 只在训练内部，整段错配对照",
+      "独立审查 · 复核匹配计数与反例",
+      "本机听辨 · 127.0.0.1:6016/listen"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段结果。另测 24 组组合中的双次近似命中，V5.1 为 6、加保护为 12、R02 为 14、原始千问为 2。人工拼接只作开发诊断。"
+  },
+  "stages": [
+    {
+      "job": "R03_N01",
+      "run": "R03_N1",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 两段数字前后互换，加入真重复和静音反证",
+      "count": "20 对共 40 段开发原声，6 版各 160 次",
+      "issue": "没有改口入选，数字匹配不能代表自然改口",
+      "next": "核对数字提取、顺序、单位与额外识别",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_number.py",
+        "--out",
+        "runs/R03_N1",
+        "--models",
+        "v51",
+        "base",
+        "r02",
+        "E0@1280",
+        "E1@1280",
+        "F0@1280"
+      ],
+      "scripts": [
+        "r3_number.py",
+        "r3_after.py",
+        "r3_candidates.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_E0train",
+        "R03_E1train",
+        "R03_F0train"
+      ],
+      "require": [
+        "runs/R03_N1/summary.json"
+      ],
+      "progress": "runs/R03_N1/progress.json"
+    },
+    {
+      "job": "R03_O02",
+      "run": "R03_O02",
+      "stage": 3,
+      "status": "评估",
+      "task": "R03 · 声学定位与词序反证",
+      "count": "训练内部至多 48 稿，四名已知说话人的材料池",
+      "issue": "检查第三供体、同能量随机和整条错配录音",
+      "next": "区分声音真正支持某位置与按字数猜位置",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_order_probe.py",
+        "--work",
+        "runs/R03_O02",
+        "--batch",
+        "24",
+        "--scripts",
+        "48"
+      ],
+      "scripts": [
+        "r3_order_probe.py",
+        "r3_order_count.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_O01"
+      ],
+      "require": [
+        "runs/R03_O02/support.json"
+      ],
+      "progress": "runs/R03_O02/progress.json"
+    }
+  ],
+  "wait": [
+    "R03_Q02",
+    "R03_E0train",
+    "R03_E1train",
+    "R03_F0train",
+    "R03_O01"
+  ],
+  "hashes": {
+    "r3_number.py": "fba57d0aaa097eb1328bc70bd505430ac8cc67a139128279d122b4a4c6a0e2a0",
+    "r3_after.py": "3e243639220d0d6de29b6292b662536e669a87a201a60e0bbc4c0446b46cee79",
+    "r3_candidates.py": "a81bd92f84a38f9c9f9c63a6d0f59b16c3ac073018cded77e4fae7a7ae6a312a",
+    "r3_split.py": "14e07a5acd67c3cc85002c8ded2de7da514f8720a89796146f52bfcc13672e7f",
+    "r3_uncertainty.py": "71b9a5d16a18c4d6b39093cd34cd62c46565e6b6662ead5952505f8ae38f1039",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_order_probe.py": "da69116d29c28ce50da714b93bb7757b6951855be88eb5386113226f8549a946",
+    "r3_order_count.py": "80aada8999697886c52d12d5b45d29aa8643c154c653257cb2e80d3317c127df",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

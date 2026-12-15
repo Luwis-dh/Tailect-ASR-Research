@@ -1,0 +1,38 @@
+{
+ "dev": {
+  "n": 211,
+  "words": 59,
+  "top1": 80,
+  "top5": 134,
+  "med": 3.0,
+  "retrieve3": 32,
+  "MAP": 0.3151
+ },
+ "lock": {
+  "n": 256,
+  "words": 60,
+  "top1": 106,
+  "top5": 175,
+  "med": 2.0,
+  "retrieve3": 30,
+  "MAP": 0.36819
+ },
+ "transfer": {
+  "n": 137,
+  "words": 38,
+  "top1": 55,
+  "top5": 92,
+  "med": 2.0,
+  "retrieve3": 23,
+  "MAP": 0.44297
+ },
+ "general": {
+  "n": 65,
+  "words": 26,
+  "top1": 30,
+  "top5": 46,
+  "med": 2.0,
+  "retrieve3": 13,
+  "MAP": 0.38821
+ }
+}

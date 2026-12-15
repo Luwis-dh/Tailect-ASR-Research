@@ -1,0 +1,15 @@
+{
+  "name": "sandwich",
+  "part": "dev",
+  "loaded": 8.070308666676283,
+  "fused": 3.5762986801564693,
+  "counts": {
+    "ok": 585
+  },
+  "elapsed": 34.628772743046284,
+  "n": 585,
+  "peak": 5336,
+  "sha256": "dfd47ee37222353064a14a1fd8e8c38896fa15d7b8ad93634c3950064beba2da",
+  "source_sha256": "c76549fae5875b906ba3e799d7f82691cd77942484f6df0d21dc8ef1361340f6",
+  "input_sha256": "5ee525bc1e23b87e2fdc4cd2553ad2059957d33a2f280fe53275ea4c511f6641"
+}

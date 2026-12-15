@@ -1,0 +1,110 @@
+"""Render aggregate results into the local landing page only. No audio path or prediction fields."""
+from pathlib import Path as P
+from html import escape as h
+import datetime,json,os,re,sys
+HERE=P(__file__).resolve().parent
+lab=HERE.parents[1]/'06_实验记录'/'R03'
+def read(name):return json.loads((lab/name).read_bytes())
+rows=[]
+def push(title,cols,t,note):
+ def tr(tag,r):
+  return '<tr>'+''.join('<'+tag+'>'+h(str(v))+'</'+tag+'>' for v in r)+'</tr>'
+ rows.append('<article><h2>'+h(title)+'</h2><table><thead>'+tr('th',cols)+'</thead><tbody>'+''.join(tr('td',v)for v in t)+'</tbody></table><small>'+h(note)+'</small></article>')
+def main():
+ names={'v51':'V5.1','base':'原始千问','release':'R02','r02':'R02','vguard':'V5.1 加保护'}
+ d=read('R01_retention.json')
+ actual=lab/'R02_retention.json'
+ if actual.exists():d=read(actual.name)
+ t=[]
+ for model in ['v51','vguard','release','base']+sorted(k for k in d['models'] if k not in names):
+  assert model in names or re.fullmatch('R03_[A-Za-z0-9_]{1,16}',model)
+  q=d['models'][model];metrics=q['metrics']
+  v=[names.get(model,model.replace('R03_',''))]
+  for key in ('solo_support','end_to_end.mid','end_to_end.pause','end_to_end.twice','end_to_end.edge'):
+   metric=metrics['ref.'+key]
+   assert metric['n']==24
+   v.append(int(metric['sum']))
+  t.append(v)
+ dev=[];details=[]
+ for tag in ('E0','E1','F0','E2','E3','E4','F1','EP0','EP1','EP2','E5','E6'):
+  path=lab/(tag+'_dev.json')
+  if not path.exists():continue
+  q=read(path.name)['models']
+  if not dev:
+   dev.extend((names[k],q[k]['overall'])for k in ('v51','r02','base'))
+  dev.append((tag,q['new']['overall']))
+  if not details:
+   details.extend((names[k],q[k]['subsets'])for k in ('v51','r02','base'))
+  details.append((tag,q['new']['subsets']))
+ for fname,labels in [('Controls_dev.json',{'new':'V5.1 同流程','bcontrol':'原始千问同流程'}),('RServe_dev.json',{'new':'F0 新流程'})]:
+  if (lab/fname).is_file():
+   q=read(fname)['models']
+   for k,desc in labels.items():
+    if k not in q:continue
+    dev.append((desc,q[k]['overall']))
+    details.append((desc,q[k]['subsets']))
+ if dev:
+  metrics=[]
+  for tag,z in dev:
+   c=z['counts'];assert c['n']==487
+   metrics.append([tag]+[int(c[k]) for k in ('errors','delete','insert','drop6','neg_miss','neg_extra','number_miss','number_extra','failed')])
+  push('完整开发录音 · 487 条',['系统','总字差','删除字','插入字','连删 ≥6','漏否定','多否定','漏数字','多数字','异常'],metrics,'均为自动对稿计数，越低越好。连删按录音计，否定和数字按出现次数计。原稿与实际说法可能不同。')
+  labels={'magic':'组织朗读','luyin':'录音稿','audio/110_audio':'通话','yubao_sentence':'语保句','scene':'情景','douyin':'短视频','ttrjs':'节目'}
+  fields=[('source/'+k,label)for k,label in labels.items()if 'source/'+k in details[0][1]]
+  tbl=[]
+  for tag,v in details:
+   vals=[]
+   for k,_ in fields:
+    c=v[k]['counts']
+    assert c['n']==details[0][1][k]['counts']['n']
+    vals.append('%.1f / %d'%(100*c['errors']/max(c['chars'],1),c['delete']))
+   tbl.append([tag]+vals)
+  push('各来源表现 · 字差率 % / 删除字数',['系统']+[v+' '+str(details[0][1][k]['counts']['n'])+' 条'for k,v in fields],tbl,'分来源核对原稿。录音稿有部分参考疑似被截短，译出真实下半句可能增加字差。语保句和情景仅表示数据来源。')
+ push('同一段声音放在不同位置 · 每项 24 组',['系统','单独说','句中','长停顿','至少两遍','边界试验'],t,'数值越大，保住参考线索的组数越多。用完整开发录音拼接，按近似文字匹配，无法据此判断自然对话译对率。边界试验有 9 组实际跨过切点。')
+ x=read('X01_search.json')
+ pts=[]
+ for k,name in [('baseline','R02 原输出'),('beam1','束搜索第一条'),('selected','按声学和文本重排'),('oracle','事后按稿挑选')]:
+  c=x['models'][k]['counts']
+  pts.append([name]+[int(c[s]) for s in ('errors','delete','insert','drop6')])
+ push('多候选搜索 · 48 段开发音频',['方法','总字差','删除字','插入字','连删 ≥6'],pts,'重排累计用时为原输出的 %.2f 倍。事后按稿挑选只展示候选里还有多少改进空间，无法在实际使用时得到。'%x['total_over_baseline'])
+ if (lab/'N01_numbers.json').exists():
+  num=read('N01_numbers.json')
+  w=[]
+  for key in ('v51','base','r02','R03_E0_1280','R03_E1_1280','R03_F0_1280'):
+   z=num['models'][key];v=z['all']['pairs']
+   assert z['all']['n']==20 and sum(z['status'].values())==160
+   w.append([names.get(key,key.replace('R03_','').replace('_1280',''))]+[int(v[t+'_both_ok_exact']) for t in ('solo','order','repeat','silence')]+[int(v['order_both_ok_units_exact']),int(z['status'].get('cap',0))])
+  push('数字与先后关系 · 20 对',['系统','分开说','交换顺序','真实重复','中间留白','顺序和单位','触顶次数'],w,'每对都换两个方向，两个方向的数值和次序全部匹配才算一对。最后一列是每版 160 次批量请求里碰到生成上限的次数。使用完整开发音频拼接，未覆盖自然改口。推理配置也有差异。')
+ if (lab/'N02_spikes.json').exists():
+  num=read('N02_spikes.json')
+  v=[]
+  for tag,z in num['models'].items():
+   assert re.fullmatch('[a-zA-Z0-9_@]+',tag)
+   a=z['attempts']
+   v.append([names.get(tag,tag),len(a),round(max(x['elapsed'] for x in a),2),sum(x['elapsed']>=2 for x in a),sum(x['first']['status']!='ok' for x in a)])
+  push('特定重复组合 · 单请求复测',['系统','请求次数','最慢（秒）','≥2 秒','异常返回'],v,'专门重跑出现过上限的两组和各自对照，含重复调用。统计常驻首轮实际耗时。不能用来估计自然录音中慢例的比例。')
+ if (lab/'N03_spikes.json').exists():
+  v=[]
+  for tag,z in read('N03_spikes.json')['models'].items():
+   assert re.fullmatch('[a-zA-Z0-9_@]+',tag)
+   for how,m in [('旧',num['models'][tag]),('新',z)]:
+    a=[x for x in m['attempts'] if x['key']=='n015_aba']
+    assert len(a)==3
+    v.append([tag.split('@')[0]+' · '+how,' / '.join('%.2f'%x['elapsed'] for x in a),sum(x['first']['exact'] for x in a),sum(x['first']['all_units_and_values_exact'] for x in a)])
+  push('一次复读故障 · 相同录音重复测三次',['版本','每次耗时（秒）','四个数顺序正确','连单位也正确'],v,'13.86 秒开发组合。新流程提前发现复读后，沿静音分段重新听完，计时已含复听。三次测量都来自同一个例子。')
+ tbl=[]
+ for name in ('r02','E2','E3','EC0','EC1'):
+  if not (lab/('St_'+name+'.json')).is_file():continue
+  src=read('St_'+name+'.json')
+  def z(k,m='changed'):return int(src['paired'][k]['all'][m])
+  assert int(src['paired']['shift_to_p235']['all']['n'])==447
+  tbl.append([names.get(name,name),z('whole_to_repeat'),z('whole_to_repack'),z('shift_to_p235'),z('shift_to_p235','d4plus'),z('shift_to_p235','critical_changed'),z('shift_to_p235','better'),z('shift_to_p235','worse')])
+ if tbl:
+  push('同一句话挪动 5 毫秒 · 447 条',['版本','原样重跑变动','重新组批变动','挪动后变动','差至少四字','关键线索变','对稿更好','对稿更差'],tbl,'前留白从 230 到 235 毫秒，同时后留白从 110 到 105 毫秒，原声完整、时长相同。关键线索包括否定、数字、改口和约数等自动判断。文字变动不一定改变原意。')
+ stamp=datetime.datetime.now().strftime('%m-%d %H:%M')
+ title='查看本轮实测对比　·　'+('开发录音、' if dev else '')+'位置与重复、数字、搜索　'+stamp
+ text=(HERE/'shell.html').read_text(encoding='utf8').replace('{{body}}',''.join(rows)).replace('{{title}}',h(title))
+ f=HERE/'index.html';tmp=f.with_suffix('.part')
+ tmp.write_text(text,encoding='utf8');os.replace(tmp,f)
+ print('[PUBLISHED]',stamp,len(rows))
+if __name__=='__main__':main()

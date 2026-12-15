@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>备选词真的更对吗？ · 天台话 R08</title>
+<style>
+:root{--ink:#132f37;--paper:#f6f4ec;--green:#086c61;--warn:#b14220;--faint:#485f62;--line:#c5d1ca;font:16px/1.65 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}main{max-width:1080px;margin:auto;padding:32px clamp(16px,5vw,54px)}header{display:flex;justify-content:space-between;font-weight:700;font-size:.82rem;letter-spacing:1px;border-bottom:2px solid;padding-bottom:9px}
+h1{font-size:clamp(1.75rem,5vw,3.1rem);margin:22px 0 6px;line-height:1.3;letter-spacing:-.04em}
+h2{font-size:1.05rem;margin:0}p{margin:0}#intro{max-width:48em;color:var(--faint);margin-bottom:20px}
+form{display:flex;gap:16px 40px;align-items:end;flex-wrap:wrap;margin:18px 0 10px}
+fieldset{margin:0;padding:0;border:none}legend,label[for=rule]{display:block;font-size:.83rem;font-weight:700;padding:0 0 6px}
+.pick{display:flex;border:1px solid var(--ink);border-radius:8px;overflow:hidden}
+.pick label{padding:8px 16px;cursor:pointer;position:relative}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.pick input:checked+label{background:var(--ink);color:white}
+.pick:focus-within,select:focus-visible{outline:3px solid #c36b18;outline-offset:4px}
+select{font:inherit;color:inherit;display:block;min-height:44px;max-width:100%;background:white;border:1px solid var(--ink);border-radius:7px;padding:5px 32px 5px 12px}
+.rulebox{flex:1;min-width:min(100%,305px)}.rulebox select{width:100%}
+#why{font-size:.9rem;padding:8px 0 20px;min-height:3em}
+.pair{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+article{padding:clamp(14px,2.6vw,24px);background:white;border:1px solid var(--line);border-radius:12px}
+.source{display:flex;gap:5px 14px;flex-wrap:wrap;align-items:baseline;justify-content:space-between}
+.source p{font-size:.83rem;color:var(--faint)}.total{font-size:.98rem;margin:7px 0 11px}
+.plot{display:flex;gap:3px;min-height:18px}.track{display:flex;overflow:hidden;border-radius:4px;background:#dde9e5}.track.bad{background:#fae4d7}
+.fill{height:18px;background:var(--green)}.bad .fill{background:repeating-linear-gradient(135deg,#bd4e2b 0,#bd4e2b 6px,#dc7046 6px,#dc7046 10px)}
+.legend{display:flex;gap:6px 15px;justify-content:space-between;font-size:.8rem;color:var(--faint);padding:7px 0 14px;flex-wrap:wrap}
+.green{color:var(--green)}.red{color:var(--warn)}.outcomerow{display:flex;align-items:baseline;justify-content:space-between;gap:9px;font-size:.94rem;border-top:1px solid #dfebe5;padding:9px 0}
+.num{font-size:1.5rem;line-height:1;font-weight:750;font-variant-numeric:tabular-nums}
+.hyp{font-size:.83rem;color:var(--faint);padding:4px 0 9px}
+.net{background:#eff4f1;border-radius:8px;padding:11px 13px;font-weight:bold;line-height:1.5}
+.caption{margin:8px 0 20px;color:var(--faint);font-size:.8rem}
+.reading{padding:15px 0;border-top:2px solid var(--ink);font-size:.97rem}
+.reading p{margin-top:6px}details{border-top:1px solid var(--line);padding:9px 0}summary{cursor:pointer;font-weight:700}
+details p{padding:.55em 0;font-size:.9rem;color:var(--faint)}
+footer{margin-top:12px;font-size:.76rem;color:var(--faint);overflow-wrap:anywhere}
+@media(max-width:715px){.pair{grid-template-columns:1fr}form{gap:12px}main{padding-top:16px}.legend{gap:2px}.rulebox{flex-basis:100%}.source p{font-size:.78rem}select{font-size:.88rem}header{font-size:.74rem}}
+@media print{body{background:white}main{padding:0}article{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<header><span>天台话 · R08</span><span>旧题复核 · 离线对照</span></header>
+<h1>备选词真的更对吗？</h1>
+<p id="intro">录音里出现一个高分提示，词库里又有等长、只差一个字的词。选择一种提醒规则，看看回听要花多少工夫。如果把每次被标疑的提示都换成备选，又会改对多少、改错多少？</p>
+<form>
+<fieldset><legend>声音提示参考线</legend><div class="pick">
+<input type="radio" id="high" value="full1" name="level" checked><label for="high">较严格</label>
+<input type="radio" id="low" value="full10" name="level"><label for="low">较宽松</label>
+</div></fieldset>
+<div class="rulebox"><label for="rule">什么时候建议再听一遍</label>
+<select id="rule">
+<option value="exists">只要有等长、只差一字的词</option>
+<option value="time">两词最高声峰相差约 0.15 秒以内</option>
+<option value="text">原稿写着备选词，没写提示词</option>
+<option value="both">原稿支持备选，两个峰也接近</option>
+<option value="thin">另一检音模型更支持备选词</option>
+</select></div>
+</form>
+<p id="why"></p>
+<section aria-live="polite">
+<div class="pair"><article id="proxy"></article><article id="cold"></article></div>
+<p class="caption">每条长带表示该组的全部提示。左段是字面正确，右段是字面有误。深色为当前规则要求回听的部分，浅色不动。条数直接可查，条带按比例绘制。</p>
+<div class="reading"><h2>怎么看这个对照</h2><p id="finding"></p></div>
+</section>
+<details><summary>为什么两边差别这么大？</summary>
+<p>112 词组来自 615 条旧开发录音，20 个登记词有这种备选，共 19 对。大多从句子里截出示范。74 词组来自 250 条既往录音，由 64 个原有词和 10 个新增词组成。28 词有备选，共 30 对。有些词库项的录音在这批题里很少出现。录音、示范和说话人都不同，两边不能直接排优劣。</p>
+<p>“正确”这里只查文字里是否出现这个字串。比如“不认识”里也有“认识”，不能算两层含义都听懂。这些统计不评价整句，也没有用它们修改服务结果。</p></details>
+<details><summary>这些数字怎样算？</summary>
+<p>各自的词库都先在 120 条训练背景录音上逐句取全库声音最高分，较严格和较宽松的参考线分别取其中第 2 高和第 13 高。严格超过线的每个词记一次提示，同一句可以有多项。备选只需满足当前条件，自己可以没过线。有多个备选就取其中 gridB 分数最高者，本组没有并列。</p>
+<p>提醒只代表请人再听。为了看清风险，另假设每条被标疑的都改成备选。原来就对、换后错的叫带错，原来错、换后对的叫纠正。即便两项最后一样，也仍按提示逐项统计。真实回听会作何选择，这份对照没有测量。</p></details>
+<footer>R08 · 近音反证实验　原始汇总 review8.json　SHA-256 前 16 位 3f99c8c71c249d8e</footer>
+<noscript>请在本机查看同目录的《加个备选行吗.md》，有两组完整结果。</noscript>
+</main>
+<script>
+"use strict";
+const data={"cold":{"full1":{"both":{"already_both":0,"events":28,"flagged":0,"flagged_error":0,"flagged_hit":0,"initial_error":16,"initial_hit":12,"kept_error":16,"kept_hit":12,"tie":0,"would_spoil":0,"wrong_alternative_hit":0},"exists":{"already_both":0,"events":28,"flagged":2,"flagged_error":2,"flagged_hit":0,"initial_error":16,"initial_hit":12,"kept_error":14,"kept_hit":12,"tie":0,"would_spoil":0,"wrong_alternative_hit":0},"text":{"already_both":0,"events":28,"flagged":0,"flagged_error":0,"flagged_hit":0,"initial_error":16,"initial_hit":12,"kept_error":16,"kept_hit":12,"tie":0,"would_spoil":0,"wrong_alternative_hit":0},"thin":{"already_both":0,"events":28,"flagged":1,"flagged_error":1,"flagged_hit":0,"initial_error":16,"initial_hit":12,"kept_error":15,"kept_hit":12,"tie":0,"would_spoil":0,"wrong_alternative_hit":0},"time":{"already_both":0,"events":28,"flagged":2,"flagged_error":2,"flagged_hit":0,"initial_error":16,"initial_hit":12,"kept_error":14,"kept_hit":12,"tie":0,"would_spoil":0,"wrong_alternative_hit":0}},"full10":{"both":{"already_both":0,"events":82,"flagged":0,"flagged_error":0,"flagged_hit":0,"initial_error":57,"initial_hit":25,"kept_error":57,"kept_hit":25,"tie":0,"would_spoil":0,"wrong_alternative_hit":0},"exists":{"already_both":0,"events":82,"flagged":18,"flagged_error":18,"flagged_hit":0,"initial_error":57,"initial_hit":25,"kept_error":39,"kept_hit":25,"tie":0,"would_spoil":0,"wrong_alternative_hit":0},"text":{"already_both":0,"events":82,"flagged":0,"flagged_error":0,"flagged_hit":0,"initial_error":57,"initial_hit":25,"kept_error":57,"kept_hit":25,"tie":0,"would_spoil":0,"wrong_alternative_hit":0},"thin":{"already_both":0,"events":82,"flagged":4,"flagged_error":4,"flagged_hit":0,"initial_error":57,"initial_hit":25,"kept_error":53,"kept_hit":25,"tie":0,"would_spoil":0,"wrong_alternative_hit":0},"time":{"already_both":0,"events":82,"flagged":10,"flagged_error":10,"flagged_hit":0,"initial_error":57,"initial_hit":25,"kept_error":47,"kept_hit":25,"tie":0,"would_spoil":0,"wrong_alternative_hit":0}}},"proxy":{"full1":{"both":{"already_both":0,"events":100,"flagged":6,"flagged_error":6,"flagged_hit":0,"initial_error":20,"initial_hit":80,"kept_error":14,"kept_hit":80,"tie":0,"would_spoil":0,"wrong_alternative_hit":6},"exists":{"already_both":0,"events":100,"flagged":41,"flagged_error":11,"flagged_hit":30,"initial_error":20,"initial_hit":80,"kept_error":9,"kept_hit":50,"tie":0,"would_spoil":30,"wrong_alternative_hit":9},"text":{"already_both":0,"events":100,"flagged":8,"flagged_error":8,"flagged_hit":0,"initial_error":20,"initial_hit":80,"kept_error":12,"kept_hit":80,"tie":0,"would_spoil":0,"wrong_alternative_hit":8},"thin":{"already_both":0,"events":100,"flagged":4,"flagged_error":2,"flagged_hit":2,"initial_error":20,"initial_hit":80,"kept_error":18,"kept_hit":78,"tie":0,"would_spoil":2,"wrong_alternative_hit":2},"time":{"already_both":0,"events":100,"flagged":37,"flagged_error":9,"flagged_hit":28,"initial_error":20,"initial_hit":80,"kept_error":11,"kept_hit":52,"tie":0,"would_spoil":28,"wrong_alternative_hit":7}},"full10":{"both":{"already_both":0,"events":174,"flagged":13,"flagged_error":13,"flagged_hit":0,"initial_error":73,"initial_hit":101,"kept_error":60,"kept_hit":101,"tie":0,"would_spoil":0,"wrong_alternative_hit":13},"exists":{"already_both":0,"events":174,"flagged":76,"flagged_error":35,"flagged_hit":41,"initial_error":73,"initial_hit":101,"kept_error":38,"kept_hit":60,"tie":0,"would_spoil":41,"wrong_alternative_hit":17},"text":{"already_both":0,"events":174,"flagged":16,"flagged_error":15,"flagged_hit":1,"initial_error":73,"initial_hit":101,"kept_error":58,"kept_hit":100,"tie":0,"would_spoil":1,"wrong_alternative_hit":15},"thin":{"already_both":0,"events":174,"flagged":10,"flagged_error":7,"flagged_hit":3,"initial_error":73,"initial_hit":101,"kept_error":66,"kept_hit":98,"tie":0,"would_spoil":3,"wrong_alternative_hit":7},"time":{"already_both":0,"events":174,"flagged":63,"flagged_error":27,"flagged_hit":36,"initial_error":73,"initial_hit":101,"kept_error":46,"kept_hit":65,"tie":0,"would_spoil":36,"wrong_alternative_hit":15}}}};
+const el=id=>document.getElementById(id);
+const words={
+exists:["词库里有符合字面条件的备选，就标记原提示。","靠字形就标疑，在 112 词组里会牵连很多本来正确的提示。另一组中，即使确有错报，也经常找不到正确的备选。"],
+time:["两词在整段录音里各有一个最高分位置，要求两者最多相差两帧。","两个峰挨得近，可能在抢同一声，也可能只听到了共同部分。只看时间，仍会标中不少正确提示。"],
+text:["V5.1 原稿里有备选词、没有高分提示词，才请人回听。","这一组里，原稿确实可以拦下一些错提示。备选原本就写在稿上，不能把它计成新学会的词。在 74 词组，原稿条件一次也没有触发。"],
+both:["同一个备选既要写在 V5.1 原稿中，原提示词不在稿中，又要和提示词的声峰接近。","多加位置条件，连一些本来有机会发现的错误也会被排除。右侧一次都没触发，没产生纠错机会。"],
+thin:["另一套声音检索模型 soundThin 对备选的分数高于提示词时，再听一次。","两个检音模型意见不一，可以提供回听线索。第二个模型更喜欢的词也可能是错的。"]};
+function panel(key,gate,rule){
+ const row=data[key][gate][rule];
+ const heading=key==="proxy"?"112 词开发组":"74 词历史组";
+ const denom=key==="proxy"?"615 条录音":"250 条录音";
+ const n=row.events,hit=row.initial_hit,bad=row.initial_error;
+ const a=row.flagged_hit,b=row.flagged_error,y=row.wrong_alternative_hit,x=row.would_spoil;
+ const diff=y-x;
+ const summary=diff===0?"正确数量不变":diff>0?"正确增加 "+diff+" 条":"正确减少 "+(-diff)+" 条";
+ function bar(m,t,cls){
+  return '<div class="track '+cls+'" style="flex:'+m+'"><div class="fill" style="width:'+(100*t/m)+'%"></div></div>';
+ }
+ function line(label,count,color){
+  return '<p class="outcomerow"><span>'+label+'</span><span class="num '+color+'">'+count+'</span></p>';
+ }
+ el(key).innerHTML='<div class="source"><h2>'+heading+'</h2><p>'+denom+'</p></div>'+
+ '<p class="total">'+n+' 条提示中，<strong class="green">'+hit+' 条正确</strong>，<strong class="red">'+bad+' 条有误</strong></p>'+
+ '<div class="plot" aria-hidden="true">'+bar(hit,a,'')+bar(bad,b,'bad')+'</div>'+
+ '<div class="legend"><span>正确中标疑 '+a+' / '+hit+'</span><span>错误中标疑 '+b+' / '+bad+'</span></div>'+
+ line('需要重新回听的提示',row.flagged,'')+
+ '<p class="hyp">假设标疑的全部换为备选</p>'+
+ line('能纠正的错误',y,'green')+line('原本正确却会带错',x,'red')+
+ '<p class="net">'+summary+'　'+hit+' → '+(hit+diff)+'</p>';
+}
+function update(){
+ const gate=document.querySelector('input[name=level]:checked').value;
+ const rule=el('rule').value;
+ el('why').textContent=words[rule][0];
+ panel('proxy',gate,rule);panel('cold',gate,rule);
+ el('finding').textContent=words[rule][1];
+}
+document.querySelector('form').addEventListener('change',update);update();
+</script>
+</body></html>

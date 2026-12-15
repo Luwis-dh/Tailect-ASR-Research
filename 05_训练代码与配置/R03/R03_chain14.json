@@ -1,0 +1,205 @@
+{
+  "header": {
+    "team": [
+      "训练 · 让每条许可录音都有一次完整曝光",
+      "独立质疑 · 核实稿尾缺失和未提醒错误",
+      "检索 · 跨语境听懂同一义项",
+      "听辨 · 只在本机 127.0.0.1:6016/listen 选做"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段。F0 在 487 条开发录音比 V5.1 少删 28 字，短词精确对稿 12/42，旧版 13/42。未完成正式验收。"
+  },
+  "stages": [
+    {
+      "job": "R03_N03",
+      "run": "R03_N3",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 复读早停与完整分段复查",
+      "count": "每版 20 次，含两条失败组单独复测",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "保留首次状态和额外耗时",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_spikes3.py",
+        "--models",
+        "F0@1280",
+        "E0@1280",
+        "E1@1280"
+      ],
+      "scripts": [
+        "r3_cand3.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_number.py",
+        "r3_spikes3.py"
+      ],
+      "needs": [
+        "R03_N02"
+      ],
+      "require": [
+        "runs/R03_N3/summary.json"
+      ],
+      "progress": "runs/R03_N3/progress.json"
+    },
+    {
+      "job": "R03_N04",
+      "run": "R03_N4",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 长周期复读保护 · 同批数字和单位",
+      "count": "20 对录音，每版 160 个组合与对照",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "单列首轮触顶与救回",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_number3.py",
+        "--out",
+        "runs/R03_N4",
+        "--models",
+        "F0@1280",
+        "E2@1280"
+      ],
+      "scripts": [
+        "r3_cand3.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_number3.py"
+      ],
+      "needs": [
+        "R03_N02",
+        "R03_E2train"
+      ],
+      "require": [
+        "runs/R03_N4/summary.json"
+      ],
+      "progress": "runs/R03_N4/progress.json"
+    },
+    {
+      "job": "R03_RServe",
+      "run": "R03_RServe",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · F0 新推理流程 · 开发解码",
+      "count": "487 条开发录音",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "逐一核查首遍、静音复核与标疑",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_eval3.py",
+        "--scope",
+        "dev1",
+        "--tag",
+        "R03_F0",
+        "--step",
+        "1280",
+        "--out",
+        "runs/R03_RServe"
+      ],
+      "scripts": [
+        "r3_cand3.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_eval3.py"
+      ],
+      "needs": [
+        "R03_F0train"
+      ],
+      "require": [
+        "runs/R03_RServe/summary.json"
+      ]
+    }
+  ],
+  "wait": [
+    "R03_Q05",
+    "R03_N02",
+    "R03_E2train",
+    "R03_F0train"
+  ],
+  "hashes": {
+    "r3_cand3.py": "3a2f3b27f7ab1e57c9b20bd638e9e4fcca5205e7be2373219a6474d5935aeef4",
+    "r3_split.py": "14e07a5acd67c3cc85002c8ded2de7da514f8720a89796146f52bfcc13672e7f",
+    "r3_uncertainty.py": "71b9a5d16a18c4d6b39093cd34cd62c46565e6b6662ead5952505f8ae38f1039",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_reviewengine.py": "c4e60d35a1ce395b958c4321a8f46347cd96a2703ee2b8ad3947710afcfb691a",
+    "r3_stream.py": "ddb48754daa3353fa2800b5c6135b3a6d589f5932262a31a13aac51192f94297",
+    "r3_number.py": "fba57d0aaa097eb1328bc70bd505430ac8cc67a139128279d122b4a4c6a0e2a0",
+    "r3_spikes3.py": "d50046f77b4a908825662292ea43c37ff098701d70bd9fa3b1f326ab18b27d4b",
+    "r3_number3.py": "d5e7393b5ab52b6bf08de60e52a85caa11b0f1de4ffb356a7c0c9c93df7103ef",
+    "r3_eval3.py": "a5dc6cebaca199807d01eb969d296bf94f18571ec5633c55ac67f6c966ded94a",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

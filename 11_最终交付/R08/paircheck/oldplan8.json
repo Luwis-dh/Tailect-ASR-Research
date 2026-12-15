@@ -1,0 +1,197 @@
+{
+ "scope": {
+  "cold": {
+   "matched": {
+    "candidates": 68,
+    "custom": 8,
+    "design": "duration_speaker_unknown",
+    "farsim": [
+     0.02573,
+     0.06322,
+     -0.0516,
+     -0.01315,
+     0.01379,
+     0.07308,
+     0.13761
+    ],
+    "n": 13,
+    "nearsim": [
+     0.24031,
+     0.08021,
+     0.15778,
+     0.17223,
+     0.20849,
+     0.27271,
+     0.40078
+    ],
+    "paired": 9,
+    "qA": 49,
+    "qB": 22,
+    "reldur": [
+     0.03985,
+     0.02823,
+     0.01482,
+     0.02469,
+     0.02532,
+     0.05001,
+     0.09546
+    ],
+    "shared_far": 0,
+    "shared_near": 0,
+    "uniqueQ": 44,
+    "words": 22
+   },
+   "minimal": {
+    "candidates": 30,
+    "design": "duration_speaker_unknown",
+    "eligible_same": 1,
+    "n": 1,
+    "paired": 1,
+    "qA": 4,
+    "qB": 1,
+    "uniqueQ": 5,
+    "words": 2
+   },
+   "triples": {
+    "candidates": 68,
+    "custom": 8,
+    "design": "duration_speaker_unknown",
+    "farsim": [
+     0.02299,
+     0.06431,
+     -0.0516,
+     -0.01865,
+     0.00901,
+     0.07308,
+     0.13761
+    ],
+    "n": 13,
+    "nearsim": [
+     0.24031,
+     0.08021,
+     0.15778,
+     0.17223,
+     0.20849,
+     0.27271,
+     0.40078
+    ],
+    "paired": 9,
+    "qA": 49,
+    "qB": 22,
+    "reldur": [
+     0.0418,
+     0.02799,
+     0.01482,
+     0.02469,
+     0.02667,
+     0.05001,
+     0.09546
+    ],
+    "shared_far": 1,
+    "shared_near": 0,
+    "uniqueQ": 44,
+    "words": 22
+   }
+  },
+  "proxy": {
+   "matched": {
+    "candidates": 104,
+    "custom": 100,
+    "design": "duration_speaker_known",
+    "farsim": [
+     -0.02241,
+     0.04441,
+     -0.07705,
+     -0.05396,
+     -0.02334,
+     -0.00385,
+     0.05166
+    ],
+    "n": 100,
+    "nearsim": [
+     0.1496,
+     0.04938,
+     0.07494,
+     0.11294,
+     0.14345,
+     0.18552,
+     0.25369
+    ],
+    "paired": 96,
+    "qA": 174,
+    "qB": 166,
+    "reldur": [
+     0.06326,
+     0.0434,
+     0.00529,
+     0.02985,
+     0.06262,
+     0.09019,
+     0.1435
+    ],
+    "shared_far": 0,
+    "shared_near": 0,
+    "uniqueQ": 171,
+    "words": 103
+   },
+   "minimal": {
+    "candidates": 19,
+    "design": "duration_speaker_known",
+    "eligible_same": 12,
+    "n": 19,
+    "paired": 19,
+    "qA": 82,
+    "qB": 79,
+    "uniqueQ": 84,
+    "words": 20
+   },
+   "triples": {
+    "candidates": 104,
+    "custom": 99,
+    "design": "duration_speaker_known",
+    "farsim": [
+     -0.02446,
+     0.04311,
+     -0.0776,
+     -0.05308,
+     -0.03072,
+     -0.00548,
+     0.0427
+    ],
+    "n": 99,
+    "nearsim": [
+     0.16646,
+     0.06495,
+     0.08656,
+     0.12355,
+     0.16378,
+     0.19388,
+     0.25725
+    ],
+    "paired": 97,
+    "qA": 177,
+    "qB": 192,
+    "reldur": [
+     0.06725,
+     0.04288,
+     0.0051,
+     0.03498,
+     0.06646,
+     0.09065,
+     0.1435
+    ],
+    "shared_far": 1,
+    "shared_near": 21,
+    "uniqueQ": 172,
+    "words": 101
+   }
+  }
+ },
+ "sha": "1c4885a335d30886c4d2bf9d5f5d4fecd9589f52d42f81e20350fbf75d722bac",
+ "sources": {
+  "pcbase8.py": "d0507284cea599a3762283c2b54f16d0de05edc9d6e23010f5a60a1cfbfa5136",
+  "pcold8.py": "1d1c16182f08c43f8f857fffbe782ea3c9d604683d17c0e4e138fe977a395241",
+  "pcselect8.py": "ee68b18ce05dc4a7046fcf43425072efeb1d18301e4f5241ec74cec578605af8",
+  "protocol8.md": "64fde2b44d40a7e00e4d4ba15160cf690df722c02145f400568f0eefc2b676c3"
+ }
+}

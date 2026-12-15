@@ -1,0 +1,295 @@
+{
+  "帽子": {
+    "all": {
+      "n": 30,
+      "voices": 12,
+      "unknown": 1,
+      "scripts": 25,
+      "V51": 25,
+      "paired": 27,
+      "wrong_audio": 25,
+      "wrong_meaning": 25,
+      "gain": [
+        72081,
+        75937
+      ],
+      "loss": [],
+      "edit": [
+        136,
+        133
+      ]
+    },
+    "magic": {
+      "n": 29,
+      "voices": 12,
+      "unknown": 0,
+      "scripts": 24,
+      "V51": 24,
+      "paired": 26,
+      "wrong_audio": 24,
+      "wrong_meaning": 24,
+      "gain": [
+        72081,
+        75937
+      ],
+      "loss": [],
+      "edit": [
+        132,
+        129
+      ]
+    },
+    "other": {
+      "n": 1,
+      "voices": 0,
+      "unknown": 1,
+      "scripts": 1,
+      "V51": 1,
+      "paired": 1,
+      "wrong_audio": 1,
+      "wrong_meaning": 1,
+      "gain": [],
+      "loss": [],
+      "edit": [
+        4,
+        4
+      ]
+    },
+    "new": {
+      "n": 17,
+      "voices": 4,
+      "unknown": 0,
+      "scripts": 12,
+      "V51": 14,
+      "paired": 16,
+      "wrong_audio": 14,
+      "wrong_meaning": 14,
+      "gain": [
+        72081,
+        75937
+      ],
+      "loss": [],
+      "edit": [
+        76,
+        68
+      ]
+    },
+    "validation": {
+      "n": 2,
+      "voices": 2,
+      "unknown": 0,
+      "scripts": 2,
+      "V51": 1,
+      "paired": 1,
+      "wrong_audio": 1,
+      "wrong_meaning": 1,
+      "gain": [],
+      "loss": [],
+      "edit": [
+        5,
+        6
+      ]
+    },
+    "foil": {
+      "n": 96,
+      "voices": 29,
+      "unknown": 23,
+      "scripts": 92,
+      "V51": 0,
+      "paired": 0,
+      "wrong_audio": 0,
+      "wrong_meaning": 0,
+      "gain": [],
+      "loss": [],
+      "edit": [
+        579,
+        575
+      ]
+    },
+    "mah": {
+      "n": 2,
+      "voices": 0,
+      "unknown": 2,
+      "scripts": 2,
+      "V51": 0,
+      "paired": 0,
+      "wrong_audio": 0,
+      "wrong_meaning": 0,
+      "gain": [],
+      "loss": [],
+      "edit": [
+        5,
+        6
+      ]
+    }
+  },
+  "姐姐": {
+    "all": {
+      "n": 155,
+      "voices": 46,
+      "unknown": 1,
+      "scripts": 124,
+      "V51": 87,
+      "paired": 107,
+      "wrong_audio": 87,
+      "wrong_meaning": 71,
+      "gain": [
+        48013,
+        52453,
+        65068,
+        72657,
+        82548,
+        88606,
+        1000702,
+        93902,
+        97902,
+        102972,
+        5168,
+        116886,
+        5341,
+        119380,
+        1005796,
+        120906,
+        121506,
+        122304,
+        123775,
+        127988
+      ],
+      "loss": [],
+      "edit": [
+        997,
+        917
+      ]
+    },
+    "magic": {
+      "n": 154,
+      "voices": 46,
+      "unknown": 0,
+      "scripts": 123,
+      "V51": 86,
+      "paired": 106,
+      "wrong_audio": 86,
+      "wrong_meaning": 70,
+      "gain": [
+        48013,
+        52453,
+        65068,
+        72657,
+        82548,
+        88606,
+        1000702,
+        93902,
+        97902,
+        102972,
+        5168,
+        116886,
+        5341,
+        119380,
+        1005796,
+        120906,
+        121506,
+        122304,
+        123775,
+        127988
+      ],
+      "loss": [],
+      "edit": [
+        993,
+        913
+      ]
+    },
+    "other": {
+      "n": 1,
+      "voices": 0,
+      "unknown": 1,
+      "scripts": 1,
+      "V51": 1,
+      "paired": 1,
+      "wrong_audio": 1,
+      "wrong_meaning": 1,
+      "gain": [],
+      "loss": [],
+      "edit": [
+        4,
+        4
+      ]
+    },
+    "new": {
+      "n": 30,
+      "voices": 14,
+      "unknown": 0,
+      "scripts": 21,
+      "V51": 18,
+      "paired": 24,
+      "wrong_audio": 17,
+      "wrong_meaning": 13,
+      "gain": [
+        52453,
+        82548,
+        97902,
+        102972,
+        119380,
+        1005796
+      ],
+      "loss": [],
+      "edit": [
+        257,
+        244
+      ]
+    },
+    "validation": {
+      "n": 9,
+      "voices": 8,
+      "unknown": 0,
+      "scripts": 9,
+      "V51": 4,
+      "paired": 6,
+      "wrong_audio": 4,
+      "wrong_meaning": 3,
+      "gain": [
+        1000702,
+        1005796
+      ],
+      "loss": [],
+      "edit": [
+        73,
+        67
+      ]
+    },
+    "foil": {
+      "n": 96,
+      "voices": 32,
+      "unknown": 12,
+      "scripts": 89,
+      "V51": 1,
+      "paired": 1,
+      "wrong_audio": 1,
+      "wrong_meaning": 1,
+      "gain": [
+        78984
+      ],
+      "loss": [
+        97742
+      ],
+      "edit": [
+        496,
+        493
+      ]
+    },
+    "mah": {
+      "n": 0,
+      "voices": 0,
+      "unknown": 0,
+      "scripts": 0,
+      "V51": 0,
+      "paired": 0,
+      "wrong_audio": 0,
+      "wrong_meaning": 0,
+      "gain": [],
+      "loss": [],
+      "edit": [
+        0,
+        0
+      ]
+    }
+  }
+}

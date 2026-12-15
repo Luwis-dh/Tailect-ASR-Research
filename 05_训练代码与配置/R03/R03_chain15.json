@@ -1,0 +1,115 @@
+{
+  "header": {
+    "team": [
+      "原始权重 · 同一版本推理保护和录音",
+      "历史对照 · V5.1 原样及同策略",
+      "候选验证 · 按来源、稿尾和重复分别核验",
+      "本机听辨 · 127.0.0.1:6016/listen"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段。F0 在 487 条开发录音比 V5.1 少删 28 字，短词精确对稿 12/42，旧版 13/42。未完成正式验收。"
+  },
+  "stages": [
+    {
+      "job": "R03_Controls",
+      "run": "R03_Controls",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 对 V5.1 和原始千问应用同一版推理流程",
+      "count": "487 条开发录音",
+      "issue": "两份权重严格只作推理对照，不进入任何训练、伪标签或集成",
+      "next": "量化训练、切分和生成策略各自贡献",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_eval4.py",
+        "--scope",
+        "dev1",
+        "--tag",
+        "vcontrol",
+        "--ref",
+        "bcontrol",
+        "--out",
+        "runs/R03_Controls"
+      ],
+      "scripts": [
+        "r3_cand4.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_reviewengine.py",
+        "r3_stream.py",
+        "r3_eval4.py"
+      ],
+      "needs": [
+        "R03_F0train"
+      ],
+      "require": [
+        "runs/R03_Controls/summary.json"
+      ]
+    }
+  ],
+  "wait": [
+    "R03_Q05",
+    "R03_F0train"
+  ],
+  "hashes": {
+    "r3_cand4.py": "bb73ccd7d09c5f4275a358fa747cd6150c0babea68a8fca01ce7cbf7e78ca837",
+    "r3_split.py": "14e07a5acd67c3cc85002c8ded2de7da514f8720a89796146f52bfcc13672e7f",
+    "r3_uncertainty.py": "71b9a5d16a18c4d6b39093cd34cd62c46565e6b6662ead5952505f8ae38f1039",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_reviewengine.py": "c4e60d35a1ce395b958c4321a8f46347cd96a2703ee2b8ad3947710afcfb691a",
+    "r3_stream.py": "ddb48754daa3353fa2800b5c6135b3a6d589f5932262a31a13aac51192f94297",
+    "r3_eval4.py": "cea70d68eb24ad2c3acbebda1ca98c8f2a5995f244c296106e3845baf689681f",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

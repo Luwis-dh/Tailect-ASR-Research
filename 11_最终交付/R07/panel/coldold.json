@@ -1,0 +1,52 @@
+{
+ "cohorts": {
+  "legacy": 34
+ },
+ "eligible": {
+  "公公": 3,
+  "拉肚子": 4,
+  "肚子疼": 3,
+  "零钱": 24
+ },
+ "files": {
+  "coldold.gold.jsonl": "9713ce9f0afe31eb7b9509750337eb35dcb2eedbed793343683df81520affbb5",
+  "coldold.inputs.jsonl": "6cb18924467ac13d5f0c8e01b4a8ead54201e6d776119c721b11c763fa2d7b8f",
+  "coldold.refs.jsonl": "1a6da96f5bd928cc5f4980a92048c2e6473c77c3cb5fb3a08012e96a10b8db14"
+ },
+ "history": {
+  "history": 32,
+  "near": 2
+ },
+ "n": 34,
+ "novel": {
+  "拉肚子": 3,
+  "肚子疼": 2,
+  "零钱": 1
+ },
+ "query_past_short": [
+  "公公",
+  "零钱"
+ ],
+ "query_train": [
+  "拉肚子",
+  "肚子疼"
+ ],
+ "seconds": 305.152,
+ "source": {
+  "douyin": 1,
+  "magic": 33
+ },
+ "targets": {},
+ "unique": {
+  "公公": 2,
+  "拉肚子": 3,
+  "肚子疼": 2,
+  "零钱": 21
+ },
+ "words": [
+  "公公",
+  "拉肚子",
+  "肚子疼",
+  "零钱"
+ ]
+}

@@ -1,0 +1,926 @@
+{
+ "centers": {
+  "letters": 31,
+  "measures": {
+   "center_order": {
+    "estimate": 2.187813,
+    "fraction": 0.895735,
+    "letters": [
+     1.716164,
+     2.575633
+    ],
+    "median": 1.954863,
+    "people": [
+     1.998868,
+     2.384599
+    ],
+    "ties": 0,
+    "wins": 378
+   },
+   "difference_in_original": {
+    "estimate": -0.296698,
+    "fraction": 0.42891,
+    "letters": [
+     -0.513372,
+     -0.133317
+    ],
+    "median": -0.16828,
+    "people": [
+     -0.444022,
+     -0.154926
+    ],
+    "ties": 0,
+    "wins": 181
+   },
+   "extra": {
+    "estimate": -0.489518,
+    "fraction": 0.35545,
+    "letters": [
+     -0.724524,
+     -0.311716
+    ],
+    "median": -0.433365,
+    "people": [
+     -0.620521,
+     -0.346705
+    ],
+    "ties": 0,
+    "wins": 150
+   },
+   "full_order": {
+    "estimate": 1.698295,
+    "fraction": 0.831754,
+    "letters": [
+     1.218031,
+     2.170913
+    ],
+    "median": 1.386946,
+    "people": [
+     1.521554,
+     1.871172
+    ],
+    "ties": 0,
+    "wins": 351
+   }
+  },
+  "n": 422,
+  "pairs": 211,
+  "people": 82
+ },
+ "comparison": {
+  "all": {
+   "letters": 31,
+   "measures": {
+    "correct_local": {
+     "estimate": 1.463887,
+     "fraction": 0.778364,
+     "letters": [
+      1.000017,
+      1.914404
+     ],
+     "median": 1.179743,
+     "people": [
+      1.292141,
+      1.647647
+     ],
+     "ties": 0,
+     "wins": 295
+    },
+    "correct_order": {
+     "estimate": 1.712457,
+     "fraction": 0.836412,
+     "letters": [
+      1.22426,
+      2.17882
+     ],
+     "median": 1.410812,
+     "people": [
+      1.543862,
+      1.891693
+     ],
+     "ties": 0,
+     "wins": 317
+    },
+    "local_difference": {
+     "estimate": 4.995803,
+     "fraction": 0.918206,
+     "letters": [
+      4.317563,
+      5.53268
+     ],
+     "median": 4.644281,
+     "people": [
+      4.624618,
+      5.40356
+     ],
+     "ties": 0,
+     "wins": 348
+    },
+    "local_excess": {
+     "estimate": 1.282006,
+     "fraction": 0.741425,
+     "letters": [
+      0.82912,
+      1.68977
+     ],
+     "median": 1.033091,
+     "people": [
+      1.097841,
+      1.463588
+     ],
+     "ties": 0,
+     "wins": 281
+    },
+    "order_excess": {
+     "estimate": 1.428937,
+     "fraction": 0.762533,
+     "letters": [
+      0.918754,
+      1.890722
+     ],
+     "median": 1.175275,
+     "people": [
+      1.257827,
+      1.59484
+     ],
+     "ties": 0,
+     "wins": 289
+    },
+    "other_local": {
+     "estimate": 0.181881,
+     "fraction": 0.556728,
+     "letters": [
+      0.019317,
+      0.296088
+     ],
+     "median": 0.075245,
+     "people": [
+      0.10832,
+      0.263772
+     ],
+     "ties": 0,
+     "wins": 211
+    },
+    "other_order": {
+     "estimate": 0.28352,
+     "fraction": 0.672823,
+     "letters": [
+      0.174878,
+      0.373933
+     ],
+     "median": 0.194272,
+     "people": [
+      0.212926,
+      0.359094
+     ],
+     "ties": 0,
+     "wins": 255
+    },
+    "target_difference": {
+     "estimate": 5.758127,
+     "fraction": 0.94723,
+     "letters": [
+      5.140467,
+      6.284006
+     ],
+     "median": 6.085117,
+     "people": [
+      5.381357,
+      6.184236
+     ],
+     "ties": 0,
+     "wins": 359
+    }
+   },
+   "n": 379,
+   "pairs": 210,
+   "people": 61
+  },
+  "role_gap": {
+   "letters": 30,
+   "measures": {
+    "correct_local": {
+     "estimate": 1.493951,
+     "fraction": 0.793478,
+     "letters": [
+      1.007084,
+      1.921483
+     ],
+     "median": 1.168591,
+     "people": [
+      1.247902,
+      1.732958
+     ],
+     "ties": 0,
+     "wins": 146
+    },
+    "correct_order": {
+     "estimate": 1.725765,
+     "fraction": 0.820652,
+     "letters": [
+      1.182233,
+      2.207002
+     ],
+     "median": 1.264584,
+     "people": [
+      1.450006,
+      1.994921
+     ],
+     "ties": 0,
+     "wins": 151
+    },
+    "local_difference": {
+     "estimate": 4.771279,
+     "fraction": 0.918478,
+     "letters": [
+      4.13789,
+      5.406948
+     ],
+     "median": 4.175369,
+     "people": [
+      4.237991,
+      5.240145
+     ],
+     "ties": 0,
+     "wins": 169
+    },
+    "local_excess": {
+     "estimate": 1.301956,
+     "fraction": 0.733696,
+     "letters": [
+      0.84176,
+      1.685461
+     ],
+     "median": 0.989313,
+     "people": [
+      1.020878,
+      1.549633
+     ],
+     "ties": 0,
+     "wins": 135
+    },
+    "order_excess": {
+     "estimate": 1.430955,
+     "fraction": 0.755435,
+     "letters": [
+      0.895558,
+      1.897908
+     ],
+     "median": 1.087594,
+     "people": [
+      1.174688,
+      1.659088
+     ],
+     "ties": 0,
+     "wins": 139
+    },
+    "other_local": {
+     "estimate": 0.191995,
+     "fraction": 0.586957,
+     "letters": [
+      0.062808,
+      0.286206
+     ],
+     "median": 0.119021,
+     "people": [
+      0.077917,
+      0.326094
+     ],
+     "ties": 0,
+     "wins": 108
+    },
+    "other_order": {
+     "estimate": 0.29481,
+     "fraction": 0.684783,
+     "letters": [
+      0.188608,
+      0.395554
+     ],
+     "median": 0.204694,
+     "people": [
+      0.180162,
+      0.420741
+     ],
+     "ties": 0,
+     "wins": 126
+    },
+    "target_difference": {
+     "estimate": 5.573226,
+     "fraction": 0.940217,
+     "letters": [
+      4.923619,
+      6.361385
+     ],
+     "median": 5.965633,
+     "people": [
+      5.061284,
+      6.06023
+     ],
+     "ties": 0,
+     "wins": 173
+    }
+   },
+   "n": 184,
+   "pairs": 150,
+   "people": 40
+  },
+  "same_role": {
+   "letters": 31,
+   "measures": {
+    "correct_local": {
+     "estimate": 1.448574,
+     "fraction": 0.799107,
+     "letters": [
+      1.037347,
+      1.823981
+     ],
+     "median": 1.180382,
+     "people": [
+      1.24423,
+      1.647657
+     ],
+     "ties": 0,
+     "wins": 179
+    },
+    "correct_order": {
+     "estimate": 1.697188,
+     "fraction": 0.848214,
+     "letters": [
+      1.21766,
+      2.129187
+     ],
+     "median": 1.280674,
+     "people": [
+      1.469887,
+      1.934555
+     ],
+     "ties": 0,
+     "wins": 190
+    },
+    "local_difference": {
+     "estimate": 4.708954,
+     "fraction": 0.915179,
+     "letters": [
+      4.130403,
+      5.315887
+     ],
+     "median": 4.247937,
+     "people": [
+      4.206027,
+      5.161762
+     ],
+     "ties": 0,
+     "wins": 205
+    },
+    "local_excess": {
+     "estimate": 1.277394,
+     "fraction": 0.741071,
+     "letters": [
+      0.89873,
+      1.607836
+     ],
+     "median": 1.02359,
+     "people": [
+      1.076167,
+      1.464756
+     ],
+     "ties": 0,
+     "wins": 166
+    },
+    "order_excess": {
+     "estimate": 1.418788,
+     "fraction": 0.767857,
+     "letters": [
+      0.941964,
+      1.843205
+     ],
+     "median": 1.159016,
+     "people": [
+      1.215065,
+      1.605258
+     ],
+     "ties": 0,
+     "wins": 172
+    },
+    "other_local": {
+     "estimate": 0.17118,
+     "fraction": 0.59375,
+     "letters": [
+      0.016405,
+      0.293779
+     ],
+     "median": 0.118679,
+     "people": [
+      0.065712,
+      0.299892
+     ],
+     "ties": 0,
+     "wins": 133
+    },
+    "other_order": {
+     "estimate": 0.2784,
+     "fraction": 0.665179,
+     "letters": [
+      0.153001,
+      0.382468
+     ],
+     "median": 0.204694,
+     "people": [
+      0.17983,
+      0.390765
+     ],
+     "ties": 0,
+     "wins": 149
+    },
+    "target_difference": {
+     "estimate": 5.541024,
+     "fraction": 0.946429,
+     "letters": [
+      4.944492,
+      6.237957
+     ],
+     "median": 5.85128,
+     "people": [
+      5.066864,
+      5.993512
+     ],
+     "ties": 0,
+     "wins": 212
+    }
+   },
+   "n": 224,
+   "pairs": 166,
+   "people": 43
+  }
+ },
+ "control_max": 0.0,
+ "pre": "aae84b8e37cbb7feb08bcdd68437953c4a0d6a0341dd17f21867dbbd4312b34f",
+ "prior": "ed078f7f7c1db0cb57a58ac3e5b1a5269032b2ee7d32b5ff88dfc4966fa8c019",
+ "script": "a6dd4023c1df05b3fd15c91f0d1014dbad56880e8a7b717e53c56514934a1402",
+ "stability": {
+  "0.0_alternate_opposite": {
+   "letters": 17,
+   "measures": {
+    "center": {
+     "estimate": 2.154519,
+     "fraction": 0.862069,
+     "letters": [
+      1.292945,
+      2.7475
+     ],
+     "median": 2.125976,
+     "people": [
+      1.837233,
+      2.470741
+     ],
+     "ties": 0,
+     "wins": 100
+    },
+    "full": {
+     "estimate": 1.788196,
+     "fraction": 0.87069,
+     "letters": [
+      0.83157,
+      2.521766
+     ],
+     "median": 1.296377,
+     "people": [
+      1.456775,
+      2.145741
+     ],
+     "ties": 0,
+     "wins": 101
+    }
+   },
+   "n": 116,
+   "pairs": 58,
+   "people": 54
+  },
+  "0.0_alternate_same": {
+   "letters": 21,
+   "measures": {
+    "center": {
+     "estimate": 1.983406,
+     "fraction": 0.885135,
+     "letters": [
+      1.445781,
+      2.374728
+     ],
+     "median": 1.730043,
+     "people": [
+      1.66247,
+      2.28497
+     ],
+     "ties": 0,
+     "wins": 131
+    },
+    "full": {
+     "estimate": 1.581262,
+     "fraction": 0.790541,
+     "letters": [
+      0.974104,
+      2.037314
+     ],
+     "median": 1.163926,
+     "people": [
+      1.28722,
+      1.862099
+     ],
+     "ties": 0,
+     "wins": 117
+    }
+   },
+   "n": 148,
+   "pairs": 74,
+   "people": 59
+  },
+  "0.0_original_opposite": {
+   "letters": 24,
+   "measures": {
+    "center": {
+     "estimate": 2.163968,
+     "fraction": 0.892045,
+     "letters": [
+      1.566625,
+      2.684914
+     ],
+     "median": 2.023568,
+     "people": [
+      1.913365,
+      2.447942
+     ],
+     "ties": 0,
+     "wins": 157
+    },
+    "full": {
+     "estimate": 1.710783,
+     "fraction": 0.863636,
+     "letters": [
+      1.062312,
+      2.331881
+     ],
+     "median": 1.329083,
+     "people": [
+      1.457367,
+      1.994297
+     ],
+     "ties": 0,
+     "wins": 152
+    }
+   },
+   "n": 176,
+   "pairs": 88,
+   "people": 66
+  },
+  "0.0_original_same": {
+   "letters": 27,
+   "measures": {
+    "center": {
+     "estimate": 2.204873,
+     "fraction": 0.898374,
+     "letters": [
+      1.717337,
+      2.574953
+     ],
+     "median": 1.945623,
+     "people": [
+      1.945265,
+      2.451195
+     ],
+     "ties": 0,
+     "wins": 221
+    },
+    "full": {
+     "estimate": 1.68936,
+     "fraction": 0.808943,
+     "letters": [
+      1.153142,
+      2.111003
+     ],
+     "median": 1.420134,
+     "people": [
+      1.453749,
+      1.9101
+     ],
+     "ties": 0,
+     "wins": 199
+    }
+   },
+   "n": 246,
+   "pairs": 123,
+   "people": 70
+  },
+  "0.0_peak_opposite": {
+   "letters": 4,
+   "measures": {
+    "center": {
+     "estimate": 0.864238,
+     "fraction": 0.75,
+     "median": 0.591632,
+     "ties": 0,
+     "wins": 9
+    },
+    "full": {
+     "estimate": 0.784332,
+     "fraction": 0.75,
+     "median": 0.682358,
+     "ties": 0,
+     "wins": 9
+    }
+   },
+   "n": 12,
+   "pairs": 6,
+   "people": 11
+  },
+  "0.0_peak_same": {
+   "letters": 9,
+   "measures": {
+    "center": {
+     "estimate": 2.463824,
+     "fraction": 0.9,
+     "median": 2.319566,
+     "ties": 0,
+     "wins": 27
+    },
+    "full": {
+     "estimate": 2.023307,
+     "fraction": 0.833333,
+     "median": 1.246647,
+     "ties": 0,
+     "wins": 25
+    }
+   },
+   "n": 30,
+   "pairs": 15,
+   "people": 23
+  },
+  "0.0_time_opposite": {
+   "letters": 8,
+   "measures": {
+    "center": {
+     "estimate": 1.912284,
+     "fraction": 0.854167,
+     "median": 1.470483,
+     "ties": 0,
+     "wins": 41
+    },
+    "full": {
+     "estimate": 1.523346,
+     "fraction": 0.791667,
+     "median": 1.157108,
+     "ties": 0,
+     "wins": 38
+    }
+   },
+   "n": 48,
+   "pairs": 24,
+   "people": 37
+  },
+  "0.0_time_same": {
+   "letters": 15,
+   "measures": {
+    "center": {
+     "estimate": 2.035813,
+     "fraction": 0.885714,
+     "median": 1.707706,
+     "ties": 0,
+     "wins": 62
+    },
+    "full": {
+     "estimate": 1.710154,
+     "fraction": 0.771429,
+     "median": 1.231219,
+     "ties": 0,
+     "wins": 54
+    }
+   },
+   "n": 70,
+   "pairs": 35,
+   "people": 44
+  },
+  "0.5_alternate_opposite": {
+   "letters": 14,
+   "measures": {
+    "center": {
+     "estimate": 1.679322,
+     "fraction": 0.821429,
+     "median": 1.306157,
+     "ties": 0,
+     "wins": 46
+    },
+    "full": {
+     "estimate": 1.237309,
+     "fraction": 0.821429,
+     "median": 0.729362,
+     "ties": 0,
+     "wins": 46
+    }
+   },
+   "n": 56,
+   "pairs": 28,
+   "people": 34
+  },
+  "0.5_alternate_same": {
+   "letters": 14,
+   "measures": {
+    "center": {
+     "estimate": 1.941344,
+     "fraction": 0.878049,
+     "letters": [
+      1.516945,
+      2.219143
+     ],
+     "median": 1.701493,
+     "people": [
+      1.609676,
+      2.260808
+     ],
+     "ties": 0,
+     "wins": 72
+    },
+    "full": {
+     "estimate": 1.53165,
+     "fraction": 0.817073,
+     "letters": [
+      1.054717,
+      1.842081
+     ],
+     "median": 1.146414,
+     "people": [
+      1.145106,
+      1.919596
+     ],
+     "ties": 0,
+     "wins": 67
+    }
+   },
+   "n": 82,
+   "pairs": 41,
+   "people": 48
+  },
+  "0.5_original_opposite": {
+   "letters": 22,
+   "measures": {
+    "center": {
+     "estimate": 1.866411,
+     "fraction": 0.877551,
+     "letters": [
+      1.275034,
+      2.419159
+     ],
+     "median": 1.505771,
+     "people": [
+      1.554203,
+      2.181076
+     ],
+     "ties": 0,
+     "wins": 86
+    },
+    "full": {
+     "estimate": 1.358948,
+     "fraction": 0.826531,
+     "letters": [
+      0.810228,
+      1.894563
+     ],
+     "median": 0.876944,
+     "people": [
+      1.0568,
+      1.644422
+     ],
+     "ties": 0,
+     "wins": 81
+    }
+   },
+   "n": 98,
+   "pairs": 49,
+   "people": 49
+  },
+  "0.5_original_same": {
+   "letters": 17,
+   "measures": {
+    "center": {
+     "estimate": 2.153665,
+     "fraction": 0.884058,
+     "letters": [
+      1.736092,
+      2.592187
+     ],
+     "median": 1.916248,
+     "people": [
+      1.843153,
+      2.427145
+     ],
+     "ties": 0,
+     "wins": 122
+    },
+    "full": {
+     "estimate": 1.579945,
+     "fraction": 0.804348,
+     "letters": [
+      1.161108,
+      1.904672
+     ],
+     "median": 1.161067,
+     "people": [
+      1.290778,
+      1.861325
+     ],
+     "ties": 0,
+     "wins": 111
+    }
+   },
+   "n": 138,
+   "pairs": 69,
+   "people": 60
+  },
+  "0.5_peak_opposite": {
+   "letters": 4,
+   "measures": {
+    "center": {
+     "estimate": 0.947602,
+     "fraction": 0.7,
+     "median": 0.918946,
+     "ties": 0,
+     "wins": 7
+    },
+    "full": {
+     "estimate": 0.927833,
+     "fraction": 0.8,
+     "median": 0.986096,
+     "ties": 0,
+     "wins": 8
+    }
+   },
+   "n": 10,
+   "pairs": 5,
+   "people": 9
+  },
+  "0.5_peak_same": {
+   "letters": 7,
+   "measures": {
+    "center": {
+     "estimate": 2.945276,
+     "fraction": 0.95,
+     "median": 2.839564,
+     "ties": 0,
+     "wins": 19
+    },
+    "full": {
+     "estimate": 2.352475,
+     "fraction": 0.9,
+     "median": 2.016493,
+     "ties": 0,
+     "wins": 18
+    }
+   },
+   "n": 20,
+   "pairs": 10,
+   "people": 17
+  },
+  "0.5_time_opposite": {
+   "letters": 8,
+   "measures": {
+    "center": {
+     "estimate": 1.378322,
+     "fraction": 0.8,
+     "median": 1.136256,
+     "ties": 0,
+     "wins": 24
+    },
+    "full": {
+     "estimate": 0.980384,
+     "fraction": 0.766667,
+     "median": 0.973379,
+     "ties": 0,
+     "wins": 23
+    }
+   },
+   "n": 30,
+   "pairs": 15,
+   "people": 24
+  },
+  "0.5_time_same": {
+   "letters": 11,
+   "measures": {
+    "center": {
+     "estimate": 2.099865,
+     "fraction": 0.88,
+     "median": 1.701493,
+     "ties": 0,
+     "wins": 44
+    },
+    "full": {
+     "estimate": 1.809863,
+     "fraction": 0.8,
+     "median": 1.543101,
+     "ties": 0,
+     "wins": 40
+    }
+   },
+   "n": 50,
+   "pairs": 25,
+   "people": 39
+  }
+ }
+}

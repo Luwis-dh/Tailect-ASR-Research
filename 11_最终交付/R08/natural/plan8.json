@@ -1,0 +1,571 @@
+{
+ "base": "37035975d013d68d453b7ecb3764c3699835bc8b20ee824b3df370d3b0777682",
+ "n": 196,
+ "regions": {
+  "all": 196,
+  "clear": 13,
+  "dense": 182,
+  "long": 43,
+  "other_long": 14,
+  "schedule": 153,
+  "strict": 29,
+  "unlinked": 137
+ },
+ "script": "957d300cfae4659d8cd9114c57a839b7d0b77b48d40a72e190426038b07bc841",
+ "summary": {
+  "natural": {
+   "annotation_digest": "2c94ee3e2242fdf6d939e36067992832c332784c1ef47976e88bedf0a9e7c094",
+   "coverage": {
+    "all": {
+     "all": {
+      "events": 64,
+      "groups": 64,
+      "labels": 60,
+      "rows": 64
+     },
+     "clear": {
+      "events": 12,
+      "groups": 12,
+      "labels": 12,
+      "rows": 12
+     },
+     "dense": {
+      "events": 64,
+      "groups": 64,
+      "labels": 60,
+      "rows": 64
+     },
+     "long": {
+      "events": 23,
+      "groups": 23,
+      "labels": 21,
+      "rows": 23
+     },
+     "schedule": {
+      "events": 41,
+      "groups": 41,
+      "labels": 40,
+      "rows": 41
+     },
+     "strict": {
+      "events": 23,
+      "groups": 23,
+      "labels": 21,
+      "rows": 23
+     },
+     "unlinked": {
+      "events": 40,
+      "groups": 40,
+      "labels": 39,
+      "rows": 40
+     }
+    },
+    "edge": {
+     "all": {
+      "events": 24,
+      "groups": 24,
+      "labels": 23,
+      "rows": 24
+     },
+     "clear": {
+      "events": 5,
+      "groups": 5,
+      "labels": 5,
+      "rows": 5
+     },
+     "dense": {
+      "events": 24,
+      "groups": 24,
+      "labels": 23,
+      "rows": 24
+     },
+     "long": {
+      "events": 8,
+      "groups": 8,
+      "labels": 8,
+      "rows": 8
+     },
+     "schedule": {
+      "events": 16,
+      "groups": 16,
+      "labels": 15,
+      "rows": 16
+     },
+     "strict": {
+      "events": 8,
+      "groups": 8,
+      "labels": 8,
+      "rows": 8
+     },
+     "unlinked": {
+      "events": 16,
+      "groups": 16,
+      "labels": 15,
+      "rows": 16
+     }
+    },
+    "lexicon": {
+     "all": {
+      "events": 9,
+      "groups": 9,
+      "labels": 9,
+      "rows": 9
+     },
+     "dense": {
+      "events": 9,
+      "groups": 9,
+      "labels": 9,
+      "rows": 9
+     },
+     "schedule": {
+      "events": 7,
+      "groups": 7,
+      "labels": 7,
+      "rows": 7
+     },
+     "unlinked": {
+      "events": 5,
+      "groups": 5,
+      "labels": 5,
+      "rows": 5
+     }
+    },
+    "longer": {
+     "all": {
+      "events": 32,
+      "groups": 32,
+      "labels": 30,
+      "rows": 32
+     },
+     "clear": {
+      "events": 8,
+      "groups": 8,
+      "labels": 8,
+      "rows": 8
+     },
+     "dense": {
+      "events": 32,
+      "groups": 32,
+      "labels": 30,
+      "rows": 32
+     },
+     "long": {
+      "events": 14,
+      "groups": 14,
+      "labels": 12,
+      "rows": 14
+     },
+     "schedule": {
+      "events": 18,
+      "groups": 18,
+      "labels": 18,
+      "rows": 18
+     },
+     "strict": {
+      "events": 14,
+      "groups": 14,
+      "labels": 12,
+      "rows": 14
+     },
+     "unlinked": {
+      "events": 22,
+      "groups": 22,
+      "labels": 22,
+      "rows": 22
+     }
+    },
+    "pairs2": {
+     "all": {
+      "events": 32,
+      "groups": 32,
+      "labels": 30,
+      "rows": 32
+     },
+     "dense": {
+      "events": 32,
+      "groups": 32,
+      "labels": 30,
+      "rows": 32
+     },
+     "long": {
+      "events": 9,
+      "groups": 9,
+      "labels": 9,
+      "rows": 9
+     },
+     "schedule": {
+      "events": 23,
+      "groups": 23,
+      "labels": 22,
+      "rows": 23
+     },
+     "strict": {
+      "events": 9,
+      "groups": 9,
+      "labels": 9,
+      "rows": 9
+     },
+     "unlinked": {
+      "events": 18,
+      "groups": 18,
+      "labels": 17,
+      "rows": 18
+     }
+    },
+    "repeated": {
+     "all": {
+      "events": 16,
+      "groups": 16,
+      "labels": 16,
+      "rows": 16
+     },
+     "dense": {
+      "events": 16,
+      "groups": 16,
+      "labels": 16,
+      "rows": 16
+     },
+     "schedule": {
+      "events": 13,
+      "groups": 13,
+      "labels": 13,
+      "rows": 13
+     },
+     "unlinked": {
+      "events": 9,
+      "groups": 9,
+      "labels": 9,
+      "rows": 9
+     }
+    },
+    "strong": {
+     "all": {
+      "events": 6,
+      "groups": 6,
+      "labels": 6,
+      "rows": 6
+     },
+     "dense": {
+      "events": 6,
+      "groups": 6,
+      "labels": 6,
+      "rows": 6
+     },
+     "schedule": {
+      "events": 5,
+      "groups": 5,
+      "labels": 5,
+      "rows": 5
+     }
+    },
+    "weak": {
+     "all": {
+      "events": 55,
+      "groups": 55,
+      "labels": 51,
+      "rows": 55
+     },
+     "clear": {
+      "events": 12,
+      "groups": 12,
+      "labels": 12,
+      "rows": 12
+     },
+     "dense": {
+      "events": 55,
+      "groups": 55,
+      "labels": 51,
+      "rows": 55
+     },
+     "long": {
+      "events": 21,
+      "groups": 21,
+      "labels": 19,
+      "rows": 21
+     },
+     "schedule": {
+      "events": 34,
+      "groups": 34,
+      "labels": 33,
+      "rows": 34
+     },
+     "strict": {
+      "events": 21,
+      "groups": 21,
+      "labels": 19,
+      "rows": 21
+     },
+     "unlinked": {
+      "events": 35,
+      "groups": 35,
+      "labels": 34,
+      "rows": 35
+     }
+    }
+   },
+   "donor_digest": "70e2b37d600d48552f9323e4d05a484a031a7d9dd547b65f0e40162e34a30be0",
+   "forms": 120,
+   "inventory": 171996,
+   "match_frequency_equal": 60,
+   "pairs": 60
+  },
+  "scarce": {
+   "annotation_digest": "b2e399ac09efac836e383b0ab02ecd69cec7a6e2caecb0b63863c06ff5897a8f",
+   "coverage": {
+    "all": {
+     "all": {
+      "events": 53,
+      "groups": 46,
+      "labels": 46,
+      "rows": 46
+     },
+     "clear": {
+      "events": 6,
+      "groups": 5,
+      "labels": 6,
+      "rows": 5
+     },
+     "dense": {
+      "events": 50,
+      "groups": 43,
+      "labels": 46,
+      "rows": 43
+     },
+     "long": {
+      "events": 21,
+      "groups": 16,
+      "labels": 18,
+      "rows": 16
+     },
+     "schedule": {
+      "events": 32,
+      "groups": 30,
+      "labels": 32,
+      "rows": 30
+     },
+     "strict": {
+      "events": 18,
+      "groups": 13,
+      "labels": 18,
+      "rows": 13
+     },
+     "unlinked": {
+      "events": 33,
+      "groups": 31,
+      "labels": 30,
+      "rows": 31
+     }
+    },
+    "edge": {
+     "all": {
+      "events": 18,
+      "groups": 17,
+      "labels": 14,
+      "rows": 17
+     },
+     "dense": {
+      "events": 17,
+      "groups": 16,
+      "labels": 14,
+      "rows": 16
+     },
+     "long": {
+      "events": 8,
+      "groups": 7,
+      "labels": 7,
+      "rows": 7
+     },
+     "schedule": {
+      "events": 10,
+      "groups": 10,
+      "labels": 10,
+      "rows": 10
+     },
+     "strict": {
+      "events": 7,
+      "groups": 6,
+      "labels": 7,
+      "rows": 6
+     },
+     "unlinked": {
+      "events": 12,
+      "groups": 12,
+      "labels": 10,
+      "rows": 12
+     }
+    },
+    "lexicon": {
+     "all": {
+      "events": 53,
+      "groups": 46,
+      "labels": 46,
+      "rows": 46
+     },
+     "clear": {
+      "events": 6,
+      "groups": 5,
+      "labels": 6,
+      "rows": 5
+     },
+     "dense": {
+      "events": 50,
+      "groups": 43,
+      "labels": 46,
+      "rows": 43
+     },
+     "long": {
+      "events": 21,
+      "groups": 16,
+      "labels": 18,
+      "rows": 16
+     },
+     "schedule": {
+      "events": 32,
+      "groups": 30,
+      "labels": 32,
+      "rows": 30
+     },
+     "strict": {
+      "events": 18,
+      "groups": 13,
+      "labels": 18,
+      "rows": 13
+     },
+     "unlinked": {
+      "events": 33,
+      "groups": 31,
+      "labels": 30,
+      "rows": 31
+     }
+    },
+    "longer": {},
+    "pairs2": {
+     "all": {
+      "events": 51,
+      "groups": 45,
+      "labels": 44,
+      "rows": 45
+     },
+     "clear": {
+      "events": 5,
+      "groups": 5,
+      "labels": 5,
+      "rows": 5
+     },
+     "dense": {
+      "events": 48,
+      "groups": 42,
+      "labels": 44,
+      "rows": 42
+     },
+     "long": {
+      "events": 20,
+      "groups": 16,
+      "labels": 17,
+      "rows": 16
+     },
+     "schedule": {
+      "events": 31,
+      "groups": 29,
+      "labels": 31,
+      "rows": 29
+     },
+     "strict": {
+      "events": 17,
+      "groups": 13,
+      "labels": 17,
+      "rows": 13
+     },
+     "unlinked": {
+      "events": 31,
+      "groups": 30,
+      "labels": 28,
+      "rows": 30
+     }
+    },
+    "repeated": {
+     "all": {
+      "events": 21,
+      "groups": 21,
+      "labels": 16,
+      "rows": 21
+     },
+     "dense": {
+      "events": 19,
+      "groups": 19,
+      "labels": 16,
+      "rows": 19
+     },
+     "long": {
+      "events": 9,
+      "groups": 9,
+      "labels": 7,
+      "rows": 9
+     },
+     "schedule": {
+      "events": 12,
+      "groups": 12,
+      "labels": 12,
+      "rows": 12
+     },
+     "strict": {
+      "events": 7,
+      "groups": 7,
+      "labels": 7,
+      "rows": 7
+     },
+     "unlinked": {
+      "events": 16,
+      "groups": 16,
+      "labels": 13,
+      "rows": 16
+     }
+    },
+    "strong": {
+     "all": {
+      "events": 44,
+      "groups": 39,
+      "labels": 39,
+      "rows": 39
+     },
+     "dense": {
+      "events": 41,
+      "groups": 36,
+      "labels": 39,
+      "rows": 36
+     },
+     "long": {
+      "events": 18,
+      "groups": 14,
+      "labels": 15,
+      "rows": 14
+     },
+     "schedule": {
+      "events": 26,
+      "groups": 25,
+      "labels": 26,
+      "rows": 25
+     },
+     "strict": {
+      "events": 15,
+      "groups": 11,
+      "labels": 15,
+      "rows": 11
+     },
+     "unlinked": {
+      "events": 27,
+      "groups": 26,
+      "labels": 25,
+      "rows": 26
+     }
+    },
+    "weak": {}
+   },
+   "donor_digest": "c2e15a5ff65b3b5ef0e9ed1e81bcfdcb91969d308f5179a777758b9c4ef63677",
+   "forms": 92,
+   "inventory": 3599,
+   "match_frequency_equal": 46,
+   "pairs": 46
+  }
+ }
+}

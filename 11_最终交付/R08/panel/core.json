@@ -1,0 +1,58 @@
+{
+ "acoustic_scan": {
+  "matched": 159,
+  "n": 2100,
+  "pool_digest": "1de9d9997d7010edfd609ccfe0e934952e0a42a1a32c0c8e33f9f41954c1401a"
+ },
+ "blocks": 69,
+ "chars": 15861,
+ "cohorts": {
+  "competitor": 205,
+  "control": 120,
+  "factory_contrast": 34,
+  "novel": 89,
+  "same": 24,
+  "shared_character": 7,
+  "spectral": 159,
+  "unknown": 4,
+  "voice_seen": 65
+ },
+ "cross_panel": {
+  "cut": 3,
+  "reserve": 2
+ },
+ "events": 182,
+ "factory_events": 6,
+ "files": {
+  "core.gold.jsonl": "6758b5277f6c51315e65515e3ada42712dd17ab48e903a6eb5df5d3035f016d4",
+  "core.inputs.jsonl": "d3c0360b27693917381f4c1e6abdb1453fb6a6cbf982b24066921fb6fe1935ff"
+ },
+ "groups": 61,
+ "max_seconds": 24.84,
+ "minutes": 73.4305,
+ "n": 707,
+ "novel": 529,
+ "part": "core",
+ "positive_row_count": 182,
+ "refbank": "core",
+ "relations": {
+  "different": 143,
+  "same_id": 24,
+  "unverified": 15
+ },
+ "seen": 89,
+ "signals": {
+  "block": 89,
+  "known": 618
+ },
+ "sources": {
+  "douyin": 15,
+  "luyin": 11,
+  "magic": 618,
+  "scene": 29,
+  "ttrjs": 34
+ },
+ "targetN": 405,
+ "types": 53,
+ "words": 53
+}

@@ -1,0 +1,8 @@
+{
+  "freq.gold.jsonl": "8d0c05c096bb1c056eba5c7191bd6793c3fc8508913159da7cf0ef9dbf5fd64d",
+  "freq.inputs.jsonl": "c6ee24598c0ab42e240fb3b00411c1aaf3c775d31b5016f3572404d68137e5f5",
+  "freq.queries.jsonl": "a4ffa05cfdf6c7d980e1a7411e38f8e4b4a3e49343999c2cad961459dc6cc7fb",
+  "freqdev.gold.jsonl": "0cb7333546fc570a4961582d3c53acefd2f6ff3dc0b25af60caf1726f855c62a",
+  "freqdev.inputs.jsonl": "36c85fef3cc2b9c86be47feb0098ba57da5b1733f4e95d55fe54a3969823dc67",
+  "freqdev.queries.jsonl": "4225bc6217645fb09386f2255458be2ae4b5ed8c947bcddf10fa5ddd05b1d203"
+}

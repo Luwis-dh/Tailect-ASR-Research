@@ -1,0 +1,186 @@
+{
+ "portable": true,
+ "digest": "c91cdae18dfb2a1073898bd11a6ba4a95f5ab6da0758332f0160bacd8691183a",
+ "teach": [
+  1,
+  0
+ ],
+ "invalid_rejected": true,
+ "trials": {
+  "empty": {
+   "n": 0,
+   "calls": 1,
+   "decodes": 1,
+   "text": "反正就那样，我觉得他那大鞋，真可怜。",
+   "hits": [],
+   "span": [
+    [
+     0.0,
+     4.32
+    ]
+   ]
+  },
+  "removed": {
+   "n": 63,
+   "calls": 1,
+   "decodes": 1,
+   "text": "反正就那样，我觉得他那大鞋，真可怜。",
+   "hits": [],
+   "span": [
+    [
+     0.0,
+     4.32
+    ]
+   ]
+  },
+  "once": {
+   "n": 1,
+   "calls": 1,
+   "decodes": 1,
+   "text": "反正就那样，我觉得他那姐姐可可怜了。",
+   "hits": [
+    {
+     "word": "姐姐",
+     "start": 2.154,
+     "end": 3.231,
+     "score": 0.9619,
+     "used": true,
+     "reason": "参与选字"
+    }
+   ],
+   "span": [
+    [
+     0.0,
+     4.32
+    ]
+   ]
+  },
+  "factory": {
+   "n": 64,
+   "calls": 1,
+   "decodes": 1,
+   "text": "反正就那样，我觉得他那姐姐可可怜了。",
+   "hits": [
+    {
+     "word": "姐姐",
+     "start": 2.154,
+     "end": 3.231,
+     "score": 0.9619,
+     "used": true,
+     "reason": "参与选字"
+    }
+   ],
+   "span": [
+    [
+     0.0,
+     4.32
+    ]
+   ]
+  },
+  "override": {
+   "n": 64,
+   "calls": 1,
+   "decodes": 1,
+   "text": "反正就那样，我觉得他那姐姐可可怜了。",
+   "hits": [
+    {
+     "word": "姐姐",
+     "start": 2.154,
+     "end": 3.231,
+     "score": 0.9619,
+     "used": true,
+     "reason": "参与选字"
+    }
+   ],
+   "span": [
+    [
+     0.0,
+     4.32
+    ]
+   ]
+  },
+  "personal": {
+   "n": 64,
+   "calls": 1,
+   "decodes": 1,
+   "text": "反正就那样，我觉得他那姐姐可可怜了。",
+   "hits": [
+    {
+     "word": "姐姐",
+     "start": 2.154,
+     "end": 3.231,
+     "score": 0.9619,
+     "used": true,
+     "reason": "参与选字"
+    }
+   ],
+   "span": [
+    [
+     0.0,
+     4.32
+    ]
+   ]
+  },
+  "mismatch": {
+   "n": 64,
+   "calls": 1,
+   "decodes": 1,
+   "text": "反正就那样，我觉得他那大鞋，真可怜。",
+   "hits": [
+    {
+     "word": "奶奶",
+     "start": 2.0,
+     "end": 3.077,
+     "score": 0.8837,
+     "used": false,
+     "reason": "近音待听"
+    }
+   ],
+   "span": [
+    [
+     0.0,
+     4.32
+    ]
+   ]
+  },
+  "joined": {
+   "n": 64,
+   "calls": 2,
+   "decodes": 2,
+   "text": "反正就是，我感觉我姐她爸可可怜了，特别小的时候，然后我那个邻居姐姐，她吃饭的时候，她就说要我在饭里倒一点醋。反正就是，我感觉我姐她爸可可怜了。\n但教官还好，还有个毛，他那个毛比我们好，反正就那样，我感觉他那大汗，真的可怜。",
+   "hits": [
+    {
+     "word": "姐姐",
+     "start": 9.615,
+     "end": 10.692,
+     "score": 0.8608,
+     "used": true,
+     "reason": "参与选字"
+    }
+   ],
+   "span": [
+    [
+     0.0,
+     22.0
+    ],
+    [
+     22.0,
+     31.62
+    ]
+   ]
+  },
+  "silent": {
+   "n": 64,
+   "calls": 0,
+   "decodes": 0,
+   "text": "[听不清]",
+   "hits": [],
+   "span": [
+    [
+     0.0,
+     2.0
+    ]
+   ]
+  }
+ }
+}

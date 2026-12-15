@@ -1,0 +1,13 @@
+clip	match	sound
+F01	part	教词像 tiao-du，后半句听到 du-di，前后还有吃或不吃，两个音节并不相同
+F02	near	末尾 ki-ning 与孤词很像，只靠声音难断是哪一个时间词
+F03	near	教词有两种读法，中间像 sao-cha，接近前一种
+F04	near	前半段 da 后的 sui-gu 很清晰，后面还听见味道一类音
+F05	near	靠后 kao-lü-dao 后能听到 xiao-la-ning，后面谈教育问题
+F06	part	孤词近 jin-he，句中钞票后面有 ga-jin-he 一类音，分词没把握
+F07	near	开头的 mi-dao 清楚，紧接着像确实好吃，末尾问喜不喜欢吃
+F08	part	开头两处近 ni-la 和 ni-de，另有 tai-ya 和鸡蛋，未确定哪个位置对应孤词
+F09	uncertain	很快，起首像 xiao-la 后接没听过，末节不够清楚
+F10	near	非常短，后半清楚有 shi-le 两个音
+F11	near	开始不久听到 tau-fa，像在说头发，后面还有钞票
+F12	near	句中 mo-ki 与教词相近，背景有人说话，后半不清楚

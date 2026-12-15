@@ -1,0 +1,63 @@
+{
+ "label": "Pilot08",
+ "decision": {
+  "style": "manual",
+  "threshold": -0.5,
+  "show": -0.6,
+  "alert": 0.5,
+  "detector": "soundTrace",
+  "gate": "editB",
+  "revision": "trial1"
+ },
+ "selection": [
+  "Old development decisions only, weighted by recordings.",
+  "Pilot for wiring and runtime estimates, unapproved for freezing."
+ ],
+ "mentor": "mentorReal",
+ "alias": {
+  "method": "memory",
+  "weight": "mentorB",
+  "gate": "soundThin",
+  "threshold": -0.5
+ },
+ "special": {
+  "Focus": {
+   "method": "focus",
+   "weight": "focusA",
+   "mode": "normal",
+   "threshold": -0.5
+  }
+ },
+ "detectors": {
+  "sonarSimple": {
+   "soundTrace": 0.5,
+   "soundThin": 1.25,
+   "soundLong": 1.5,
+   "soundBlind": 1.5,
+   "soundReach": 1
+  },
+  "sonarHeavy": {
+   "soundCup": null,
+   "soundMug": null,
+   "soundMute": null
+  },
+  "ssl": {
+   "speechGrid": null,
+   "dualGrid": null
+  },
+  "fine": {
+   "microGrid": null,
+   "boundGrid": null
+  }
+ },
+ "dependencies": [
+  "models/acoustics8.pt",
+  "models/unitearly.pt",
+  "rival/gridc/gridC.pt",
+  "banks/unit.factory.json",
+  "banks/unit.core.json",
+  "banks/unit.cut.json",
+  "banks/unit.wideA.json",
+  "banks/unit.wideB.json"
+ ]
+}

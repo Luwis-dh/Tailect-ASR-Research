@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>词库大了，原来的词还听得住吗？</title>
+<style>
+*{box-sizing:border-box}html{font-size:16px;color:#17352e;background:#f5f4ee}body{margin:0;font-family:system-ui,"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.6;font-variant-numeric:tabular-nums}
+main,footer{width:min(1120px,94vw);margin:auto}main{padding-top:24px}footer{padding:18px 0 30px;color:#4a5f58;font-size:.84rem}
+.top,.line,.tabs,.picker,.legend,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.line,.top{justify-content:space-between}.top{padding-bottom:16px;border-bottom:1px solid #c7d0c6;font-size:.83rem;letter-spacing:.07em;font-weight:650}.stamp{display:inline-block;border-radius:8px;background:#e1eadf;color:#225c48;padding:3px 10px}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(1.65rem,3.8vw,2.5rem);margin:24px 0 6px;letter-spacing:-.025em;line-height:1.3}h2{font-size:1.06rem}h3{font-size:1.1rem}p{font-size:.96rem}.sub{font-size:.9rem;color:#4a6259}.lead{max-width:58em;color:#436155}
+button{border:1px solid #b8c9bc;background:#fff;border-radius:10px;color:inherit;padding:10px 15px;line-height:1.3;min-height:40px;font:inherit;font-size:.92rem;cursor:pointer}
+button:hover{background:#eaf1ea}button[aria-pressed=true]{font-weight:650;background:#154c3c;border-color:#154c3c;color:white}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #df9230;outline-offset:3px}
+.toolbar{margin:22px 0 15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}.tabs{gap:6px}.tabs button{padding:8px 12px}.models button{padding:6px 12px;font-family:ui-monospace,monospace}
+.panel{border:1px solid #d6dfd5;background:#fff;border-radius:17px;padding:18px 22px}.sliderbox{margin:14px 0 12px}.counter{font-size:1.58rem;line-height:1.1;font-weight:730;letter-spacing:-.01em;color:#0f644c}.picker{display:grid;grid-template-columns:120px auto 170px;gap:18px}.metric{text-align:right}.metric b{font-size:1.42rem;color:#203f36;margin-left:.4em}
+.buttons{display:grid;gap:7px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}.buttons button{padding:6px 0;min-width:0;font-size:.95rem}.meter input{display:block;width:100%;margin:0 0 5px;accent-color:#13634e;cursor:pointer}
+.legend{font-size:.87rem;gap:18px;font-weight:620;margin:12px 0 8px}.legend span{display:inline-flex;align-items:center;gap:7px}.dot{background:#10604c;width:11px;height:11px;border-radius:50%;display:inline-block}.old .dot{border-radius:1px;background:#b95f17}.old{color:#944712}.new{color:#075b44}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.cards .panel{padding:16px 19px}.values{display:flex;gap:25px;align-items:baseline;margin-top:10px;font-weight:680;font-size:clamp(1.44rem,3vw,2.06rem)}.values span{display:inline-flex;gap:7px;align-items:center}.values small{font-size:.8rem;font-weight:550}
+figure{width:100%;margin:5px 0 0}figure svg{display:block;width:100%;height:auto;overflow:visible}
+#conclusion{background:#e1ecdf;border:1px solid #c8ddca;margin:14px 0;border-radius:12px;padding:14px 19px;font-size:1rem}
+#extra{margin-top:8px;padding-top:10px;border-top:1px solid #cad9c8;font-size:.92rem}
+details{border-top:1px solid #c8d3c7;padding:10px 0}summary{font-weight:650;cursor:pointer;font-size:1rem;min-height:32px}details p{margin:8px 0}code{font-size:.74rem;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.35;text-align:right}td,th{padding:9px 4px;border-bottom:1px solid #d8dfd7}th{color:#40584f;font-weight:600}tr.chosen{background:#dcecdf;font-weight:bold}
+#tablebox{overflow:auto}#context{min-height:1.6em}#hint{margin-top:9px}.short{display:none}
+@media(max-width:900px){.picker{grid-template-columns:1fr 1fr;gap:8px}.picker .meter{grid-area:2/1/3/3}.metric b{font-size:1.15rem}.counter{font-size:1.3rem}.legend{gap:12px}.toolbar{margin-top:16px}main{padding-top:14px}.values small{font-size:.75rem}}
+@media(max-width:710px){.cards{grid-template-columns:1fr}.panel,.cards .panel{padding:14px}.tabs button{padding:8px 10px;font-size:.85rem}h1{margin-top:15px}.top{font-size:.74rem;gap:8px}.wide{display:none}.short{display:inline}.line{gap:8px}.buttons{gap:3px}.buttons button{font-size:.84rem}.values{gap:18px}.values small{font-size:.78rem}.legend{font-size:.79rem}.lead,.sub,p{font-size:.89rem}.metric span{font-size:.82rem}.metric b{font-size:1.02rem}.counter{font-size:1.1rem}.stamp{padding:3px 7px}footer{font-size:.77rem}#conclusion{padding:13px;font-size:.92rem}table{font-size:.78rem}td,th{padding:7px 3px}}
+@media(max-width:400px){.tabs{gap:4px}.tabs button{font-size:.79rem;padding:7px 8px}.legend{gap:7px}.values{gap:10px}.values small{display:none}.buttons button{font-size:.75rem}.metric b{display:block;margin-left:0}.counter{font-size:1.36rem}.top{letter-spacing:.03em}.toolbar{gap:8px}.lead,.sub,p{font-size:.86rem}table{font-size:.72rem}}
+@media print{html{background:white}.panel,.cards,details{break-inside:avoid}.buttons button:not([aria-pressed=true]),.tabs button:not([aria-pressed=true]),input{display:none}.panel{padding:8px}main,footer{width:100%}}
+h1{text-wrap:balance}
+</style></head><body>
+<main>
+<header class="top"><span>天台话　/　R08 声音实验</span><span class="stamp">已开封旧题 · 离线复核</span></header>
+<h1>词库大了，原来的词还听得住吗？</h1>
+<p class="lead">固定模型和录音，只改变登记词库。拖动下方滑块，看看加词以后能找回多少目标，会多报多少次。</p>
+<div class="toolbar">
+<div class="tabs" aria-label="选择旧题" role="group">
+<button data-set="proxy"><span class="wide">112 词开发组</span><span class="short">112 词</span></button>
+<button data-set="cold"><span class="wide">74 词历史组</span><span class="short">74 词</span></button>
+<button data-set="factory">固定 64 词，再教 10 词</button>
+</div>
+<div class="tabs models" aria-label="选择声音模型" role="group"><button data-model="gridB">gridB</button><button data-model="gridC">gridC</button></div>
+</div>
+<p id="context" class="sub"></p>
+<section class="panel sliderbox">
+<div class="picker">
+<div class="counter" id="size"></div>
+<div class="meter">
+<input id="range" type="range" min="0" max="6" step="1" aria-label="当前登记词数">
+<div class="buttons" id="sizes" role="group" aria-label="选取词库大小"></div>
+</div>
+<div class="metric"><span id="firstname">目标首位率</span><b id="first"></b></div>
+</div>
+<p class="sub" id="hint"></p></section>
+<div class="legend"><span class="old"><i class="dot"></i><span id="oldlabel"></span></span><span class="new"><i class="dot"></i>按当前词库重算门槛</span></div>
+<div class="cards">
+<section class="panel">
+<h3 id="hitname">目标词检出率</h3>
+<p class="sub">说到已登记的目标时，有多少次过了门槛？</p>
+<div class="values"><span class="old"><i class="dot"></i><span id="keepHit"></span><small>沿用</small></span><span class="new"><i class="dot"></i><span id="freshHit"></span><small>重算</small></span></div>
+<figure id="hits"></figure>
+</section>
+<section class="panel">
+<h3>空句报警率</h3>
+<p class="sub">原稿里找不到全库任何词时，有多少句报了词？</p>
+<div class="values"><span class="old"><i class="dot"></i><span id="keepAlarm"></span><small>沿用</small></span><span class="new"><i class="dot"></i><span id="freshAlarm"></span><small>重算</small></span></div>
+<figure id="alarms"></figure>
+</section>
+</div>
+<div id="conclusion" aria-live="polite"><p id="explain"></p><p id="extra"></p></div>
+<details id="scores"><summary>查看每一档的数值</summary><div id="tablebox"></div></details>
+<details><summary>为什么没有一次教会的成功率？</summary>
+<p>首位只表示在这个词库中得分最高。检出要超过门槛，可以有多个词同时过线。空句仍有正常说话声，指转写里没有全库任何目标字串的句子。这里没有统计含另一个目标的句子里多报的错词。</p>
+<p>112 词和 74 词两组录音、说话人和词表都不同，只宜在同一组里看变化。比较使用旧录音的逐词分数，改变候选和门槛。词库增加时，原来的分数不变。实际系统还可能结合文字和上下文，结果会不同。</p>
+<p>每套词库的门槛取自 1,024 条训练背景录音，使其中超过整库门槛的不多于 10 条。小库门槛也向前套用到更小词库，便于观察变化。曲线横轴按选项等距排列。两条线重合时，优先画绿色圆点。</p>
+<p>每档首位率和检出率只比较当时已经登记的目标。随机增词使用四次打乱，再将每份排列循环移位。这使每个词在同一档出现同样多次。另一组保留出厂 64 词，枚举十个新增词的全部 1,024 种子集。重复组合没有增加录音证据。</p>
+</details>
+<details><summary>这批旧题有哪些局限？</summary>
+<p>112 词开发组的 201 处正例中，有 195 处的示范来自句中片段。74 词组按连续字串找到 84 处，其中 50 处是新增词。另有 34 处旧字面，27 处“认识”只在“不认识”里出现。不能把两个相反的意思都当成听懂了。</p>
+<p>74 词组的 50 条新增词录音中，有 44 条能匹配到训练说话人组。200 句空句中，179 句可以核对，均未匹配，另有 21 句身份不明。词表上的差异可能混入人群和句型差异。这些数据无法保证在陌生人的自然对话中达到同样的表现。</p>
+<p>分数和门槛都来自声音检索分支，未加入对话含义、人工判断或自动改写。该实验只帮助检查检索过程。</p>
+</details>
+</main>
+<footer>R08　·　天台话声音检索研究　·　2026 年 12 月 15 日<br>数据摘自同目录下 gridc / growth8.zip，仅含汇总数字。<br><code>SHA-256　6f38049f593e844f48472676f0051c8db4d711a3c8cc0b6fd70f81c39a485160</code></footer>
+<script>
+'use strict';
+const data={"gridB":{"proxy":[{"size":1,"first":1.0,"keep":{"hit":0.487562,"alarm":0.00068,"joint":0.487562},"fresh":{"hit":0.766169,"alarm":0.012054,"joint":0.766169}},{"size":4,"first":0.932836,"keep":{"hit":0.492226,"alarm":0.002758,"joint":0.489428},"fresh":{"hit":0.638993,"alarm":0.011139,"joint":0.634639}},{"size":8,"first":0.888682,"keep":{"hit":0.493159,"alarm":0.00549,"joint":0.489272},"fresh":{"hit":0.563433,"alarm":0.010183,"joint":0.557525}},{"size":16,"first":0.82968,"keep":{"hit":0.495414,"alarm":0.010751,"joint":0.489195},"fresh":{"hit":0.495414,"alarm":0.010751,"joint":0.489195}},{"size":32,"first":0.76613,"keep":{"hit":0.498251,"alarm":0.02146,"joint":0.489234},"fresh":{"hit":0.456779,"alarm":0.013016,"joint":0.448811}},{"size":64,"first":0.684002,"keep":{"hit":0.499145,"alarm":0.04324,"joint":0.483131},"fresh":{"hit":0.41379,"alarm":0.012867,"joint":0.404715}},{"size":112,"first":0.616915,"keep":{"hit":0.497679,"alarm":0.072933,"joint":0.469638},"fresh":{"hit":0.338308,"alarm":0.009524,"joint":0.333333}}],"cold":[{"size":1,"first":1.0,"keep":{"hit":0.169643,"alarm":0.001014,"joint":0.169643},"fresh":{"hit":0.369048,"alarm":0.014797,"joint":0.369048}},{"size":4,"first":0.688244,"keep":{"hit":0.168899,"alarm":0.00397,"joint":0.168899},"fresh":{"hit":0.326637,"alarm":0.014932,"joint":0.322917}},{"size":8,"first":0.588914,"keep":{"hit":0.166295,"alarm":0.007804,"joint":0.164807},"fresh":{"hit":0.260045,"alarm":0.014916,"joint":0.25372}},{"size":16,"first":0.513393,"keep":{"hit":0.185826,"alarm":0.015152,"joint":0.179129},"fresh":{"hit":0.185826,"alarm":0.015152,"joint":0.179129}},{"size":32,"first":0.447731,"keep":{"hit":0.201172,"alarm":0.029223,"joint":0.186012},"fresh":{"hit":0.142671,"alarm":0.015135,"joint":0.132161}},{"size":64,"first":0.372349,"keep":{"hit":0.205357,"alarm":0.053057,"joint":0.178757},"fresh":{"hit":0.131371,"alarm":0.026453,"joint":0.110863}},{"size":74,"first":0.357143,"keep":{"hit":0.206483,"alarm":0.061199,"joint":0.176762},"fresh":{"hit":0.130952,"alarm":0.03,"joint":0.107143}}],"factory":[{"size":64,"choices":1,"first":null,"keep":{"hit":null,"joint":null,"alarm":0.03,"before":9.0,"after":0.0},"fresh":{"hit":null,"joint":null,"alarm":0.03,"before":9.0,"after":0.0}},{"size":65,"choices":10,"first":0.56,"keep":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":0.2},"fresh":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":0.2}},{"size":66,"choices":45,"first":0.56,"keep":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":0.4},"fresh":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":0.4}},{"size":67,"choices":120,"first":0.56,"keep":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":0.6},"fresh":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":0.6}},{"size":68,"choices":210,"first":0.56,"keep":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":0.8},"fresh":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":0.8}},{"size":69,"choices":252,"first":0.56,"keep":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":1.0},"fresh":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":1.0}},{"size":70,"choices":210,"first":0.56,"keep":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":1.2},"fresh":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":1.2}},{"size":71,"choices":120,"first":0.56,"keep":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":1.4},"fresh":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":1.4}},{"size":72,"choices":45,"first":0.56,"keep":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":1.6},"fresh":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":1.6}},{"size":73,"choices":10,"first":0.56,"keep":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":1.8},"fresh":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":1.8}},{"size":74,"choices":1,"first":0.56,"keep":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":2.0},"fresh":{"hit":0.16,"joint":0.14,"alarm":0.03,"before":9.0,"after":2.0}}]},"gridC":{"proxy":[{"size":1,"first":1.0,"keep":{"hit":0.518657,"alarm":0.000659,"joint":0.518657},"fresh":{"hit":0.756219,"alarm":0.011905,"joint":0.756219}},{"size":4,"first":0.925373,"keep":{"hit":0.526119,"alarm":0.002668,"joint":0.523321},"fresh":{"hit":0.649876,"alarm":0.01048,"joint":0.645522}},{"size":8,"first":0.872357,"keep":{"hit":0.527052,"alarm":0.005235,"joint":0.522388},"fresh":{"hit":0.581157,"alarm":0.009875,"joint":0.574471}},{"size":16,"first":0.813744,"keep":{"hit":0.528141,"alarm":0.010151,"joint":0.519356},"fresh":{"hit":0.528141,"alarm":0.010151,"joint":0.519356}},{"size":32,"first":0.75653,"keep":{"hit":0.529967,"alarm":0.020536,"joint":0.517568},"fresh":{"hit":0.471276,"alarm":0.009875,"joint":0.462725}},{"size":64,"first":0.676364,"keep":{"hit":0.529384,"alarm":0.040471,"joint":0.507191},"fresh":{"hit":0.404928,"alarm":0.010507,"joint":0.395173}},{"size":112,"first":0.60199,"keep":{"hit":0.524942,"alarm":0.067947,"joint":0.486785},"fresh":{"hit":0.368159,"alarm":0.007143,"joint":0.358209}}],"cold":[{"size":1,"first":1.0,"keep":{"hit":0.244048,"alarm":0.001385,"joint":0.244048},"fresh":{"hit":0.404762,"alarm":0.015135,"joint":0.404762}},{"size":4,"first":0.69494,"keep":{"hit":0.245536,"alarm":0.005456,"joint":0.24256},"fresh":{"hit":0.354911,"alarm":0.01625,"joint":0.35119}},{"size":8,"first":0.583705,"keep":{"hit":0.244792,"alarm":0.010456,"joint":0.236235},"fresh":{"hit":0.297247,"alarm":0.018226,"joint":0.287202}},{"size":16,"first":0.50093,"keep":{"hit":0.25279,"alarm":0.019797,"joint":0.234375},"fresh":{"hit":0.25279,"alarm":0.019797,"joint":0.234375}},{"size":32,"first":0.432013,"keep":{"hit":0.265346,"alarm":0.036486,"joint":0.230841},"fresh":{"hit":0.216332,"alarm":0.023834,"joint":0.182478}},{"size":64,"first":0.369606,"keep":{"hit":0.27181,"alarm":0.066267,"joint":0.21596},"fresh":{"hit":0.160296,"alarm":0.033041,"joint":0.112491}},{"size":74,"first":0.357143,"keep":{"hit":0.272281,"alarm":0.075,"joint":0.21147},"fresh":{"hit":0.142857,"alarm":0.03,"joint":0.095238}}],"factory":[{"size":64,"choices":1,"first":null,"keep":{"hit":null,"joint":null,"alarm":0.04,"before":14.0,"after":0.0},"fresh":{"hit":null,"joint":null,"alarm":0.04,"before":14.0,"after":0.0}},{"size":65,"choices":10,"first":0.58,"keep":{"hit":0.18,"joint":0.14,"alarm":0.04,"before":14.0,"after":0.2},"fresh":{"hit":0.18,"joint":0.14,"alarm":0.039,"before":13.7,"after":0.2}},{"size":66,"choices":45,"first":0.58,"keep":{"hit":0.18,"joint":0.14,"alarm":0.04,"before":14.0,"after":0.4},"fresh":{"hit":0.18,"joint":0.14,"alarm":0.038,"before":13.4,"after":0.377778}},{"size":67,"choices":120,"first":0.58,"keep":{"hit":0.18,"joint":0.14,"alarm":0.04,"before":14.0,"after":0.6},"fresh":{"hit":0.18,"joint":0.14,"alarm":0.037,"before":13.1,"after":0.533333}},{"size":68,"choices":210,"first":0.58,"keep":{"hit":0.18,"joint":0.14,"alarm":0.04,"before":14.0,"after":0.8},"fresh":{"hit":0.18,"joint":0.14,"alarm":0.036,"before":12.8,"after":0.666667}},{"size":69,"choices":252,"first":0.58,"keep":{"hit":0.18,"joint":0.14,"alarm":0.04,"before":14.0,"after":1.0},"fresh":{"hit":0.18,"joint":0.14,"alarm":0.035,"before":12.5,"after":0.777778}},{"size":70,"choices":210,"first":0.58,"keep":{"hit":0.18,"joint":0.14,"alarm":0.04,"before":14.0,"after":1.2},"fresh":{"hit":0.18,"joint":0.14,"alarm":0.034,"before":12.2,"after":0.866667}},{"size":71,"choices":120,"first":0.58,"keep":{"hit":0.18,"joint":0.14,"alarm":0.04,"before":14.0,"after":1.4},"fresh":{"hit":0.18,"joint":0.14,"alarm":0.033,"before":11.9,"after":0.933333}},{"size":72,"choices":45,"first":0.58,"keep":{"hit":0.18,"joint":0.14,"alarm":0.04,"before":14.0,"after":1.6},"fresh":{"hit":0.18,"joint":0.14,"alarm":0.032,"before":11.6,"after":0.977778}},{"size":73,"choices":10,"first":0.58,"keep":{"hit":0.18,"joint":0.14,"alarm":0.04,"before":14.0,"after":1.8},"fresh":{"hit":0.18,"joint":0.14,"alarm":0.031,"before":11.3,"after":1.0}},{"size":74,"choices":1,"first":0.58,"keep":{"hit":0.18,"joint":0.14,"alarm":0.04,"before":14.0,"after":2.0},"fresh":{"hit":0.18,"joint":0.14,"alarm":0.03,"before":11.0,"after":1.0}}]}};
+const el=id=>document.getElementById(id);
+const set=(id,s)=>el(id).textContent=s;
+let model='gridB',which='proxy',at=6;
+const percent=x=>x===null?'—':(x*100).toFixed(2)+'%';
+const number=x=>Number(x.toFixed(2)).toString();
+const series=()=>data[model][which];
+function plot(id,key,max){
+ const b=series(),n=b.length;
+ const w=Math.max(285,Math.round(el(id).clientWidth)),h=180,l=44,r=18,t=15,z=147,step=(w-r-l)/(n-1);
+ const X=i=>l+i*step,Y=y=>z-(z-t)*y/max;
+ const label=(x,y,s,style='')=>'<text x="'+x+'" y="'+y+'" '+style+'>'+s+'</text>';
+ const line=(x1,y1,x2,y2,stroke,dash='')=>'<line x1="'+x1+'" x2="'+x2+'" y1="'+y1+'" y2="'+y2+'" stroke="'+stroke+'" stroke-dasharray="'+dash+'"/>';
+ let out='<svg role="img" aria-label="'+(key==='hit'?'目标检出率':'空句报警率')+'随词数的变化。完整数值见下表。" viewBox="0 0 '+w+' '+h+'" fill="#53655c" font-size="12">';
+ out+='<rect fill="#e8efe7" x="'+(X(at)-Math.min(step*.33,12))+'" y="7" width="'+Math.min(step*.66,24)+'" height="145" rx="6"/>';
+ for(let i=0;i<=4;i++){const p=max*i/4,y=Y(p);out+=line(l,y,w-r,y,'#d8dfd6');out+=label(l-6,y+4,Math.round(100*p)+'%','text-anchor="end"');}
+ b.forEach((v,i)=>{out+=label(X(i),169,v.size,'text-anchor="middle"'+(at===i?' fill="#073c2c" font-weight="800"':''));});
+ for(const [mode,color] of [['keep','#bc641d'],['fresh','#0f6652']]){
+  const points=b.map((d,i)=>d[mode][key]===null?null:[X(i),Y(d[mode][key]),i]).filter(Boolean);
+  out+='<polyline stroke="'+color+'" fill="none" stroke-linejoin="round" stroke-width="2.55" stroke-dasharray="'+(mode==='keep'?'6 4':'none')+'" points="'+points.map(p=>p[0]+','+p[1]).join(' ')+'"/>';
+  for(const [x,y,i] of points){const k=i===at?5.2:3.15;const st=' fill="'+color+'" stroke="white" stroke-width="1"';
+    out+=mode==='keep'?'<rect x="'+(x-k)+'" y="'+(y-k)+'" width="'+2*k+'" height="'+2*k+'"'+st+'/>':'<circle cx="'+x+'" cy="'+y+'" r="'+k+'"'+st+'/>';}
+ }
+ el(id).innerHTML=out+'</svg>';
+}
+function plots(){plot('hits','hit',1);plot('alarms','alarm',.08)}
+function table(){
+ const label=which==='factory'?'新增首位':'目标首位';
+ let q='<table><thead><tr><th>词数</th><th>'+label+'</th><th>沿用<br>检出</th><th>重算<br>检出</th><th>沿用<br>报警</th><th>重算<br>报警</th></tr></thead><tbody>';
+ series().forEach((v,i)=>{q+='<tr'+(at===i?' class="chosen"':'')+'><th>'+v.size+'</th>'+[v.first,v.keep.hit,v.fresh.hit,v.keep.alarm,v.fresh.alarm].map(x=>'<td>'+percent(x)+'</td>').join('')+'</tr>'});
+ el('tablebox').innerHTML=q+'</tbody></table>';
+}
+function select(i){
+ at=i;const v=series()[i],f=which==='factory',empty=which==='proxy'?420:200,base=f?64:16;
+ const r=el('range');r.value=i;r.setAttribute('aria-valuetext',v.size+' 词');
+ document.querySelectorAll('[data-index]').forEach(x=>x.setAttribute('aria-pressed',Number(x.dataset.index)===i));
+ set('oldlabel','沿用 '+base+' 词的门槛');set('size',v.size+' 词');set('first',percent(v.first));set('firstname',f?'新增首位率':'目标首位率');set('hitname',f?'新增词检出率':'目标词检出率');
+ set('hint',f?'固定原 64 词，新增 '+(v.size-64)+' 词。这一档有 '+v.choices+' 种词库组合，首位和检出只看新增目标。':'首位表示目标赢过库内其他候选。只登记一个词时，首位必然是它。');
+ for(const name of ['keep','fresh']){set(name+'Hit',percent(v[name].hit));set(name+'Alarm',percent(v[name].alarm));}
+ let desc='同一批 '+empty+' 句空句，按当前词库重算门槛，平均 '+number(v.fresh.alarm*empty)+' 句报警。沿用 '+base+' 词的门槛，平均 '+number(v.keep.alarm*empty)+' 句报警。';
+ if(v.fresh.hit===null)desc+='尚未新增词，所以没有新增词检出率。';
+ set('explain',desc);
+ set('extra',f?'把有其他目标的句子也计入，重算门槛后，原词平均错报 '+number(v.fresh.before)+' 次，新增词平均错报 '+number(v.fresh.after)+' 次。这里按一句一词计数。':
+ '同时排第一并超过门槛的目标比例，沿用时为 '+percent(v.keep.joint)+'，重算后为 '+percent(v.fresh.joint)+'。');
+ plots();table();
+}
+function show(reset){
+ const rows=series();
+ for(const x of document.querySelectorAll('[data-set]'))x.setAttribute('aria-pressed',x.dataset.set===which);
+ for(const x of document.querySelectorAll('[data-model]'))x.setAttribute('aria-pressed',x.dataset.model===model);
+ const ctx={proxy:'615 句，201 处字面目标，420 句空句。每档比较 448 份重排的词库。',cold:'250 句，84 处字面目标，200 句空句。每档比较 296 份重排的词库。字面有重叠。',factory:'250 句，50 处新增目标，200 句空句。原 64 词始终与新增词一起竞争。'};
+ set('context',ctx[which]);el('range').max=rows.length-1;
+ const b=el('sizes');b.style.setProperty('--n',rows.length);
+ if(reset||!b.children.length){
+  b.replaceChildren();rows.forEach((v,i)=>{const q=document.createElement('button');q.textContent=v.size;q.dataset.index=i;q.setAttribute('aria-label',v.size+' 词');q.addEventListener('click',()=>select(i));b.append(q);});
+ }
+ select(reset?rows.length-1:at);
+}
+for(const q of document.querySelectorAll('[data-set]'))q.addEventListener('click',()=>{which=q.dataset.set;show(true)});
+for(const q of document.querySelectorAll('[data-model]'))q.addEventListener('click',()=>{model=q.dataset.model;show(false)});
+el('range').addEventListener('input',()=>select(Number(el('range').value)));
+window.addEventListener('resize',plots);show(true);
+</script></body></html>

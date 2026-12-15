@@ -1,0 +1,1432 @@
+{
+ "live_files": 2458,
+ "live_by_area": {
+  "01_任务提示词": 3,
+  "02_科研计划": 3,
+  "03_子Agent研究成果": 80,
+  "04_数据分析": 25,
+  "05_训练代码与配置": 317,
+  "06_实验记录": 260,
+  "07_评估报告": 40,
+  "08_可视化看板": 80,
+  "09_运行状态与恢复": 88,
+  "11_最终交付": 1562
+ },
+ "held_back": 175,
+ "held_by_category": {
+  "原声、衍生特征或本机数据库": 12,
+  "旧逐句原文、路径或预测": 27,
+  "本机通信、传输或临时记录": 124,
+  "疑似私有参数或二进制": 2,
+  "含原声或逐句数据的旧网页": 1,
+  "仅留原机的混合资料包": 4,
+  "旧现场截图": 5
+ },
+ "contact_replaced": [
+  "01_任务提示词/R01.md",
+  "01_任务提示词/R01_current.md",
+  "09_运行状态与恢复/R03/接续.md"
+ ],
+ "local_file_fingerprints": [
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "04_数据分析",
+   "format": ".wav",
+   "bytes": 160124,
+   "sha256": "09fef5c848fbef8f322206d88f4408c7c2ecd71bde996ade9247f68444da0bce",
+   "path_sha256": "efc94876bf4e3b899c0e9248b3d8d9c0466359145897ad31632d37765c4c6fea"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "04_数据分析",
+   "format": ".gz",
+   "bytes": 658539546,
+   "sha256": "e161b022062c526b48056be021962fea8eb814e320ccbfda7426c5e5da65f0b2",
+   "path_sha256": "7eaa922ce8a67b053387f5e380d74146ee18f1b0b3f07dc8f97c747a00adea11"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "06_实验记录",
+   "format": ".json",
+   "bytes": 4574,
+   "sha256": "7f6020e555b0b455a83ab4d463f5ce35ab3b6e96ca8b1a35a297266b9aafca31",
+   "path_sha256": "da2e22f58db635a0e7ed9038661a5024ca7e0bd0414fbcbfbe7bc92f9eebe64e"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "06_实验记录",
+   "format": ".log",
+   "bytes": 2254,
+   "sha256": "3a2a8425de049ae4a047bef0e81c37b964e45b462acbb4a644bf4f937fb77807",
+   "path_sha256": "ddbd3bdba17d05e2c9497b9d537901baa80cff238652daa571b96a396892be9b"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "06_实验记录",
+   "format": ".json",
+   "bytes": 4821,
+   "sha256": "b0fd7ac79d85e6572b38e070721cd5b7d42240c9d979479f674a242584da6405",
+   "path_sha256": "9aba1c4ae166773a9abd92f20c5f54909fe1bfc149a013cc20ac5cf55c3e67ae"
+  },
+  {
+   "category": "疑似私有参数或二进制",
+   "area": "06_实验记录",
+   "format": ".json",
+   "bytes": 203073,
+   "sha256": "c2f15becf2e1cb2c389f42211da79ec9b2318f7ec5375318c5195900b4916dfc",
+   "path_sha256": "29e4d32635df29bad0c9384de679adea4075c9ec1c9e7ff39fbf7e5fc1804e87"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 82510,
+   "sha256": "cd8ff5e7178145daef156389aaa4eecf469d5aaa37145802e8fe25aa70893e2b",
+   "path_sha256": "3d0de293276dc5c89971da2a21d76d272309639f44159b101135f359d1c6ab97"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "08_可视化看板",
+   "format": ".sqlite3",
+   "bytes": 28672,
+   "sha256": "c52f9cf649c5456ea2faa72eed66ced0be4c7f9fda499f1fa06f41a6acb4a34b",
+   "path_sha256": "d7367460b6006928afd0c7d78996bc5c793aecbd8d8521b250fd2ac609905bcf"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "08_可视化看板",
+   "format": ".pid",
+   "bytes": 5,
+   "sha256": "37369a7de42f96f2ab7ec35b940b83c781557b4fcc3d8a879058a087c3f081da",
+   "path_sha256": "ff8be0cd38e52a0d9a1d3b4a1216ebac76659cec51550532d92c7c76f5e21b5d"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 109180,
+   "sha256": "d36eca7592842fadfe36dafcf07e9d73ea7baf2cca28e96b27cf59d48970f43e",
+   "path_sha256": "1e0f7bd8ce9e4b5edc5f68ed2c28e083d3c76e9c19d1b1aadc9914d7d315f40a"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "08_可视化看板",
+   "format": ".err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "path_sha256": "12beff622b010d81ecb59ccdf8c8d09b80d1d7ed465212f1ed68f1c5408edb48"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "08_可视化看板",
+   "format": ".log",
+   "bytes": 18,
+   "sha256": "3f5b77aee1e90084408be3c847b97aabbbfd9335ac11e487ec29b27d5d8a0b2f",
+   "path_sha256": "bf6493739ac8da30e76ee565c73eab782f76ce3232026dac5848680ac173d91c"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "08_可视化看板",
+   "format": ".err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "path_sha256": "08395bdb0532bccfb34c34ef77294e4f861fbdab01560bb1019c7cad0d783ea7"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "08_可视化看板",
+   "format": ".log",
+   "bytes": 18,
+   "sha256": "3f5b77aee1e90084408be3c847b97aabbbfd9335ac11e487ec29b27d5d8a0b2f",
+   "path_sha256": "873c8079c5f940cc1824b1cd42398381cafccdd735451edb2641cb2b6a923d8d"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "08_可视化看板",
+   "format": ".err",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "path_sha256": "4dd7a694066eb39b15e1fa344715a15e1c0a7d0f45bc41d537b717de7c5ae184"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "08_可视化看板",
+   "format": ".log",
+   "bytes": 18,
+   "sha256": "df6463a5bcfc9a8bc146604ec6eb2f659badad385cefac1266770d48a878ed4e",
+   "path_sha256": "8d8813b47b7d3e006196fd411045680cedd132c4809718685986cfdebad68b00"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 43759,
+   "sha256": "8de2a93ba4b75839cff4ee7f04172c8034e0aed231ba2e9795ae8c8696b10ef3",
+   "path_sha256": "4f1934d98b3109f54fc4d7f22aec00a3510ab49df9da3ff9d33548363d98f2cc"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 38712,
+   "sha256": "b519e73842c9478e1a7ff7c00678a71ce6496895e596c87dc7a6e9daf1a3edf7",
+   "path_sha256": "81162171b29ee6b577b335101745e57a622e0756e504b64a2def3b9a4b7a998d"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 38703,
+   "sha256": "9367f53166c2b3f6df6f1bf838806276e6a7a8d23d436ec9f717dffcec246a1e",
+   "path_sha256": "2ab95cbd210f6d2f83948744e589f0fd6f69884d18a38d50c56135ac6cb807e5"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 43814,
+   "sha256": "53f8f4a4fad651ebfc7991f7b1d86fe7f26f16d0cbbf0f6729d3da17db1fbbba",
+   "path_sha256": "cc14b1b966834cca051f0b7edb257a0c6029f96505ceb91356df09bbdee7e7c7"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 38060,
+   "sha256": "ca15e7f97afc5a72d187585799e932af0e8a85a761f81c603a4f07d329b56557",
+   "path_sha256": "aa8bd143b05bb2be8508d2124fa6a21c3b0f9a147fa914d9b59e1751bed4b48b"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 42804,
+   "sha256": "538633dfdb1b1b8ccac3a21b811609103a13b853231fa347056214c35def7e49",
+   "path_sha256": "f289ec3227c47254b4da8977483ba07ddfb6527b63f0f6252a25ca58075a5976"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 38198,
+   "sha256": "8dd08f331b72faf6133e4c6a33015e9c3bbee6e04818c2860b7642ab5d507601",
+   "path_sha256": "a0c253e70e641b8e12e001e0b24ed534a03850aae97e45697923283e5803641c"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 38690,
+   "sha256": "11d2e6948893f26648930115b288d228dd4ef89af24801c6aa7943833eefaa53",
+   "path_sha256": "be3b639480ce68f2259251cb4706a148abf3bf1a3be2a559a766a6b047bf0c2a"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 41654,
+   "sha256": "540d1ad4bd9dcb998d0e15d49ffe7898ddaf128a695333514e6c10231b536544",
+   "path_sha256": "6562498cc5d6275d94be6994904e215713f6226f8bbf16c5e26f23b21a6f9588"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 38519,
+   "sha256": "56ba210a9fed2a624da8632bddff16b8b6d9427348913d97f3554b1ecd80c663",
+   "path_sha256": "06bf4580e086856928e59e8553a1f3c80501a2cfb928166f9c562d45c9e2fb32"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 41688,
+   "sha256": "92b505a18de669f1fe8555ad087849ccff24159f511400ba118b2e1a8c32af09",
+   "path_sha256": "51e2ae05e436d185de6562746dc4cc16ffddbddee34f4c83a29309bc3bd79b73"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 38482,
+   "sha256": "d7f6a76821f5f20de04d720b15739d9c0088af3b36e8a1e9dfd393305c225aba",
+   "path_sha256": "d3c11ba7c38d66d75ba6a3b51a1a5616e0f678c5ad73a9486b0e3242a50afd1a"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 2984,
+   "sha256": "aecd907dca47b0f1d48aadb044d24c786490662f70fe8db754745848580ddb85",
+   "path_sha256": "01094b89d488a374f97cce89d4453591a2263fbcc61b0a48c7b131bd0fd039af"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 3262,
+   "sha256": "777ceedaec85c7f05d78548ba4f9ac68a512fa9b824a40a4095421cc6f105afe",
+   "path_sha256": "3a464eed02b19dc4d1590986d16c23984ff44879f02d71e24c8b1b0810e323aa"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "08_可视化看板",
+   "format": ".json",
+   "bytes": 87767,
+   "sha256": "be350250acf04d0ce791df5297866715d991df3e0ec13beb243fdf0eeef756cf",
+   "path_sha256": "5ce83e89330cc09f96d4b61b33924cdb80b517714c033b379b4967d729e1aa0b"
+  },
+  {
+   "category": "含原声或逐句数据的旧网页",
+   "area": "08_可视化看板",
+   "format": ".html",
+   "bytes": 58095,
+   "sha256": "42434f49bac2bb5ea659121713646277194369ec5ad2b608c4bf554bc4d459b1",
+   "path_sha256": "1ebe1c51f8c243f1af7d2a648814c755f77116021a095a4291464477a0baa449"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "09_运行状态与恢复",
+   "format": ".sh",
+   "bytes": 636,
+   "sha256": "dd59db05db847fda2eb5b81ec491b1210db87e8a1716e5ac32c786f9d9c8a04e",
+   "path_sha256": "dc9a4bf41a3213fc0da51769ba2e27fb55164e66796f9da2bce2e1c76d4a2036"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "09_运行状态与恢复",
+   "format": ".sh",
+   "bytes": 725,
+   "sha256": "5dda3d773aab806065a4d834175c7a32ca66638bbca0a21ed93400da838ddf0a",
+   "path_sha256": "491ee5b1f1de4c272e2ee432d18a9f0ceb57b3ad54026184afdc3915baeca04b"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "09_运行状态与恢复",
+   "format": ".err",
+   "bytes": 134,
+   "sha256": "ebe7697013fba0121c01d16cb0d3c210aa0ed9b4750f3e4e4405af1018e6a5d8",
+   "path_sha256": "721cd359cc28927232fd91f3afbb31afb597ccdf4fc9625a4e7d4824374e1952"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "09_运行状态与恢复",
+   "format": ".pid",
+   "bytes": 6,
+   "sha256": "68d07d053a84efc32cec81d2d55990c270c528c2d59b2ace6e7126646d8a8d68",
+   "path_sha256": "c794916526756e21ef3daf47889dc0d7d15ee15dc6d6c39b164be059128ac091"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".log",
+   "bytes": 55,
+   "sha256": "110043fa433f9bab0ed04b3a2e0b5e7e8fb5ba6e45edc2b1ccc65ddeffb7e8ee",
+   "path_sha256": "f87715caff0bee71c33fbb51882fa9765789be197b4c7bef3a80ca4050ff4ba6"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 672,
+   "sha256": "8b35c9688f18040715fa4fced8124593cb1f1338d71db9f6525629ed6627603a",
+   "path_sha256": "ceac076a7d063fbac36b59a5139507b8860ef5e43d53811d37f32cfbc90aa9e6"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 729,
+   "sha256": "57c5619a331c9bc0c9b02b030a3ea4967fd21885c217f7964e910978ab5483c0",
+   "path_sha256": "4fc3dcdab8253a57fd66d5ff8f03532693319341cb2a9db059bd3c6ba708bbb3"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 901,
+   "sha256": "068dcbed0860fdf9f7506a06e6a6831539e118ca5febc2cad1a2c1c2028ba70d",
+   "path_sha256": "5212cb5db6d806d0610790b62d28c2d6e019fa54e4c65d0d7e3ff044dd9f8c11"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 867,
+   "sha256": "ed7dc41374beb3fd3a910626eac42a4f475f3a0b0671c5596d51a5e8b95c77e8",
+   "path_sha256": "9b6728e1ebed8d6d29ba8e70d1f37bccaa98eff8a173c88859c49f340a70fdb2"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 789,
+   "sha256": "153d892e0499fc19e83d0af55b2ce89f73e33bee030960d006ae7e1377d71fc8",
+   "path_sha256": "5d23fb4ba2d415dc139f2d08c8612384cea5f28a54b8f8721efbb56d288602af"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 741,
+   "sha256": "4483086bd07b7060a75cbdde1b41f72e33505053d0629c637bbaaed407b62116",
+   "path_sha256": "0d70a3972c258dff1cf4b15a9d12d090933a98cd16e5df5b0a97fc9da9a338dd"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 830,
+   "sha256": "747ca06ab126bedb5f348ec0c8df830ec2304561ebd3427f034731f3797291ac",
+   "path_sha256": "653342a85cf17f42fc56a293900c2372089fdc496251c982c1fde5a61376eabc"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 683,
+   "sha256": "47aa97a40e9f44951e7d7d1638ee1a2d8b816aab7c1e50a2d9ac41193d50aa3b",
+   "path_sha256": "31b50d881bd17b1e4e952595b8614714fc5df32d938d2fa4863cd27d40bb6b5c"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 780,
+   "sha256": "3e3defe03c5aa118f754b09c65dbb6bff6fc2ed038e3cbea0802a5bec5a503e2",
+   "path_sha256": "0761f6362b2f16843d18be05f419174d899acff026d2c618cb484f1a8213c203"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 812,
+   "sha256": "a9dff11eb376af8d7488ae57151006da3305059f0717a6cbe9b7aef6e4ce98fd",
+   "path_sha256": "bbe68dc3d60a245843c7d50e15668de27e426648e3ce81708e2abb37b86fb3a6"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 850,
+   "sha256": "dab3f40ad24dcfa77297344730ef74c06603716a46524c0aad83202f2968c57c",
+   "path_sha256": "b0a88c84d1ade7c96cf9f49fd3202a6ea7387926b164cc674c5646dfd3b80c4a"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 848,
+   "sha256": "eeb35ced1b90ddc3c687a4e34961d246d233ffcec84a887101cbbabea591989d",
+   "path_sha256": "8221ea3d0dc3596980cc1833b4090a2107a1a1fb8ae55c407e05fd0d64492ae2"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 878,
+   "sha256": "41fd09ed931458d0d1fc39f54f80997a9005b443e7d15ec6cd3358204dc83455",
+   "path_sha256": "9579bf9d9f6f54d61f51475f986c2a0021c25feea0e345eaae84f7589dbb86e1"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 790,
+   "sha256": "b94aeebde7aa35d66913400af098cabd1b3a63c5baad6da776ef8d2e98e500a7",
+   "path_sha256": "3958846c7ebe0b9d28ef63e6b45a9b70786263b8a8605ed08a32a1b8b6d887c1"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 722,
+   "sha256": "64fdf573c716859b532849804d183e7ff2ca0d920e086bac5bcfb4079e72c164",
+   "path_sha256": "07b15db8ac0f0edea30540f06f7003a97026236ee07dae6dc517689351044deb"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 848,
+   "sha256": "5531feac307c34f387791c45cdee1fe898dd34364296bc12d7bb9359177087d8",
+   "path_sha256": "5bd477319892c457b725e03aee6685a5ac230ca397fa007c18e03fbf682db9ad"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1011,
+   "sha256": "36a03f3f8a28410c183846587438380c64e4d52cca06a2179d05566a63bb8a8b",
+   "path_sha256": "17b92a8f008a250c43fa216780f13291c86c0af1b9db938373eacc01431cd153"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 776,
+   "sha256": "3b4f19ac928460b50d5dbeaae2b8fe552484603294cfbd85925fe68b94ec5bdb",
+   "path_sha256": "67313928bef2400ca3b47ba0f5e9c2842a3904d4f81a321b24b90e4883506260"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 775,
+   "sha256": "52723752f8db72769e03d41fd62bb9e39c826dbde7bd40415b3f8bd46143f26e",
+   "path_sha256": "fa6c3af22300fc6809a80a97f6e5bc8cb86a37d1a92611ab10f85af2c4e96463"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 819,
+   "sha256": "18cc092cd4c10f3608cbc0ffc48d230be6d65b78ec1fbcb98083bb64a9b35907",
+   "path_sha256": "4404aba605d9cb47c89c00e49fec740e1cb348d80bc67b711bff7ce90aa054b3"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1278,
+   "sha256": "ffb91cbb77dfe336cd8dd094750ab9f48fe94b93e6944766f604abf1f6f61ce0",
+   "path_sha256": "1a7e879a553520457ccf0bbb1f19bc1baf9637369eae6494aeb1e7613d9b8278"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1245,
+   "sha256": "4f9e5df00e5a18e9c64fdb9515e4cf94c505037102b3d05cc17d016427d4209c",
+   "path_sha256": "bc91b0514b6e2b4634049b9fc67b60c5c77021898c044e786f93adbc2ab1b7eb"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1124,
+   "sha256": "ef975f25cf31b71a9a9dc32679f9823e099a5c36d0637282b808b2ff89a06751",
+   "path_sha256": "5b28d5e01232935eca36152da4ba9ef5b29c90628d86ab9ef0fb25400b1105ab"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1033,
+   "sha256": "24a32f033a97be80792ab144ab56608ebc65f9f16bd45d94fed319c14b015503",
+   "path_sha256": "6095fb3ed9d93a49c3f904df7a4f511b3eb2150022fb847f14fb9a5ca85bc8f1"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1137,
+   "sha256": "cf7713750cfcc2f7a20391a64058e6a3a5fc133e85aa820c29c438f181cd1c9a",
+   "path_sha256": "1594d21b6a9d0674dfa13725d4bfb51789cb22ed1d3847107aa3563e9fae21bd"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1280,
+   "sha256": "22c69f22ae15176d4f73dace1a9715a0d54c8818b9a145dde1b59b0e3d9ea015",
+   "path_sha256": "f947c0c0f86dd84b0f290f81f7b9b94e0da48937744ce5ca34b2813563a10c61"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1023,
+   "sha256": "7ff5cb01bbda5191bd19d29debf648242415ea2a8d774bf8b43497ff887c5996",
+   "path_sha256": "81fe514d1f958512d301b3765a40ca050dbb79b69c04988991fdf93b351b3c01"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 968,
+   "sha256": "9c7446109aafb771c2962c3248fe2ba14f39f09a4758154ab1b1bd96369bdd1f",
+   "path_sha256": "93c27aa430ab0056dd38c2aa9eb4b04e51afa1e0633ea6754154f7e473e942fc"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1023,
+   "sha256": "68389144c2d4a6a5424f252c824f9d24e0848f26a69c9b9f3458b961908edad8",
+   "path_sha256": "a62eb1186573fa8f46e392263351e9ad378fd15e6bd845edbceb9792508ba7cf"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 724,
+   "sha256": "9735b7c079003f7e77ef76d23b695fc5f6896f246967d658eae829d634f3d25c",
+   "path_sha256": "ab813bbb41126186e2dbe9b20f8d6322f978273f68fbde101623743e020415ce"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 951,
+   "sha256": "d8646834b3e368200c1c8cd763324725ada29a8b1141bdbd039b6196a18c6617",
+   "path_sha256": "5f53b2d1be7371f784466f92abc21dcc3cb72ade49a2162675f0914d10837dde"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 858,
+   "sha256": "f0ba8f48d6d50859c31182acc786ab689d4bd5905cbb0603e746a80a8a8b0f62",
+   "path_sha256": "c63121397cbb72f77597ac93545f7a914de7039a7b0b5e9057b5c29bc6d507dd"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 986,
+   "sha256": "932f8ee5264e247330dcee466afba0623f522785d68e90ed8ec72e37919470a6",
+   "path_sha256": "962e3949cbc94d20cbe36dc8b765a0977f12bf1cc5c1625e38f6b7292e056f7f"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 937,
+   "sha256": "a284b503333e00863b212c40d9f1b838493e7d0a475fd7be466532904ce2cad6",
+   "path_sha256": "4765401d09cb2a8dd0e6e8e5d3f4fcb11e6583b290ece5bbc6469b18c10be59a"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 929,
+   "sha256": "bc1f10e9d3ef657156890e7c44702fad4cfcb62e88d92d6b2569a1d681072ffd",
+   "path_sha256": "f45113d1339d964635e713dfd20a32f7d4aa9643cf57300db8aba648936c19c0"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 831,
+   "sha256": "ef05a842de8abefd21daad70ebed4a3fd5c335619da27f0852e4616ab11e7c18",
+   "path_sha256": "acb1632156dff914427ed501ce1d2b5dcd2eff1ec8f1f922617c62504aad274e"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 993,
+   "sha256": "05d8e7e5d41c798e8d0bfd4c23a3124ca7dc202f327572fc53c1636fa35a1877",
+   "path_sha256": "dea36eff95685076f055ff66a6c7f7bcc831dd5623ac0814722374d56f0204f3"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1041,
+   "sha256": "d417e9234ec159f78b5db569e66adfb4823a1a3b840c57715c3c82d87f3e8bb4",
+   "path_sha256": "576c487c5a9351cccc3abe03df650c11f18578c0c1f461d2b5eb7a3ecdd120a2"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1072,
+   "sha256": "dec1d0278cb6f11b13fdd3abf10291bef0dc8a9efe4a9abe9d7395eedfbfd20a",
+   "path_sha256": "78eeabd76c167dbcb9c35f8f08f2605a24f90101f3af2c75d53d91569476da58"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1011,
+   "sha256": "87601026ed397010efbb87997394e6ed08db2043ac73c8e19eeaa4d8b5b49b80",
+   "path_sha256": "0fb9cff7d08202a50d5e20f13413d60f0c1b0c5aeeff95688798a59aa5cf4b00"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 787,
+   "sha256": "4db7360860c6a0f70240f2697f24ad8582f86ad69b88ec634eec8a01e74f1f1e",
+   "path_sha256": "48b4eb4a68808db3c535c4eb32425dd74a1c49838586895e96cfd65d223ff969"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 801,
+   "sha256": "2a4973d39c2240d4e01b220987ab8e9e86e3e443bfc21b0ca54345c3f6bc40b0",
+   "path_sha256": "c482f6b1cec2ef85ca67547c0b89ef4702a3e58fd8123991db3a687c649f6782"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 945,
+   "sha256": "a8bdb0143e41e28eca57bc616fd12e7659d1bcabccc4977bc4f9d51dec40764d",
+   "path_sha256": "14de60d6bfab34c9b628b67ae9c730ebd5a7c9fd37195020723ed6ebeec48615"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 882,
+   "sha256": "fbd9be039f0819952912194b1424ab08663b6421292355b56d1a7d488d5b06d0",
+   "path_sha256": "c02dde20086508df6d58cb3abaf4399845b910d07898293335c93a8ac9452c53"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 809,
+   "sha256": "18728256e68160bb9d5ddd4a4c90a2821947c1ed9dd6afacef8f0f8b5980eb3a",
+   "path_sha256": "938eef133a89ba86c6d30df82f83bcba5e819aaf4558c03026c8242d5d3a0c85"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 928,
+   "sha256": "5a112f9fc8f21cb12b558496871ba3f970737a2a3647304fa9216d0c1b836429",
+   "path_sha256": "ca85fc82bcbcbc6a8a7af678f84360c7e3d97073bdb58d0d042ba5787cb60f30"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 867,
+   "sha256": "9859597c02a7081da8aa33e8fbe6d4e0347b8c7b5cfbee6ea82897d024faa530",
+   "path_sha256": "b57852c24e372b3abd17791fc78ee61130a0ec0dccbf47aa650e108bcecff2c5"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1063,
+   "sha256": "253deef96c82fe076f3146c89b0fabe52587580159815d05221547226cd8467d",
+   "path_sha256": "bfc2c6dcea91b105692b84cb4c27f58b467278c24f9ab0badd07b7afbda968db"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 966,
+   "sha256": "1431f134777541cac1072563242b6f50ea250a8810c5f8e9722ef614015b629d",
+   "path_sha256": "b70d5467157a68f87452dfb56a71ac851bbb0daabdd2f93d15a608e4b9554ce4"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1020,
+   "sha256": "2f4a391e975881ecc9092eaef9b1eeaee2029dacfb3b32598c22b93c22b13840",
+   "path_sha256": "9d3be21553252951994513eb62f20d129f2f691a71a8af5153ce7be9cd361027"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1167,
+   "sha256": "64a51aebff52aa1054eefefbccc73889f34765b8282d6a461b0f28372db87e78",
+   "path_sha256": "ab47692650a88fe19ce4913f0232c0949fa3cce4eb4d049e58345616fcc8b977"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1157,
+   "sha256": "57b4036af13bbe12b018d663a4aac6749f646db222dc807dc9a414bccf13ff85",
+   "path_sha256": "4222dd10d38a6119491209d75cbeabfa08a9eb0f254e0dd7ccdf735df60d94ad"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1010,
+   "sha256": "5e4bb9b7d4dc64483b768851192617443fdc219788bb22fa49898b1f7eedfa76",
+   "path_sha256": "e3803818fe9ad3af73d678576a2a729ed470b1f0967e83445cebdf806a3ecd47"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 954,
+   "sha256": "6cd88311611fa1e7755b3cb67791fb224dda287174a839cba482a2a8019e0ff9",
+   "path_sha256": "8431503ad4d3580702fbd580d43a7e22f377053097878300975bfe6d9e06e5d1"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 851,
+   "sha256": "7bbb4289733518f2c6aadb97a992ac150d82b17bebf2881118cf9b5a2a38d719",
+   "path_sha256": "a110bae0f0473ed1c0bbbd628552753a9335a26217e094fd55ef5197379c9556"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 817,
+   "sha256": "8ab2ed553d36d30ba50b9c489bd6ee82f4988a6d5d3557e2bfa68304e7685793",
+   "path_sha256": "1d0bfa858df0769226655cf122965995199e160fb6bb312500251c9806f83f42"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "10_邮件通知",
+   "format": ".json",
+   "bytes": 1455,
+   "sha256": "e1fcda6d44b552af0b7bcb2656afbb3117aa1af6b69adc073d1d05c373a5b467",
+   "path_sha256": "a39da7f55adf4c7e3ee2ce68ec6bcc997e386b8b8eedcd422778ab0eaa4cb249"
+  },
+  {
+   "category": "仅留原机的混合资料包",
+   "area": "11_最终交付",
+   "format": ".gz",
+   "bytes": 313898,
+   "sha256": "4552f0275444f36854facf599e0db9e71e674b2c198d04b9633803296325bf44",
+   "path_sha256": "5ccbf6b1dcfcede2c5bbf84102b26889abb7400efd6783e0f2399de4bdd57af3"
+  },
+  {
+   "category": "仅留原机的混合资料包",
+   "area": "11_最终交付",
+   "format": ".gz",
+   "bytes": 141107,
+   "sha256": "9ca83dc4745d38faa6c03ed98957fec7e77a9c1ed1c88c29d64bc163154dea12",
+   "path_sha256": "4bc9ea9d03ba214e35155fa2ef67802dc31aac1d2033bae367a407922dd836b3"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".v1",
+   "bytes": 1791,
+   "sha256": "758b3528582c4599231a487492d898a72fc4d10e13e1ed43aeb608e72973a11a",
+   "path_sha256": "9a7625e626424320d5d7f83e8f4801bd7ff27e101ba5dd5901f525cf06f3b691"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".v1",
+   "bytes": 9570,
+   "sha256": "2aa4e6bac44cbcd276eb440aa6789d71197e805fa7245ada0598cbd583b41c25",
+   "path_sha256": "b9863547d4dc5a86097388203cf6eaebf37d56b4684cf4ee373992575a140b75"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "11_最终交付",
+   "format": ".jsonl",
+   "bytes": 43673,
+   "sha256": "01c936195a8d83f1f15df1f162108f07cc8ac4ee488a9ff2871d1df27b8e25c7",
+   "path_sha256": "f7849a7ed096d5ad0e5628459e9fe51609b120b2000f7f0f3d1bc720b778ae53"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 2800,
+   "sha256": "f2eec927684a5e614a08a911e491533e97a65a93b5a068d5e0c4a05870ee7969",
+   "path_sha256": "81a8bcd1b6fe67adba747bd79a68fe501b4b87b01e415513cea9212b9c891cea"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 1146,
+   "sha256": "d683faa13736e43f65dd467823c8938b5e9c1c2d7f5af2b52db98d3b763a5141",
+   "path_sha256": "057a03332b8aa41c35b05b39148277b3098a4f2616c44a99f3a2cbb284fd840e"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 5078,
+   "sha256": "1d53059d9788789729d579367b8542579f87cb844727abfb3de9b163e99e9cf2",
+   "path_sha256": "e6b7589299372f6bdc7111f12702b97dd6ec4398a8bad54087fc58cee8c75d33"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 592,
+   "sha256": "b5527c47de7d64b52c206752249f68e2272192f94d6361f2bc7bacccf43a7801",
+   "path_sha256": "553d2cedbc3751cac18e256a6884093f978c4d92501458477fe43c329a8b1b67"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 1195,
+   "sha256": "7b83b4076d2bafce70102047a58a249d841a56d3bc56ab76a2bc5c74bb999fb6",
+   "path_sha256": "4382b8a4505ed3bcb36aad2237f3cf10b99e742ffeab7f6210c0daa885ad2b9d"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 1256,
+   "sha256": "4261a32c2d48b9d473587ba39e928680b60f49687dc115ba3c7dfe23680919f0",
+   "path_sha256": "9f160dda0cab3fa1cfc767071a6b8c8198d4d067042339356cd7de0c0ad191ff"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 2424,
+   "sha256": "3cf9853e0ef1fb883f2df8581938ba30f56c71b3e8cb2bc482fcd90429d18721",
+   "path_sha256": "a3a8a1ec569d0445da3f6e43f98bef7f048a55a5f5df7234cb0d73d235521de2"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 1643,
+   "sha256": "54030564cc5601200f276eefa880c7867acfab56d59e480652139a670e159d63",
+   "path_sha256": "7988d9fec4ea27a125b762e3034772e602df1385bed59700d052761a9df3fbe0"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 3454,
+   "sha256": "6d6c6abe19ce6d7f1327040d5e94f3435e0ed341cd97f508e56747d3e2c3773b",
+   "path_sha256": "e0e1a5c51e1fb445f5c242d7745595bff9b721391d0104ce4b5d548477341a79"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 267,
+   "sha256": "492210eb5be7abe8ccd3899565e64f156d752b8ef2fb7c080b23564eb3a1020c",
+   "path_sha256": "79031b901580ec7a5eb978ae1df52a2dacd978f79b77183f56f5c36b97c44703"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 474,
+   "sha256": "781fee3aa055ba17978824b9b886b811f219250389d2a2018844de350446a4a3",
+   "path_sha256": "f0d21c5f3d3aed236afb653a0cfe9281895bc93513d26af04ba96f3967469cc1"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "11_最终交付",
+   "format": ".wav",
+   "bytes": 136686,
+   "sha256": "2de2af4ead2e43b02eab2419bee9a23a828f02e45e7ecd6c3b916979a7923d3b",
+   "path_sha256": "787d0a3421f8e43ff35a4ef6c183654680382bce161eb7fd988c87b662916a97"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "11_最终交付",
+   "format": ".wav",
+   "bytes": 182762,
+   "sha256": "886f647f61280bba1bebd3093ced8a840e003d44fca726cb71a54c65abe1be9f",
+   "path_sha256": "185a90960b1cb5c7673ccf4c58136ed3e3ffc0372b784be2da888ee755f29415"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "11_最终交付",
+   "format": ".wav",
+   "bytes": 150398,
+   "sha256": "5fe0692a95fb344782beb5fcc0210e5da5beb2ff6a89435ac85d9c2807102175",
+   "path_sha256": "41dc801895378460c18a4f94d25856a16477c75a06f029485da0a3bfb005a966"
+  },
+  {
+   "category": "疑似私有参数或二进制",
+   "area": "11_最终交付",
+   "format": ".html",
+   "bytes": 4827551,
+   "sha256": "46e40334fa042e76f541e56b39bc239e1c6953d0d4120e926171999eaeae77f5",
+   "path_sha256": "f3507e36dc40f4705ec2bfcf964b94e15ea7c1ea30517ede428c209c3f3f16cc"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "11_最终交付",
+   "format": ".pt",
+   "bytes": 198741,
+   "sha256": "cab41634253ad3a0b46c8e40776124c16155d66694a75d0d0adf80d0dfcdf833",
+   "path_sha256": "cdbb14da696cfe258947032bdfe6e94bc1302af0ff65c18dda14959e536b6074"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "11_最终交付",
+   "format": ".pt",
+   "bytes": 198741,
+   "sha256": "099d2c48037dbbd3c1117f259950120a9761229737535d0ad2c319d9ed90b937",
+   "path_sha256": "04f4f1c05b95d94ccada8d853fe71f727f1e2423155688c134df599dc7b3091c"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "11_最终交付",
+   "format": ".pt",
+   "bytes": 198741,
+   "sha256": "346b92e5c255aab8c3137bfc0301ecb23b51565a43b7a8b13f1404be9bc85297",
+   "path_sha256": "146820a4c316066bf431b2f253c382a4035b761a10a5dc893023893a482677d4"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 2825,
+   "sha256": "1af1718c3ac7d31c084544f1c2c5b607b516976c01269b1f16e43c9354bbdd75",
+   "path_sha256": "8cb7893c6048ed9a01f7c63bdcbcd433ecf2df5c79c0153b742b3b6323aa033e"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".rc",
+   "bytes": 2,
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+   "path_sha256": "4ef2484523fb1db90e7f3e15448ea42bb12b08555a13b322e004b7aa9953f692"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 2251,
+   "sha256": "c13d7488c081f6e5c8fa411035aa6dfc3aeebcee7a1b2e7c7c832da59b5848d1",
+   "path_sha256": "1c9b4d93528035b5ba65ede6172bf87e5f4ac449c185aa08685e5aabb29efed9"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".rc",
+   "bytes": 2,
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+   "path_sha256": "f94eafc0270058f87cdc51b20f5edb627132d76049ea88314cf2a2f8466df098"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "11_最终交付",
+   "format": ".json",
+   "bytes": 720,
+   "sha256": "d4084e0a8654de01e161d642feb14a6d93df45fa9702733aaf0137c54887d0e0",
+   "path_sha256": "426334de05207be3313c709215781db1cb396546a3ff63b27815d7001c5b48f0"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "11_最终交付",
+   "format": ".pt",
+   "bytes": 198741,
+   "sha256": "f792cd79e03f733c3c87d61db0b426c3a7a48819d83133358a9cb676c75fb3a8",
+   "path_sha256": "56b8f9de463783059c26d283d5a8be455940042921421f17a186a97da4d3432f"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "11_最终交付",
+   "format": ".pt",
+   "bytes": 198741,
+   "sha256": "98a0e29f4c71a89c268c73eb7f071cacb32bdfbfca249b392a6b09a9982a6ae5",
+   "path_sha256": "e0dd173a5aa3c736dc93abc243663ee7dc442712e7a401260742fa44407411f8"
+  },
+  {
+   "category": "原声、衍生特征或本机数据库",
+   "area": "11_最终交付",
+   "format": ".pt",
+   "bytes": 198741,
+   "sha256": "92dd3af8762d2ff3c3b3b35aec7778594d825ff74f6b9b234c4bfdf2ec803874",
+   "path_sha256": "8e56a682322210d7f4cab5cd36c215247a21e9e343fc57d945b9eb967a427d43"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 1308,
+   "sha256": "f7fd09ffaf18d572e267799420b10b35c096616e0fd79c4a103496632064a099",
+   "path_sha256": "a9579b54c7374de3bb152869d2d1ce6f836b991f200cec28ad2a8cc572af4a40"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".rc",
+   "bytes": 2,
+   "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+   "path_sha256": "35ff7985a32147402a328164760f5a9bd011160bcceae1179db85885146933a0"
+  },
+  {
+   "category": "旧现场截图",
+   "area": "11_最终交付",
+   "format": ".png",
+   "bytes": 45835,
+   "sha256": "742674395f25411f0980e8682eeaba8bc278449c22e580ddb0f76805e07aa27c",
+   "path_sha256": "4cc75be55c6d9f7670dd3c322c7408609e5688e94e7dde019bc67eebbac6475a"
+  },
+  {
+   "category": "旧现场截图",
+   "area": "11_最终交付",
+   "format": ".png",
+   "bytes": 72094,
+   "sha256": "1517bb11fbf98d16d1be281e02ace8826bfcb5f60a4bce528d12d193c13ae829",
+   "path_sha256": "52433fd9e2e3b9434a19defb3857674b407167e6220d90eaeee5774966b817f1"
+  },
+  {
+   "category": "旧现场截图",
+   "area": "11_最终交付",
+   "format": ".png",
+   "bytes": 58157,
+   "sha256": "7f3673770efbe09b4c0339b94f02f69599c2c4f67eca66d18323395b78ef409d",
+   "path_sha256": "f868cb2c834951b1678976ea2a4e773f996beda6678bf061dcd57b453ebd00e2"
+  },
+  {
+   "category": "旧现场截图",
+   "area": "11_最终交付",
+   "format": ".png",
+   "bytes": 70754,
+   "sha256": "34b53abb4ed1decba4be9f2a06e4335346ab5e5f5791b65b620ac4c6041d916a",
+   "path_sha256": "c37f80a5183cef40a156883b51c555c437ab64913314386d1c69f0114feac4b0"
+  },
+  {
+   "category": "旧现场截图",
+   "area": "11_最终交付",
+   "format": ".png",
+   "bytes": 47677,
+   "sha256": "7fc74d90aa658e7590c68eedb13fdce874b8a6f2a6c9003256504166e9976e32",
+   "path_sha256": "ccad38c89529f1a2d534c24c6293aef12100617d4a99b9ad24d65c781a9b4fc1"
+  },
+  {
+   "category": "仅留原机的混合资料包",
+   "area": "11_最终交付",
+   "format": ".zip",
+   "bytes": 289119,
+   "sha256": "13cfab578880b8613415e333d3609221c9e8aee31658275c8f55a12f76f698ea",
+   "path_sha256": "fa73cd9299b0fa09be21b29a636d88fd5ce3315fd1f419211640d623c97c847d"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "11_最终交付",
+   "format": ".json",
+   "bytes": 336,
+   "sha256": "1c945f8296e84eab3601b93c3ca9cf8dea6e87cc959073917ca83060466c563f",
+   "path_sha256": "c2a1f0b941d8d472d486bca70fcb2ccca91de744c42dc3315bb9a4eff707775d"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "11_最终交付",
+   "format": ".json",
+   "bytes": 541,
+   "sha256": "892261daf61dc764316fa6fdd173761a93223c55701990802432ccb0135e2895",
+   "path_sha256": "88fa952c63eed87eb8c0e85bae897a827bb5d29daba8dad72c8d5b9008705473"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "11_最终交付",
+   "format": ".json",
+   "bytes": 65754,
+   "sha256": "31ee63f61467889814500fc600ce297f49bf596e68289139db0edc572a850afc",
+   "path_sha256": "9777d40498e69f5287159c475d35cae2e3cc13d9a647d97267e377b5f0236695"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "11_最终交付",
+   "format": ".json",
+   "bytes": 461,
+   "sha256": "8d43c7d7912cab46901f58472b1f830ee850c4c6cbd7069343265292ea05a40a",
+   "path_sha256": "e27fa482cbc8f94e9de5a3e5baca767722646fb0ca2e50f289a941a19ac10587"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "11_最终交付",
+   "format": ".jsonl",
+   "bytes": 745,
+   "sha256": "338b6652256e9b5b9bdf0d5d38b3eac4f042148b35ca9a10d91a0081a2eeed12",
+   "path_sha256": "918fda68de35b4926b6069b3f664937a3871a9ee799bde3617f301b327ceda4e"
+  },
+  {
+   "category": "旧逐句原文、路径或预测",
+   "area": "11_最终交付",
+   "format": ".jsonl",
+   "bytes": 862,
+   "sha256": "94c22b58d7bf572ffdb6c9bfd281d742866982b0c1efa940988de8c049633a3c",
+   "path_sha256": "158865c50b35fcde50385455566b9f91716c1e8e504f891b9471c2b6f8c450bf"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 93,
+   "sha256": "04e9284a567d7d04174b737792f0a3201e7cf00ac97a94c8de48e697e9bf60d6",
+   "path_sha256": "def0af47f0d91bf8480c97f7a8d6169c19b97783defc9b98bfeb7a5eb1f2ca67"
+  },
+  {
+   "category": "仅留原机的混合资料包",
+   "area": "11_最终交付",
+   "format": ".zip",
+   "bytes": 79996,
+   "sha256": "a6bd81cd0d951f462dd3a703707d99f333439ff26f0dfc1f5923b3b3142b8cba",
+   "path_sha256": "4a9da9a2e09b8316d6c058177c53d5577019a1f4d911b9cc3d9ac3b6f172334f"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 2094,
+   "sha256": "d81eb715dd7b36424e4cd9a2b245bc187c2e61eecfef73a467738bb8bd054013",
+   "path_sha256": "7c34610c1b2a67ad6f5aebbc24938aca1be46e7883f51d80403748ed0a89214d"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 859,
+   "sha256": "c01863d080d40555594a6c8f9d9be34c49b759518014c0e2a6a94f3e77c0fea7",
+   "path_sha256": "002b2dda8555db8dbcc510bc3425826af9bf87d15e51f68f9787da64cd79ea8c"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 43,
+   "sha256": "4ca47226a1d138ffffa149b0d68181947359f41732000cabe799a69bf7ac0acb",
+   "path_sha256": "c655b0b8543477e7d55fb9335c7a01375ace307b05c723d82e47bb2cfdfd91dd"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 1377,
+   "sha256": "ee2d5a3ea82b18d5f15e4b00ec77c3608c9e118ec942f8fb7146ea5afb3c357c",
+   "path_sha256": "535dd2cbdda760edbf60ba15c8570622d86d936aa27e1db2f3b93c85209878a4"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 489,
+   "sha256": "0b19885d146f78a14175740d3f3c641ba4ce5d939c31ae99009d01fbec3c850d",
+   "path_sha256": "c264b8e1fb0724d8d418e59195a3681ff2e1928fc20b812fb338152aa79bc65b"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 2042,
+   "sha256": "a80edea99eaa0560a21179ff2a5b51e50bf8a26d562ca6f883e357bd5213ae13",
+   "path_sha256": "a50f2e7f6b76c0dd19f89a3aa28db73f4c7b56a70bbabdb1d1e58551ad847a1a"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 102,
+   "sha256": "31843a2d38eda760218e4f085c53043e883694cea9e094d7a87425688b4b57aa",
+   "path_sha256": "b95e8cd49a743048eac92c1de04228f13e842ed3bb96b98959f5fd2f8cb1d034"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 414,
+   "sha256": "803e70acbd5f5c11b3508fbf52b64e260442f1e92161edef86512fa7bba4074e",
+   "path_sha256": "eea8f9812662395df25ceecf4f4198096517b14ef9975c3185e1483fbf3bc612"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 160,
+   "sha256": "e7de1583a4a581af985a564f34a808a68023f6c83726e07e721cecbfc66d0088",
+   "path_sha256": "c0149c433c471ea290a5d8e86ce59a2f5e933e42c35e50bfcc2d40c0d8436c70"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 12,
+   "sha256": "783790fba088516c65af4e0fa49fca33886e9bad7191edfc4513a545d8cf7c3b",
+   "path_sha256": "34c0c37940fa55ad12a7faabd127b300096a7930ab836eceae0c2bcdbf8c8fe4"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 455,
+   "sha256": "fce491b48b9da2831bbc089fbc57b9e93085bc60633a8c0f6fcc3bafa0afc46a",
+   "path_sha256": "d8ac9c24ef259b157d9e84a8684baee05662c1171e50c1f2ce65ca98e2c28bd6"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 37,
+   "sha256": "0a0c2fb88a423038cfb4813ba1d6e8d487274a72ecfa8225429d7ff97022c00c",
+   "path_sha256": "e63f0729e66a4c4818a52d2421b22a2d54d11451011ffab30cc7ab27d433ea8f"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 153,
+   "sha256": "a77dc1b73fc28863b58d0a96c263d8fc4e0a28d4da120e167f03c85a845fba7f",
+   "path_sha256": "2b9ea7c3c245b25d46f3795ac4978990461084140ba2d59ef7045707a4fbb429"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 3421,
+   "sha256": "aefbaa40408fdaf29acd3bde005c28d81629f97a7efae97223277b38bde6b03b",
+   "path_sha256": "5c6c243f3da76542ece12565f314dc0f06b513cb9b6bb28bce24e8bd85f85484"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 540,
+   "sha256": "52c8e04fa5ec6d2cf8f9ef3fb48146b300d95edabe197d19fd013ec9e7b0775e",
+   "path_sha256": "79b862f4c76e4e79bce07e6c2ac46809450e47b05f06e075674f16f8fd597f70"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 102,
+   "sha256": "8231472927af7b8bf76812290b2459b91893243926a35f05400723cdbce488b5",
+   "path_sha256": "3e2caee3ca75b8362febb2c5292c33d29ab239039c9a03516d50eeae24d6d670"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 863,
+   "sha256": "116407f06ac41324470081699fa6fe0ba62f3d7f4dcc42fcc1fa8c86bde08faa",
+   "path_sha256": "8b25834d3de0a3c3706c2d362983a099983cb905ce09a5fe21b312a2cc67a6b7"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 35,
+   "sha256": "4b666fc099de4f46028b36df63ba8a58c7502d3d02357ddd687a3b5d985a83d6",
+   "path_sha256": "d7669f2e817a0396772e536ef8c1510539e5018af8695d3e754c1ff60faca7cb"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 25,
+   "sha256": "f34513e50635c683e3b59109cffa1fdf96352206f528779b69e61100c2f1760d",
+   "path_sha256": "d37702c108efc669b16d8da918f4c04fe55417ae6745fdea402180f4fa478438"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 702,
+   "sha256": "3a517a5589f805e267ac1d15cebc18d7bfd42ad8f7e8e6fed5b360e25657277a",
+   "path_sha256": "d95804d72cea861e712f174b706b36eba50b801a2c2ed03f48ee5bdd232d8558"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 1187,
+   "sha256": "7f516c336c4b10d8174f388270945c2265bdb6e16372b980933da33289900a46",
+   "path_sha256": "a103175776b79f61c885971addc6589fe781c8f0a4229035292b89363c9aa342"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 450,
+   "sha256": "e66d3082e230608dcd7e75c3f84f0144eef1d3cb000eaade1e150f355cdb9cff",
+   "path_sha256": "73c94e3db1543dbf60e73bbd9337bd0e06fc577857076985b61af7453c6431a2"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 25,
+   "sha256": "749b78998abcf4031a01b56e2dbe1a170a1d0f94032e36e593a21ddad3b70f14",
+   "path_sha256": "dc5b80f4f0a670e1142f1f0c849a7992cef4c088549e03eda9071ceb44efe634"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".ps1",
+   "bytes": 2005,
+   "sha256": "b5bdb1723054ad43892c58998ab534e5788b3a03e205eb3d78eab9448753a268",
+   "path_sha256": "e964eb47167f04d495823435a610c230ad5537725d0c1438534fcf63d719b50e"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 1066,
+   "sha256": "0383a264ea8363896028d336971b69db85e2bbcaaa83ff02d0088b3b74e46d03",
+   "path_sha256": "8927f03b8c53ac51e9bb4ff99337a3803e5273c0a8547c38dfe8a1be8d7316a2"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".log",
+   "bytes": 11201,
+   "sha256": "39748ca57fd71991bf8814f05b24519bf40c0951ba95db9d0580a2faf513f4d5",
+   "path_sha256": "028fef3275ffdec75a55434e2b949da0e5a7319ec785afc048bfedd9250fc44e"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".sh",
+   "bytes": 445,
+   "sha256": "6a8df3dcb9dca4fbe061bbb88451181dd7bf6dd01d7f423297b14b19833f5b79",
+   "path_sha256": "0f3a65f0def08e7e4b87cef98322019033af6a3b2c4144fb125a75f0ad160818"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".ps1",
+   "bytes": 1019,
+   "sha256": "06c54be79c3fdb2445b17302108002da7fe68432e644baf912e881975f36acf5",
+   "path_sha256": "be988fac5fff8780c5aa04e4ca5b9bc482c7767c5170186ea228c450e19bf922"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".sh",
+   "bytes": 445,
+   "sha256": "d483f9b1bb379e51192842e92dc25da6f308d6632d903d0cfb8379623eada71a",
+   "path_sha256": "cfaec44674f201895b299ec2d6fb724e7a527dd08717f2f55f4d6024bc511545"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".ps1",
+   "bytes": 1019,
+   "sha256": "2e714795c3f2bc46026b8ec7f066fbf1b026ecb98328b9c429753a27d5c9a4af",
+   "path_sha256": "bb646a5a20974514713bb829571f58c7d7e1a74557c1c955da9054d9668ff1ef"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".sh",
+   "bytes": 450,
+   "sha256": "27c6b8a91223fef1f3b4308882150384b8955de0141b122ef17295e5ecbed023",
+   "path_sha256": "b7c99090b466be87cda9ad5cd5b6774acd7e2a14b5d7ac2fe9a5099ead16b209"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".ps1",
+   "bytes": 1027,
+   "sha256": "8b82690d4102e4df9f32d9e0eac60f206209ee38e74962233cdf97a15c0b2ef8",
+   "path_sha256": "cfc00eb1f56c1640f532570ab66d4563b9f219c108aa5e929aceb4ea70ea1e15"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".sh",
+   "bytes": 444,
+   "sha256": "26b4b5c8a92054d8d7ec0495fdbe1934ad0ca3352ca64646bd0ddf06d46053ba",
+   "path_sha256": "f644beb71450545529a8e3603faad75d8b0cdbdf8aaf122d62d49bab87035742"
+  },
+  {
+   "category": "本机通信、传输或临时记录",
+   "area": "11_最终交付",
+   "format": ".ps1",
+   "bytes": 1018,
+   "sha256": "208028baf158ffbd694e894a18a84f11d9786a78e28938f2406b276793246976",
+   "path_sha256": "91d4f00adf444e344ca11a26c4d5ba1dc058f6fdaafcdda06c1d83dce4defc16"
+  }
+ ]
+}

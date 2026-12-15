@@ -1,0 +1,368 @@
+{
+  "header": {
+    "team": [
+      "训练 · 同一前半句，接不同声音、重复或者停下",
+      "对照 · 同一批录音训练普通预测",
+      "复核 · 正确前文提示与直接听写分开评估",
+      "本机听辨 · 127.0.0.1:6016/listen"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段。F0 在 487 条开发录音比 V5.1 少删 28 字，短词精确对稿 12/42，旧版 13/42。未完成正式验收。"
+  },
+  "stages": [
+    {
+      "job": "R03_EP1pause",
+      "run": "R03_EP1",
+      "stage": 4,
+      "status": "训练",
+      "task": "R03 · EP1 断点实测",
+      "count": "保存第 2 步，随后从该点恢复",
+      "issue": "同一段前文，有声替换、静音或结束，不截掉标注内容",
+      "next": "确认完整恢复与优化器状态",
+      "cmd": [
+        "bash",
+        "r3_probehead.sh",
+        "EP1",
+        "--pause-at",
+        "2"
+      ],
+      "scripts": [
+        "r3_probehead.sh",
+        "r3_probehead.py",
+        "r3_probehead_aux.py",
+        "r3_probehead_plan.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_dev.py"
+      ],
+      "needs": [
+        "R03_EPpre",
+        "R03_E0train"
+      ],
+      "require": [
+        "runs/R03_EP1/best_proxy.json",
+        "runs/R03_EP1/latest.json",
+        "runs/R03_EP1/config.json",
+        "runs/R03_EP1/schedule.json",
+        "runs/R03_EP1/design.json",
+        "runs/R03_EP1/targets.json"
+      ],
+      "updates": 2,
+      "space": 11
+    },
+    {
+      "job": "R03_EP0train",
+      "run": "R03_EP0",
+      "stage": 4,
+      "status": "训练",
+      "task": "R03 · EP0 同批次交叉熵对照",
+      "count": "320 步，每版 10240 个完整单元",
+      "issue": "同一段前文，有声替换、静音或结束，不截掉标注内容",
+      "next": "检查相同前文下的分歧和自由识别",
+      "cmd": [
+        "bash",
+        "r3_probehead.sh",
+        "EP0"
+      ],
+      "scripts": [
+        "r3_probehead.sh",
+        "r3_probehead.py",
+        "r3_probehead_aux.py",
+        "r3_probehead_plan.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_dev.py"
+      ],
+      "needs": [
+        "R03_EPpre",
+        "R03_E0train"
+      ],
+      "require": [
+        "runs/R03_EP0/best_proxy.json",
+        "runs/R03_EP0/latest.json",
+        "runs/R03_EP0/config.json",
+        "runs/R03_EP0/schedule.json",
+        "runs/R03_EP0/design.json",
+        "runs/R03_EP0/targets.json"
+      ],
+      "updates": 320,
+      "space": 11
+    },
+    {
+      "job": "R03_EP1train",
+      "run": "R03_EP1",
+      "stage": 4,
+      "status": "训练",
+      "task": "R03 · EP1 学习区分后续内容并训练多步预测",
+      "count": "320 步，每版 10240 个完整单元",
+      "issue": "同一段前文，有声替换、静音或结束，不截掉标注内容",
+      "next": "检查相同前文下的分歧和自由识别",
+      "cmd": [
+        "bash",
+        "r3_probehead.sh",
+        "EP1",
+        "--resume",
+        "latest"
+      ],
+      "scripts": [
+        "r3_probehead.sh",
+        "r3_probehead.py",
+        "r3_probehead_aux.py",
+        "r3_probehead_plan.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_dev.py"
+      ],
+      "needs": [
+        "R03_EP1pause"
+      ],
+      "require": [
+        "runs/R03_EP1/best_proxy.json",
+        "runs/R03_EP1/latest.json",
+        "runs/R03_EP1/config.json",
+        "runs/R03_EP1/schedule.json",
+        "runs/R03_EP1/design.json",
+        "runs/R03_EP1/targets.json"
+      ],
+      "updates": 320,
+      "space": 11
+    },
+    {
+      "job": "R03_EP0dev",
+      "run": "R03_EP0_dev_320",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · EP0 开发集自由生成",
+      "count": "487 条开发录音",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "额外测同条件训练内部对照",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_dev.py",
+        "R03_EP0",
+        "--step",
+        "320"
+      ],
+      "scripts": [
+        "r3_probehead.sh",
+        "r3_probehead.py",
+        "r3_probehead_aux.py",
+        "r3_probehead_plan.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_dev.py"
+      ],
+      "needs": [
+        "R03_EP0train"
+      ],
+      "require": [
+        "runs/R03_EP0_dev_320/summary.json"
+      ]
+    },
+    {
+      "job": "R03_EP0probe",
+      "run": "R03_EP0_probe_320",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · EP0 对照 512 个未在本轮更新使用的组合",
+      "count": "512 对训练内部材料",
+      "issue": "早期父模型可能见过录音，不算泛化",
+      "next": "区分训练近邻任务与开发表现",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_probehead_eval.py",
+        "EP0",
+        "--step",
+        "320"
+      ],
+      "scripts": [
+        "r3_probehead.sh",
+        "r3_probehead.py",
+        "r3_probehead_aux.py",
+        "r3_probehead_plan.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_dev.py",
+        "r3_probehead_eval.py"
+      ],
+      "needs": [
+        "R03_EP0train"
+      ],
+      "require": [
+        "runs/R03_EP0_probe_320/summary.json"
+      ],
+      "progress": "runs/R03_EP0_probe_320/progress.json"
+    },
+    {
+      "job": "R03_EP1dev",
+      "run": "R03_EP1_dev_320",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · EP1 开发集自由生成",
+      "count": "487 条开发录音",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "额外测同条件训练内部对照",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_dev.py",
+        "R03_EP1",
+        "--step",
+        "320"
+      ],
+      "scripts": [
+        "r3_probehead.sh",
+        "r3_probehead.py",
+        "r3_probehead_aux.py",
+        "r3_probehead_plan.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_dev.py"
+      ],
+      "needs": [
+        "R03_EP1train"
+      ],
+      "require": [
+        "runs/R03_EP1_dev_320/summary.json"
+      ]
+    },
+    {
+      "job": "R03_EP1probe",
+      "run": "R03_EP1_probe_320",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · EP1 对照 512 个未在本轮更新使用的组合",
+      "count": "512 对训练内部材料",
+      "issue": "早期父模型可能见过录音，不算泛化",
+      "next": "区分训练近邻任务与开发表现",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_probehead_eval.py",
+        "EP1",
+        "--step",
+        "320"
+      ],
+      "scripts": [
+        "r3_probehead.sh",
+        "r3_probehead.py",
+        "r3_probehead_aux.py",
+        "r3_probehead_plan.py",
+        "r3_train.py",
+        "r3_pairs.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_dev.py",
+        "r3_probehead_eval.py"
+      ],
+      "needs": [
+        "R03_EP1train"
+      ],
+      "require": [
+        "runs/R03_EP1_probe_320/summary.json"
+      ],
+      "progress": "runs/R03_EP1_probe_320/progress.json"
+    }
+  ],
+  "wait": [
+    "R03_Q05",
+    "R03_EPpre",
+    "R03_E0train"
+  ],
+  "hashes": {
+    "r3_probehead.sh": "d8472994c0a9f5db74c2535bc77f0e7f60c0914e6b814048ead2285629cd8dfc",
+    "r3_probehead.py": "8c0e678ab3fe6c9ff403d097a2793c3383cfe5fb9238731ab0163669dde61a7c",
+    "r3_probehead_aux.py": "21266f101d7cbf19d7bcf0c52613b0fb35aa535ae756f1beea6d5b768c1ac692",
+    "r3_probehead_plan.py": "24062242b12a63e528c278f1ce393b899bbe2638c8d9ecbf2b6b96fb83f23185",
+    "r3_train.py": "aa98d4bb1be9165db89dac84f9ba9af7366dc9375cb0ece8d167e3955e7b9ef5",
+    "r3_pairs.py": "113b091e0376a64fedc5a8afb93d2e8b037e039abe4c3a433982872b8fa42846",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "r3_probehead_eval.py": "c47ab417c90e515aeddf06552d94120620bddd36acb18dfa92d673a45b09f350",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

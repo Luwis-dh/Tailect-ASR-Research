@@ -1,0 +1,51 @@
+{
+ "model_sha": "f9aaaa5b99c70ed78a07bee7f8d0ca042463ad9dabc76154b5d8efaa10330ea3",
+ "sets": {
+  "wideA": {
+   "audit_sha": "1a72faa1b9da7ab5fd256590a2279d4ef0a75a0c4a30134514c0d020c1b74986",
+   "cut_seconds": [
+    0.286188,
+    0.55,
+    0.703875,
+    0.934625,
+    5.0
+   ],
+   "max_pcm_diff": 0.0,
+   "quality": {
+    "left_boundary": 3,
+    "original": 2,
+    "right_boundary": 4,
+    "shorter_400ms": 13,
+    "signal_ok": 181,
+    "source_oov": 1,
+    "target_oov": 0
+   },
+   "queries": 362,
+   "refs_sha": "f244192e39c36eb3ec731d7ee5b91b9374449bd6103135531e73c47af119a01c",
+   "sources": 181
+  },
+  "wideB": {
+   "audit_sha": "a07a412953bd5ee6fe4fa30afe6655591be1b41d63d9af16881a456ffd5b6045",
+   "cut_seconds": [
+    0.28075,
+    0.484094,
+    0.627,
+    0.81925,
+    2.665375
+   ],
+   "max_pcm_diff": 0.0,
+   "quality": {
+    "left_boundary": 1,
+    "original": 1,
+    "right_boundary": 4,
+    "shorter_400ms": 19,
+    "signal_ok": 180,
+    "source_oov": 4,
+    "target_oov": 0
+   },
+   "queries": 362,
+   "refs_sha": "001d031f9bde071ccc1781b2a18df9d9b92432e9909a6a663d4de62ce85702fb",
+   "sources": 180
+  }
+ }
+}

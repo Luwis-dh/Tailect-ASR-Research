@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src file:">
+<title>跨录音找词 · 天台话 R05</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f5f3;color:#173b37;font:16px/1.6 "Microsoft YaHei",sans-serif;margin:0;overflow-wrap:anywhere}
+main{max-width:930px;margin:auto;padding:24px 15px}header,article,details{border-radius:16px;background:white;border:1px solid #d1dfdb;padding:16px;margin:12px 0}
+header{border-top:4px solid #1e7465}p,h1,h2{margin:5px 0}h1{font-size:30px}h2{font-size:19px}small,.muted{color:#53706c;font-size:14px}.warn{color:#8a4a12}
+.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.row>*{min-width:0}
+button,select{background:#fff;color:#145447;border:1px solid #99b9af;border-radius:9px;padding:8px 12px;font:inherit;cursor:pointer}
+button.main{background:#146353;color:white}button:hover,select:hover{border-color:#094234}a{color:#145d58}summary{cursor:pointer}
+.tag{border-radius:6px;background:#e1f0e9;color:#185746;font-size:14px;padding:3px 8px}.manual{background:#fff0de;color:#794618}
+audio{width:100%;min-width:0;height:42px}#dock{position:sticky;top:0;padding:8px 0;background:#f2f5f3;z-index:2}
+#status{color:#355957;font-size:14px}#results article.active{outline:2px solid #146353}
+.line{padding:7px 0;border-bottom:1px solid #e7eeeb}.line:last-child{border:0}article details{margin:9px 0 0;background:#f7faf9;padding:7px 10px}
+</style>
+<main><div class="muted">天台话　/　R05　·　本机历史</div><h1>跨录音找词</h1>
+<header>
+<h2 id="term"></h2><p id="identity" class="muted"></p>
+<div class="row"><button id="sample">▶ 登记词音</button><button id="whole" hidden>▶ 参考整句</button></div>
+<p id="stats"></p><p id="gate" class="muted"></p>
+<p class="warn">相似度不是概率。只汇总各批次曾保存的线索，未重新搜索原声。批次的模型、上下文和打分尺度可能变化，跨版本排序仅供安排回听顺序。</p>
+<p id="warning" class="warn"></p></header>
+<details><summary>查看所有匹配批次与原报告</summary><div id="runs"></div></details>
+<div class="row"><select id="filter" aria-label="筛选结果"><option value="all">所有位置</option><option value="high">至少一次过门槛</option><option value="manual">始终仅供人工</option><option value="changed">批次间有变化</option><option value="unknown">含状态不明</option></select><span id="count"></span></div>
+<div id="dock"><audio id="player" controls preload="none"></audio><div id="status">选择一处播放。定位有误差，可多听前后各两秒。</div></div>
+<div id="results"></div><p class="muted">同一音频指纹、完全相同起止秒数的候选只列一次，显示最高分。重叠但时间不同的窗口分别保留。相同音频可能再次入选，不能算作新的独立证据。保留本页与历史目录的相对位置，勿公开私人内容。</p></main>
+<script>
+const data=/*HISTORY*/, $=s=>document.getElementById(s),player=$('player');
+const node=(t,text,cls='')=>{const n=document.createElement(t);n.textContent=text;n.className=cls;return n};
+const btn=(t,f,cls='')=>{const n=node('button',t,cls);n.onclick=f;return n};
+const span=data.span,runs=data.runs;
+const fmt=x=>Math.floor(x/60)+':'+(x%60).toFixed(3).padStart(6,'0');
+const label=n=>n.hit===true?'过原门槛 · 待核听':n.hit===false?'仅供人工 · 未过门槛':'门槛状态未知';
+const changed=g=>new Set(g.map(n=>JSON.stringify([n.score,n.hit,n.threshold,n.source,runs[n.run].version,runs[n.run].meaning,runs[n.run].form]))).size>1;
+const anyHit=g=>g.some(n=>n.hit===true),manual=g=>g.every(n=>n.hit===false),unknown=g=>g.some(n=>n.hit===null);
+const link=r=>{if(!r.url)return node('span','缺少回听页','warn');const a=node('a','打开原报告');a.href=r.url;a.target='_blank';a.rel='noopener';return a};
+const title=r=>r.name+'　·　'+r.batch+'　·　'+r.version;
+let end=Infinity,timer=null,serial=0;
+function play(path,a,b,text,card){
+  const ticket=++serial;
+  player.pause();clearInterval(timer);end=b;player.src=path;
+  document.querySelectorAll('.active').forEach(n=>n.classList.remove('active'));if(card)card.classList.add('active');
+  $('status').textContent=text;
+  player.onloadedmetadata=()=>{
+    if(ticket!==serial)return;
+    player.currentTime=a;
+    player.play().catch(()=>{if(ticket===serial)$('status').textContent='无法自动播放。请检查原目录是否完整，或手动点播放。'});
+  };
+  player.load();
+}
+player.onplay=()=>{clearInterval(timer);timer=setInterval(()=>{if(player.currentTime>=end){player.pause();end=Infinity}},25)};
+player.onpause=()=>clearInterval(timer);
+player.onerror=()=>{$('status').textContent='音频无法打开，请确认原始报告和音频仍在原位置。'};
+function sample(){play(data.ref,span?span[0]:0,span?span[1]:Infinity,'参考词音 · '+data.meaning)}
+$('sample').onclick=sample;
+if(span){$('whole').hidden=false;$('whole').onclick=()=>play(data.ref,0,Infinity,'参考整句')}
+$('term').textContent=data.meaning+(data.form?'　·　'+data.form:'');
+$('identity').textContent=(span?'整句登记 '+span.join('–')+' 秒':'孤词登记')+'　·　参考指纹 '+data.digest.slice(0,16)+'…　·　所选批次 '+data.selected;
+$('stats').textContent=runs.length+' 份报告，'+data.unique_audio+' 份不同录音，去重后 '+data.groups.length+' 处，'+data.groups.filter(anyHit).length+' 处至少一次过原门槛，'+data.groups.filter(manual).length+' 处始终仅供人工。';
+$('gate').textContent='以原报告保存的门槛状态为准，绝不根据四舍五入后的分数重判。R05 首版'+(span?'整句门槛约 3.6710。':'孤词门槛约 0.1363。')+'旧报告未记录门槛数值时，无法确定所用具体版本。';
+const warnings=[];
+if(data.skipped.length)warnings.push('跳过 '+data.skipped.length+' 份记录异常或缺件的归档（可能含无关记录）');
+if(data.invalid)warnings.push('忽略 '+data.invalid+' 处格式异常的线索');
+if(runs.some(r=>!r.complete))warnings.push('含未完整识别的批次');
+if(runs.some(r=>r.same))warnings.push('有输入与参考完全相同，只算原录复现');
+if(new Set(runs.map(r=>r.version)).size>1)warnings.push('包含不同版本');
+if(new Set(runs.map(r=>JSON.stringify([r.meaning,r.form]))).size>1)warnings.push('同一参考的释义或近音曾变更，请核对各批次');
+$('warning').textContent=warnings.join('。');
+for(const r of runs){
+ const d=node('div','','line');
+ d.append(node('p',title(r)),node('p',r.meaning+'　'+r.form+'　·　'+r.count+' 条'+(r.complete?'':'　未完成')+(r.same?'　原录复现':''),'muted'),link(r));$('runs').append(d)
+}
+function render(){
+ const mode=$('filter').value,box=$('results');box.replaceChildren();let seen=0;
+ data.groups.forEach((g,i)=>{
+  if(!({all:true,high:anyHit(g),manual:manual(g),changed:changed(g),unknown:unknown(g)})[mode])return;
+  seen++;const n=g[0],r=runs[n.run],card=node('article',''),head=node('div','','row');
+  head.append(node('h2','#'+(i+1)+'　'+n.score.toFixed(4)),node('span',label(n),n.hit?'tag':'tag manual'));
+  if(changed(g))head.append(node('span','批次有变化','tag manual'));
+  if(r.same)head.append(node('span','原录复现','tag manual'));
+  const pos=fmt(n.start)+' – '+fmt(n.end),line=node('div','','row');
+  line.append(btn('▶ 听这处',()=>play(r.audio,n.start,n.end,r.name+'　'+pos,card),'main'),
+   btn('前后各 2 秒',()=>play(r.audio,Math.max(0,n.start-2),Math.min(r.seconds,n.end+2),r.name+'　含前后文',card)),
+   btn('对照词音',sample),link(r));
+  card.append(head,node('p',r.name+'　'+pos),node('p',r.batch+'　·　'+r.version+'　·　'+n.source+(n.threshold!=null?'　·　门槛 '+n.threshold:'')+(r.complete?'':'　·　结果不完整'),'muted'),line);
+  if(g.length>1){
+   const d=node('details','');d.append(node('summary','同一位置共 '+g.length+' 条记录，查看每次判断'));
+   for(const a of g){
+    const row=node('div','','line'),v=runs[a.run];
+    row.append(node('p',title(v)),node('p',v.meaning+'　'+v.form+'　·　'+a.score.toFixed(4)+'　·　'+label(a)+(a.threshold!=null?'　·　门槛 '+a.threshold:''),'muted'),link(v));d.append(row)
+   }card.append(d)
+  }box.append(card)
+ });
+ $('count').textContent='显示 '+seen+' / '+data.groups.length+' 处';
+ if(!seen)box.append(node('p','没有符合条件的已保存线索。没有提示仍可能说过这个词。'))
+}
+$('filter').onchange=render;render();
+</script></html>

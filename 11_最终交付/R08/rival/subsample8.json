@@ -1,0 +1,222 @@
+{
+ "code": "8dff500fb56800e6d12a53aa7a44b32e0cc3b3e8f55a67aa0f16cff9d4f610fa",
+ "draws": 199,
+ "input": "86046a8dcd9a1825c7e550d3a4840d02f5c9278daa81f239a7513ec74696001f",
+ "labels": {
+  "买卖": {
+   "mean_train": [
+    134.9286,
+    122.3571,
+    6.4221
+   ],
+   "pairs": 140,
+   "results": {
+    "added": {
+     "draws_le_strict": 131,
+     "full": 0.660714,
+     "held_person_spread": [
+      -0.044606,
+      0.071716
+     ],
+     "max_drift": 4e-06,
+     "original": [
+      0.66071,
+      0.65134
+     ],
+     "random_mean": 0.642977,
+     "random_spread": [
+      0.601996,
+      0.687048
+     ],
+     "strict": 0.651339,
+     "strict_minus_random": 0.008363
+    },
+    "nuisance": {
+     "draws_le_strict": 173,
+     "full": 0.645685,
+     "held_person_spread": [
+      -0.016064,
+      0.080742
+     ],
+     "max_drift": 5e-06,
+     "original": [
+      0.64568,
+      0.6686
+     ],
+     "random_mean": 0.640001,
+     "random_spread": [
+      0.599769,
+      0.683661
+     ],
+     "strict": 0.668601,
+     "strict_minus_random": 0.0286
+    },
+    "shape": {
+     "draws_le_strict": 0,
+     "full": 0.669911,
+     "held_person_spread": [
+      -0.133817,
+      -0.026538
+     ],
+     "max_drift": 4e-06,
+     "original": [
+      0.66991,
+      0.53574
+     ],
+     "random_mean": 0.610182,
+     "random_spread": [
+      0.573036,
+      0.642827
+     ],
+     "strict": 0.535744,
+     "strict_minus_random": -0.074438
+    }
+   },
+   "speakers": 40
+  },
+  "右又": {
+   "mean_train": [
+    57.7377,
+    32.8852,
+    4.8161
+   ],
+   "pairs": 61,
+   "results": {
+    "added": {
+     "draws_le_strict": 144,
+     "full": 0.701235,
+     "held_person_spread": [
+      -0.037035,
+      0.087419
+     ],
+     "max_drift": 5e-06,
+     "original": [
+      0.70123,
+      0.63086
+     ],
+     "random_mean": 0.606464,
+     "random_spread": [
+      0.52679,
+      0.693889
+     ],
+     "strict": 0.630864,
+     "strict_minus_random": 0.0244
+    },
+    "nuisance": {
+     "draws_le_strict": 162,
+     "full": 0.441975,
+     "held_person_spread": [
+      -0.050086,
+      0.15504
+     ],
+     "max_drift": 0.007403,
+     "original": [
+      0.44198,
+      0.43086
+     ],
+     "random_mean": 0.374211,
+     "random_spread": [
+      0.276296,
+      0.487778
+     ],
+     "strict": 0.423457,
+     "strict_minus_random": 0.049246
+    },
+    "shape": {
+     "draws_le_strict": 42,
+     "full": 0.781481,
+     "held_person_spread": [
+      -0.122199,
+      0.050677
+     ],
+     "max_drift": 1e-06,
+     "original": [
+      0.78148,
+      0.72469
+     ],
+     "random_mean": 0.756374,
+     "random_spread": [
+      0.677531,
+      0.827222
+     ],
+     "strict": 0.724691,
+     "strict_minus_random": -0.031683
+    }
+   },
+   "speakers": 27
+  },
+  "油又": {
+   "mean_train": [
+    62.303,
+    56.9394,
+    2.5202
+   ],
+   "pairs": 66,
+   "results": {
+    "added": {
+     "draws_le_strict": 11,
+     "full": 0.772,
+     "held_person_spread": [
+      -0.082871,
+      0.002213
+     ],
+     "max_drift": 0.0,
+     "original": [
+      0.772,
+      0.752
+     ],
+     "random_mean": 0.78862,
+     "random_spread": [
+      0.745333,
+      0.830167
+     ],
+     "strict": 0.752,
+     "strict_minus_random": -0.03662
+    },
+    "nuisance": {
+     "draws_le_strict": 143,
+     "full": 0.666667,
+     "held_person_spread": [
+      -0.014675,
+      0.047169
+     ],
+     "max_drift": 3e-06,
+     "original": [
+      0.66667,
+      0.71333
+     ],
+     "random_mean": 0.69933,
+     "random_spread": [
+      0.659,
+      0.733333
+     ],
+     "strict": 0.713333,
+     "strict_minus_random": 0.014003
+    },
+    "shape": {
+     "draws_le_strict": 0,
+     "full": 0.636,
+     "held_person_spread": [
+      -0.191008,
+      -0.021724
+     ],
+     "max_drift": 0.0,
+     "original": [
+      0.636,
+      0.506
+     ],
+     "random_mean": 0.602747,
+     "random_spread": [
+      0.529,
+      0.659567
+     ],
+     "strict": 0.506,
+     "strict_minus_random": -0.096747
+    }
+   },
+   "speakers": 25
+  }
+ },
+ "records": "cd1e1642a0f98d0b5aec886677ee326c5f110efe726e323645adddc056b161c3",
+ "seed": 890044
+}

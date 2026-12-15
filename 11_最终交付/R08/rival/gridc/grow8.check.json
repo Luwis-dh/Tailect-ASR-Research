@@ -1,0 +1,34 @@
+{
+ "page": "d2365857c61f2f5db85d3e47f98491ff675cccd227019d6027f9eb4eadd16a64",
+ "archive": "6f38049f593e844f48472676f0051c8db4d711a3c8cc0b6fd70f81c39a485160",
+ "checks": [
+  {
+   "width": 1300,
+   "height": 925,
+   "states": 50,
+   "keyboard": true,
+   "open_details": 3,
+   "network": 0,
+   "errors": 0
+  },
+  {
+   "width": 390,
+   "height": 845,
+   "states": 50,
+   "keyboard": true,
+   "open_details": 3,
+   "network": 0,
+   "errors": 0
+  },
+  {
+   "width": 320,
+   "height": 720,
+   "states": 50,
+   "keyboard": true,
+   "open_details": 3,
+   "network": 0,
+   "errors": 0
+  }
+ ],
+ "browser": "159.0.4402.55"
+}

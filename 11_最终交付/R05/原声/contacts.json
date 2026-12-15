@@ -1,0 +1,147 @@
+{
+  "similar": [
+    [
+      "M055",
+      "M039"
+    ],
+    [
+      "M086",
+      "M083"
+    ]
+  ],
+  "train_words": [
+    {
+      "word": "妻子",
+      "banned": true,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "老婆",
+      "banned": false,
+      "exact": 0,
+      "contains": 26
+    },
+    {
+      "word": "媳妇",
+      "banned": false,
+      "exact": 0,
+      "contains": 12
+    },
+    {
+      "word": "女客",
+      "banned": false,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "亲属卡",
+      "banned": false,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "老娘",
+      "banned": false,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "老姨",
+      "banned": false,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "老爷",
+      "banned": false,
+      "exact": 0,
+      "contains": 1
+    },
+    {
+      "word": "爷爷",
+      "banned": true,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "奶奶",
+      "banned": false,
+      "exact": 0,
+      "contains": 15
+    },
+    {
+      "word": "公公",
+      "banned": false,
+      "exact": 0,
+      "contains": 1
+    },
+    {
+      "word": "婆婆",
+      "banned": false,
+      "exact": 1,
+      "contains": 3
+    },
+    {
+      "word": "母亲",
+      "banned": true,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "嫁人",
+      "banned": false,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "娶妻子",
+      "banned": false,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "零钱",
+      "banned": false,
+      "exact": 0,
+      "contains": 1
+    },
+    {
+      "word": "细钞票",
+      "banned": false,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "挣钱",
+      "banned": false,
+      "exact": 0,
+      "contains": 20
+    },
+    {
+      "word": "赚钱",
+      "banned": false,
+      "exact": 0,
+      "contains": 24
+    },
+    {
+      "word": "钞票",
+      "banned": false,
+      "exact": 0,
+      "contains": 5
+    },
+    {
+      "word": "继母",
+      "banned": false,
+      "exact": 0,
+      "contains": 0
+    },
+    {
+      "word": "父亲",
+      "banned": true,
+      "exact": 0,
+      "contains": 0
+    }
+  ],
+  "alias_mismatch": []
+}

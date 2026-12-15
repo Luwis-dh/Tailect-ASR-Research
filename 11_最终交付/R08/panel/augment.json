@@ -1,0 +1,22 @@
+{
+ "blocked_words": 275,
+ "estimated_6k_int8_gib": 16.16,
+ "excluded": {
+  "held_voice": 19309,
+  "learn": 10390,
+  "length_or_sensitive": 1021,
+  "prior_or_candidate": 9861,
+  "same_or_near": 2253,
+  "teaching_word": 3804
+ },
+ "files": {
+  "augment.ids": "7867542d25d92ee8f6193311d46af9ae57d153bc3a058744d93e98eb4ac91671",
+  "augment.jsonl": "0bd34b38b7a22a9724d43f3279a258cfa0ba6730aec6b96ec2032b04e174577a"
+ },
+ "future_rows": 13496,
+ "groups": 93,
+ "history_rows": 23279,
+ "n": 40670,
+ "sec": 217244.58,
+ "texts": 35671
+}

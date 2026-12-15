@@ -1,0 +1,203 @@
+{
+  "header": {
+    "team": [
+      "训练 · 让每条许可录音都有一次完整曝光",
+      "独立质疑 · 核实稿尾缺失和未提醒错误",
+      "检索 · 跨语境听懂同一义项",
+      "听辨 · 只在本机 127.0.0.1:6016/listen 选做"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "上表为第一阶段。F0 在 487 条开发录音比 V5.1 少删 28 字，短词精确对稿 12/42，旧版 13/42。未完成正式验收。"
+  },
+  "stages": [
+    {
+      "job": "R03_F1train",
+      "run": "R03_F1",
+      "stage": 4,
+      "status": "运行",
+      "task": "R03 · F1 训练全部许可录音，扩大末八层声学更新",
+      "count": "4000 步，共 128000 个单元",
+      "issue": "125609 条单独训练，2391 组完整拼接，281 条停止符不监督",
+      "next": "核对双方初值与数据计划完全一致",
+      "cmd": [
+        "bash",
+        "r3_wide.sh"
+      ],
+      "scripts": [
+        "r3_censored.py",
+        "r3_censored.sh",
+        "r3_train.py",
+        "r3_pairs.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json",
+        "r3_censor_audit.py",
+        "r3_cover.sh",
+        "r3_phase.py",
+        "r3_cover.py",
+        "r3_dense.py",
+        "r3_wide.py"
+      ],
+      "needs": [
+        "R03_E4train"
+      ],
+      "require": [
+        "runs/R03_F1/best_proxy.json",
+        "runs/R03_F1/latest.json",
+        "runs/R03_F1/config.json",
+        "runs/R03_F1/schedule.json",
+        "runs/R03_F1/boundary_last_session.json"
+      ],
+      "space": 13,
+      "updates": 4000
+    },
+    {
+      "job": "R03_F1initial",
+      "run": "R03_F1_initial",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 独立检查 304 个相同初值和其余零增量",
+      "count": "检查 E4 与 F1 的起点",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "同批配对生成",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_cand2.py",
+        "--initial"
+      ],
+      "scripts": [
+        "r3_cand2.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_F1train"
+      ],
+      "require": [
+        "runs/R03_F1/checkpoints/step-00000000/checksums.json"
+      ]
+    },
+    {
+      "job": "R03_F1dev",
+      "run": "R03_F1_dev_4000",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · F1 开发识别与同预算对照",
+      "count": "487 条开发录音",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "跨来源分析",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_eval2.py",
+        "--scope",
+        "dev1",
+        "--tag",
+        "R03_F1",
+        "--step",
+        "4000",
+        "--ref",
+        "R03_E4@4000",
+        "--out",
+        "runs/R03_F1_dev_4000"
+      ],
+      "scripts": [
+        "r3_eval2.py",
+        "r3_cand2.py",
+        "r3_split.py",
+        "r3_uncertainty.py",
+        "r3_dev.py",
+        "adapt.py",
+        "R02_metrics.py",
+        "probe.py",
+        "accept.py",
+        "engine.py",
+        "policy.json"
+      ],
+      "needs": [
+        "R03_F1initial",
+        "R03_E4dev"
+      ],
+      "require": [
+        "runs/R03_F1_dev_4000/summary.json"
+      ]
+    }
+  ],
+  "wait": [
+    "R03_Q09",
+    "R03_E4train",
+    "R03_E4dev"
+  ],
+  "hashes": {
+    "r3_censored.py": "b280d636a393a0a0d5a3965667d1fd66d834d75ca2fd3a11ff183fc6fa2001cb",
+    "r3_censored.sh": "8879b350245d82fb73c8dfb2804c8d893f79de759292747cc92da444597ed5e4",
+    "r3_train.py": "aa98d4bb1be9165db89dac84f9ba9af7366dc9375cb0ece8d167e3955e7b9ef5",
+    "r3_pairs.py": "113b091e0376a64fedc5a8afb93d2e8b037e039abe4c3a433982872b8fa42846",
+    "adapt.py": "582eb99ce38ac53941bc7b3ed71a0274381f94f18f32bb3408498dc83af59e9a",
+    "R02_metrics.py": "2c10c0fc6669aeb26a4d2e1280464436da67dd586f0023fe4d798a303d7b558c",
+    "probe.py": "7599986b586d3492a7607e1503da440d1c3001ab318e63c555f1aefdce451738",
+    "accept.py": "303412e92dd1d6a2222c76de065e71e15b3fac4719d3b7d6635fed913ddcd944",
+    "engine.py": "9a0fdca9ffd9f2fe37736ab539345548bc8554ec687d7f6725ded41dec4f77e0",
+    "policy.json": "459e392a6389b3ac4d4245d9de5025e19560759fe24869b475da2eeeb7e7c90b",
+    "r3_censor_audit.py": "078ae9454ec32fac92e4ad7a6fe2b66e2044aa2f13522f0ffa8a63748a47b9f3",
+    "r3_cover.sh": "17406e5b4c37d65179acb9ad0ae401dd83ca6d80265f6fbd75e4a4d56051ca6f",
+    "r3_phase.py": "f78590426dfcd88acc89a91fb0f236c9a393b510fc30b47012007de0d5c2f275",
+    "r3_cover.py": "7e35d48614775cbb674191b8a894ab6e584e6720b064316d9a2fb8a2e0377098",
+    "r3_dense.py": "744fe2669a8fcf949e35492bc082f0cfa677bb23271087f146c9c4cf5f7271ee",
+    "r3_wide.py": "577add8dca25f041b4d36ac9c9215885fcc1e00636e02ef283f995c8d9c99288",
+    "r3_cand2.py": "206c3fd7b5f18fec588e4336b579ccf0af0059b93aa2b69b885a4333d9be31aa",
+    "r3_split.py": "14e07a5acd67c3cc85002c8ded2de7da514f8720a89796146f52bfcc13672e7f",
+    "r3_uncertainty.py": "71b9a5d16a18c4d6b39093cd34cd62c46565e6b6662ead5952505f8ae38f1039",
+    "r3_dev.py": "743cac04cac0e27bc7d0d54b6ef324bd8fc442c1b45b7f98c667d23b9b290d94",
+    "r3_eval2.py": "8a939f4a4aead03aa860105d6f1685d85f9b5132ab79e5025509b4c6bdb2f07e",
+    "r3_pipeline.py": "bfe6065d40aa4949f54f415b6eb1d2339c016045a47334c792f8d2eaae2f6402"
+  }
+}

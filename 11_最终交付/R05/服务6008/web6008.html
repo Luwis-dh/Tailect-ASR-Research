@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>天台话听译 · R05</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:860px;padding:22px;background:#f3f6f4;color:#14382f;font:16px/1.7 system-ui}header{display:flex;align-items:center;justify-content:space-between;gap:10px}h1{font-size:26px}input,button{font:inherit;border-radius:9px;padding:8px;border:1px solid #bdd2cb;max-width:100%;background:white;color:inherit}input[type=file],audio{width:100%}audio{margin:8px 0;height:44px}section,article{padding:20px;background:white;border-radius:16px;margin:12px 0;box-shadow:0 2px 8px #14382f09}summary,button{cursor:pointer}button{padding:6px 14px;margin:4px}#go{background:#12604f;color:white;padding:10px 20px;border:none}button:disabled{opacity:.5}small,#state{color:#506b62}#key{width:42%}details{margin:14px 0}h3{white-space:pre-wrap;font-weight:500}aside{background:#fff5dd;padding:10px;margin-top:8px;border-radius:8px}#player{position:sticky;top:0;background:#f3f6f4;z-index:2}p{margin:6px 0}#span{width:170px}
+</style>
+<header><h1>天台话听译 <small>R05</small></h1></header>
+<section id="examples"><b>点一下，现场识别</b>
+<p>天台话原声 · 自动搭配参考词</p>
+<button data-id="hat">① 帽子</button><button data-id="change">② 备零钱</button><button data-id="contrast">③ 挣钱还是零钱？</button>
+<p><small>这三段用实例内的真实录音推理，仅显示识别和定位结果，原声不公开。</small></p>
+<p>普通话合成示例 · 可回听</p>
+<button data-id="1">出门提醒</button><button data-id="2">买菜找零</button><button data-id="3">天气变化</button>
+</section>
+<section><b>选择要听的录音</b><input id="file" type="file" accept="audio/*,video/mp4"><small>最长 30 分钟。建议先用 10–60 秒的 WAV 或 MP3 试听。</small>
+<details><summary>想找某个方言词？添加一条参考录音</summary>
+<input id="ref" type="file" accept="audio/*"><audio id="rp" controls></audio>
+<input id="word" placeholder="词义，如零钱"><input id="span" placeholder="起止秒，如 1.91,2.70">
+<p><small>孤词 0.2–10 秒，无需填时间。整句最多 30 秒，请填写词音区间。词义只用于本页显示。</small></p>
+<button id="clear">移除参考</button></details>
+<button id="go">开始听译</button><span id="state">录音发往本实例处理，不留存上传文件。</span></section>
+<div id="player"><audio id="sound" controls></audio></div><main id="out"></main>
+<script>
+const $=id=>document.getElementById(id),s=$('sound'),o=$('out'),statusText=x=>$('state').textContent=x
+let end=Infinity,rev=0
+function select(id,player){rev++;o.replaceChildren();player.pause();if(player.src)URL.revokeObjectURL(player.src);player.removeAttribute('src');if($(id).files[0])player.src=URL.createObjectURL($(id).files[0]);statusText('准备就绪')}
+$('file').onchange=()=>select('file',s);$('ref').onchange=()=>select('ref',$('rp'))
+$('clear').onclick=()=>{$('ref').value=$('span').value=$('word').value='';select('ref',$('rp'))}
+s.ontimeupdate=()=>{if(s.currentTime>=end){s.pause();end=Infinity}}
+s.onplay=()=>$('rp').pause();$('rp').onplay=()=>s.pause()
+function put(el,tag,txt){let v=document.createElement(tag);v.textContent=txt;el.append(v);return v}
+function play(el,title,n){put(el,'button',title+' '+n.start.toFixed(1)+'s').onclick=()=>{end=n.end;s.currentTime=n.start;s.play()}}
+async function pcm(file,max){
+let c=new OfflineAudioContext(1,1,16000),b=await c.decodeAudioData(await file.arrayBuffer())
+if(b.duration>max||b.duration<.2)throw Error('录音需在 0.2 至 '+max+' 秒之间')
+let x=new Float32Array(b.length)
+for(let k=0;k<b.numberOfChannels;k++){let a=b.getChannelData(k);for(let i=0;i<x.length;i++)x[i]+=a[i]/b.numberOfChannels}
+let y=new Int16Array(x.length);for(let i=0;i<x.length;i++)y[i]=Math.max(-32768,Math.min(32767,x[i]*32768));return y}
+const demos=[...document.querySelectorAll('#examples button')]
+for(const b of demos)b.onclick=()=>infer(b.dataset.id,b.textContent)
+$('go').onclick=()=>infer('','')
+async function infer(id,title){
+let sample=id&&!Number(id)?id:'',f=$('file').files[0],q=id?null:$('ref').files[0],span=q?$('span').value.trim().replace('，',','):'',word=sample?(id==='hat'?'帽子':'零钱'):$('word').value.trim()||'自选词',v=rev
+if(!id&&!f)return statusText('请选择录音或点击示例')
+for(const b of demos)b.disabled=true
+end=Infinity;s.pause();$('rp').pause();s.hidden=!!sample
+if(!id){s.src=URL.createObjectURL(f)}
+$('go').disabled=true;o.replaceChildren()
+try{
+statusText('正在解码…')
+if(id&&!sample){f=await (await fetch('demo6008'+id+'.wav')).blob();s.src=URL.createObjectURL(f)}
+let a=sample?new Int16Array():await pcm(f,1800),b=q?await pcm(q,span?30:10):new Int16Array()
+if(span&&!/^\d+(\.\d+)?\s*,\s*\d+(\.\d+)?$/.test(span))throw Error('起止秒用逗号分隔')
+statusText(title+' 正在识别，请保持页面打开…')
+$('state').scrollIntoView({block:'center',behavior:'smooth'})
+let res=await fetch('run',{method:'POST',headers:{'X-Sample':sample,'X-Span':span,'X-Ref':b.byteLength},body:new Blob([b,a])})
+if(v!==rev)return
+if(!res.headers.get('content-type')?.includes('application/json'))throw Error('连接中断或网关限制，请尝试短录音')
+let d=await res.json();if(d.error)throw Error(d.error)
+statusText((d.complete?'完成':'部分完成')+' · 服务端处理 '+d.elapsed+' 秒')
+if(title)put(o,'b',title+' · '+(sample?'天台话原声':'合成示例'))
+put(o,'h3',d.text||'没有识别到内容')
+function play(el,label,n){if(sample)put(el,'b',label.replace('▶ ','')+' '+n.start.toFixed(2)+'–'+n.end.toFixed(2)+' 秒 ');else put(el,'button',label+' '+n.start.toFixed(1)+'s').onclick=()=>{end=n.end;s.currentTime=n.start;s.play()}}
+put(o,'small','下方可对比两稿。词音提示只供回听，不自动改写。')
+for(let z of d.segments){
+let el=put(o,'article','');play(el,'▶ 整段',z);put(el,'p',z.hyp);put(el,'p','V5.1　'+z.old_hyp);put(el,'p','F1　'+z.f1_hyp)
+for(let n of [...z.notes].sort((a,b)=>Number(!!b.reference_id)-Number(!!a.reference_id))){
+let row=put(el,n.reference_id?'aside':'div','');play(row,'▶ '+(n.reference_id?word:n.word),n)
+if(n.alternative)play(row,'▶ 另一处（手动核对）',n.alternative)
+put(row,'small',n.source+' · '+n.reason)
+}}
+}catch(e){statusText(e.message)}finally{$('go').disabled=false;for(const b of demos)b.disabled=false}}
+</script></html>

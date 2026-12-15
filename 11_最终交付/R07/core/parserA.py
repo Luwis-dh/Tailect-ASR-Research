@@ -1,0 +1,129 @@
+"""Audio-conditioned sparse lexical competition inside one greedy ASR generation."""
+import torch,numpy as np,types
+from torch import nn
+from torch.nn import functional as F
+from fusion import Bridge
+from lexicon7 import BASE,lexicon,entry7
+import nets
+def net(cls,name):
+ m=cls();m.load_state_dict(torch.load(BASE/name,map_location='cpu',weights_only=True)['net'])
+ return m.eval().cuda().requires_grad_(False)
+def ctc_evidence(h,mask,table,enc):
+ # Local two-character CTC evidence. Sum all separations 1..10, repeated symbols require a blank.
+ weight,bias=enc
+ b,t,_=h.shape
+ p=F.linear(h,weight,bias).softmax(-1)*mask[...,None]
+ l,r=p.index_select(2,table[0]),p.index_select(2,table[1])
+ prev=F.pad(l,(0,0,10,0)).unfold(1,11,1)[...,:10].flip(-1)
+ blank=F.pad(p[:,:,0],(10,0)).unfold(1,11,1)[:,:,:10].flip(-1)
+ coef=F.pad(blank[:,:,:9].cumprod(-1),(1,0),value=1)
+ dual=r*((prev*coef[:,:,None,:]).sum(-1)-prev[...,0]*table[2])
+ single=l*(1-prev[...,0])
+ prob=torch.where(table[3],single,dual).clamp_min(0)
+ score=prob.sum(1).clamp_min(1e-10).log()
+ return torch.where(table[4],score,-7.),prob
+class Router:
+ def __init__(self,e,mode='a'):
+  self.t=e.w.model.thinker;self.tok=e.w.processor.tokenizer
+  self.fn=self.t.get_audio_features
+  self.ctc=net(Bridge,'ctc7.pt');self.metric=net(nets.Relate,'relate900.pt')
+  self.duet=net(nets.Duet,'duet2000.pt');self.ptr=net(nets.Pointer,'ptr2000.pt')
+  v=torch.load(BASE/'ctc7.pt',map_location='cpu',weights_only=True)
+  self.char={c:i for i,c in enumerate(v['chars'])}
+  self.enc=[v['head'][k].cuda() for k in ('weight','bias')]
+  self.calls=0;self.mode=mode;self.words=[];self.handles=[];self.last=[]
+ @torch.no_grad()
+ def setup(self,config):
+  self.words,values=lexicon(config);self.last=[]
+  if not self.words:return
+  if self.mode=='swap':values=values.roll(1,0)
+  self.keys=self.metric(values[:,0,:]);self.refs=self.duet(values[:,1:,:])
+  tok=[self.tok.encode(w,add_special_tokens=False) for w in self.words]
+  self.first=torch.tensor([t[0] for t in tok],device='cuda')
+  self.multi=torch.tensor([len(t)>1 for t in tok],device='cuda')
+  c=self.char
+  self.table=[torch.tensor(row,device='cuda') for row in zip(*[(c.get(w[0],0),c.get(w[min(1,len(w)-1)],0),float(w[0]==w[min(1,len(w)-1)]),len(w)==1,all(t in c for t in w[:2])) for w in self.words])]
+  self.short=torch.tensor([len(w)==1 for w in self.words],device='cuda')
+ def listen(self,x,sizes):
+  with torch.autocast('cuda',dtype=torch.bfloat16):h=self.ctc.hidden(x)
+  h=nn.utils.rnn.pad_sequence(h.float().split(sizes),batch_first=True)
+  mask=torch.arange(h.size(1),device=h.device)[None,:]<torch.tensor(sizes,device=h.device)[:,None]
+  raw=self.metric(F.avg_pool1d(h.transpose(1,2),7,1,3,count_include_pad=False).transpose(1,2))@self.keys.T
+  pair=self.duet.scan(h)@self.refs.T
+  valid=mask[...,None]
+  ct,cp=ctc_evidence(h,mask,self.table,self.enc)
+  # Locality couples both audio views. A good onset alone cannot select a word.
+  match=(2.8*raw+3*pair).masked_fill(~valid,-100)
+  at=match.argmax(1);audio=match.amax(1)-2.91
+  self.at=at;self.sizes=sizes;self.last=[]
+  self.ct=ct;self.audio=audio
+  self.state=[None]*len(nets.LAY);self.lastword=None
+ def decide(self,m,args,out):
+  if not self.words:return out
+  logits=out[:,-1,:]
+  top,best=logits.max(-1,keepdim=True)
+  val=logits.index_select(1,self.first);win=self.first[None,:]==best
+  gap=top.float()-val.float()
+  ptr=self.ptr(self.state)@self.refs.T
+  s=self.audio+3*(ptr-.40)+.15*(self.ct.clamp(-9,0)+6)+.52
+  if self.mode=='p':s=self.audio+6*(ptr-.42)+.1*(self.ct.clamp(-9,0)+6)+.50
+  if self.mode=='tight':s=s-.44
+  if self.mode=='relax':s=s+.32
+  if self.mode=='flat':s=torch.full_like(s,.75)
+  s=s-.65*self.multi-.68*self.short
+  eligible=(~win.any(-1,keepdim=True))&(best<151643)
+  if self.lastword is not None:eligible=eligible&(self.first[None,:]!=self.lastword)
+  # Require the word to win on joint evidence. Never commit its suffix or replace the transcript.
+  margin=(s.clamp_max(2.38)-gap).masked_fill(~eligible,-99.)
+  excess,chosen=margin.max(-1,keepdim=True)
+  take=(excess>.025)
+  if len(self.words)>1:
+   comp=margin.topk(2,dim=-1).values
+   take=take&((comp[:,0]-comp[:,1])[:,None]>.2)
+  force=self.first[chosen]
+  prior=val.gather(1,chosen)
+  after=(top.float()+excess.clamp(.25,1.25)).to(out.dtype)
+  logits.scatter_(1,force,torch.where(take,after,prior))
+  self.lastword=torch.where(take,force,best)
+  self.last.append((s,win,gap,take,chosen,ptr))
+  return out
+ def install(self):
+  def attached(t,input_features,feature_attention_mask=None,audio_feature_lengths=None):
+   self.calls+=1;self.last=[];parts=[]
+   handles=[t.audio_tower.layers[i].register_forward_hook(lambda m,a,o:parts.append(o[0])) for i in (15,21)] if self.words else []
+   try:y=self.fn(input_features,feature_attention_mask=feature_attention_mask,audio_feature_lengths=audio_feature_lengths)
+   finally:
+    for hh in handles:hh.remove()
+   if self.words:
+    n=feature_attention_mask.sum(-1).long()
+    sizes=((n%100+7)//8+n//100*13).tolist()
+    self.listen(torch.cat(parts+[y],dim=1),sizes)
+   return y
+  def getlayer(i):
+   def layer(m,a,o):
+    if self.words:self.state[i]=o[:,-1,:]
+   return layer
+  self.t.get_audio_features=types.MethodType(attached,self.t)
+  self.handles=[self.t.model.layers[k].register_forward_hook(getlayer(i)) for i,k in enumerate(nets.LAY)]
+  self.handles.append(self.t.lm_head.register_forward_hook(self.decide))
+  return self
+ def remove(self):
+  for h in self.handles:h.remove()
+  self.handles=[];self.t.get_audio_features=self.fn
+ def events(self,batch,detail=False):
+  ans=[[] for _ in batch]
+  if not self.last:return ans
+  s,win,gap,take,chosen,ptr=[torch.stack(u,dim=1).cpu().numpy() for u in zip(*self.last)]
+  ct,at,a=[v.cpu().numpy() for v in [self.ct,self.at,self.audio]]
+  for i,row in enumerate(batch):
+   n=row['tokens'];seen=set()
+   for j in range(n):
+    used=bool(take[i,j,0]);k=chosen[i,j,0] if used else int(np.argmax(s[i,j]-gap[i,j]))
+    matched=win[i,j,k] and self.words[k] in row['hyp']
+    if not used and (k in seen or (not matched and (s[i,j,k]-gap[i,j,k]<-.36 or s[i,j,k]<.85)) or matched and s[i,j,k]<.25):continue
+    seen.add(k)
+    loc=int(at[i,k]);dur=row.get('seconds',self.sizes[i]/13)
+    event=dict(word=self.words[k],start=round(min(dur,max(0,(loc-6)/13)),3),end=round(min(dur,(loc+8)/13),3),score=round(float(1/(1+np.exp(-s[i,j,k]))),4),used=used,reason='参与选字' if used else ('原解码已听到' if matched else '近音待听'))
+    if detail:event.update(step=j,a=float(a[i,k]),ct=float(ct[i,k]),p=float(ptr[i,j,k]),gap=float(gap[i,j,k]))
+    ans[i].append(event)
+  return ans

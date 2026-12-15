@@ -1,0 +1,992 @@
+{
+ "label": "Pilot08",
+ "criteria": {
+  "acoustic": "Use every word of the core bank. Word-utterance as one unit. At least 25 new words and 60 positive events for the cross-source condition. Precision >=.75 and recall >=.25. Compare R07 with the same data and both derangements of the same dictionary. Exclude enrollment replay from transfer.",
+  "principal": "Report unweighted by word and pooled. For the primary new-word comparison, use held different-collector genuine whole demonstrations as positive events and all unmarked pairs of the same new words as background. Also show the complete new-word table, whole vocabulary, hard negatives, absences, errors per hour, CAUTION: different prevalence.",
+  "daily": "Require a 0.03 improvement in new text hits over both V51 and R07 on core, consistent direction in per-term averages, at most 0.01 additional unsupported bank items per recording and at most 0.003 increase in aggregate character error. Repeat with Empty, Script, Swap and Salt. No credit for alerts. Count incompletes.",
+  "safety": "Separate digit/negative errors, sustained losses, possible insertions, long and silent clips, critical regressions and general material. Routine launch remains separate from research claims.",
+  "meaning": "No broad promotion without previously unseen independently verified local spoken senses in natural life, >=0.05 improvement over prior and word or person cluster 95% interval above zero, regressions passing and no extra serious misinterpretations.",
+  "counters": "Aliases measure artificial label binding only. Gloss follows the sealed six conditions. Meaning follows the existing blinded rule evidence only. Natural and scarce use exactly the same 196 recordings as phone, selected for coverage, do not sum the panels.",
+  "overlap": "R03_F1 schedule includes ordinary data. Treat V51 exposure as uncertain. Separate R08-only no-exact-string, no-history, no-fixed-contact, unseen group, whole vs cropped evidence. No original test and no future reserve.",
+  "confidence": "Report paired source and word resampling; effects spanning zero are exploratory. Reruns after unsealing do not qualify as independent. All arms fixed before first inference."
+ },
+ "selection": [
+  "Old development decisions only, weighted by recordings.",
+  "Pilot for wiring and runtime estimates, unapproved for freezing."
+ ],
+ "primary": "soundTrace",
+ "order": [
+  "playback",
+  "core",
+  "cut",
+  "general",
+  "phone",
+  "natural",
+  "scarce",
+  "wideA",
+  "wideB",
+  "spoken",
+  "gloss",
+  "meaning"
+ ],
+ "sound_panels": [
+  "playback",
+  "core",
+  "cut",
+  "general",
+  "phone",
+  "natural",
+  "scarce",
+  "wideA",
+  "wideB"
+ ],
+ "panels": {
+  "core": [
+   "V51",
+   "R06",
+   "R07",
+   "R08",
+   "F1",
+   "Empty",
+   "Script",
+   "Swap",
+   "Salt",
+   "Clean",
+   "Clean8",
+   "Memory",
+   "Focus",
+   "NameWrong",
+   "Name"
+  ],
+  "cut": [
+   "V51",
+   "R06",
+   "R07",
+   "R08",
+   "F1",
+   "Empty",
+   "Script",
+   "Swap",
+   "Salt",
+   "Clean",
+   "Clean8",
+   "Memory",
+   "Focus",
+   "NameWrong",
+   "Name"
+  ],
+  "playback": [
+   "V51",
+   "R06",
+   "R07",
+   "R08",
+   "Script",
+   "Swap",
+   "NameWrong",
+   "Name"
+  ],
+  "general": [
+   "V51",
+   "R06",
+   "R07",
+   "R08",
+   "F1",
+   "Empty",
+   "Script",
+   "Clean",
+   "Clean8",
+   "Memory",
+   "Focus"
+  ],
+  "phone": [
+   "V51",
+   "R06",
+   "R07",
+   "R08",
+   "Empty",
+   "Script",
+   "Swap"
+  ],
+  "natural": [
+   "R07",
+   "R08",
+   "Script",
+   "Swap"
+  ],
+  "scarce": [
+   "R07",
+   "R08",
+   "Script",
+   "Swap"
+  ],
+  "spoken": [
+   "R07",
+   "R08",
+   "V51",
+   "R06",
+   "Script",
+   "Swap"
+  ],
+  "meaning": [
+   "V51",
+   "R06",
+   "R07",
+   "R08",
+   "Script",
+   "Swap"
+  ],
+  "gloss": [
+   "Empty",
+   "Script",
+   "Swap",
+   "Salt",
+   "GlossRival",
+   "R08"
+  ]
+ },
+ "natural_sha": "9fa47d91291a7f7cbaa4a73bdb65390fe49ef979dd3e156df0bc8908c9fe7151",
+ "renamed": {
+  "core": [
+   "NameWrong",
+   "Name"
+  ],
+  "cut": [
+   "NameWrong",
+   "Name"
+  ],
+  "playback": [
+   "NameWrong",
+   "Name"
+  ]
+ },
+ "models": {
+  "V51": {
+   "method": "v51"
+  },
+  "R06": {
+   "method": "r06"
+  },
+  "R07": {
+   "method": "r07"
+  },
+  "R08": {
+   "method": "r08"
+  },
+  "F1": {
+   "method": "f1"
+  },
+  "Clean": {
+   "method": "speech",
+   "base": "step3300"
+  },
+  "Clean8": {
+   "method": "r08",
+   "base": "step3300"
+  },
+  "GlossRival": {
+   "method": "r08",
+   "role": "rival"
+  },
+  "Memory": {
+   "method": "memory",
+   "weight": "mentorReal",
+   "mode": "normal"
+  },
+  "Empty": {
+   "method": "r08",
+   "mode": "empty"
+  },
+  "Script": {
+   "method": "r08",
+   "mode": "script"
+  },
+  "Swap": {
+   "method": "r08",
+   "mode": "swap"
+  },
+  "Salt": {
+   "method": "r08",
+   "mode": "salt"
+  },
+  "NameWrong": {
+   "method": "memory",
+   "weight": "mentorB",
+   "gate": "soundThin",
+   "threshold": -0.5,
+   "mode": "aliaswrong"
+  },
+  "Name": {
+   "method": "memory",
+   "weight": "mentorB",
+   "gate": "soundThin",
+   "threshold": -0.5,
+   "mode": "alias"
+  },
+  "Focus": {
+   "method": "focus",
+   "weight": "focusA",
+   "mode": "normal",
+   "threshold": -0.5
+  }
+ },
+ "tables": [
+  {
+   "panel": "playback",
+   "type": "main",
+   "name": "playback.main",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08",
+    "Script",
+    "Swap"
+   ],
+   "detail": true
+  },
+  {
+   "panel": "playback",
+   "type": "main",
+   "name": "playback.previous",
+   "keys": [
+    "R07",
+    "R08",
+    "V51"
+   ]
+  },
+  {
+   "panel": "playback",
+   "type": "quality",
+   "name": "playback.quality",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08"
+   ]
+  },
+  {
+   "panel": "playback",
+   "type": "alias",
+   "name": "playback.alias"
+  },
+  {
+   "panel": "core",
+   "type": "main",
+   "name": "core.main",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08",
+    "F1",
+    "Empty",
+    "Script",
+    "Swap",
+    "Salt",
+    "Clean",
+    "Clean8",
+    "Memory",
+    "Focus"
+   ],
+   "detail": true
+  },
+  {
+   "panel": "core",
+   "type": "main",
+   "name": "core.previous",
+   "keys": [
+    "R07",
+    "R08",
+    "V51"
+   ]
+  },
+  {
+   "panel": "core",
+   "type": "quality",
+   "name": "core.quality",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08"
+   ]
+  },
+  {
+   "panel": "core",
+   "type": "continuity",
+   "name": "core.continuity",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08"
+   ]
+  },
+  {
+   "panel": "core",
+   "type": "main",
+   "name": "core.clean",
+   "keys": [
+    "Clean",
+    "Clean8"
+   ]
+  },
+  {
+   "panel": "core",
+   "type": "main",
+   "name": "core.control",
+   "keys": [
+    "Script",
+    "R08",
+    "Swap",
+    "Salt",
+    "Empty"
+   ]
+  },
+  {
+   "panel": "core",
+   "type": "side",
+   "name": "core.side",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08",
+    "Clean",
+    "Clean8",
+    "Script",
+    "Swap"
+   ]
+  },
+  {
+   "panel": "core",
+   "type": "alias",
+   "name": "core.alias"
+  },
+  {
+   "panel": "cut",
+   "type": "main",
+   "name": "cut.main",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08",
+    "F1",
+    "Empty",
+    "Script",
+    "Swap",
+    "Salt",
+    "Clean",
+    "Clean8",
+    "Memory",
+    "Focus"
+   ],
+   "detail": true
+  },
+  {
+   "panel": "cut",
+   "type": "main",
+   "name": "cut.previous",
+   "keys": [
+    "R07",
+    "R08",
+    "V51"
+   ]
+  },
+  {
+   "panel": "cut",
+   "type": "quality",
+   "name": "cut.quality",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08"
+   ]
+  },
+  {
+   "panel": "cut",
+   "type": "continuity",
+   "name": "cut.continuity",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08"
+   ]
+  },
+  {
+   "panel": "cut",
+   "type": "main",
+   "name": "cut.clean",
+   "keys": [
+    "Clean",
+    "Clean8"
+   ]
+  },
+  {
+   "panel": "cut",
+   "type": "main",
+   "name": "cut.control",
+   "keys": [
+    "Script",
+    "R08",
+    "Swap",
+    "Salt",
+    "Empty"
+   ]
+  },
+  {
+   "panel": "cut",
+   "type": "side",
+   "name": "cut.side",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08",
+    "Clean",
+    "Clean8",
+    "Script",
+    "Swap"
+   ]
+  },
+  {
+   "panel": "cut",
+   "type": "alias",
+   "name": "cut.alias"
+  },
+  {
+   "panel": "general",
+   "type": "main",
+   "name": "general.main",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08",
+    "F1",
+    "Empty",
+    "Script",
+    "Clean",
+    "Clean8",
+    "Memory",
+    "Focus"
+   ],
+   "detail": true
+  },
+  {
+   "panel": "general",
+   "type": "main",
+   "name": "general.previous",
+   "keys": [
+    "R07",
+    "R08",
+    "V51"
+   ]
+  },
+  {
+   "panel": "general",
+   "type": "quality",
+   "name": "general.quality",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08"
+   ]
+  },
+  {
+   "panel": "general",
+   "type": "continuity",
+   "name": "general.continuity",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08"
+   ]
+  },
+  {
+   "panel": "general",
+   "type": "main",
+   "name": "general.clean",
+   "keys": [
+    "Clean",
+    "Clean8"
+   ]
+  },
+  {
+   "panel": "phone",
+   "type": "main",
+   "name": "phone.main",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08",
+    "Empty",
+    "Script",
+    "Swap"
+   ]
+  },
+  {
+   "panel": "phone",
+   "type": "main",
+   "name": "phone.previous",
+   "keys": [
+    "R07",
+    "R08",
+    "V51"
+   ]
+  },
+  {
+   "panel": "phone",
+   "type": "continuity",
+   "name": "phone.continuity",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08"
+   ]
+  },
+  {
+   "panel": "core",
+   "type": "ledger",
+   "name": "wordbook"
+  },
+  {
+   "panel": "natural",
+   "type": "natural",
+   "name": "natural.natural"
+  },
+  {
+   "panel": "scarce",
+   "type": "natural",
+   "name": "scarce.natural"
+  },
+  {
+   "panel": "spoken",
+   "type": "spoken",
+   "name": "spoken.spoken",
+   "keys": [
+    "R07",
+    "R08",
+    "V51",
+    "R06",
+    "Script",
+    "Swap"
+   ]
+  },
+  {
+   "panel": "gloss",
+   "type": "gloss",
+   "name": "gloss.gloss",
+   "keys": [
+    "Empty",
+    "Script",
+    "Swap",
+    "Salt",
+    "GlossRival",
+    "R08"
+   ],
+   "detail": true,
+   "aliases": [
+    "empty",
+    "script",
+    "swap",
+    "salt",
+    "rival",
+    "normal"
+   ]
+  },
+  {
+   "panel": "meaning",
+   "type": "meaning",
+   "name": "versions",
+   "keys": [
+    "V51",
+    "R06",
+    "R07",
+    "R08",
+    "Script",
+    "Swap"
+   ],
+   "aliases": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ]
+  },
+  {
+   "panel": "core",
+   "type": "audio",
+   "name": "core.audio",
+   "keys": [
+    "r07",
+    "soundTrace",
+    "soundTrace_swap",
+    "soundTrace_salt",
+    "duet",
+    "patch",
+    "gridA",
+    "gridB",
+    "sound",
+    "mix",
+    "soundThin",
+    "soundLong",
+    "soundBlind",
+    "soundReach",
+    "soundCup",
+    "soundMug",
+    "soundMute",
+    "speechGrid",
+    "dualGrid",
+    "microGrid",
+    "boundGrid"
+   ],
+   "detail": true
+  },
+  {
+   "panel": "cut",
+   "type": "audio",
+   "name": "cut.audio",
+   "keys": [
+    "r07",
+    "soundTrace",
+    "soundTrace_swap",
+    "soundTrace_salt",
+    "duet",
+    "patch",
+    "gridA",
+    "gridB",
+    "sound",
+    "mix",
+    "soundThin",
+    "soundLong",
+    "soundBlind",
+    "soundReach",
+    "soundCup",
+    "soundMug",
+    "soundMute",
+    "speechGrid",
+    "dualGrid",
+    "microGrid",
+    "boundGrid"
+   ],
+   "detail": true
+  },
+  {
+   "panel": "general",
+   "type": "audio",
+   "name": "general.audio",
+   "keys": [
+    "r07",
+    "soundTrace",
+    "soundTrace_swap",
+    "soundTrace_salt",
+    "duet",
+    "patch",
+    "gridA",
+    "gridB",
+    "sound",
+    "mix",
+    "soundThin",
+    "soundLong",
+    "soundBlind",
+    "soundReach"
+   ]
+  },
+  {
+   "panel": "phone",
+   "type": "audio",
+   "name": "phone.audio",
+   "keys": [
+    "r07",
+    "soundTrace",
+    "soundTrace_swap",
+    "soundTrace_salt",
+    "duet",
+    "patch",
+    "gridA",
+    "gridB",
+    "sound",
+    "mix",
+    "soundThin",
+    "soundLong",
+    "soundBlind",
+    "soundReach"
+   ]
+  },
+  {
+   "panel": "playback",
+   "type": "audio",
+   "name": "playback.audio",
+   "keys": [
+    "r07",
+    "soundTrace",
+    "soundTrace_swap",
+    "soundTrace_salt",
+    "duet",
+    "patch",
+    "gridA",
+    "gridB",
+    "sound",
+    "mix",
+    "soundThin",
+    "soundLong",
+    "soundBlind",
+    "soundReach",
+    "soundCup",
+    "soundMug",
+    "soundMute",
+    "speechGrid",
+    "dualGrid",
+    "microGrid",
+    "boundGrid"
+   ],
+   "detail": true
+  },
+  {
+   "panel": "wideA",
+   "type": "wide",
+   "name": "wide",
+   "keys": [
+    "r07",
+    "soundTrace",
+    "soundTrace_swap",
+    "soundTrace_salt",
+    "duet",
+    "patch",
+    "gridA",
+    "gridB",
+    "sound",
+    "mix",
+    "soundThin",
+    "soundLong",
+    "soundBlind",
+    "soundReach",
+    "soundCup",
+    "soundMug",
+    "soundMute",
+    "speechGrid",
+    "dualGrid",
+    "microGrid",
+    "boundGrid"
+   ]
+  }
+ ],
+ "decision": {
+  "style": "manual",
+  "threshold": -0.5,
+  "show": -0.6,
+  "alert": 0.5,
+  "detector": "soundTrace",
+  "gate": "editB",
+  "revision": "trial1"
+ },
+ "family_panels": {
+  "legacy": [
+   "playback",
+   "core",
+   "cut",
+   "general",
+   "phone",
+   "natural",
+   "scarce",
+   "wideA",
+   "wideB"
+  ],
+  "sonarSimple": [
+   "playback",
+   "core",
+   "cut",
+   "general",
+   "phone",
+   "natural",
+   "scarce",
+   "wideA",
+   "wideB"
+  ],
+  "sonarHeavy": [
+   "playback",
+   "core",
+   "cut",
+   "wideA",
+   "wideB"
+  ],
+  "ssl": [
+   "playback",
+   "core",
+   "cut",
+   "wideA",
+   "wideB"
+  ],
+  "fine": [
+   "playback",
+   "core",
+   "cut",
+   "wideA",
+   "wideB"
+  ]
+ },
+ "sound": {
+  "r07": {
+   "family": "legacy",
+   "cut": 0.28
+  },
+  "duet": {
+   "family": "legacy",
+   "cut": null
+  },
+  "patch": {
+   "family": "legacy",
+   "cut": null
+  },
+  "gridA": {
+   "family": "legacy",
+   "cut": null
+  },
+  "gridB": {
+   "family": "legacy",
+   "cut": null
+  },
+  "sound": {
+   "family": "legacy",
+   "cut": 4.1
+  },
+  "mix": {
+   "family": "legacy",
+   "cut": 4.1
+  },
+  "soundTrace": {
+   "family": "sonarSimple",
+   "cut": 0.5
+  },
+  "soundThin": {
+   "family": "sonarSimple",
+   "cut": 1.25
+  },
+  "soundLong": {
+   "family": "sonarSimple",
+   "cut": 1.5
+  },
+  "soundBlind": {
+   "family": "sonarSimple",
+   "cut": 1.5
+  },
+  "soundReach": {
+   "family": "sonarSimple",
+   "cut": 1
+  },
+  "soundCup": {
+   "family": "sonarHeavy",
+   "cut": null
+  },
+  "soundMug": {
+   "family": "sonarHeavy",
+   "cut": null
+  },
+  "soundMute": {
+   "family": "sonarHeavy",
+   "cut": null
+  },
+  "speechGrid": {
+   "family": "ssl",
+   "cut": null
+  },
+  "dualGrid": {
+   "family": "ssl",
+   "cut": null
+  },
+  "microGrid": {
+   "family": "fine",
+   "cut": null
+  },
+  "boundGrid": {
+   "family": "fine",
+   "cut": null
+  },
+  "soundTrace_swap": {
+   "source": "soundTrace",
+   "swap": "swap",
+   "cut": 0.5
+  },
+  "soundTrace_salt": {
+   "source": "soundTrace",
+   "swap": "salt",
+   "cut": 0.5
+  }
+ },
+ "inputs": [
+  "banks/factory.json",
+  "banks/fine.core.pt",
+  "banks/fine.cut.pt",
+  "banks/fine.factory.pt",
+  "banks/fine.wideA.pt",
+  "banks/fine.wideB.pt",
+  "banks/ssl.core.pt",
+  "banks/ssl.cut.pt",
+  "banks/ssl.factory.pt",
+  "banks/ssl.wideA.pt",
+  "banks/ssl.wideB.pt",
+  "banks/unit.core.json",
+  "banks/unit.cut.json",
+  "banks/unit.factory.json",
+  "banks/unit.wideA.json",
+  "banks/unit.wideB.json",
+  "continuity/check8.py",
+  "core/cut.refs.jsonl",
+  "core/wideA.refs.jsonl",
+  "core/wideB.refs.jsonl",
+  "external/chubert16/config.json",
+  "external/chubert16/preprocessor_config.json",
+  "external/chubert16/pytorch_model.bin",
+  "lexexport/words8.py",
+  "models/acoustics8.pt",
+  "models/boundGrid.pt",
+  "models/decision8.json",
+  "models/dualGrid.pt",
+  "models/editB.json",
+  "models/factory8.json",
+  "models/focusA.pt",
+  "models/hearA.pt",
+  "models/hearB.pt",
+  "models/hearB_confusions.json",
+  "models/manyA.pt",
+  "models/mentorB.pt",
+  "models/mentorReal.pt",
+  "models/microGrid.pt",
+  "models/null8_640.pt",
+  "models/outline8.json",
+  "models/soundBlind.json",
+  "models/soundCup.json",
+  "models/soundLong.json",
+  "models/soundMug.json",
+  "models/soundMute.json",
+  "models/soundReach.json",
+  "models/soundThin.json",
+  "models/soundTrace.json",
+  "models/speechGrid.pt",
+  "models/sslwhite8.pt",
+  "models/unitearly.pt",
+  "natural/natbase8.py",
+  "natural/natmetrics8.py",
+  "natural/natscore8.py",
+  "natural/natseal8.py",
+  "natural/natural8.sha256",
+  "natural/private/donor.jsonl",
+  "natural/private/natural.refs.jsonl",
+  "natural/private/scarce.jsonl",
+  "natural/private/scarce.refs.jsonl",
+  "rival/gridc/gridC.pt",
+  "voice/checkpoints/step-00003300/adapter.safetensors",
+  "voice/checkpoints/step-00003300/checksums.json"
+ ]
+}

@@ -1,0 +1,483 @@
+{
+ "checks": {
+  "full1": {
+   "empty": {
+    "alarm": 7,
+    "candidates": 47040,
+    "changedRows": 0,
+    "changedTokens": 0,
+    "count": 7,
+    "eligible": 46396,
+    "filtered": 6,
+    "historical": 7,
+    "n": 420,
+    "retained": 6
+   },
+   "one": {
+    "alarm": 13,
+    "candidates": 20979,
+    "changedRows": 0,
+    "changedTokens": 0,
+    "count": 13,
+    "eligible": 20691,
+    "filtered": 13,
+    "historical": 13,
+    "n": 189,
+    "retained": 13
+   }
+  },
+  "full10": {
+   "empty": {
+    "alarm": 34,
+    "candidates": 47040,
+    "changedRows": 1,
+    "changedTokens": 1,
+    "count": 37,
+    "eligible": 46396,
+    "filtered": 33,
+    "historical": 33,
+    "n": 420,
+    "retained": 36
+   },
+   "one": {
+    "alarm": 33,
+    "candidates": 20979,
+    "changedRows": 1,
+    "changedTokens": 1,
+    "count": 34,
+    "eligible": 20691,
+    "filtered": 33,
+    "historical": 34,
+    "n": 189,
+    "retained": 34
+   }
+  }
+ },
+ "controls": {
+  "group": {
+   "full1": {
+    "both": 1,
+    "empty": 5,
+    "emptyFiltered": 4,
+    "emptyOnly": 4,
+    "one": 13,
+    "oneFiltered": 13,
+    "signalOnly": 12
+   },
+   "full10": {
+    "both": 3,
+    "empty": 15,
+    "emptyFiltered": 14,
+    "emptyOnly": 12,
+    "one": 27,
+    "oneFiltered": 27,
+    "signalOnly": 24
+   },
+   "groups": 64,
+   "n": 161,
+   "ratioMax": [
+    10.087,
+    12.5
+   ],
+   "ratioMedian": [
+    1.2157,
+    1.2667
+   ]
+  },
+  "narrow": {
+   "full1": {
+    "both": 1,
+    "empty": 1,
+    "emptyFiltered": 1,
+    "emptyOnly": 0,
+    "one": 6,
+    "oneFiltered": 6,
+    "signalOnly": 5
+   },
+   "full10": {
+    "both": 1,
+    "empty": 4,
+    "emptyFiltered": 4,
+    "emptyOnly": 3,
+    "one": 13,
+    "oneFiltered": 13,
+    "signalOnly": 12
+   },
+   "groups": 34,
+   "n": 64,
+   "ratioMax": [
+    1.2439,
+    1.25
+   ],
+   "ratioMedian": [
+    1.0997,
+    1.1181
+   ]
+  }
+ },
+ "design": "b72fcd798732a813010c36f0f837d7fdd91e77caf73c188fb4b34ee3731814d1",
+ "program": "82f10093390c6966763b166d198910e3b0b9b1a6abfa5ad12136b29556cc12d4",
+ "results": {
+  "full1": {
+   "empty": {
+    "actual": {
+     "wrongKnown": 1,
+     "wrongSimilar": 0
+    },
+    "expected": {},
+    "groups": {
+     "queryGroup": {
+      "remaining": 6,
+      "top": 1,
+      "unique": 7
+     },
+     "wrongTeacher": {
+      "remaining": 5,
+      "top": 2,
+      "unique": 6
+     },
+     "wrongText": {
+      "remaining": 6,
+      "top": 1,
+      "unique": 7
+     }
+    },
+    "n": 7
+   },
+   "one": {
+    "actual": {
+     "first": 1,
+     "last": 8,
+     "oneChange": 9,
+     "oneEdit": 9,
+     "reverse": 0,
+     "sameLength": 12,
+     "shared": 10,
+     "two": 8,
+     "wrongKnown": 0,
+     "wrongSimilar": 0
+    },
+    "expected": {
+     "first": 0.2703,
+     "last": 0.3063,
+     "oneChange": 0.2162,
+     "oneEdit": 0.2162,
+     "sameLength": 4.2252,
+     "shared": 1.045,
+     "two": 0.2883
+    },
+    "groups": {
+     "queryGroup": {
+      "remaining": 9,
+      "top": 4,
+      "unique": 10
+     },
+     "trueTeacher": {
+      "remaining": 8,
+      "top": 5,
+      "unique": 8
+     },
+     "trueText": {
+      "remaining": 8,
+      "top": 5,
+      "unique": 9
+     },
+     "wrongTeacher": {
+      "remaining": 8,
+      "top": 5,
+      "unique": 8
+     },
+     "wrongText": {
+      "remaining": 8,
+      "top": 5,
+      "unique": 8
+     }
+    },
+    "n": 13
+   },
+   "other": {
+    "actual": {
+     "first": 0,
+     "last": 0,
+     "oneChange": 0,
+     "oneEdit": 0,
+     "reverse": 0,
+     "sameLength": 3,
+     "shared": 1,
+     "two": 0,
+     "wrongKnown": 0,
+     "wrongSimilar": 0
+    },
+    "expected": {
+     "first": 0.0811,
+     "last": 0.0811,
+     "oneChange": 0.0721,
+     "oneEdit": 0.0721,
+     "sameLength": 1.2793,
+     "shared": 0.2613,
+     "two": 0.0721
+    },
+    "groups": {
+     "queryGroup": {
+      "remaining": 3,
+      "top": 1,
+      "unique": 4
+     },
+     "trueTeacher": {
+      "remaining": 2,
+      "top": 2,
+      "unique": 3
+     },
+     "trueText": {
+      "remaining": 3,
+      "top": 1,
+      "unique": 4
+     },
+     "wrongTeacher": {
+      "remaining": 3,
+      "top": 1,
+      "unique": 4
+     },
+     "wrongText": {
+      "remaining": 3,
+      "top": 1,
+      "unique": 4
+     }
+    },
+    "n": 4
+   },
+   "same": {
+    "actual": {
+     "first": 1,
+     "last": 8,
+     "oneChange": 9,
+     "oneEdit": 9,
+     "reverse": 0,
+     "sameLength": 9,
+     "shared": 9,
+     "two": 8,
+     "wrongKnown": 0,
+     "wrongSimilar": 0
+    },
+    "expected": {
+     "first": 0.1892,
+     "last": 0.2252,
+     "oneChange": 0.1441,
+     "oneEdit": 0.1441,
+     "sameLength": 2.9459,
+     "shared": 0.7838,
+     "two": 0.2162
+    },
+    "groups": {
+     "queryGroup": {
+      "remaining": 5,
+      "top": 4,
+      "unique": 6
+     },
+     "trueTeacher": {
+      "remaining": 4,
+      "top": 5,
+      "unique": 5
+     },
+     "trueText": {
+      "remaining": 4,
+      "top": 5,
+      "unique": 5
+     },
+     "wrongTeacher": {
+      "remaining": 4,
+      "top": 5,
+      "unique": 5
+     },
+     "wrongText": {
+      "remaining": 4,
+      "top": 5,
+      "unique": 5
+     }
+    },
+    "n": 9
+   }
+  },
+  "full10": {
+   "empty": {
+    "actual": {
+     "wrongKnown": 1,
+     "wrongSimilar": 0
+    },
+    "expected": {},
+    "groups": {
+     "queryGroup": {
+      "remaining": 33,
+      "top": 4,
+      "unique": 25
+     },
+     "wrongTeacher": {
+      "remaining": 32,
+      "top": 5,
+      "unique": 21
+     },
+     "wrongText": {
+      "remaining": 33,
+      "top": 4,
+      "unique": 26
+     }
+    },
+    "n": 37
+   },
+   "one": {
+    "actual": {
+     "first": 3,
+     "last": 13,
+     "oneChange": 16,
+     "oneEdit": 16,
+     "reverse": 0,
+     "sameLength": 27,
+     "shared": 19,
+     "two": 15,
+     "wrongKnown": 0,
+     "wrongSimilar": 0
+    },
+    "expected": {
+     "first": 0.6486,
+     "last": 0.7748,
+     "oneChange": 0.4595,
+     "oneEdit": 0.4595,
+     "sameLength": 11.6396,
+     "shared": 2.7838,
+     "two": 0.6216
+    },
+    "groups": {
+     "queryGroup": {
+      "remaining": 30,
+      "top": 4,
+      "unique": 24
+     },
+     "trueTeacher": {
+      "remaining": 26,
+      "top": 8,
+      "unique": 19
+     },
+     "trueText": {
+      "remaining": 26,
+      "top": 8,
+      "unique": 21
+     },
+     "wrongTeacher": {
+      "remaining": 26,
+      "top": 8,
+      "unique": 17
+     },
+     "wrongText": {
+      "remaining": 26,
+      "top": 8,
+      "unique": 20
+     }
+    },
+    "n": 34
+   },
+   "other": {
+    "actual": {
+     "first": 0,
+     "last": 0,
+     "oneChange": 0,
+     "oneEdit": 0,
+     "reverse": 0,
+     "sameLength": 11,
+     "shared": 2,
+     "two": 0,
+     "wrongKnown": 0,
+     "wrongSimilar": 0
+    },
+    "expected": {
+     "first": 0.3243,
+     "last": 0.3333,
+     "oneChange": 0.1622,
+     "oneEdit": 0.1622,
+     "sameLength": 5.7568,
+     "shared": 1.4054,
+     "two": 0.2252
+    },
+    "groups": {
+     "queryGroup": {
+      "remaining": 14,
+      "top": 3,
+      "unique": 12
+     },
+     "trueTeacher": {
+      "remaining": 15,
+      "top": 2,
+      "unique": 15
+     },
+     "trueText": {
+      "remaining": 15,
+      "top": 2,
+      "unique": 16
+     },
+     "wrongTeacher": {
+      "remaining": 15,
+      "top": 2,
+      "unique": 14
+     },
+     "wrongText": {
+      "remaining": 15,
+      "top": 2,
+      "unique": 15
+     }
+    },
+    "n": 17
+   },
+   "same": {
+    "actual": {
+     "first": 3,
+     "last": 13,
+     "oneChange": 16,
+     "oneEdit": 16,
+     "reverse": 0,
+     "sameLength": 16,
+     "shared": 17,
+     "two": 15,
+     "wrongKnown": 0,
+     "wrongSimilar": 0
+    },
+    "expected": {
+     "first": 0.3243,
+     "last": 0.4414,
+     "oneChange": 0.2973,
+     "oneEdit": 0.2973,
+     "sameLength": 5.8829,
+     "shared": 1.3784,
+     "two": 0.3964
+    },
+    "groups": {
+     "queryGroup": {
+      "remaining": 13,
+      "top": 4,
+      "unique": 13
+     },
+     "trueTeacher": {
+      "remaining": 10,
+      "top": 7,
+      "unique": 7
+     },
+     "trueText": {
+      "remaining": 10,
+      "top": 7,
+      "unique": 7
+     },
+     "wrongTeacher": {
+      "remaining": 10,
+      "top": 7,
+      "unique": 7
+     },
+     "wrongText": {
+      "remaining": 10,
+      "top": 7,
+      "unique": 7
+     }
+    },
+    "n": 17
+   }
+  }
+ },
+ "source": "ab90f537862d14c475a5cdab240b7e6b35f561ff46853e4472c6690dd910e014"
+}

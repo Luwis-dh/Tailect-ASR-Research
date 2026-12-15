@@ -1,0 +1,40 @@
+{
+ "counts": {
+  "wideA_negative": 181,
+  "wideA_positive": 181,
+  "wideA_source": 181,
+  "wideB_negative": 181,
+  "wideB_positive": 181,
+  "wideB_source": 180
+ },
+ "flagged": 0,
+ "inventory": 132001,
+ "plan_sha": "ae94bcee7620bcdaad2c3d7bd7c37fcb78b31ac7b9565826d2ad0c71e57552c4",
+ "roles": {},
+ "same_pcm": 0,
+ "signal": {
+  "anchors": 50102,
+  "compares": 180,
+  "elapsed_sec": 158.5,
+  "external": {
+   "events": 0,
+   "methods": {},
+   "multi": 0,
+   "pairs": 0,
+   "unique_targets": 0
+  },
+  "internal": {
+   "events": 0,
+   "methods": {},
+   "multi": 0,
+   "pairs": 0,
+   "unique_targets": 0
+  },
+  "matched": 0,
+  "max_corr": null,
+  "targets": 1085,
+  "tested": 132001,
+  "threshold": 0.995,
+  "window_sec": 0.24
+ }
+}

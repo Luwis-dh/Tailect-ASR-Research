@@ -1,0 +1,98 @@
+{
+ "accepted": 542,
+ "checks": "3f522cd84592d75260eb8212af1aaae147b2d915aa5e476890638e07a3b00afd",
+ "counts": {
+  "all": {
+   "changed": 418,
+   "changed_no_energy": 121,
+   "cut_both": 297,
+   "energy_only": 236,
+   "energy_trim": 533,
+   "frame_only": 121,
+   "frame_trim": 418,
+   "mel_longer": 5569,
+   "n": 5882,
+   "same_despite_frame": 0,
+   "tower_longer": 0
+  },
+  "lex": {
+   "changed": 67,
+   "changed_no_energy": 0,
+   "cut_both": 67,
+   "energy_only": 70,
+   "energy_trim": 137,
+   "frame_only": 0,
+   "frame_trim": 67,
+   "mel_longer": 1267,
+   "n": 1312,
+   "same_despite_frame": 0,
+   "tower_longer": 0
+  },
+  "mix": {
+   "changed": 208,
+   "changed_no_energy": 121,
+   "cut_both": 87,
+   "energy_only": 54,
+   "energy_trim": 141,
+   "frame_only": 121,
+   "frame_trim": 208,
+   "mel_longer": 1216,
+   "n": 1312,
+   "same_despite_frame": 0,
+   "tower_longer": 0
+  },
+  "triplet": {
+   "changed": 143,
+   "changed_no_energy": 0,
+   "cut_both": 143,
+   "energy_only": 112,
+   "energy_trim": 255,
+   "frame_only": 0,
+   "frame_trim": 143,
+   "mel_longer": 3086,
+   "n": 3258,
+   "same_despite_frame": 0,
+   "tower_longer": 0
+  }
+ },
+ "feature": "07751dc0842445fcc8ec2e7e59854b27704cad9756fbcd09cf5013d60724d7e6",
+ "program": "88a6b899b7f7210ea4ccf1317676540dfc75ddfa08f6659812ac366789d3e5b1",
+ "trios": {
+  "cut": {
+   "far": {
+    "anchor": 0.8874538745387454,
+    "both": 0.7822878228782287,
+    "hit": 0.8828413284132841
+   },
+   "near": {
+    "anchor": 0.7952029520295203,
+    "both": 0.5756457564575646,
+    "hit": 0.7712177121771218
+   }
+  },
+  "inside": {
+   "far": {
+    "anchor": 0.9123616236162362,
+    "both": 0.8431734317343174,
+    "hit": 0.9178966789667896
+   },
+   "near": {
+    "anchor": 0.8367158671586716,
+    "both": 0.6854243542435424,
+    "hit": 0.8284132841328413
+   }
+  },
+  "trim": {
+   "far": {
+    "anchor": 0.8883763837638377,
+    "both": 0.7841328413284133,
+    "hit": 0.8837638376383764
+   },
+   "near": {
+    "anchor": 0.7924354243542435,
+    "both": 0.5756457564575646,
+    "hit": 0.7707564575645757
+   }
+  }
+ }
+}

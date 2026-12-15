@@ -1,0 +1,125 @@
+{
+  "header": {
+    "team": [
+      "声学 · 单独学习否定出现次数",
+      "听辨 · 定向回查次数分歧",
+      "独立核验 · 时长和来源对照"
+    ],
+    "compare": [
+      [
+        "V5.1",
+        "删除 5010",
+        "疑似 2",
+        "未裁定",
+        "插入 3442",
+        "未裁定",
+        "全量触顶 1 · 单条 P99 1.62s"
+      ],
+      [
+        "V5.1 加保护",
+        "删除 4952",
+        "疑似 1",
+        "未裁定",
+        "插入 3488",
+        "未裁定",
+        "重复停止 2 · P99 2.72s"
+      ],
+      [
+        "C1",
+        "删除 4932",
+        "疑似 2",
+        "未裁定",
+        "插入 3692",
+        "未裁定",
+        "重复停止 2 · P99 2.69s"
+      ],
+      [
+        "原始千问",
+        "删除 6049",
+        "疑似 1",
+        "未裁定",
+        "插入 5124",
+        "未裁定",
+        "触顶 1 · 空 22 · P99 1.66s"
+      ]
+    ],
+    "summary": "独立否定核查实验，只考察能否提示回听。正式输出不变。第一阶段对照见上。"
+  },
+  "wait": [
+    "R03_W2pre",
+    "R03_Q31",
+    "R03_W01"
+  ],
+  "stages": [
+    {
+      "job": "R03_W2fit",
+      "run": "R03_W2",
+      "stage": 4,
+      "status": "运行",
+      "task": "R03 · 否定在声音中出现了几次",
+      "count": "40,960 条许可训练，另 2,048 条训练内核查",
+      "issue": "只计时间位置和出现次数，不自动修正文稿",
+      "next": "在真实开发语句上与错配、等长声音对比",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_polarity.py",
+        "train"
+      ],
+      "scripts": [
+        "r3_witness.py",
+        "r3_witness_run.py",
+        "r3_witness_eval.py",
+        "r3_polarity.py"
+      ],
+      "needs": [
+        "R03_W2pre",
+        "R03_W01"
+      ],
+      "require": [
+        "runs/R03_W2/train.json",
+        "runs/R03_W2/best.safetensors",
+        "runs/R03_W2/checkpoint.pt",
+        "runs/R03_W2/config.json",
+        "runs/R03_W2/curves.json"
+      ],
+      "progress": "runs/R03_W2/progress.json"
+    },
+    {
+      "job": "R03_W2review",
+      "run": "R03_W2",
+      "stage": 5,
+      "status": "评估",
+      "task": "R03 · 评估否定提醒与误警",
+      "count": "487 条开发录音",
+      "issue": "保留全部失败，单独报告关键事实的缺失和增补",
+      "next": "区分一次漏成零次和两次漏成一次",
+      "cmd": [
+        "python",
+        "-Bu",
+        "r3_polarity.py",
+        "dev1"
+      ],
+      "scripts": [
+        "r3_witness.py",
+        "r3_witness_run.py",
+        "r3_witness_eval.py",
+        "r3_polarity.py"
+      ],
+      "needs": [
+        "R03_W2fit"
+      ],
+      "require": [
+        "runs/R03_W2/summary.json"
+      ],
+      "progress": "runs/R03_W2/progress.json"
+    }
+  ],
+  "hashes": {
+    "r3_witness.py": "033098c1449ed3e90be56ac5b4d27c64c7c1579941041205c0c2babbd944b666",
+    "r3_witness_run.py": "45116ad660d9fd9ee4eb5a6d277bfc3b8d9b41b88323bbe56bb99282d361251e",
+    "r3_witness_eval.py": "2531501b93a4184681c304dbb97b938a7103ec7ac442f7e7962c9f19534dcc48",
+    "r3_polarity.py": "366fad88fa3e6293ec1500276bac94265a94a7f9d0baf217542c6681e9254e94",
+    "r3_pipeline2.py": "c4c28f55963d26833b1fdd3556529188b7f62b7b1bf183b75091bd030c68900a"
+  }
+}

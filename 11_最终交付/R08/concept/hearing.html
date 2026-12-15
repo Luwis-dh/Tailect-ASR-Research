@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>先听再问 · 天台话 R08</title>
+<style>
+:root{color-scheme: light; --ink:#183937;--muted:#526965;--stroke:#d4dfda;--teal:#075b54;--rust:#914020;--pale:#e5f2eb;--paper:#f5f5f0;--dim:#e9eeea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:16px/1.62 "Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink)}
+main{max-width:1024px;margin:auto;padding:22px 28px 50px}
+header,section,aside,article,footer{min-width:0}
+h1,h2,h3,p{margin:0}
+h1{font-family:SimSun,"Songti SC",serif;font-size:clamp(26px,4vw,40px);font-weight:700;line-height:1.36;margin:18px 0 8px}
+h2{font-size:21px;line-height:1.5;margin:8px 0 14px}
+h3{font-size:16px;margin:12px 0 5px}
+[hidden]{display:none!important}
+.tiny{font-size:13px;color:var(--muted);line-height:1.63}
+.minor{color:var(--muted);font-size:15px}
+.space{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.line{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:14px;letter-spacing:.07em;color:var(--teal)}
+button,select,input,textarea{font:inherit;line-height:1.48;color:inherit}
+button,select,input{border-radius:7px;padding:9px 15px;background:#fff;border:1px solid var(--stroke);cursor:pointer;font-size:14px;min-height:39px}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #ce8957;outline-offset:2px}
+button:enabled:hover,summary:hover{border-color:var(--teal);background:#ebf5ef}
+button.primary{background:var(--teal);color:white;border-color:transparent;font-weight:600}
+button.primary:enabled:hover{background:#02423b}
+button:disabled{opacity:.55;cursor:default}
+button.quiet{padding:6px 5px;text-decoration:underline;text-underline-offset:4px;border-color:transparent;background:transparent;color:var(--teal);min-height:36px}
+progress{width:100%;display:block;height:5px;border:0;background:#dee8df;accent-color:var(--teal);border-radius:9px;margin:18px 0 15px}
+progress::-webkit-progress-bar{background:#dee8df;border-radius:9px}
+progress::-webkit-progress-value{background:var(--teal);border-radius:9px}
+.card{border:1px solid var(--stroke);background:white;border-radius:14px;padding:22px 26px;margin:16px 0}
+#audioarea{background:var(--ink);color:#f9fbf5;border:0}
+#audioarea .tiny{color:#c7ded6}
+#audioarea .primary{background:#a5dfba;color:var(--ink);padding-inline:26px}
+#audioarea .primary:hover{background:#c6f0c7}
+#audioarea button:not(.primary),#audioarea select{background:transparent;border:1px solid #59827b;color:white}
+#audioarea option{color:var(--ink);background:white}
+#clock{font-variant-numeric:tabular-nums}
+#track{height:70px;position:relative;margin:8px 0 14px}
+canvas{display:block;width:100%;height:100%}
+#range{position:absolute;inset:0;width:100%;height:100%;opacity:.01;cursor:pointer;margin:0;padding:0;min-height:0}
+#track:focus-within{outline:2px solid #f2c69a;border-radius:5px}
+#prep{text-align:center;background:#fff8e9;border:1px dashed #deceb2;border-radius:14px;padding:18px}
+.choice{display:flex;align-items:center;width:100%;padding:12px 14px;text-align:left;gap:10px;margin:8px 0;font-size:16px}
+.choice:disabled{opacity:1}
+.choice[aria-pressed=true]{color:var(--teal);background:var(--pale);border-color:#559a78;font-weight:600}
+.letter,.dot{display:inline-grid;place-items:center;width:29px;height:29px;line-height:1;background:var(--dim);border-radius:5px;font-size:14px;color:#304b46;flex-shrink:0;font-variant-numeric:tabular-nums;letter-spacing:0}
+.choice[aria-pressed=true] .letter{color:white;background:var(--teal)}
+.choice b{font-size:13px;margin-left:auto;color:var(--teal)}
+#reveal{margin-top:14px}
+#info{background:var(--pale);border-left:4px solid #599579;padding:14px 16px;margin-bottom:15px;border-radius:0 9px 9px 0}
+#info p{margin-top:4px;font-size:15px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;align-items:center;gap:10px;border-bottom:1px solid var(--stroke);padding:13px 0}
+.row .title{font-size:14.5px;font-weight:600}
+.row .answer{display:flex;gap:8px;align-items:center;font-size:14px}
+.dots{display:flex;gap:4px}
+.dot,.answer>.letter{font-weight:600}
+.ok{background:#daf0df;color:#135f45}
+.bad{background:#f9e6dd;color:#883619}
+.pass{background:#eef0eb;color:#63716d}
+.mode{display:flex;gap:0}
+.mode button{font-size:14px;border-radius:7px 0 0 7px}
+.mode button+button{border-left:0;border-radius:0 7px 7px 0}
+.mode button[aria-pressed=true]{color:white;background:var(--teal)}
+details{margin-top:12px}
+summary{cursor:pointer;font-weight:600;color:var(--teal);padding:7px 0}
+#notes{resize:vertical;min-height:78px;padding:10px;width:100%;border:1px solid var(--stroke);border-radius:7px;background:#fff}
+#go{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#go input{width:134px;cursor:text}
+#msg{color:var(--rust);font-size:15px}
+footer{border-top:1px solid var(--stroke);padding-top:14px;margin-top:23px}
+table{font-size:14px;text-align:left;border-collapse:collapse;width:100%}
+td,th{padding:4px 6px;border-bottom:1px solid var(--stroke)}
+#history{margin-top:15px}
+.important{font-weight:600;color:var(--rust)}
+.legend{font-size:13px;line-height:2;margin-top:12px}
+.legend span{padding:3px 7px;border-radius:4px;margin-right:4px}
+#reason{margin-top:7px}
+@media (max-width:700px){
+main{padding:14px 12px 40px}
+.card{padding:15px 14px;border-radius:12px}
+.choice{padding:10px 11px;font-size:15px}
+.row{grid-template-columns:1fr auto;gap:7px 10px}
+.answer{grid-column:1/-1;grid-row:2}
+.dots{grid-column:2;grid-row:1;gap:3px}
+.dot{width:22px;height:25px;font-size:13px}
+.row .title{font-size:14px}
+button,select{padding:8px 10px}
+#audioarea .primary{padding-inline:16px}
+#track{height:52px}
+#go{margin-top:5px}
+header .brand{letter-spacing:0}
+}
+</style>
+</head>
+<body>
+<main id="desk">
+<header>
+<div class="space"><span class="brand">天台话　/　R08　词义检验</span><button class="quiet" id="close">停止本机回听</button></div>
+<h1>先听一句，再问它讲的是什么</h1>
+<p class="minor" id="about">正在核对本机旧录音。</p>
+</header>
+<progress id="bar" value="0" max="1"></progress>
+<div class="space"><strong id="page">准备中</strong><span class="tiny" id="count"></span></div>
+<p role="status" id="msg"></p>
+<section id="audioarea" class="card" aria-label="回听">
+<div class="space"><div class="tiny" id="source"></div><span class="tiny" id="clock">0.0 / 0.0 秒</span></div>
+<div id="track"><canvas aria-hidden="true" id="wave"></canvas><input type="range" id="range" min="0" max="1" value="0" step="0.01" aria-label="拖动到要听的位置"></div>
+<div class="space"><div class="line"><button class="primary" id="play" disabled>播放</button><button id="again">重听</button><button id="back">退 1 秒</button></div>
+<select id="rate" aria-label="回听速度"><option value="1">正常速度</option><option value=".85">0.85 倍速</option><option value=".7">0.7 倍速</option><option value="1.2">1.2 倍速</option></select></div>
+</section>
+<div id="prep"><p>先留意说话人、动作、时间和前后文。</p><button class="quiet" id="skip">暂不听，直接看题</button></div>
+<section id="question" class="card" hidden>
+<div class="space"><span class="tiny" id="form"></span><button class="quiet" id="toggle">换个问法</button></div>
+<h2 id="prompt"></h2>
+<div id="choices"></div>
+<div class="space" id="revealControls"><button class="primary" id="reveal" disabled>对照研究记录</button><span class="tiny">选一项再揭晓。拿不准可以选依据不足。</span></div>
+</section>
+<section id="result" class="card" hidden>
+<div id="info"><strong id="tag"></strong><p id="ref"></p><p id="note"></p></div>
+<p class="minor" id="hint"></p>
+<div class="space" id="history"><h2>模型怎么选</h2><div class="mode"><button id="allow" aria-pressed="true">允许拒答</button><button id="forced" aria-pressed="false">强迫二选一</button></div></div>
+<p class="tiny" id="reason"></p>
+<div id="models"></div>
+<p class="legend"><span class="ok">与旧判据一致</span><span class="bad">另一种含义</span><span class="pass">依据不足</span></p>
+<p class="tiny">左侧为六次平均分最高的含义。右侧六格为允许拒答时的原始选择，前后三格各对应一种问法。平均分不一定等于多数票。</p>
+<details><summary>逐次看选项位置和模型选择</summary><div id="orders"></div><p class="tiny" style="margin-top:8px">此处的数字对应上方三个答案，测试时实际显示的是 A、B、C 三个字母。题中是否已有目标字样和听懂词义要分开看。</p></details>
+<details><summary>这些输入各自说明什么</summary>
+<p class="minor">“只看初稿”使用带保护的 V5.1 逐条听写。“再加释义”另外提供全库声音搜索首位的短解释。“故意错配”换掉同一条提示的意思。“遮名后再加”统一遮掉登记名和部分别称。“只给释义”完全不给上下文。“只看旧题稿”则用事先知道的文字作检查。模型没有收到正确选项。</p>
+<p class="minor" style="margin-top:7px">这批是旧题上的研究问答。平时上传录音不会触发这套问答。模型测试使用整段原声，部分本机档案只留了短片段。旧听记也可能有误。</p>
+</details>
+</section>
+<section class="card">
+<label for="notes"><strong>我的听记</strong></label>
+<p class="tiny" style="margin-bottom:7px">可以留下另一种解释。只保留在当前页面，刷新前可导出，不会改动模型。</p>
+<textarea id="notes" placeholder="例如，听到的是谁在做什么，哪里仍不确定"></textarea>
+<div class="space"><button class="quiet" id="save">导出本机听记</button><span class="tiny">下载文件不含音频。手写内容请自行保密。</span></div>
+</section>
+<div class="space"><div class="line"><button id="prev">上一题</button><button class="primary" id="next">下一题</button></div><div id="go"><input id="lookup" maxlength="16" aria-label="旧听记编号" placeholder="旧编号如 F04"><button id="locate">按编号找</button></div></div>
+<footer class="tiny">仅限已授权的本机旧档。回听使用临时环回地址，不连接模型或互联网。关闭启动窗口或停用本页即可结束。</footer>
+</main>
+<main id="stopped" hidden>本机回听已停止。</main>
+<script nonce="__NONCE__">
+'use strict'
+const $=s=>document.getElementById(s)
+const rows=[['plain','只看初稿'],['joint','再加释义'],['jointCross','故意错配'],['mixed','遮名后再加'],['hear','只给释义'],['reference','只看旧题稿']]
+const state={i:0,n:0,book:[],loading:false,shown:false,audio:null,link:null,buffer:null,tip:null}
+const abc=['①','②','③']
+const fmt=v=>Number(v).toFixed(1)
+const el=(t,s,cl)=>{const a=document.createElement(t);a.textContent=s;if(cl)a.className=cl;return a}
+const attr=(id,b)=>$(id).setAttribute('aria-pressed',String(b))
+const record=()=>state.book[state.i]
+function err(){ $('msg').textContent='读取失败，请核对本机旧档，或重新打开“先听再问”。' }
+async function get(path,kind='json'){
+ const r=await fetch(path,{cache:'no-store',credentials:'omit'})
+ if(!r.ok)throw Error('not found')
+ return r[kind]()
+}
+function progress(){
+ const seen=state.book.filter(x=>x.result).length
+ $('count').textContent='已对照 '+seen+' 题'
+ $('bar').max=Math.max(1,state.n);$('bar').value=seen
+}
+function paint(){
+ const b=state.buffer,a=state.audio,c=$('wave')
+ if(!b||!a)return
+ const w=c.clientWidth,h=c.clientHeight,scale=window.devicePixelRatio||1
+ c.width=Math.ceil(w*scale);c.height=Math.ceil(h*scale)
+ const ctx=c.getContext('2d');ctx.scale(scale,scale)
+ const count=Math.min(b.peaks.length,Math.floor(w/3))
+ const frac=Math.min(1,Math.max(0,a.currentTime/b.sec))
+ for(let i=0;i<count;i++){
+  let n=Math.floor(i*b.peaks.length/count),end=Math.floor((i+1)*b.peaks.length/count)
+  const v=Math.max(...b.peaks.slice(n,end));let high=Math.max(2,v*h/104)
+  ctx.fillStyle=i/count<frac?'#a5dfba':'#74978f'
+  ctx.fillRect(i*w/count,(h-high)/2,Math.max(1,w/count-1.4),high)
+ }
+ ctx.fillStyle='#fcce9a';ctx.fillRect(Math.min(w-2,frac*w),0,2,h)
+ $('clock').textContent=fmt(a.currentTime)+' / '+fmt(b.sec)+' 秒';$('range').value=a.currentTime
+}
+function finish(){
+ if(state.audio){state.audio.pause();state.audio.removeAttribute('src');state.audio.load();state.audio=null}
+ if(state.link){URL.revokeObjectURL(state.link);state.link=null}
+ state.buffer=null
+}
+function question(){
+ let item=record(),q=item.q
+ $('prep').hidden=item.shown;$('question').hidden=!item.shown;$('result').hidden=!item.result
+ $('prompt').textContent=q.question[item.form]+'？';$('form').textContent='问法 '+(item.form+1)+' / 2'
+ $('choices').replaceChildren()
+ q.choices.forEach((word,n)=>{
+  const b=el('button','','choice')
+  b.setAttribute('aria-pressed',String(n===item.choice));b.disabled=!!item.result
+  b.append(el('span',abc[n],'letter'),el('span',word))
+  if(item.choice===n)b.append(el('b','我的选择'))
+  b.addEventListener('click',()=>{if(item.result)return;item.choice=n;question()})
+  $('choices').append(b)
+ })
+ $('reveal').disabled=item.choice==null
+ $('revealControls').hidden=!!item.result
+ if(item.result)outcome()
+}
+function outcome(){
+ const rec=record(),result=rec.result,q=rec.q,mode=rec.twoway
+ $('result').hidden=false
+ $('tag').textContent='旧听记 '+result.tag+'　·　'+q.cue
+ $('ref').textContent='原判据倾向 '+abc[result.reference]+' '+q.choices[result.reference]+'。'
+ $('note').textContent=result.note
+ $('hint').textContent='这题关注“'+result.word+'”。'+(result.top?'最相似的示范恰好对应这个词，给问答模型的提示是“'+result.meaning+'”。':'检音排在最前的是另一条示范。')+'初稿中'+(result.spelled?'可以找到':'没有找到')+'这两个字。声音接近不代表这里采用了它的登记义。'
+ attr('allow',!mode);attr('forced',mode)
+ $('reason').textContent=mode?'只从原有三项分数中取两个实义项。忽略了依据不足，属于补充诊断。':'正式计分保留了“依据不足”。每次都可选不确定。'
+ $('models').replaceChildren()
+ const klass=y=>y===result.abstain?'pass':y===result.reference?'ok':'bad'
+ rows.forEach(([k,name])=>{
+  let z=result.detail[k],y=mode?z.two:z.decision
+  const line=el('div','','row'),ans=el('div','','answer'),dots=el('div','','dots')
+  ans.append(el('span',abc[y],'letter '+klass(y)),el('span',q.choices[y]))
+  z.six.forEach((v,i)=>{const d=el('span',abc[v],'dot '+klass(v));d.title='第 '+(i+1)+' 次，'+q.choices[v];d.setAttribute('aria-label',d.title);dots.append(d)})
+  line.append(el('div',name,'title'),ans,dots);$('models').append(line)
+ })
+ const t=el('table',''),head=el('tr','')
+ ;['问法','选项依次为','初稿','加释义','错配'].forEach(v=>head.append(el('th',v)))
+ t.append(head)
+ for(let i=0;i<6;i++){
+  const tr=el('tr','')
+  tr.append(el('td',String(1+Math.floor(i/3))),el('td',result.order[i].map(x=>abc[x]).join(' ')))
+  ;['plain','joint','jointCross'].forEach(k=>{let x=result.detail[k].six[i];tr.append(el('td',abc[x],klass(x)))})
+  t.append(tr)
+ }
+ $('orders').replaceChildren(t)
+ progress()
+}
+async function view(i){
+ if(state.loading||i<0||i>=state.n)return
+ state.loading=true;finish()
+ state.i=i
+ const item=record()
+ $('msg').textContent='';$('page').textContent='第 '+(i+1)+' / '+state.n+' 题';$('notes').value=item.note
+ $('prev').disabled=i===0;$('next').disabled=i===state.n-1;$('play').disabled=true;$('play').textContent='播放'
+ $('question').hidden=true;$('result').hidden=true;$('prep').hidden=true
+ document.querySelectorAll('details').forEach(d=>d.open=false)
+ try{
+  const [q,graph,blob]=await Promise.all([get('concept/'+i),get('wave/'+i),get('audio/'+i,'blob')])
+  item.q=q;state.buffer=graph;state.link=URL.createObjectURL(blob)
+  let a=state.audio=new Audio(state.link);a.preload='auto';a.playbackRate=Number($('rate').value)
+  const repeat=state.book.some(v=>v!==item&&v.q&&v.q.repeat===q.repeat&&(v.heard||v.shown))
+  $('source').textContent=q.cue+'　'+(repeat?'这段在别的问题中出现过':'授权旧录音')
+  $('range').max=graph.sec;$('range').value=0
+  a.onplaying=()=>{if(state.audio!==a)return;$('play').textContent='暂停';item.heard=true;if(!item.shown){item.shown=true;question()}}
+  a.onpause=()=>{if(state.audio===a)$('play').textContent='继续'}
+  a.onended=()=>{if(state.audio===a){$('play').textContent='重播';paint()}}
+  a.ontimeupdate=()=>{if(state.audio===a)paint()}
+  $('play').disabled=false
+  question();paint();progress()
+ }catch(e){err()}finally{state.loading=false}
+}
+async function play(reset=false){
+ const a=state.audio
+ if(!a||state.loading)return
+ try{if(reset)a.currentTime=0;if(a.paused||reset)await a.play();else a.pause()}catch(e){if(state.audio===a)err()}
+}
+$('play').onclick=()=>play()
+$('again').onclick=()=>play(true)
+$('back').onclick=()=>{const a=state.audio;if(!a)return;a.currentTime=Math.max(0,a.currentTime-1);paint()}
+$('range').oninput=()=>{if(state.audio){state.audio.currentTime=Number($('range').value);paint()}}
+$('rate').onchange=()=>{if(state.audio)state.audio.playbackRate=Number($('rate').value)}
+window.addEventListener('resize',paint)
+$('prev').onclick=()=>{if(!state.loading&&state.i>0){view(state.i-1);window.scrollTo(0,0)}}
+$('next').onclick=()=>{if(!state.loading&&state.i+1<state.n){view(state.i+1);window.scrollTo(0,0)}}
+$('toggle').onclick=()=>{const item=record();item.form=1-item.form;question()}
+$('skip').onclick=()=>{const item=record();if(!item.q)return;item.shown=true;item.skipped=true;question()}
+$('notes').oninput=()=>{if(record())record().note=$('notes').value}
+$('reveal').onclick=async()=>{
+ const r=record();if(state.loading||r.choice==null||r.result)return
+ state.loading=true
+ try{r.result=await get('answer/'+state.i);question();$('result').scrollIntoView({block:'start'})}catch(e){err()}finally{state.loading=false}
+}
+$('allow').onclick=()=>{record().twoway=false;outcome()}
+$('forced').onclick=()=>{record().twoway=true;outcome()}
+$('locate').onclick=async()=>{
+ const text=$('lookup').value.trim().toLowerCase()
+ if(state.loading||!text)return
+ state.loading=true
+ let dest=-1
+ try{
+  for(let k=1;k<=state.n;k++){
+   let i=(state.i+k)%state.n
+   const answer=await get('answer/'+i)
+   let tag=answer.tag.toLowerCase()
+   if(tag===text||tag.split('.')[0]===text){dest=i;break}
+  }
+  if(dest<0)$('msg').textContent='本机这组题没有该编号。可试试 M074、C21、H20、F04、N08 或 W02。'
+ }catch(e){err()}finally{state.loading=false}
+ if(dest>=0){state.book[dest].direct=true;await view(dest);window.scrollTo(0,0)}
+}
+$('lookup').onkeydown=e=>{if(e.key==='Enter')$('locate').click()}
+$('save').onclick=()=>{
+ const out=[]
+ state.book.forEach((item,n)=>{
+  if(!item.q||(!item.shown&&!item.note&&!item.heard))return
+  out.push({题号:n+1,已播放:item.heard,先看题:item.skipped,按编号定位:item.direct,原问题:item.q.question[item.form],
+     我的选择:item.choice==null?'':item.q.choices[item.choice],旧编号:item.result?item.result.tag:'',我的听记:item.note})
+ })
+ const url=URL.createObjectURL(new Blob([JSON.stringify({项目:'R08 旧录音问答复听',听记:out},null,2)],{type:'application/json'}))
+ const a=el('a','');a.href=url;a.download='R08-词义听记.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),4000)
+}
+$('close').onclick=async()=>{
+ if(!confirm('结束回听前请先导出要保留的听记。现在停止吗？'))return
+ finish();clearInterval(state.tip)
+ try{await fetch('stop',{method:'POST'})}catch(e){}
+ $('desk').hidden=true;$('stopped').hidden=false
+}
+async function start(){
+ try{
+  const d=await get('deck');state.n=d.total
+  $('about').textContent=d.first+' 段旧录音，'+d.total+' 道语境题。先听再选，最后看模型会不会换个顺序就改口。'
+  state.book=Array.from({length:d.total},()=>({heard:false,skipped:false,shown:false,direct:false,form:0,note:'',choice:null,twoway:false,result:null}))
+  await view(0);state.tip=setInterval(()=>get('pulse').catch(err),90000)
+ }catch(e){err()}
+}
+start()
+</script>
+</body></html>

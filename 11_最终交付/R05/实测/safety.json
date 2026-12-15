@@ -1,0 +1,316 @@
+{
+  "dev": {
+    "all": {
+      "n": 1017,
+      "chars": 21937,
+      "V51": {
+        "errors": 3578,
+        "exact": 208,
+        "blank": 0,
+        "changes": 0,
+        "improve": 0,
+        "worse": 0,
+        "protected_change": 0
+      },
+      "F1": {
+        "errors": 3433,
+        "exact": 228,
+        "blank": 0,
+        "changes": 589,
+        "improve": 291,
+        "worse": 223,
+        "protected_change": 101
+      },
+      "R04B": {
+        "errors": 3550,
+        "exact": 210,
+        "blank": 0,
+        "changes": 21,
+        "improve": 15,
+        "worse": 4,
+        "protected_change": 0
+      }
+    },
+    "negative": {
+      "n": 700,
+      "chars": 14198,
+      "V51": {
+        "errors": 2190,
+        "exact": 156,
+        "blank": 0,
+        "changes": 0,
+        "improve": 0,
+        "worse": 0,
+        "protected_change": 0
+      },
+      "F1": {
+        "errors": 2088,
+        "exact": 175,
+        "blank": 0,
+        "changes": 379,
+        "improve": 184,
+        "worse": 146,
+        "protected_change": 65
+      },
+      "R04B": {
+        "errors": 2177,
+        "exact": 159,
+        "blank": 0,
+        "changes": 10,
+        "improve": 7,
+        "worse": 2,
+        "protected_change": 0
+      }
+    },
+    "number": {
+      "n": 377,
+      "chars": 9934,
+      "V51": {
+        "errors": 1578,
+        "exact": 60,
+        "blank": 0,
+        "changes": 0,
+        "improve": 0,
+        "worse": 0,
+        "protected_change": 0
+      },
+      "F1": {
+        "errors": 1471,
+        "exact": 68,
+        "blank": 0,
+        "changes": 233,
+        "improve": 121,
+        "worse": 85,
+        "protected_change": 58
+      },
+      "R04B": {
+        "errors": 1569,
+        "exact": 60,
+        "blank": 0,
+        "changes": 7,
+        "improve": 5,
+        "worse": 2,
+        "protected_change": 0
+      }
+    },
+    "negation": {
+      "n": 407,
+      "chars": 10603,
+      "V51": {
+        "errors": 1753,
+        "exact": 59,
+        "blank": 0,
+        "changes": 0,
+        "improve": 0,
+        "worse": 0,
+        "protected_change": 0
+      },
+      "F1": {
+        "errors": 1683,
+        "exact": 60,
+        "blank": 0,
+        "changes": 259,
+        "improve": 132,
+        "worse": 95,
+        "protected_change": 51
+      },
+      "R04B": {
+        "errors": 1735,
+        "exact": 59,
+        "blank": 0,
+        "changes": 11,
+        "improve": 8,
+        "worse": 2,
+        "protected_change": 0
+      }
+    },
+    "long": {
+      "n": 108,
+      "chars": 4432,
+      "V51": {
+        "errors": 734,
+        "exact": 9,
+        "blank": 0,
+        "changes": 0,
+        "improve": 0,
+        "worse": 0,
+        "protected_change": 0
+      },
+      "F1": {
+        "errors": 694,
+        "exact": 7,
+        "blank": 0,
+        "changes": 83,
+        "improve": 40,
+        "worse": 33,
+        "protected_change": 17
+      },
+      "R04B": {
+        "errors": 722,
+        "exact": 9,
+        "blank": 0,
+        "changes": 3,
+        "improve": 3,
+        "worse": 0,
+        "protected_change": 0
+      }
+    }
+  },
+  "lock": {
+    "all": {
+      "n": 1027,
+      "chars": 22415,
+      "V51": {
+        "errors": 4241,
+        "exact": 178,
+        "blank": 0,
+        "changes": 0,
+        "improve": 0,
+        "worse": 0,
+        "protected_change": 0
+      },
+      "F1": {
+        "errors": 4030,
+        "exact": 178,
+        "blank": 0,
+        "changes": 645,
+        "improve": 303,
+        "worse": 252,
+        "protected_change": 113
+      },
+      "R04B": {
+        "errors": 4229,
+        "exact": 176,
+        "blank": 0,
+        "changes": 25,
+        "improve": 11,
+        "worse": 9,
+        "protected_change": 0
+      }
+    },
+    "negative": {
+      "n": 700,
+      "chars": 14095,
+      "V51": {
+        "errors": 2560,
+        "exact": 140,
+        "blank": 0,
+        "changes": 0,
+        "improve": 0,
+        "worse": 0,
+        "protected_change": 0
+      },
+      "F1": {
+        "errors": 2411,
+        "exact": 140,
+        "blank": 0,
+        "changes": 411,
+        "improve": 194,
+        "worse": 160,
+        "protected_change": 71
+      },
+      "R04B": {
+        "errors": 2560,
+        "exact": 138,
+        "blank": 0,
+        "changes": 11,
+        "improve": 4,
+        "worse": 5,
+        "protected_change": 0
+      }
+    },
+    "number": {
+      "n": 377,
+      "chars": 9996,
+      "V51": {
+        "errors": 1819,
+        "exact": 54,
+        "blank": 0,
+        "changes": 0,
+        "improve": 0,
+        "worse": 0,
+        "protected_change": 0
+      },
+      "F1": {
+        "errors": 1717,
+        "exact": 52,
+        "blank": 0,
+        "changes": 249,
+        "improve": 117,
+        "worse": 108,
+        "protected_change": 61
+      },
+      "R04B": {
+        "errors": 1814,
+        "exact": 54,
+        "blank": 0,
+        "changes": 12,
+        "improve": 5,
+        "worse": 6,
+        "protected_change": 0
+      }
+    },
+    "negation": {
+      "n": 448,
+      "chars": 11110,
+      "V51": {
+        "errors": 2130,
+        "exact": 66,
+        "blank": 0,
+        "changes": 0,
+        "improve": 0,
+        "worse": 0,
+        "protected_change": 0
+      },
+      "F1": {
+        "errors": 2036,
+        "exact": 64,
+        "blank": 0,
+        "changes": 290,
+        "improve": 132,
+        "worse": 120,
+        "protected_change": 57
+      },
+      "R04B": {
+        "errors": 2126,
+        "exact": 65,
+        "blank": 0,
+        "changes": 11,
+        "improve": 4,
+        "worse": 4,
+        "protected_change": 0
+      }
+    },
+    "long": {
+      "n": 108,
+      "chars": 4309,
+      "V51": {
+        "errors": 771,
+        "exact": 9,
+        "blank": 0,
+        "changes": 0,
+        "improve": 0,
+        "worse": 0,
+        "protected_change": 0
+      },
+      "F1": {
+        "errors": 729,
+        "exact": 8,
+        "blank": 0,
+        "changes": 86,
+        "improve": 42,
+        "worse": 34,
+        "protected_change": 23
+      },
+      "R04B": {
+        "errors": 770,
+        "exact": 9,
+        "blank": 0,
+        "changes": 3,
+        "improve": 1,
+        "worse": 2,
+        "protected_change": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>只看意思来辨音 · 天台话</title>
+<style>
+:root{color-scheme:light;--ink:#17352e;--muted:#4e665f;--paper:#f7f5ec;--leaf:#116751;--line:#cbd7cb;--rose:#a54626;--white:#fffef9}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:16px;line-height:1.72}
+main{width:min(100% - 36px,940px);margin:0 auto;padding:22px 0 40px}header,nav,.line,.row{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+header{padding-bottom:13px;border-bottom:1px solid var(--line)}.id{font-size:13px;font-weight:600;letter-spacing:2px}.quiet,small{font-size:13px;color:var(--muted)}
+h1,h2,h3,p{margin:0}h1{font:700 clamp(28px,4.5vw,41px)/1.3 "Songti SC","SimSun",serif;margin:17px 0 7px}
+h2{font-size:22px;line-height:1.4}h3{font-size:16px}button,select{font:inherit;cursor:pointer;color:var(--ink);background:transparent;border:1px solid #9bad9e;border-radius:9px;min-height:40px;padding:7px 13px;line-height:1.45}
+button:hover:not(:disabled),button.on{color:#fff;background:var(--leaf);border-color:var(--leaf)}button:disabled{cursor:default;opacity:.5}button:focus-visible,audio:focus-visible{outline:3px solid #c68736;outline-offset:3px}
+button.main{background:var(--leaf);border-color:var(--leaf);color:white;font-weight:600}button.minor{font-size:13px;padding:6px 11px;min-height:34px}
+#progress{display:flex;gap:4px;margin:13px 0 18px}#progress i{flex:1;height:5px;border-radius:2px;background:#d9dfd2}#progress .done{background:var(--leaf)}#progress .now{background:var(--rose)}
+#lesson,.area{border:1px solid var(--line);border-radius:17px;padding:20px;background:var(--white)}#lesson{background:#e4eee4;display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:20px}
+#label{font:700 clamp(27px,4.6vw,38px)/1.4 "Songti SC",SimSun,serif;padding:5px 0 0}audio{display:block;width:100%;height:44px;max-width:100%}#lesson>div{min-width:0}.area{margin-top:13px}.red{color:var(--rose);font-size:13px;font-weight:600}#wave{display:block;width:100%;height:82px;cursor:crosshair;touch-action:pan-y;margin:7px 0}
+#marks{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin-top:9px}#marks b{font-size:13px;font-weight:normal;font-variant-numeric:tabular-nums;color:var(--muted)}
+.survey{display:grid;grid-template-columns:1fr 1fr;gap:26px}.choices,.pack{display:flex;gap:6px;flex-wrap:wrap}.choices{margin-top:10px}.choices button{font-size:15px;flex-grow:1}
+#reveal{margin-top:17px;display:flex;gap:9px;align-items:center;flex-wrap:wrap}#answer{border-color:#dfa98b;background:#fff3e8}#answer p{margin-top:7px}#answer audio{margin-top:5px;max-width:440px}
+nav{padding:15px 0}footer{border-top:1px solid var(--line);padding-top:13px}#status{margin:12px 0;color:var(--rose)}[hidden]{display:none!important}#position{font-variant-numeric:tabular-nums}
+@media (max-width:670px){main{width:calc(100% - 26px);padding-top:12px}.area,#lesson{padding:15px}.survey,#lesson{grid-template-columns:1fr;gap:13px}#lesson{gap:9px}#wave{height:66px}.pack{gap:5px}h1{margin-top:12px}button{padding-inline:10px}.quiet,small{line-height:1.6}}
+</style></head>
+<body><main>
+<header><span class="id">天台话　/　旧录音复听</span><div class="pack"><button class="minor" id="export">保存听记</button><button class="minor" id="stop">结束</button></div></header>
+<h1>只看意思来辨音</h1>
+<div class="line"><span class="quiet">先听一个词，再听原话。声音像，意思也一样吗？</span><span id="position">准备录音…</span></div>
+<div id="progress" aria-hidden="true"></div>
+<div id="status" role="status" hidden></div>
+<section id="work" hidden>
+<div id="lesson">
+<div><div class="red">01　教它这个意思</div><div id="label"></div></div>
+<div><audio id="demo" aria-label="示范词音" controls controlslist="nodownload noplaybackrate noremoteplayback"></audio>
+<small>这里先隐去语保登记时的原词。</small></div>
+</div>
+<section class="area">
+<div class="line"><h3>02　听听这段真实录音</h3><label class="quiet">播放速度 <select id="speed"><option value="1">原速</option><option value="0.8">0.8 倍</option><option value="0.65">0.65 倍</option></select></label></div>
+<canvas id="wave" title="点击波形跳到相应位置" aria-label="录音波形与选中范围"></canvas>
+<audio id="query" aria-label="历史原话" controls controlslist="nodownload noplaybackrate noremoteplayback"></audio>
+<div id="marks"><button class="minor" id="left">记起点</button><button class="minor" id="right">记终点</button><button class="minor" id="again" disabled>听选段</button><button class="minor" id="clear">清除</button><b id="window"></b></div>
+<small>可选。点波形定位后记下起点和终点，稍后与旧听记对照。</small>
+</section>
+<section class="area"><div class="survey">
+<div><h3>03　声音像吗？</h3><div class="choices" id="sounds"><button>接近</button><button>不接近</button><button>没听清</button></div></div>
+<div><h3>04　这里能用刚教的意思吗？</h3><div class="choices" id="senses"><button>合适</button><button>不合适</button><button>拿不准</button></div></div>
+</div><div id="reveal"><button class="main" id="show" disabled>对照旧听记</button><span class="quiet" id="hint">请先听两段录音，再做两项判断。</span></div>
+</section>
+<section class="area" id="answer" hidden>
+<div class="line"><div class="red" id="group"></div><small id="source"></small></div>
+<h2 id="title"></h2><p id="note"></p>
+<p id="memo" class="quiet"></p><div id="old" hidden><p id="compare"></p>
+<audio id="excerpt" aria-label="旧听记标注的片段" controls controlslist="nodownload noplaybackrate noremoteplayback"></audio></div>
+</section>
+<nav><button id="prev">上一组</button><span class="quiet" id="done"></span><button class="main" id="next">下一组</button></nav>
+<footer class="quiet">16 组人工挑选的历史对照，含 9 条整句和 7 条节选。旧听记可能有误，页面不打分。刷新会清空记录。保存的文件只有选项、时间和旧编号，不含声音。</footer>
+</section>
+</main>
+<script nonce="__NONCE__">
+"use strict"
+const $=s=>document.getElementById(s), query=$("query"), demo=$("demo"), excerpt=$("excerpt"), players=[demo,query,excerpt]
+let page=-1, busy=false, exit=false, graph=null, records=[], urls=[], edgeStop=null
+const current=()=>records[page]
+function alertUser(text){$("status").textContent=text;$("status").hidden=false}
+async function request(path,method="GET"){
+ const r=await fetch(path,{cache:"no-store",method}); if(!r.ok)throw Error("unavailable");return r
+}
+const json=async path=>(await request(path)).json()
+async function waveFile(i){const u=URL.createObjectURL(await (await request("audio/"+page+"/"+i)).blob());urls.push(u);return u}
+function drop(){
+ edgeStop=null;players.forEach(x=>{x.pause();x.removeAttribute("src");x.load()})
+ urls.forEach(x=>URL.revokeObjectURL(x));urls=[]
+}
+function ready(){
+ const r=current();if(!r)return
+ const locked=!!r.answer
+ $("show").disabled=busy||locked||!(r.demo&&r.query&&r.sounds&&r.senses)
+ $("hint").textContent=locked?"已揭示。你的首次判断已保留。":!(""!==r.sounds&&""!==r.senses&&r.demo&&r.query)?"请先听两段录音，再做两项判断。":"可以打开旧听记了。"
+ for(const k of ["sounds","senses"])for(const b of $(k).children){
+ b.classList.toggle("on",r[k]===b.textContent);b.setAttribute("aria-pressed",String(r[k]===b.textContent));b.disabled=locked||busy
+ }
+ $("prev").disabled=busy||page===0;$("next").disabled=busy||page===records.length-1
+ $("done").textContent="已对照 "+records.filter(x=>x.answer).length+" / "+records.length+" 组"
+ $("progress").replaceChildren(...records.map((x,i)=>{const el=document.createElement("i");el.className=i===page?"now":x.answer?"done":"";return el}))
+}
+function marks(){
+ const r=current();if(!r)return
+ const ok=r.a!==null&&r.b!==null&&r.a<r.b
+ $("window").textContent=(r.a===null?"—":r.a.toFixed(2))+" 至 "+(r.b===null?"—":r.b.toFixed(2))+" 秒"+(!ok&&r.a!==null&&r.b!==null?"，终点需在起点之后":"")
+ $("again").disabled=!ok
+ for(const k of ["left","right","clear"])$(k).disabled=!!r.answer
+ draw()
+}
+function draw(){
+ if(!graph||page<0)return
+ const c=$("wave"),rect=c.getBoundingClientRect(),ratio=window.devicePixelRatio||1
+ const w=Math.max(1,Math.round(rect.width*ratio)),h=Math.max(1,Math.round(rect.height*ratio))
+ if(c.width!==w)c.width=w;if(c.height!==h)c.height=h
+ const ctx=c.getContext("2d");ctx.clearRect(0,0,w,h)
+ const r=current(),pos=query.currentTime/graph.sec,x=t=>w*t/graph.sec
+ if(r.a!==null&&r.b>r.a){ctx.fillStyle="#fae5ca";ctx.fillRect(x(r.a),0,x(r.b-r.a),h)}
+ const span=r.answer&&r.answer.span;if(span){ctx.fillStyle="#a54626";ctx.fillRect(x(span[0]),0,x(span[1]-span[0]),4*ratio)}
+ const step=w/graph.peaks.length
+ graph.peaks.forEach((v,i)=>{ctx.fillStyle=i*step<w*pos?"#116751":"#98b8aa";let size=Math.max(2,v*.0088*h);ctx.fillRect(i*step,(h-size)/2,Math.max(1,step*.63),size)})
+ for(const t of [r.a,r.b])if(t!==null){ctx.fillStyle="#a54626";ctx.fillRect(x(t)-ratio,0,2*ratio,h)}
+ ctx.fillStyle="#0b4035";ctx.fillRect(w*pos-ratio,0,2*ratio,h)
+}
+function describe(){
+ const r=current(),a=r.answer;$("answer").hidden=!a;if(!a)return
+ $("group").textContent=a.kind+"　/　"+a.tag;$("source").textContent=a.tier+" · "+a.clip
+ $("title").textContent=a.word+"　→　"+r.label
+ $("note").textContent=a.note;$("memo").textContent="旧听记　"+a.old;$("old").hidden=!a.span
+ if(a.span){
+ const [x,y]=a.span
+ let message="旧时窗 "+x.toFixed(2)+" 至 "+y.toFixed(2)+" 秒，波形上缘的红线表示位置。"
+ if(r.a!==null&&r.b>r.a)message+="你的选段覆盖了旧时窗的 "+Math.round(Math.max(0,Math.min(y,r.b)-Math.max(x,r.a))*100/(y-x))+"%。"
+ $("compare").textContent=message
+ }
+}
+function speed(){players.forEach(x=>x.playbackRate=Number($("speed").value))}
+async function openCard(n){
+ if(busy||n<0||n>=records.length)return
+ busy=true;$("work").hidden=true;$("status").hidden=true;graph=null;drop();page=n
+ try{
+ const r=current(),[d,q,g,label]=await Promise.all([waveFile(1),waveFile(0),json("wave/"+n+"/0"),json("concept/"+n)])
+ demo.src=d;query.src=q;graph=g;r.label=label
+ if(r.answer&&r.answer.span)excerpt.src=await waveFile(2)
+ $("label").textContent=label;$("position").textContent="第 "+(page+1)+" / "+records.length+" 组"
+ $("work").hidden=false;speed();describe();busy=false;marks();ready();window.scrollTo(0,0)
+ }catch{busy=false;alertUser("未能载入录音，请检查本机窗口是否仍在运行。")}
+}
+async function show(){
+ if(busy||$("show").disabled)return
+ busy=true;ready()
+ try{
+ const a=await json("answer/"+page);if(a.span)excerpt.src=await waveFile(2)
+ current().answer=a;speed();describe();marks();$("answer").scrollIntoView({block:"nearest"})
+ }catch{alertUser("旧听记载入失败，请稍后重试。")}finally{busy=false;ready()}
+}
+function save(){
+ const notes=records.map((r,index)=>({position:index+1,code:r.answer?r.answer.tag:null,heardDemo:r.demo,heardQuery:r.query,sound:r.sounds,meaning:r.senses,from:r.a,to:r.b,revealed:!!r.answer}))
+ const a=document.createElement("a");a.download="天台话释义复听.json"
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({type:"R08-gloss-listen",notes},null,2)],{type:"application/json"}))
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)
+}
+for(const k of ["sounds","senses"])for(const b of $(k).children)b.onclick=()=>{if(!busy&&!current().answer){current()[k]=b.textContent;ready()}}
+for(const p of players){
+ p.addEventListener("play",()=>{players.filter(x=>x!==p).forEach(x=>x.pause());speed()})
+ p.addEventListener("timeupdate",()=>{if(!busy&&p.currentTime>0&&current()&&p!==excerpt){
+ const r=current(),key=p===query?"query":"demo";let covered=0
+ for(let j=0;j<p.played.length;j++)covered+=p.played.end(j)-p.played.start(j)
+ if(!r[key]&&covered>.12){r[key]=true;ready()}
+ if(p===query){if(edgeStop!==null&&p.currentTime>=edgeStop){p.pause();edgeStop=null}draw()}
+ }})
+}
+$("wave").onclick=e=>{edgeStop=null;const box=e.target.getBoundingClientRect();if(Number.isFinite(query.duration))query.currentTime=Math.min(query.duration,Math.max(0,(e.clientX-box.left)*query.duration/box.width));draw()}
+$("speed").onchange=speed
+$("left").onclick=()=>{current().a=Number(query.currentTime.toFixed(3));marks()}
+$("right").onclick=()=>{current().b=Number(query.currentTime.toFixed(3));marks()}
+$("clear").onclick=()=>{current().a=current().b=null;edgeStop=null;marks()}
+function watchSegment(){
+ if(edgeStop===null||query.paused)return
+ if(query.currentTime>=edgeStop){query.pause();edgeStop=null;draw();return}
+ requestAnimationFrame(watchSegment)
+}
+$("again").onclick=()=>{query.currentTime=current().a;edgeStop=current().b;query.play().then(watchSegment).catch(()=>alertUser("请用播放键重新播放。"))}
+$("show").onclick=show;$("export").onclick=save;$("next").onclick=()=>openCard(page+1);$("prev").onclick=()=>openCard(page-1)
+$("stop").onclick=async()=>{exit=true;drop();try{await request("stop","POST")}catch{}$("work").hidden=true;$("stop").disabled=true;alertUser("已结束本机服务。关页前仍可保存选项。")}
+window.addEventListener("resize",draw)
+setInterval(()=>{if(!exit)request("pulse").catch(()=>alertUser("本机服务已停止，已填的选项仍可保存。"))},30000)
+json("deck").then(x=>{records=Array.from({length:x.total},()=>({a:null,b:null,demo:false,query:false,sounds:"",senses:"",answer:null,label:""}));openCard(0)}).catch(()=>alertUser("本机服务未连接。"))
+</script></body></html>

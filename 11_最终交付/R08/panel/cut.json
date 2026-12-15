@@ -1,0 +1,48 @@
+{
+ "blocks": 79,
+ "chars": 14306,
+ "cohorts": {
+  "control": 130,
+  "factory_contrast": 12,
+  "novel": 118,
+  "shared_character": 287,
+  "unknown": 22
+ },
+ "cross_panel": {
+  "reserve": 1
+ },
+ "events": 140,
+ "factory_events": 0,
+ "files": {
+  "cut.gold.jsonl": "728cb35a283b658b24f5b1a47ed20830b2983e00d0a036ee26c0c7f142d62a8b",
+  "cut.inputs.jsonl": "fbd1c181943f39021622557aebcb5a2b4d32ff70ddd0e9e8c8d9e2f59209a0c8"
+ },
+ "groups": 30,
+ "max_seconds": 27.72,
+ "minutes": 66.7859,
+ "n": 569,
+ "novel": 468,
+ "part": "cut",
+ "positive_row_count": 140,
+ "quarantined": 1,
+ "refbank": "cut",
+ "relations": {
+  "different": 118,
+  "unverified": 22
+ },
+ "seen": 0,
+ "signals": {
+  "block": 101,
+  "known": 468
+ },
+ "sources": {
+  "douyin": 8,
+  "luyin": 14,
+  "magic": 468,
+  "scene": 34,
+  "ttrjs": 45
+ },
+ "targetN": 299,
+ "types": 96,
+ "words": 96
+}

@@ -1,0 +1,33 @@
+{
+  "banned": 121,
+  "purged": 9,
+  "speaker_components": 123,
+  "splits": {
+    "dev": {
+      "events": 334,
+      "negative": 700,
+      "negative_types": {
+        "character": 235,
+        "contrast": 24,
+        "random": 441
+      },
+      "nsp": 30,
+      "positive": 317,
+      "targets": 60
+    },
+    "lock": {
+      "events": 353,
+      "negative": 700,
+      "negative_types": {
+        "character": 233,
+        "contrast": 31,
+        "random": 436
+      },
+      "nsp": 30,
+      "positive": 327,
+      "targets": 61
+    }
+  },
+  "train": 72525,
+  "unknown": 83
+}

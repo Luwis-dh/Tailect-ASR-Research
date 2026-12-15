@@ -1,0 +1,26 @@
+log=/root/autodl-tmp/tt_asr_R01/.autodl-remote/logs/exec-20261215-091355.log
+2026-12-15T09:13:56+08:00
+autodl-container-d9d74196c3-fc583f1c
+/root/autodl-tmp/tt_asr_R01
+NVIDIA GeForce RTX 4080 SUPER, 32760 MiB, 0 MiB, 0 %
+/dev/md0        100G   89G   12G  89% /root/autodl-tmp
+Q38 0
+Q39 0
+Q40 0
+Q41 0
+Q42 0
+Q43 0
+Q44 0
+Q45 0
+Q46 0
+Q47 0
+Seal4 0
+DepSeal2 0
+49278
+
+127.0.0.1:6006 LISTEN
+200
+bfe9a208322c0c6ecd59b396ec58f8434bc46330691e1d031f9f49531fe5dcf7  ../Tiantai_ASR_R03/SHA256SUMS
+aed0eae0ca1a9102afcbee7153815ab8f23cfd1504d9c2f9693b2947588564c5  state/R03_delivery_inventory.json
+7362d5b57703a6d6352a1f3108a4683497cfacb8c83c7f8de64c03c743393689  state/R03_dependencies.json
+

@@ -1,0 +1,197 @@
+{
+  "entries": {
+    "n": 1005,
+    "V51": 348,
+    "mid50": 288,
+    "R06": 653,
+    "solo": {
+      "n": 64,
+      "V51": 36,
+      "mid50": 33,
+      "R06": 47
+    },
+    "multi": {
+      "n": 646,
+      "V51": 240,
+      "mid50": 197,
+      "R06": 401
+    },
+    "gain": 330,
+    "loss": 25
+  },
+  "short": {
+    "n": 61,
+    "V51": 25,
+    "mid50": 21,
+    "R06": 20,
+    "solo": {
+      "n": 0,
+      "V51": 0,
+      "mid50": 0,
+      "R06": 0
+    },
+    "multi": {
+      "n": 39,
+      "V51": 12,
+      "mid50": 11,
+      "R06": 11
+    },
+    "gain": 0,
+    "loss": 5
+  },
+  "memory": {
+    "n": 144,
+    "V51": 44,
+    "mid50": 40,
+    "R06": 95,
+    "solo": {
+      "n": 12,
+      "V51": 5,
+      "mid50": 4,
+      "R06": 6
+    },
+    "multi": {
+      "n": 91,
+      "V51": 31,
+      "mid50": 26,
+      "R06": 58
+    },
+    "gain": 55,
+    "loss": 4
+  },
+  "coverage": 144,
+  "lock": {
+    "V51": {
+      "n": 628,
+      "status": {
+        "ok": 628
+      },
+      "flagged": 40,
+      "delta": 0
+    },
+    "protected": {
+      "n": 628,
+      "status": {
+        "ok": 628
+      },
+      "flagged": 42,
+      "delta": 0
+    },
+    "R06": {
+      "n": 628,
+      "status": {
+        "ok": 628
+      },
+      "flagged": 30,
+      "delta": 312
+    },
+    "mid50": {
+      "n": 628,
+      "status": {
+        "ok": 628
+      },
+      "flagged": 30,
+      "delta": 313
+    },
+    "F1": {
+      "n": 628,
+      "status": {
+        "ok": 626,
+        "repeat": 2
+      },
+      "flagged": 38,
+      "delta": 402
+    }
+  },
+  "transfer": {
+    "V51": {
+      "n": 600,
+      "status": {
+        "ok": 598,
+        "repeat": 2
+      },
+      "flagged": 40,
+      "delta": 0
+    },
+    "protected": {
+      "n": 600,
+      "status": {
+        "ok": 598,
+        "repeat": 2
+      },
+      "flagged": 43,
+      "delta": 1
+    },
+    "R06": {
+      "n": 600,
+      "status": {
+        "ok": 599,
+        "repeat": 1
+      },
+      "flagged": 28,
+      "delta": 284
+    },
+    "mid50": {
+      "n": 600,
+      "status": {
+        "ok": 599,
+        "repeat": 1
+      },
+      "flagged": 28,
+      "delta": 284
+    },
+    "F1": {
+      "n": 600,
+      "status": {
+        "ok": 599,
+        "repeat": 1
+      },
+      "flagged": 36,
+      "delta": 359
+    }
+  },
+  "general": {
+    "V51": {
+      "n": 600,
+      "status": {
+        "ok": 599,
+        "repeat": 1
+      },
+      "flagged": 62,
+      "delta": 0
+    },
+    "protected": {
+      "n": 600,
+      "status": {
+        "ok": 599,
+        "repeat": 1
+      },
+      "flagged": 66,
+      "delta": 2
+    },
+    "R06": {
+      "n": 600,
+      "status": {
+        "ok": 600
+      },
+      "flagged": 37,
+      "delta": 334
+    },
+    "mid50": {
+      "n": 600,
+      "status": {
+        "ok": 600
+      },
+      "flagged": 37,
+      "delta": 334
+    },
+    "F1": {
+      "n": 600,
+      "status": {
+        "ok": 600
+      },
+      "flagged": 40,
+      "delta": 412
+    }
+  }
+}

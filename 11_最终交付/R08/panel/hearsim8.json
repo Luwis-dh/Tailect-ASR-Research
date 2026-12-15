@@ -1,0 +1,139 @@
+{
+ "expanded_ap_cases": 111,
+ "panels": {
+  "core": {
+   "bank": 117,
+   "contexts": 35,
+   "events": 182,
+   "exposure": {
+    "all_banks_unseen": {
+     "n": 44,
+     "pairs": 10464,
+     "rows": 218
+    },
+    "bank_unseen": {
+     "n": 44,
+     "pairs": 10464,
+     "rows": 218
+    },
+    "changed_seen_voice": {
+     "n": 59,
+     "pairs": 4156,
+     "rows": 89
+    },
+    "different": {
+     "n": 143,
+     "pairs": 29089,
+     "rows": 618
+    },
+    "different_held": {
+     "n": 84,
+     "pairs": 24933,
+     "rows": 529
+    },
+    "held_no_fold_or_alias": {
+     "n": 68,
+     "pairs": 22413,
+     "rows": 529
+    },
+    "held_restricted": {
+     "n": 13,
+     "pairs": 6193,
+     "rows": 529
+    }
+   },
+   "factory_events": 6,
+   "invalid_cases": 13,
+   "masked": 4,
+   "new": 53,
+   "pairs": 82719,
+   "regions": 16,
+   "rows": 707
+  },
+  "cut": {
+   "bank": 160,
+   "contexts": 32,
+   "events": 140,
+   "exposure": {
+    "all_banks_unseen": {
+     "n": 52,
+     "pairs": 19008,
+     "rows": 198
+    },
+    "bank_unseen": {
+     "n": 118,
+     "pairs": 44928,
+     "rows": 468
+    },
+    "different": {
+     "n": 118,
+     "pairs": 44928,
+     "rows": 468
+    },
+    "different_held": {
+     "n": 118,
+     "pairs": 44928,
+     "rows": 468
+    },
+    "held_no_fold_or_alias": {
+     "n": 114,
+     "pairs": 43992,
+     "rows": 468
+    },
+    "held_restricted": {
+     "n": 31,
+     "pairs": 14040,
+     "rows": 468
+    }
+   },
+   "factory_events": 0,
+   "invalid_cases": 13,
+   "masked": 0,
+   "new": 96,
+   "pairs": 91040,
+   "regions": 12,
+   "rows": 569
+  },
+  "general": {
+   "bank": 117,
+   "contexts": 0,
+   "events": 0,
+   "exposure": {},
+   "factory_events": 0,
+   "invalid_cases": 13,
+   "masked": 2,
+   "new": 53,
+   "pairs": 60372,
+   "regions": 10,
+   "rows": 516
+  },
+  "phone": {
+   "bank": 117,
+   "contexts": 8,
+   "events": 10,
+   "exposure": {},
+   "factory_events": 92,
+   "invalid_cases": 13,
+   "masked": 0,
+   "new": 53,
+   "pairs": 22932,
+   "regions": 15,
+   "rows": 196
+  },
+  "playback": {
+   "bank": 117,
+   "contexts": 18,
+   "events": 53,
+   "exposure": {},
+   "factory_events": 0,
+   "invalid_cases": 13,
+   "masked": 0,
+   "new": 53,
+   "pairs": 6201,
+   "regions": 3,
+   "rows": 53
+  }
+ },
+ "replicates": 5000,
+ "simulation_only": true
+}

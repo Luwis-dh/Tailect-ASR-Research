@@ -1,0 +1,223 @@
+{
+ "actual_rows": 55801,
+ "by_category": {
+  "core": {
+   "events": 8,
+   "ranges": {
+    "absolute": [
+     0.970323,
+     0.978291
+    ],
+    "aligned": [
+     0.36,
+     0.88
+    ],
+    "delta_absolute": [
+     0.012455,
+     0.435682
+    ],
+    "joint_band_above_500hz": [
+     0.000792,
+     0.011076
+    ],
+    "joint_eight_peak_energy": [
+     0.004738,
+     0.006926
+    ],
+    "joint_span_sec": [
+     4.6105,
+     9.509562
+    ],
+    "negative": [
+     0.0,
+     1.0
+    ],
+    "tail_1s": [
+     0.021405,
+     0.716128
+    ],
+    "tail_2s": [
+     0.016052,
+     0.055479
+    ],
+    "tail_480": [
+     0.241131,
+     0.974516
+    ],
+    "tonal": [
+     0.632514,
+     0.643765
+    ],
+    "total_block_seconds": [
+     0.44,
+     0.88
+    ]
+   },
+   "targets": 2
+  },
+  "cut": {
+   "events": 3,
+   "ranges": {
+    "absolute": [
+     0.972858,
+     0.976275
+    ],
+    "aligned": [
+     0.32,
+     0.44
+    ],
+    "delta_absolute": [
+     0.077248,
+     0.094733
+    ],
+    "joint_band_above_500hz": [
+     0.001958,
+     0.001958
+    ],
+    "joint_eight_peak_energy": [
+     0.004671,
+     0.004671
+    ],
+    "joint_span_sec": [
+     3.48,
+     6.2395
+    ],
+    "negative": [
+     1.0,
+     1.0
+    ],
+    "tail_1s": [
+     0.152839,
+     0.201533
+    ],
+    "tail_2s": [
+     0.041295,
+     0.102093
+    ],
+    "tail_480": [
+     0.57003,
+     0.624654
+    ],
+    "tonal": [
+     0.628297,
+     0.646906
+    ],
+    "total_block_seconds": [
+     0.52,
+     0.68
+    ]
+   },
+   "targets": 1
+  },
+  "general": {
+   "events": 4,
+   "ranges": {
+    "absolute": [
+     0.971881,
+     0.985803
+    ],
+    "aligned": [
+     0.36,
+     0.72
+    ],
+    "delta_absolute": [
+     0.065763,
+     0.352681
+    ],
+    "joint_band_above_500hz": [
+     0.000792,
+     0.002347
+    ],
+    "joint_eight_peak_energy": [
+     0.004738,
+     0.005125
+    ],
+    "joint_span_sec": [
+     4.010313,
+     5.28
+    ],
+    "negative": [
+     1.0,
+     1.0
+    ],
+    "tail_1s": [
+     0.078858,
+     0.489226
+    ],
+    "tail_2s": [
+     0.011119,
+     0.07189
+    ],
+    "tail_480": [
+     0.235272,
+     0.924291
+    ],
+    "tonal": [
+     0.632514,
+     0.64725
+    ],
+    "total_block_seconds": [
+     0.6,
+     0.76
+    ]
+   },
+   "targets": 1
+  },
+  "reserve": {
+   "events": 3,
+   "ranges": {
+    "absolute": [
+     0.970669,
+     0.979861
+    ],
+    "aligned": [
+     0.24,
+     0.44
+    ],
+    "delta_absolute": [
+     0.056991,
+     0.299047
+    ],
+    "joint_band_above_500hz": [
+     0.001814,
+     0.004178
+    ],
+    "joint_eight_peak_energy": [
+     0.005568,
+     0.006273
+    ],
+    "joint_span_sec": [
+     2.589875,
+     5.16
+    ],
+    "negative": [
+     1.0,
+     1.0
+    ],
+    "tail_1s": [
+     0.014523,
+     0.085079
+    ],
+    "tail_2s": [
+     0.006769,
+     0.145951
+    ],
+    "tail_480": [
+     0.050969,
+     0.213707
+    ],
+    "tonal": [
+     0.628297,
+     0.64725
+    ],
+    "total_block_seconds": [
+     0.28,
+     0.52
+    ]
+   },
+   "targets": 1
+  }
+ },
+ "contact_pairs": 18,
+ "signal": "f338b26efeee415e170710251dc4acbf0c4db6b857816bbb1920fbaf7dfd604f"
+}

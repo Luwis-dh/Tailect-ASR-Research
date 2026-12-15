@@ -1,0 +1,7 @@
+#!/bin/bash
+set -euo pipefail
+cd /root/autodl-tmp/tt_asr_R01
+[[ $(hostname) = autodl-container-d9d74196c3-fc583f1c ]]
+source env.sh
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+exec python -Bu r3_cover.py --out runs/R03_E4 --train-ids runs/R02_audit/train.ids --val-ids runs/R02_audit/validation.ids --allow-110 --language Tiantai --rank 16 --layers 28 --batch 16 --accum 2 --lr 0.000034 --warmup 140 --steps 4000 --eval-every 800 --save-every 800 --val-batch 12 --patience 6 --seed 37401 "$@"

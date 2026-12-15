@@ -1,0 +1,1 @@
+{"stats": {"notes": 576, "in_ref": 489, "n": 304, "changes": 8, "gain": 5, "loss": 3, "difference": 7, "a_hits": 235, "b_hits": 235, "additional": 33, "additional_ref": 18}, "cases": [["validation-590", 2], ["validation-1206", 2], ["validation-5448", -1], ["validation-4713", -1], ["validation-4352", -1], ["validation-4651", 2], ["long_train-54", 1], ["long_train-151", 3]]}

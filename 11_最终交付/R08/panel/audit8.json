@@ -1,0 +1,180 @@
+{
+ "blocked_ids": 81387,
+ "blocked_pcm": 81491,
+ "blocked_text": 72229,
+ "cross": {
+  "core": {
+   "contact": {
+    "cut": [
+     0,
+     0
+    ],
+    "cut_seed": [
+     0,
+     0
+    ],
+    "earlier": [
+     39,
+     193
+    ],
+    "general": [
+     0,
+     0
+    ],
+    "new_training": [
+     0,
+     0
+    ],
+    "reserve": [
+     0,
+     0
+    ],
+    "reserve_seed": [
+     0,
+     0
+    ]
+   },
+   "crossed": 0,
+   "no_earlier": 14,
+   "uncrossed": 53
+  },
+  "cut": {
+   "contact": {
+    "core": [
+     3,
+     3
+    ],
+    "core_seed": [
+     0,
+     0
+    ],
+    "earlier": [
+     66,
+     355
+    ],
+    "general": [
+     4,
+     4
+    ],
+    "new_training": [
+     0,
+     0
+    ],
+    "reserve": [
+     2,
+     2
+    ],
+    "reserve_seed": [
+     0,
+     0
+    ]
+   },
+   "crossed": 8,
+   "no_earlier": 30,
+   "uncrossed": 88
+  },
+  "reserve": {
+   "contact": {
+    "core": [
+     2,
+     2
+    ],
+    "core_seed": [
+     0,
+     0
+    ],
+    "cut": [
+     1,
+     1
+    ],
+    "cut_seed": [
+     0,
+     0
+    ],
+    "earlier": [
+     33,
+     232
+    ],
+    "general": [
+     1,
+     1
+    ],
+    "new_training": [
+     0,
+     0
+    ]
+   },
+   "crossed": 4,
+   "no_earlier": 15,
+   "uncrossed": 44
+  }
+ },
+ "cuts": {
+  "max_difference": 0.0,
+  "n": 96,
+  "signal": {
+   "ctc_oov": 1,
+   "shorter_400ms": 18,
+   "strict_seed_signal": 96
+  }
+ },
+ "historical": 59345,
+ "known_learn": 15195,
+ "newtrain": 40670,
+ "queries": 2034,
+ "references": 197,
+ "rows": 2231,
+ "text": {
+  "contain6": 0,
+  "near80": 0,
+  "within_near": 0
+ },
+ "voice": {
+  "core": {
+   "held_rows": 529,
+   "new_target_group": 84,
+   "pairs": 182,
+   "relation_different": 143,
+   "relation_same_id": 24,
+   "relation_unverified": 15,
+   "rows": 707,
+   "seen_rows": 89,
+   "unknown_rows": 89,
+   "unseen_all_seeds_group": 44,
+   "unseen_bank_group": 44,
+   "unseen_bank_group_and_lexical": 29
+  },
+  "cut": {
+   "held_rows": 469,
+   "new_target_group": 118,
+   "pairs": 140,
+   "relation_different": 118,
+   "relation_unverified": 22,
+   "rows": 570,
+   "seen_rows": 0,
+   "unknown_rows": 101,
+   "unseen_all_seeds_group": 52,
+   "unseen_bank_group": 118,
+   "unseen_bank_group_and_lexical": 0
+  },
+  "general": {
+   "held_rows": 284,
+   "rows": 516,
+   "seen_rows": 0,
+   "unknown_rows": 232
+  },
+  "reserve": {
+   "held_rows": 197,
+   "new_target_group": 66,
+   "pairs": 76,
+   "relation_different": 66,
+   "relation_unverified": 10,
+   "rows": 241,
+   "seen_rows": 0,
+   "unknown_rows": 44,
+   "unseen_all_seeds_group": 26,
+   "unseen_bank_group": 66,
+   "unseen_bank_group_and_lexical": 0
+  }
+ }
+}

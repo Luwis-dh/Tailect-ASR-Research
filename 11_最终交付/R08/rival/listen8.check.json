@@ -1,0 +1,48 @@
+{
+ "page": "a6a2ca3ecf0948621fe11af9191ce36af2289349d2910ab7d527c414758d2f64",
+ "profiles": [
+  {
+   "width": 1280,
+   "height": 900,
+   "short_finished": 8,
+   "context_started": 8,
+   "whole_started": 8,
+   "trace_finished": 8,
+   "peer": 1,
+   "wrong_peak": 1,
+   "reloaded": true,
+   "exported": 8,
+   "requests": 0,
+   "errors": 0
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "short_finished": 8,
+   "context_started": 8,
+   "whole_started": 8,
+   "trace_finished": 8,
+   "peer": 1,
+   "wrong_peak": 1,
+   "reloaded": true,
+   "exported": 8,
+   "requests": 0,
+   "errors": 0
+  },
+  {
+   "width": 320,
+   "height": 740,
+   "short_finished": 8,
+   "context_started": 8,
+   "whole_started": 8,
+   "trace_finished": 8,
+   "peer": 1,
+   "wrong_peak": 1,
+   "reloaded": true,
+   "exported": 8,
+   "requests": 0,
+   "errors": 0
+  }
+ ],
+ "browser": "159.0.4402.55"
+}

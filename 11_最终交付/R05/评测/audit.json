@@ -1,0 +1,111 @@
+{
+  "cross": {
+    "dev_devq": {
+      "pcm": 0,
+      "sp": 0,
+      "text": 0
+    },
+    "dev_lock": {
+      "max": 0.5,
+      "near80": 0,
+      "pcm": 0,
+      "sp": 0,
+      "text": 0
+    },
+    "dev_lockq": {
+      "pcm": 0,
+      "sp": 0,
+      "text": 0
+    },
+    "devq_lock": {
+      "pcm": 0,
+      "sp": 0,
+      "text": 0
+    },
+    "devq_lockq": {
+      "pcm": 0,
+      "sp": 0,
+      "text": 0
+    },
+    "lock_lockq": {
+      "pcm": 0,
+      "sp": 0,
+      "text": 0
+    },
+    "train_dev": {
+      "max": 0.75,
+      "near80": 0,
+      "pcm": 0,
+      "sp": 0,
+      "text": 0
+    },
+    "train_devq": {
+      "pcm": 0,
+      "sp": 0,
+      "text": 0
+    },
+    "train_lock": {
+      "max": 0.75,
+      "near80": 0,
+      "pcm": 0,
+      "sp": 0,
+      "text": 0
+    },
+    "train_lockq": {
+      "pcm": 0,
+      "sp": 0,
+      "text": 0
+    }
+  },
+  "dev": {
+    "multiword": 16,
+    "repeats": 25,
+    "seconds": 5805.3,
+    "speaker_counts": {
+      "3": 12,
+      "4": 14,
+      "5": 7,
+      "6": 3,
+      "7": 3,
+      "8": 21
+    },
+    "within_max": 0.5555555820465088,
+    "within_near_pairs": 0
+  },
+  "lock": {
+    "multiword": 22,
+    "repeats": 19,
+    "seconds": 5959.123,
+    "speaker_counts": {
+      "3": 13,
+      "4": 8,
+      "5": 6,
+      "6": 8,
+      "7": 4,
+      "8": 22
+    },
+    "within_max": 0.5,
+    "within_near_pairs": 0
+  },
+  "train": {
+    "magic_speakers": 63,
+    "n": 72525,
+    "source": {
+      "110_audio": 19505,
+      "audio/110_audio": 6496,
+      "douyin": 729,
+      "luyin": 785,
+      "magic": 39437,
+      "scene": 2080,
+      "ttrjs": 1704,
+      "yubao_sentence": 1780,
+      "yubao_vocabulary": 9
+    }
+  },
+  "wave": {
+    "checked_files": 45196,
+    "checked_nonself": 2,
+    "comparisons_incl_self": 589748,
+    "matches": 0
+  }
+}

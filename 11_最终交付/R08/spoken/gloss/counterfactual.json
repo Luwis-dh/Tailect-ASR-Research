@@ -1,0 +1,30 @@
+{
+ "checks": {
+  "already_right": [
+   0,
+   0,
+   0,
+   12
+  ],
+  "copy_wrong": [
+   0,
+   0,
+   12,
+   0
+  ],
+  "minimal_two_ready": 0,
+  "oracle_vs_empty": [
+   12,
+   8,
+   0,
+   0
+  ]
+ },
+ "ordered_fields": [
+  "strict_candidate",
+  "strict_with_timed_write",
+  "possible_copy",
+  "existing_meaning_changed_style"
+ ],
+ "synthetic": true
+}

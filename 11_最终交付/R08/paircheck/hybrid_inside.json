@@ -1,0 +1,948 @@
+{
+ "checks": {
+  "hidden": 9.5367431640625e-07
+ },
+ "mode": "inside",
+ "plan": "a48287caf7cd7a6c266c895610893f6f871208cc9fd70d8ce03371ca6d5b4ce9",
+ "program": "802006c54b4753f7b6b7001a468cc28a5e0e40052f5f4bfeb2d19509bb475cdc",
+ "scores": "d74a6f7de9431ca53d923fdbc3a24599e8a070fa180cab603212427456886cd3",
+ "summary": "75475ffa3f801015521245d4bb02bfb1c6d39834009f46868735489ff59dd3ce",
+ "values": {
+  "all": {
+   "means": {
+    "base_both": 0.7256098,
+    "base_hit": 0.8528963,
+    "base_margin": 3.6383081,
+    "base_reverse": 0.0198171,
+    "base_tie": 0.0,
+    "hidden_both": 0.6554878,
+    "hidden_hit": 0.816311,
+    "hidden_margin": 2.4476561,
+    "hidden_reverse": 0.0228659,
+    "hidden_tie": 0.0
+   },
+   "n": 656,
+   "pairs": 328,
+   "sources": 56,
+   "speakerCI": {
+    "base_both": [
+     0.6359289,
+     0.8086763
+    ],
+    "base_hit": [
+     0.8035664,
+     0.9001264
+    ],
+    "base_margin": [
+     3.0541551,
+     4.1502265
+    ],
+    "base_reverse": [
+     0.0,
+     0.0421758
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.5604476,
+     0.7387583
+    ],
+    "hidden_hit": [
+     0.7594822,
+     0.8652118
+    ],
+    "hidden_margin": [
+     1.9631951,
+     2.8730815
+    ],
+    "hidden_reverse": [
+     0.0040303,
+     0.048391
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stemCI": {
+    "base_both": [
+     0.6867083,
+     0.7670625
+    ],
+    "base_hit": [
+     0.8315361,
+     0.8768539
+    ],
+    "base_margin": [
+     3.3822044,
+     3.9140774
+    ],
+    "base_reverse": [
+     0.0085105,
+     0.0332351
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.6050647,
+     0.6949379
+    ],
+    "hidden_hit": [
+     0.786419,
+     0.8392872
+    ],
+    "hidden_margin": [
+     2.1869436,
+     2.6617837
+    ],
+    "hidden_reverse": [
+     0.011676,
+     0.0356065
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stems": 125
+  },
+  "both_equal_parts": {
+   "means": {
+    "base_both": 0.702381,
+    "base_hit": 0.8244048,
+    "base_margin": 3.5412265,
+    "base_reverse": 0.0535714,
+    "base_tie": 0.0,
+    "hidden_both": 0.6428571,
+    "hidden_hit": 0.8035714,
+    "hidden_margin": 2.140759,
+    "hidden_reverse": 0.0357143,
+    "hidden_tie": 0.0
+   },
+   "n": 168,
+   "pairs": 84,
+   "sources": 32,
+   "speakerCI": {
+    "base_both": [
+     0.5,
+     0.8297973
+    ],
+    "base_hit": [
+     0.712958,
+     0.9035172
+    ],
+    "base_margin": [
+     2.3175165,
+     4.5084256
+    ],
+    "base_reverse": [
+     0.0,
+     0.125
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.4310086,
+     0.7857143
+    ],
+    "hidden_hit": [
+     0.6867022,
+     0.88368
+    ],
+    "hidden_margin": [
+     1.3245596,
+     2.9750841
+    ],
+    "hidden_reverse": [
+     0.0,
+     0.0961538
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stemCI": {
+    "base_both": [
+     0.6190476,
+     0.7957816
+    ],
+    "base_hit": [
+     0.767105,
+     0.8802102
+    ],
+    "base_margin": [
+     2.9805473,
+     4.2179904
+    ],
+    "base_reverse": [
+     0.02,
+     0.1000253
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.5634921,
+     0.7187574
+    ],
+    "hidden_hit": [
+     0.7539062,
+     0.8461589
+    ],
+    "hidden_margin": [
+     1.7376699,
+     2.5014649
+    ],
+    "hidden_reverse": [
+     0.0102041,
+     0.0714545
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stems": 53
+  },
+  "close": {
+   "means": {
+    "base_both": 0.6385542,
+    "base_hit": 0.813253,
+    "base_margin": 2.6627087,
+    "base_reverse": 0.0120482,
+    "base_tie": 0.0,
+    "hidden_both": 0.6385542,
+    "hidden_hit": 0.8042169,
+    "hidden_margin": 1.9714835,
+    "hidden_reverse": 0.0301205,
+    "hidden_tie": 0.0
+   },
+   "n": 166,
+   "pairs": 83,
+   "sources": 39,
+   "speakerCI": {
+    "base_both": [
+     0.4950904,
+     0.8080916
+    ],
+    "base_hit": [
+     0.7399896,
+     0.9
+    ],
+    "base_margin": [
+     1.905025,
+     3.4231861
+    ],
+    "base_reverse": [
+     0.0,
+     0.0492008
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.4785695,
+     0.7698452
+    ],
+    "hidden_hit": [
+     0.7068966,
+     0.881003
+    ],
+    "hidden_margin": [
+     1.2456637,
+     2.566727
+    ],
+    "hidden_reverse": [
+     0.0,
+     0.0915565
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stemCI": {
+    "base_both": [
+     0.5562326,
+     0.7239932
+    ],
+    "base_hit": [
+     0.7682872,
+     0.8567182
+    ],
+    "base_margin": [
+     2.2175401,
+     3.1111375
+    ],
+    "base_reverse": [
+     0.0,
+     0.0312599
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.544095,
+     0.7263397
+    ],
+    "hidden_hit": [
+     0.7469503,
+     0.8549383
+    ],
+    "hidden_margin": [
+     1.6148615,
+     2.333525
+    ],
+    "hidden_reverse": [
+     0.0064935,
+     0.0584416
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stems": 56
+  },
+  "equal_parts": {
+   "means": {
+    "base_both": 0.71,
+    "base_hit": 0.8366667,
+    "base_margin": 3.5071183,
+    "base_reverse": 0.0366667,
+    "base_tie": 0.0,
+    "hidden_both": 0.64,
+    "hidden_hit": 0.8066667,
+    "hidden_margin": 2.3157016,
+    "hidden_reverse": 0.0266667,
+    "hidden_tie": 0.0
+   },
+   "n": 300,
+   "pairs": 216,
+   "sources": 49,
+   "speakerCI": {
+    "base_both": [
+     0.5803185,
+     0.8092799
+    ],
+    "base_hit": [
+     0.7661274,
+     0.8950689
+    ],
+    "base_margin": [
+     2.7908507,
+     4.1325786
+    ],
+    "base_reverse": [
+     0.0,
+     0.0735317
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.5047262,
+     0.7554354
+    ],
+    "hidden_hit": [
+     0.7348066,
+     0.8684211
+    ],
+    "hidden_margin": [
+     1.7298149,
+     2.9244411
+    ],
+    "hidden_reverse": [
+     0.0,
+     0.0694444
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stemCI": {
+    "base_both": [
+     0.6501609,
+     0.7753639
+    ],
+    "base_hit": [
+     0.7992409,
+     0.8755022
+    ],
+    "base_margin": [
+     3.1151488,
+     3.9007555
+    ],
+    "base_reverse": [
+     0.0142341,
+     0.0641934
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.5720515,
+     0.6965121
+    ],
+    "hidden_hit": [
+     0.7654486,
+     0.8390163
+    ],
+    "hidden_margin": [
+     1.9863676,
+     2.5814479
+    ],
+    "hidden_reverse": [
+     0.01,
+     0.049507
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stems": 90
+  },
+  "first": {
+   "means": {
+    "base_both": 0.7551724,
+    "base_hit": 0.8689655,
+    "base_margin": 4.095274,
+    "base_reverse": 0.0172414,
+    "base_tie": 0.0,
+    "hidden_both": 0.6206897,
+    "hidden_hit": 0.7965517,
+    "hidden_margin": 2.1727631,
+    "hidden_reverse": 0.0275862,
+    "hidden_tie": 0.0
+   },
+   "n": 290,
+   "pairs": 145,
+   "sources": 47,
+   "speakerCI": {
+    "base_both": [
+     0.6355845,
+     0.8653963
+    ],
+    "base_hit": [
+     0.7987629,
+     0.9302406
+    ],
+    "base_margin": [
+     3.264568,
+     4.8972032
+    ],
+    "base_reverse": [
+     0.0,
+     0.0547563
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.4702172,
+     0.7383743
+    ],
+    "hidden_hit": [
+     0.7053261,
+     0.862069
+    ],
+    "hidden_margin": [
+     1.5430866,
+     2.7443124
+    ],
+    "hidden_reverse": [
+     0.0,
+     0.0691076
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stemCI": {
+    "base_both": [
+     0.6917061,
+     0.8259395
+    ],
+    "base_hit": [
+     0.8326211,
+     0.9084143
+    ],
+    "base_margin": [
+     3.6859042,
+     4.5490653
+    ],
+    "base_reverse": [
+     0.003649,
+     0.0328996
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.5538441,
+     0.6917374
+    ],
+    "hidden_hit": [
+     0.7574599,
+     0.8372794
+    ],
+    "hidden_margin": [
+     1.9049431,
+     2.4587037
+    ],
+    "hidden_reverse": [
+     0.0094892,
+     0.0450827
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stems": 64
+  },
+  "first_equal": {
+   "means": {
+    "base_both": 0.76,
+    "base_hit": 0.864,
+    "base_margin": 4.0720162,
+    "base_reverse": 0.032,
+    "base_tie": 0.0,
+    "hidden_both": 0.6,
+    "hidden_hit": 0.78,
+    "hidden_margin": 2.0311258,
+    "hidden_reverse": 0.04,
+    "hidden_tie": 0.0
+   },
+   "n": 125,
+   "pairs": 93,
+   "sources": 37,
+   "speakerCI": {
+    "base_both": [
+     0.6052632,
+     0.8667033
+    ],
+    "base_hit": [
+     0.7819149,
+     0.9281056
+    ],
+    "base_margin": [
+     3.0284204,
+     4.9431743
+    ],
+    "base_reverse": [
+     0.0,
+     0.0843416
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.4,
+     0.7544039
+    ],
+    "hidden_hit": [
+     0.6697968,
+     0.8673666
+    ],
+    "hidden_margin": [
+     1.3276083,
+     2.6912172
+    ],
+    "hidden_reverse": [
+     0.0,
+     0.1153947
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stemCI": {
+    "base_both": [
+     0.6551724,
+     0.8596633
+    ],
+    "base_hit": [
+     0.8024188,
+     0.922341
+    ],
+    "base_margin": [
+     3.3896739,
+     4.7310809
+    ],
+    "base_reverse": [
+     0.0,
+     0.0684984
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.5125998,
+     0.6880847
+    ],
+    "hidden_hit": [
+     0.7295918,
+     0.8301036
+    ],
+    "hidden_margin": [
+     1.6593849,
+     2.4120029
+    ],
+    "hidden_reverse": [
+     0.0093458,
+     0.0709231
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stems": 46
+  },
+  "last": {
+   "means": {
+    "base_both": 0.7021858,
+    "base_hit": 0.8401639,
+    "base_margin": 3.2762314,
+    "base_reverse": 0.0218579,
+    "base_tie": 0.0,
+    "hidden_both": 0.6830601,
+    "hidden_hit": 0.8319672,
+    "hidden_margin": 2.6654674,
+    "hidden_reverse": 0.0191257,
+    "hidden_tie": 0.0
+   },
+   "n": 366,
+   "pairs": 183,
+   "sources": 49,
+   "speakerCI": {
+    "base_both": [
+     0.5853861,
+     0.8000188
+    ],
+    "base_hit": [
+     0.7735238,
+     0.8975938
+    ],
+    "base_margin": [
+     2.5775745,
+     3.8942177
+    ],
+    "base_reverse": [
+     0.0,
+     0.0602446
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.5806425,
+     0.778352
+    ],
+    "hidden_hit": [
+     0.7694128,
+     0.8863674
+    ],
+    "hidden_margin": [
+     2.0592767,
+     3.2681862
+    ],
+    "hidden_reverse": [
+     0.0,
+     0.0513489
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stemCI": {
+    "base_both": [
+     0.6512328,
+     0.754386
+    ],
+    "base_hit": [
+     0.8102025,
+     0.871053
+    ],
+    "base_margin": [
+     2.843558,
+     3.5772674
+    ],
+    "base_reverse": [
+     0.005814,
+     0.0449124
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.6165373,
+     0.7350898
+    ],
+    "hidden_hit": [
+     0.7916585,
+     0.8616291
+    ],
+    "hidden_margin": [
+     2.2702571,
+     2.9646646
+    ],
+    "hidden_reverse": [
+     0.0065217,
+     0.0387324
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stems": 81
+  },
+  "last_equal": {
+   "means": {
+    "base_both": 0.6742857,
+    "base_hit": 0.8171429,
+    "base_margin": 3.1036198,
+    "base_reverse": 0.04,
+    "base_tie": 0.0,
+    "hidden_both": 0.6685714,
+    "hidden_hit": 0.8257143,
+    "hidden_margin": 2.51897,
+    "hidden_reverse": 0.0171429,
+    "hidden_tie": 0.0
+   },
+   "n": 175,
+   "pairs": 123,
+   "sources": 41,
+   "speakerCI": {
+    "base_both": [
+     0.5,
+     0.8099237
+    ],
+    "base_hit": [
+     0.7133295,
+     0.9007122
+    ],
+    "base_margin": [
+     2.2368724,
+     3.9396587
+    ],
+    "base_reverse": [
+     0.0,
+     0.1151148
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.5271114,
+     0.8082233
+    ],
+    "hidden_hit": [
+     0.7464707,
+     0.8973028
+    ],
+    "hidden_margin": [
+     1.7449591,
+     3.3406812
+    ],
+    "hidden_reverse": [
+     0.0,
+     0.0658114
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stemCI": {
+    "base_both": [
+     0.5966386,
+     0.7539683
+    ],
+    "base_hit": [
+     0.7651727,
+     0.8658622
+    ],
+    "base_margin": [
+     2.4517065,
+     3.5144396
+    ],
+    "base_reverse": [
+     0.0083982,
+     0.0862139
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.5655649,
+     0.7394366
+    ],
+    "hidden_hit": [
+     0.7660478,
+     0.8639096
+    ],
+    "hidden_margin": [
+     1.995092,
+     2.8901831
+    ],
+    "hidden_reverse": [
+     0.0,
+     0.0480069
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stems": 58
+  },
+  "rare": {
+   "means": {
+    "base_both": 0.86,
+    "base_hit": 0.93,
+    "base_margin": 4.5748167,
+    "base_reverse": 0.0,
+    "base_tie": 0.0,
+    "hidden_both": 0.64,
+    "hidden_hit": 0.81,
+    "hidden_margin": 2.8681582,
+    "hidden_reverse": 0.02,
+    "hidden_tie": 0.0
+   },
+   "n": 50,
+   "pairs": 25,
+   "sources": 22,
+   "stems": 23
+  },
+  "seg": {
+   "means": {
+    "base_both": 0.7268908,
+    "base_hit": 0.8529412,
+    "base_margin": 3.7574434,
+    "base_reverse": 0.0210084,
+    "base_tie": 0.0,
+    "hidden_both": 0.6638655,
+    "hidden_hit": 0.8214286,
+    "hidden_margin": 2.4706111,
+    "hidden_reverse": 0.0210084,
+    "hidden_tie": 0.0
+   },
+   "n": 238,
+   "pairs": 119,
+   "sources": 44,
+   "speakerCI": {
+    "base_both": [
+     0.5603448,
+     0.875
+    ],
+    "base_hit": [
+     0.757508,
+     0.9357401
+    ],
+    "base_margin": [
+     2.831092,
+     4.6588394
+    ],
+    "base_reverse": [
+     0.0,
+     0.0598984
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.517409,
+     0.7791155
+    ],
+    "hidden_hit": [
+     0.7395797,
+     0.8848779
+    ],
+    "hidden_margin": [
+     1.7819782,
+     3.0843528
+    ],
+    "hidden_reverse": [
+     0.0,
+     0.0555556
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stemCI": {
+    "base_both": [
+     0.6486486,
+     0.8023305
+    ],
+    "base_hit": [
+     0.809633,
+     0.8940738
+    ],
+    "base_margin": [
+     3.3040079,
+     4.1833846
+    ],
+    "base_reverse": [
+     0.004065,
+     0.0428571
+    ],
+    "base_tie": [
+     0.0,
+     0.0
+    ],
+    "hidden_both": [
+     0.5882139,
+     0.7347826
+    ],
+    "hidden_hit": [
+     0.7791235,
+     0.8608927
+    ],
+    "hidden_margin": [
+     2.1562024,
+     2.7970108
+    ],
+    "hidden_reverse": [
+     0.0044238,
+     0.040405
+    ],
+    "hidden_tie": [
+     0.0,
+     0.0
+    ]
+   },
+   "stems": 79
+  }
+ }
+}

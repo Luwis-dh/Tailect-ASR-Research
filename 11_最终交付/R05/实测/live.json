@@ -1,0 +1,336 @@
+[
+  {
+    "folder": "20261215_162243_bc83e746",
+    "name": "C21.wav",
+    "duration": 12.24,
+    "n": 1,
+    "elapsed": 17.818395376205444,
+    "peak": 12687,
+    "stages": {
+      "load": 11.640624046325684,
+      "asr": 2.873039722442627,
+      "bank": 2.8880980014801025,
+      "search": 0.4168362617492676
+    },
+    "revision": "pad182-r3",
+    "hits": [
+      {
+        "score": 3.8872,
+        "manual_only": false,
+        "start": 6.905,
+        "end": 8.729,
+        "alternative": {
+          "start": 11.135,
+          "end": 12.24
+        }
+      },
+      {
+        "score": 3.868,
+        "manual_only": false,
+        "start": 5.126,
+        "end": 6.797
+      }
+    ],
+    "ref": {
+      "sha256": "7bf3a6aa9329ea984fc6123a173188561194642d9f422c8ddbbd2c04230fa968",
+      "seconds": 4.2,
+      "meaning": "零钱",
+      "form": "近细钞票",
+      "span": [
+        1.91,
+        2.7
+      ]
+    },
+    "hash": "a5e167b425992bfadf30cd08dfb3be1a10a00e786cae918b56533f822ed42bba"
+  },
+  {
+    "folder": "20261215_162310_3157539a",
+    "name": "C21.wav",
+    "duration": 12.24,
+    "n": 1,
+    "elapsed": 19.593078136444092,
+    "peak": 12679,
+    "stages": {
+      "load": 11.582338809967041,
+      "asr": 3.044429063796997,
+      "bank": 4.684117317199707,
+      "search": 0.28239870071411133
+    },
+    "revision": "pad182-r3",
+    "hits": [
+      {
+        "score": 0.0234,
+        "manual_only": true,
+        "start": 6.674,
+        "end": 8.806,
+        "alternative": {
+          "start": 11.135,
+          "end": 12.24
+        }
+      }
+    ],
+    "ref": {
+      "sha256": "13d5a64712ef72e273b7592013215605cad58f0077d1d3ec162ec9f396a72ab4",
+      "seconds": 4.4814375,
+      "meaning": "零钱",
+      "form": "近细钞票"
+    },
+    "hash": "65ac64f6ee60467fb3efd8a575399c5d5fd4f31a9a377f494b909801c3839609"
+  },
+  {
+    "folder": "20261215_162338_4d79ba19",
+    "name": "72081.wav",
+    "duration": 3.54,
+    "n": 1,
+    "elapsed": 17.585597276687622,
+    "peak": 12315,
+    "stages": {
+      "load": 11.11376404762268,
+      "asr": 1.5918464660644531,
+      "bank": 4.743790626525879,
+      "search": 0.13639068603515625
+    },
+    "revision": "pad182-r3",
+    "hits": [
+      {
+        "score": 1.6955,
+        "manual_only": false,
+        "start": 0.0,
+        "end": 2.105
+      }
+    ],
+    "ref": {
+      "sha256": "5786e60095467a3ae78a9a89b0f023d7d4602913ea6101a07eca80c81470580a",
+      "seconds": 3.970625,
+      "meaning": "帽子",
+      "form": ""
+    },
+    "hash": "98a1c6af7f34f7cf5695e202b1797c6857c722e87e2b096d652720475056c095"
+  },
+  {
+    "folder": "20261215_162425_c840d869",
+    "name": "C14.wav",
+    "duration": 4.2,
+    "n": 1,
+    "elapsed": 16.806070804595947,
+    "peak": 12315,
+    "stages": {
+      "load": 10.743824481964111,
+      "asr": 1.4370710849761963,
+      "bank": 4.470533847808838,
+      "search": 0.1548471450805664
+    },
+    "revision": "pad182-r3",
+    "hits": [
+      {
+        "score": 2.5977,
+        "manual_only": false,
+        "start": 1.203,
+        "end": 3.335
+      }
+    ],
+    "ref": {
+      "sha256": "13d5a64712ef72e273b7592013215605cad58f0077d1d3ec162ec9f396a72ab4",
+      "seconds": 4.4814375,
+      "meaning": "零钱",
+      "form": "近细钞票"
+    },
+    "hash": "07dd43bc37f6a80718bc41687f2eb8e3cb79d3e618f64cd3698667c2d0b304ed"
+  },
+  {
+    "folder": "20261215_162449_e1bb610a",
+    "name": "long_train-149.wav",
+    "duration": 34.26,
+    "n": 2,
+    "elapsed": 22.1057288646698,
+    "peak": 13179,
+    "stages": {
+      "load": 12.624145269393921,
+      "asr": 4.805888414382935,
+      "bank": 4.313014268875122,
+      "search": 0.362896203994751
+    },
+    "revision": "pad182-r3",
+    "hits": [
+      {
+        "score": -4.2166,
+        "manual_only": true,
+        "start": 13.871,
+        "end": 16.003,
+        "alternative": {
+          "start": 12.751,
+          "end": 14.249
+        }
+      },
+      {
+        "score": -4.7941,
+        "manual_only": true,
+        "start": 8.28,
+        "end": 10.412
+      },
+      {
+        "score": -6.5603,
+        "manual_only": true,
+        "start": 23.563,
+        "end": 25.695,
+        "alternative": {
+          "start": 32.111,
+          "end": 33.532
+        }
+      }
+    ],
+    "ref": {
+      "sha256": "5786e60095467a3ae78a9a89b0f023d7d4602913ea6101a07eca80c81470580a",
+      "seconds": 3.970625,
+      "meaning": "帽子",
+      "form": ""
+    },
+    "hash": "63b6a7f2c2012d83a3501b0acbac7e5dcc541a19b5968d00561abe70ef155ff0"
+  },
+  {
+    "folder": "20261215_162051_e068ac26",
+    "name": "long_train-149.wav",
+    "duration": 34.26,
+    "n": 2,
+    "elapsed": 20.040594339370728,
+    "peak": 12314,
+    "stages": {
+      "load": 11.303006410598755,
+      "asr": 5.988358736038208,
+      "bank": 2.2176332473754883,
+      "search": 0.5318219661712646
+    },
+    "revision": "pad182-r2",
+    "hits": [],
+    "ref": null,
+    "hash": "3e3e7cf52c52d44c4c040c2e48efcdd0674cd0efdaf5b431c4ee51ff6375fffb"
+  },
+  {
+    "folder": "20261215_161449_93f20dbc",
+    "name": "M040.wav",
+    "duration": 1.02,
+    "n": 1,
+    "elapsed": 18.038769245147705,
+    "peak": 12316,
+    "stages": {
+      "load": 12.445207834243774,
+      "asr": 0.9647879600524902,
+      "bank": 4.5743184089660645,
+      "search": 0.05485796928405762
+    },
+    "revision": "pad182-r2",
+    "hits": [
+      {
+        "score": 0.931,
+        "manual_only": false,
+        "start": 0.0,
+        "end": 1.02
+      }
+    ],
+    "ref": {
+      "sha256": "13d5a64712ef72e273b7592013215605cad58f0077d1d3ec162ec9f396a72ab4",
+      "seconds": 4.4814375,
+      "meaning": "零钱",
+      "form": "近细钞票"
+    },
+    "hash": "c22260f4d574df304cd19ce39506d5ca9f4ddd15510870adc264d0b4d251a923"
+  },
+  {
+    "folder": "20261215_162001_a3ef7eb2",
+    "name": "116164.wav",
+    "duration": 9.24,
+    "n": 1,
+    "elapsed": 18.693087100982666,
+    "peak": 12315,
+    "stages": {
+      "load": 11.834909915924072,
+      "asr": 2.4432034492492676,
+      "bank": 4.2769012451171875,
+      "search": 0.13830876350402832
+    },
+    "revision": "pad182-r2",
+    "hits": [
+      {
+        "score": 0.6984,
+        "manual_only": false,
+        "start": 7.665,
+        "end": 9.24
+      }
+    ],
+    "ref": {
+      "sha256": "416216fc983a4ea361d704455ac79149d0deca2ea4ec9566653bb06005153ccd",
+      "seconds": 3.692,
+      "meaning": "女儿",
+      "form": ""
+    },
+    "hash": "90338c487952494924339aed7ae9bfe59c9881471339e0b497f4c5c44f5f14cb"
+  },
+  {
+    "folder": "20261215_160457_03473227",
+    "name": "107909.wav",
+    "duration": 7.38,
+    "n": 1,
+    "elapsed": 16.636552810668945,
+    "peak": 12314,
+    "stages": {
+      "load": 11.075557708740234,
+      "asr": 1.7968316078186035,
+      "bank": 3.4691884517669678,
+      "search": 0.2951672077178955
+    },
+    "revision": null,
+    "hits": [
+      {
+        "score": 4.1104,
+        "manual_only": false,
+        "start": 4.434,
+        "end": 6.105
+      }
+    ],
+    "ref": {
+      "sha256": "40e5be494fa6a332eeba598f2f7109d4ba416922e048195cfc34fb19f32bcaaa",
+      "seconds": 1.74,
+      "meaning": "妻子",
+      "form": "",
+      "span": [
+        0.693,
+        0.999
+      ]
+    },
+    "hash": "59259f5c7a08f5cf385abe800d5796237ee8f69f3335d0e0ce036d4b62012181"
+  },
+  {
+    "folder": "20261215_162033_d2eda778",
+    "name": "C21.wav",
+    "duration": 12.24,
+    "n": 1,
+    "elapsed": 19.02037739753723,
+    "peak": 12314,
+    "stages": {
+      "load": 12.455621719360352,
+      "asr": 3.3510429859161377,
+      "bank": 2.869544506072998,
+      "search": 0.34441137313842773
+    },
+    "revision": "pad182-r2",
+    "hits": [
+      {
+        "score": 4.267,
+        "manual_only": false,
+        "start": 5.126,
+        "end": 7.489
+      }
+    ],
+    "ref": {
+      "sha256": "7bf3a6aa9329ea984fc6123a173188561194642d9f422c8ddbbd2c04230fa968",
+      "seconds": 4.2,
+      "meaning": "零钱",
+      "form": "近细钞票",
+      "span": [
+        2.3,
+        3.09
+      ]
+    },
+    "hash": "c99af1a08391b84b8560100a4b1121f3d8f39610984e1f011c54306a93ac37c0"
+  }
+]
